@@ -92,15 +92,20 @@ export async function saveDoc(path, content, { action = 'save', note = null, for
     })
   );
   docs.set(path, { content: clone(content), updatedAt, kind: kindOf(path), fromStatic: false });
+  notifyDocs();
   return updatedAt;
 }
 
 export async function publish(paths) {
-  return must(await sb().rpc('bm_publish', { p_paths: [].concat(paths) }));
+  const r = must(await sb().rpc('bm_publish', { p_paths: [].concat(paths) }));
+  notifyDocs();
+  return r;
 }
 
 export async function unpublish(paths) {
-  return must(await sb().rpc('bm_unpublish', { p_paths: [].concat(paths) }));
+  const r = must(await sb().rpc('bm_unpublish', { p_paths: [].concat(paths) }));
+  notifyDocs();
+  return r;
 }
 
 export async function deleteDraft(path) {
@@ -133,9 +138,9 @@ export async function seriesList() {
   return [...(idx.series || [])].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
 }
 
-export async function sourceIds() {
+export async function sourceOptions() {
   const d = await getDoc('data/sources.json');
-  return (d.sources || []).map((s) => ({ value: s.id, label: `${s.publisher || ''} · ${s.title || ''}` }));
+  return (d.sources || []).map((s) => ({ value: s.id, label: `${s.publisher ? `${s.publisher} · ` : ''}${s.title || s.id}` }));
 }
 
 // ---------- Storage ----------
@@ -153,4 +158,24 @@ export function storagePathOf(src) {
 
 export async function removeImage(objectPath) {
   must(await sb().storage.from(BUCKET).remove([objectPath]));
+}
+
+// ---------- 변경 알림 (상단 「게시 대기」 막대 갱신용) ----------
+export const notifyDocs = () => window.dispatchEvent(new Event('bm-docs'));
+
+/** 문서 경로 → 사람이 읽는 이름 */
+export function docLabel(path, list = []) {
+  const name = (id) => {
+    const s = list.find((x) => x.id === id);
+    return s ? (typeof s.title === 'object' ? s.title.ko : s.title) : id;
+  };
+  if (path === 'data/series.json') return '작품 목록·순서';
+  if (path === 'data/sources.json') return '출처 목록';
+  if (path === 'data/videos.json') return '주제가·영상 목록';
+  const [, dir, file] = path.match(/^data\/([a-z]+)\/([a-z0-9-]+)\.json$/) || [];
+  if (dir === 'series') return `${name(file)} · 작품 정보·로봇·등장인물`;
+  if (dir === 'themes') return `${name(file)} · 주제가 정보`;
+  if (dir === 'images') return `${name(file)} · 이미지`;
+  if (dir === 'guides') return `변형·합체 가이드 「${file}」`;
+  return path;
 }

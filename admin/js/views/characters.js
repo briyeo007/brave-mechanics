@@ -1,48 +1,59 @@
-// 등장인물·악당 관리: data/series/<작품>.json 의 characters[]
-import { h, tKo, evidenceFields, sourcesField, checkId } from '../kit.js';
-import { seriesPath, getDoc } from '../store.js';
-import { collectionEditor } from '../collection.js';
-import { pickSeries, editCtx, SIDE, CHAR_ROLE } from './common.js';
+// 등장인물·악당 관리: 작품별 카드 목록 → 편집 (data/series/<작품>.json 의 characters[])
+import { tKo, evidenceFields, sourcesField, checkId, makeId } from '../kit.js';
+import { seriesPath } from '../store.js';
+import { collectionPage } from '../page.js';
+import { imagePanel, loadImages, thumbMap } from '../media.js';
+import { pickSeries, editCtx, nameOf, seriesTop, sideAccent, SIDE, CHAR_ROLE } from './common.js';
 
-export const characterFields = (isNew) => [
-  { k: 'id', label: 'ID', type: 'text', required: true, readonly: !isNew },
-  { k: 'name', label: '이름 (원작 음역 / 일본어 / 영어)', type: 'i18n', required: true },
-  { k: 'dubNames', label: '판별 국내 명칭', type: 'dub', hint: '나무위키 등 출처로 확인된 판(비디오·KBS·SBS·MBC)별 이름만 적습니다.' },
-  { k: 'nameVariants', label: '다른 표기', type: 'objlist', compact: true, fields: [{ k: 'ko', label: '표기', type: 'text' }] },
+export const characterFields = (ctx, isNew) => [
+  { section: '기본 정보' },
+  { k: 'name', label: '이름', type: 'i18n', required: true, placeholder: '예: 타카스기 세이지' },
+  { k: 'dubNames', label: '방영판별 이름 (나무위키 등에서 확인한 것만)', type: 'dub' },
+  { k: 'nameVariants', label: '다른 표기', type: 'objlist', compact: true, addLabel: '+ 다른 표기 추가', fields: [{ k: 'ko', label: '표기', type: 'text' }] },
   { k: 'side', label: '진영', type: 'select', options: SIDE, required: true },
-  { k: 'role', label: '역할', type: 'select', options: { '': '(선택)', ...CHAR_ROLE } },
+  { k: 'role', label: '역할', type: 'select', options: CHAR_ROLE },
+  { k: 'desc', label: '소개', type: 'i18nText', langs: ['ko'], rows: 6, placeholder: '어떤 인물인지 적어 주세요.' },
   { k: 'voice', label: '성우 (일본)', type: 'text' },
-  { k: 'voiceKo', label: '국내 성우 (판별)', type: 'dubPlain' },
-  { k: 'desc', label: '설명', type: 'i18nText', rows: 6 },
-  { k: 'related', label: '관련 기체·인물 ID', type: 'strlist' },
-  { k: 'note', label: '메모', type: 'i18nText' },
+  { k: 'voiceKo', label: '국내 성우 (방영판별)', type: 'dubPlain' },
+  { k: 'related', label: '관련 로봇·인물', type: 'refs', options: [...(ctx.unitOptions || []), ...(ctx.charOptions || [])], addLabel: '+ 고르기' },
+  { k: 'note', label: '메모', type: 'i18nText', langs: ['ko'] },
+  { section: '출처·확인' },
   ...evidenceFields(),
-  sourcesField()
+  sourcesField(),
+  isNew ? null : { section: '관리용 정보', collapsed: true },
+  isNew ? null : { k: 'id', label: '주소용 이름 (바꿀 수 없음)', type: 'info' }
 ];
 
 export default async function (view, params, { go }) {
   const s = await pickSeries(params, go, 'characters');
   const ctx = await editCtx(s.id);
-  const primaryDub = (await getDoc(seriesPath(s.id), { optional: true }))?.overview?.primaryDub;
-  const sideFilter = h('select', { class: 'input', 'aria-label': '진영' }, h('option', { value: '' }, '전체'), Object.entries(SIDE).map(([k, v]) => h('option', { value: k }, v)));
-  const box = h('div');
-  view.append(box);
-  const ed = await collectionEditor(box, {
-    title: '등장인물',
+  const thumbs = thumbMap(await loadImages(s.id));
+  await collectionPage(view, {
+    route: 'characters', params: { ...params, series: s.id }, go,
+    noun: '등장인물',
     path: seriesPath(s.id),
-    top: h('span', { class: 'bar-group' }, s.picker, sideFilter),
+    top: seriesTop(s),
     arrayOf: (d) => (d.characters ||= []),
-    labelOf: (c) => c.dubNames?.[primaryDub]?.ko || tKo(c.name) || c.id,
-    tagsOf: (c) => [SIDE[c.side], CHAR_ROLE[c.role]],
+    cardOf: (c) => ({
+      title: nameOf(c, ctx.primaryDub),
+      sub: tKo(c.name?.ja),
+      tags: [SIDE[c.side], CHAR_ROLE[c.role]],
+      img: thumbs.get(`character:${c.id}`),
+      accent: sideAccent(c.side)
+    }),
     searchText: (c) => `${c.id} ${c.name?.ko} ${c.name?.ja} ${c.name?.en} ${Object.values(c.dubNames || {}).map((x) => x.ko).join(' ')}`,
-    filter: (c) => !sideFilter.value || c.side === sideFilter.value,
+    filters: [
+      { label: '진영', options: SIDE, test: (c, v) => c.side === v },
+      { label: '역할', options: CHAR_ROLE, test: (c, v) => c.role === v }
+    ],
     ctx,
-    selectId: params.id,
-    fields: (c, { isNew }) => characterFields(isNew),
+    fields: (c, { isNew }) => characterFields(ctx, isNew),
     newItem: () => ({ id: '', name: { ko: '' }, side: 'ally', role: 'other', verification: 'checking', sources: [] }),
+    assignId: (c, doc) => ({ ...c, id: makeId(c.name, doc.characters.map((x) => x.id), 'character') }),
     validate: (c, { isNew, doc }) => isNew && checkId(c.id, doc.characters.map((x) => x.id)),
+    panels: (c, { isNew }) => (isNew ? null : imagePanel({ seriesId: s.id, type: 'character', id: c.id, name: nameOf(c, ctx.primaryDub) })),
+    notice: (c, { isNew }) => (isNew ? '이름과 진영을 입력하고 「저장」하면 사진도 올릴 수 있습니다.' : null),
     previewUrl: () => `../series.html?id=${encodeURIComponent(s.id)}#characters`,
-    helpText: '이미지는 「이미지」 메뉴에서 올리고 대상(인물)·위치(main)를 지정합니다.'
+    emptyText: '아직 등록된 등장인물이 없습니다.'
   });
-  sideFilter.addEventListener('change', () => ed.refresh());
 }

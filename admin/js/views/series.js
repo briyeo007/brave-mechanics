@@ -1,21 +1,74 @@
-// 작품 관리: data/series.json (목록·순서) + data/series/<작품>.json 의 overview + data/themes/<작품>.json
-import { h, tKo, toast, busy, dualEditor, evidenceFields, sourcesField, checkId, VERIF } from '../kit.js';
+// 작품 관리
+// - 목록: 작품 카드, 순서 바꾸기(홈페이지 작품 순서)
+// - 편집: [기본 정보] [작품 소개·방영] [국내 방영판] [주제가] 탭. 저장·게시는 탭과 상관없이 한 번에 처리합니다.
+//   (data/series.json 의 작품 항목 + data/series/<작품>.json 의 overview + data/themes/<작품>.json)
+import { h, put, tKo, toast, ask, buildForm, evidenceFields, sourcesField, checkId, makeId, VERIF, DUB_LABEL, userError, add } from '../kit.js';
 import { getDoc, saveDoc, publish, seriesPath, themesPath, imagesPath } from '../store.js';
-import { collectionEditor, docStatusChip } from '../collection.js';
-import { editCtx } from './common.js';
+import { collectionPage, actionBar, statusBadge, openPreview } from '../page.js';
+import { loadImages } from '../media.js';
+import { editCtx, dubOptions } from './common.js';
 
 const STATUS = { active: '공개 (도감 있음)', planned: '준비 중' };
-const DUB = { '': '(없음)', video: '비디오판', kbs: 'KBS', sbs: 'SBS', mbc: 'MBC', anibox: '애니박스' };
+const THEME_KIND = { op: '오프닝', ed: '엔딩', theme: '주제곡 (오프닝·엔딩 구분 없음)' };
+const PHASE = { all: '전 기간', main: '정규', early: '전기', late: '후기', final: '최종화', special: '특별 사용' };
+const CREDIT_ROLE = { lyrics: '작사', music: '작곡', arrangement: '편곡', music_arr: '작곡·편곡', lyrics_music: '작사·작곡', all: '작사·작곡·편곡', vocals: '노래', production: '제작' };
+const TITLE_LANG = { ja: '일본어', ko: '한국어', en: '영어' };
+const KO_STATUS = { registered: '한국어판 있음 (아래에 판 등록)', unregistered: '아직 정보를 못 찾음 (미등록)', none: '한국어판 없음 (없다는 근거가 있을 때만)' };
+
+const themeFields = [
+  { k: 'kind', label: '곡 종류', type: 'select', options: THEME_KIND },
+  { k: 'phase', label: '사용 기간', type: 'select', options: PHASE },
+  { k: 'episodes', label: '사용 화수', type: 'text', placeholder: '예: 1~26화' },
+  {
+    k: 'title', label: '곡 제목', type: 'obj', hint: '제목을 모르면 비워 두세요. 홈페이지에 「미등록」으로 나옵니다.',
+    fields: [
+      { k: 'orig', label: '원래 제목', type: 'text' },
+      { k: 'lang', label: '원래 제목 언어', type: 'select', options: TITLE_LANG },
+      { k: 'ko', label: '한국어 제목', type: 'text' },
+      { k: 'koBasis', label: '한국어 제목 근거', type: 'select', options: { estimate: '직접 번역함 (자체 번역)', secondary: '자료에 나온 제목' }, empty: '(따로 표시 안 함)' }
+    ]
+  },
+  { k: 'titleNote', label: '제목 메모', type: 'i18n', langs: ['ko'] },
+  { k: 'variant', label: '버전 설명', type: 'i18n', langs: ['ko'] },
+  {
+    k: 'credits', label: '참여자', type: 'objlist', compact: true, addLabel: '+ 참여자 추가',
+    fields: [
+      { k: 'role', label: '역할', type: 'select', options: CREDIT_ROLE },
+      { k: 'name', label: '이름', type: 'text' },
+      { k: 'lang', label: '이름 언어', type: 'select', options: TITLE_LANG }
+    ]
+  },
+  {
+    k: 'films', label: '극장판 등 다른 사용처', type: 'objlist', addLabel: '+ 사용처 추가', summary: (f) => `${PHASE[f.phase] || f.phase || ''} ${f.episodes || ''}`,
+    fields: [
+      { k: 'phase', label: '구분', type: 'select', options: PHASE },
+      { k: 'episodes', label: '화수', type: 'text' },
+      { k: 'note', label: '메모', type: 'i18n', langs: ['ko'] }
+    ]
+  },
+  { k: 'notes', label: '메모', type: 'objlist', compact: true, addLabel: '+ 메모 추가', fields: [{ k: 'ko', label: '내용', type: 'textarea', rows: 2 }] },
+  { k: 'verification', label: '확인 상태', type: 'select', options: VERIF },
+  sourcesField()
+];
+const themeList = (label) => ({
+  k: 'themes', label, type: 'objlist', addLabel: '+ 곡 추가', newTitle: '새 곡',
+  summary: (t) => `${THEME_KIND[t.kind]?.replace(/ \(.*\)/, '') || '곡'} · ${t.title?.ko || t.title?.orig || '제목 미등록'}`,
+  newItem: () => ({ id: `song-${Date.now().toString(36)}`, kind: 'op', phase: 'all', title: null, credits: [], verification: 'checking', sources: [] }),
+  fields: themeFields
+});
 
 export default async function (view, params, { go }) {
+  if (params.id || params.new) return seriesEditor(view, params, go);
+  const thumbs = new Map();
   const idx = await getDoc('data/series.json');
-  const franchises = Object.fromEntries((idx.franchises || []).map((f) => [f.id, tKo(f.name)]));
-  const created = new Set();
-
-  const box = h('div');
-  view.append(box);
-  const ed = await collectionEditor(box, {
-    title: '작품',
+  for (const s of idx.series) {
+    const im = s.imagesFile ? await loadImages(s.id) : null;
+    const kv = im?.images?.find((x) => (x.targets || []).some((t) => t.type === 'series' && t.slot === 'keyVisual'));
+    if (kv?.src) thumbs.set(s.id, kv.src);
+  }
+  await collectionPage(view, {
+    route: 'series', params, go,
+    noun: '작품',
     path: 'data/series.json',
     load: async () => {
       const d = await getDoc('data/series.json');
@@ -23,119 +76,210 @@ export default async function (view, params, { go }) {
       return d;
     },
     arrayOf: (d) => (d.series ||= []),
-    labelOf: (x) => `${x.order ?? ''}. ${tKo(x.title)}`,
-    tagsOf: (x) => [x.year, STATUS[x.status] || x.status],
-    searchText: (x) => `${x.id} ${x.title?.ko} ${x.title?.ja} ${x.title?.en}`,
     onReorder: (items) => items.forEach((x, i) => (x.order = i + 1)),
-    selectId: params.id,
-    fields: (x, { isNew }) => [
-      { k: 'id', label: '작품 ID', type: 'text', required: true, readonly: !isNew, hint: isNew ? '예: dagarn. 상세·주제가·이미지 문서가 이 ID로 만들어집니다.' : '' },
-      { k: 'title', label: '제목 (국내 방영명 / 일본어 원제 / 영어)', type: 'i18n', required: true },
-      { k: 'franchise', label: '프랜차이즈', type: 'select', options: franchises },
-      { k: 'year', label: '방영 연도', type: 'number' },
-      { k: 'period', label: '방영 기간', type: 'text', placeholder: '1992-02-08 ~ 1993-01-23' },
-      { k: 'status', label: '상태', type: 'select', options: STATUS },
-      { k: 'verification', label: '검증 상태', type: 'select', options: VERIF },
-      sourcesField(),
-      { k: 'dataFile', label: '상세 문서', type: 'text', readonly: true },
-      { k: 'themesFile', label: '주제가 문서', type: 'text', readonly: true },
-      { k: 'imagesFile', label: '이미지 문서', type: 'text', readonly: true }
-    ],
-    ctx: await editCtx(null),
-    newItem: (d) => ({ id: '', franchise: 'brave', order: (d.series?.length || 0) + 1, title: { ko: '' }, status: 'active', verification: 'checking', sources: [] }),
-    validate: async (x, { isNew, doc }) => {
-      if (!isNew) return;
-      checkId(x.id, doc.series.map((s) => s.id));
-      x.order = doc.series.length + 1;
-      x.dataFile = seriesPath(x.id);
-      x.themesFile = themesPath(x.id);
-      x.imagesFile = imagesPath(x.id);
-      // 상세·주제가·이미지 문서를 빈 틀로 만듭니다(이미 있으면 그대로).
-      if (!(await getDoc(x.dataFile, { optional: true })))
-        await saveDoc(x.dataFile, { id: x.id, overview: { synopsis: { ko: '' }, basis: 'secondary', verification: 'checking', sources: [] }, characters: [], units: [], guides: [] }, { note: '새 작품' });
-      if (!(await getDoc(x.themesFile, { optional: true })))
-        await saveDoc(x.themesFile, { series: x.id, original: { themes: [] }, korean: { status: 'unregistered', versions: [] } }, { note: '새 작품' });
-      if (!(await getDoc(x.imagesFile, { optional: true })))
-        await saveDoc(x.imagesFile, { series: x.id, images: [], refs: [] }, { note: '새 작품' });
-      created.add(x.id);
-    },
-    publishPaths: (d) => ['data/series.json', ...[...created].flatMap((id) => {
-      const m = d.series.find((s) => s.id === id);
-      return m ? [m.dataFile, m.themesFile, m.imagesFile] : [];
-    })],
-    strictDelete: (x) => x.id,
-    beforeDelete: async () => true,
-    previewUrl: (x) => `../series.html?id=${encodeURIComponent(x.id)}`,
-    notice: (x, { isNew }) => (isNew ? null : '목록에서 지워도 상세·주제가·이미지 문서는 남습니다(다시 추가하면 복원).'),
-    helpText: '↑↓로 작품 순서를 바꾸면 홈페이지 작품 목록 순서(order)가 바뀝니다.'
+    cardOf: (s) => ({ title: tKo(s.title), sub: [s.title?.ja, s.year].filter(Boolean).join(' · '), tags: [`${s.order}번째`, STATUS[s.status]?.replace(/ \(.*\)/, '')], img: thumbs.get(s.id), placeholder: String(s.order ?? '') }),
+    searchText: (s) => `${s.id} ${s.title?.ko} ${s.title?.ja} ${s.title?.en}`,
+    listNote: '「순서 바꾸기」로 홈페이지 작품 목록 순서를 바꿉니다. 작품을 누르면 소개·방영 정보·국내 방영판·주제가를 고칠 수 있습니다.',
+    fields: () => [],
+    newItem: () => ({})
   });
-
-  // ----- 작품 상세(개요)·주제가 -----
-  const list = ed.getDoc().series;
-  const current = params.id && list.some((s) => s.id === params.id) ? params.id : list[0]?.id;
-  const sel = h('select', { class: 'input', 'aria-label': '작품' }, list.map((s) => h('option', { value: s.id, selected: s.id === current }, tKo(s.title))));
-  sel.addEventListener('change', () => go('series', { id: sel.value }));
-  const detailBox = h('div');
-  view.append(h('h2', { class: 'h-sub' }, '작품 상세 · 주제가'), h('div', { class: 'coll-bar' }, h('label', { class: 'picker' }, h('span', { class: 'muted small' }, '작품'), sel)), detailBox);
-  if (current) await detailEditors(detailBox, current);
 }
 
-async function detailEditors(root, id) {
-  const ctx = await editCtx(id);
-  const detail = await getDoc(seriesPath(id), { optional: true });
-  const themes = await getDoc(themesPath(id), { optional: true });
+async function seriesEditor(view, params, go) {
+  const isNew = !params.id;
+  const idx = await getDoc('data/series.json');
+  let item = isNew ? { id: '', franchise: 'brave', order: idx.series.length + 1, title: { ko: '' }, status: 'active', verification: 'checking', sources: [] } : idx.series.find((s) => s.id === params.id);
+  if (!item) {
+    add(view, h('div', { class: 'empty-box' }, '작품을 찾지 못했습니다.', h('p', {}, h('a', { href: '#/series' }, '← 작품 목록'))));
+    return;
+  }
+  const ctx = await editCtx(isNew ? null : item.id);
+  const detail = isNew ? null : await getDoc(item.dataFile || seriesPath(item.id), { optional: true });
+  const themes = isNew ? null : await getDoc(item.themesFile || themesPath(item.id), { optional: true });
+  const franchises = Object.fromEntries((idx.franchises || []).map((f) => [f.id, tKo(f.name)]));
 
-  // 개요
-  if (detail) {
-    const ov = dualEditor([
-      { k: 'synopsis', label: '작품 소개·세계관', type: 'i18nText', rows: 8 },
-      { k: 'primaryDub', label: '대표 더빙판 (기본 표시 이름)', type: 'select', options: DUB },
-      { k: 'broadcast', label: '일본 방영 정보 broadcast', type: 'json', rows: 8 },
-      { k: 'koreanReleases', label: '국내 방영·출시 koreanReleases[] — { version, label, title, channel, period, note }', type: 'json', rows: 12 },
-      { k: 'production', label: '제작 production', type: 'json', rows: 6 },
-      { k: 'staff', label: '스태프 staff', type: 'json', rows: 6 },
-      { k: 'facts', label: '기타 사실 facts', type: 'json', rows: 6 },
-      { k: 'toyNotes', label: '완구 메모 toyNotes', type: 'json', rows: 4 },
-      ...evidenceFields(),
-      sourcesField()
-    ], detail.overview || {}, ctx);
-    const chip = h('span', {}, await docStatusChip(seriesPath(id)));
-    const save = h('button', { type: 'button', class: 'btn' }, '임시 저장');
-    const pub = h('button', { type: 'button', class: 'btn btn-primary' }, '저장 후 게시');
-    const doSave = async () => {
-      const cur = await getDoc(seriesPath(id)); // 다른 화면에서 바뀐 units 등을 덮어쓰지 않도록 최신본에 overview만 교체
-      cur.overview = ov.get();
-      await saveDoc(seriesPath(id), cur, { note: '작품 개요 수정' });
-    };
-    save.addEventListener('click', () => busy(save, async () => { await doSave(); toast('임시 저장했습니다.'); chip.replaceChildren(await docStatusChip(seriesPath(id))); }));
-    pub.addEventListener('click', () => busy(pub, async () => { await doSave(); await publish([seriesPath(id)]); toast('게시했습니다.'); chip.replaceChildren(await docStatusChip(seriesPath(id))); }));
-    root.append(h('section', { class: 'panel stack' },
-      h('header', { class: 'edit-head' }, h('h3', {}, '작품 소개·방영 정보'), h('code', { class: 'muted' }, seriesPath(id)), chip,
-        h('a', { class: 'btn btn-sm btn-ghost', href: `../series.html?id=${encodeURIComponent(id)}&preview=1`, target: '_blank', rel: 'noopener' }, '미리보기 ↗')),
-      h('p', { class: 'muted small' }, '국내 방영명·방영 정보는 나무위키를 기본 출처로 적습니다. 국내판 판(version) ID는 기체·인물의 「판별 국내 명칭」 입력란이 됩니다.'),
-      ov.el, h('div', { class: 'edit-actions' }, save, pub)));
+  const infoForm = buildForm([
+    { section: '기본 정보' },
+    { k: 'title', label: '작품 제목 (국내 방영명 · 일본어 원제 · 영어)', type: 'i18n', required: true, placeholder: '예: 전설의 용자 다간' },
+    { k: 'year', label: '방영 연도', type: 'number', placeholder: '예: 1992' },
+    { k: 'period', label: '방영 기간', type: 'text', placeholder: '예: 1992-02-08 ~ 1993-01-23' },
+    { k: 'franchise', label: '시리즈', type: 'select', options: franchises },
+    { k: 'status', label: '공개 상태', type: 'select', options: STATUS },
+    { k: 'verification', label: '확인 상태', type: 'select', options: VERIF },
+    sourcesField()
+  ], item, ctx);
+
+  const ov = detail?.overview || {};
+  const releaseVersions = (ov.koreanReleases || []).map((r) => r.version).filter(Boolean);
+  const overviewForm = detail ? buildForm([
+    { section: '작품 소개·세계관' },
+    { k: 'synopsis', label: '작품 소개', type: 'i18nText', langs: ['ko'], rows: 8 },
+    { k: 'primaryDub', label: '홈페이지에 기본으로 보여 줄 이름 (방영판)', type: 'select', options: Object.fromEntries(releaseVersions.map((v) => [v, DUB_LABEL[v] || v])), empty: '(원작 이름 그대로)' },
+    { k: 'production', label: '제작사', type: 'i18n', langs: ['ko', 'ja'] },
+    { section: '일본 방영 정보' },
+    {
+      k: 'broadcast', label: '', type: 'obj', fields: [
+        { k: 'start', label: '방영 시작일', type: 'date' },
+        { k: 'end', label: '방영 종료일', type: 'date' },
+        { k: 'episodes', label: '전체 화수', type: 'number' },
+        { k: 'network', label: '방송국', type: 'i18n', langs: ['ko', 'ja'] },
+        { k: 'slot', label: '방송 시간', type: 'i18n', langs: ['ko'] }
+      ]
+    },
+    { section: '제작진·사실·완구' },
+    { k: 'staff', label: '제작진', type: 'objlist', compact: true, addLabel: '+ 제작진 추가', fields: [{ k: 'role', label: '역할', type: 'i18n', langs: ['ko'] }, { k: 'name', label: '이름', type: 'text' }] },
+    { k: 'facts', label: '알아 두면 좋은 사실', type: 'objlist', compact: true, addLabel: '+ 사실 추가', fields: [{ k: 'ko', label: '내용', type: 'textarea', rows: 2 }] },
+    { k: 'toyNotes', label: '완구 메모', type: 'objlist', compact: true, addLabel: '+ 메모 추가', fields: [{ k: 'ko', label: '내용', type: 'textarea', rows: 2 }] },
+    { section: '출처·확인' },
+    ...evidenceFields(),
+    sourcesField()
+  ], ov, ctx) : null;
+
+  const releasesForm = detail ? buildForm([
+    {
+      k: 'koreanReleases', label: '국내 방영판 (비디오·KBS·SBS·MBC 등)', type: 'objlist', addLabel: '+ 방영판 추가', newTitle: '새 방영판',
+      hint: '여기 등록한 판마다 로봇·인물의 「방영판별 이름」 입력칸이 생깁니다.',
+      summary: (r) => `${DUB_LABEL[r.version] || r.version || '판'} · ${tKo(r.title) || ''}`,
+      newItem: () => ({ version: 'kbs', label: { ko: 'KBS판' }, verification: 'checking', sources: [] }),
+      fields: [
+        { k: 'version', label: '판', type: 'select', options: dubOptions(releaseVersions), required: true },
+        { k: 'label', label: '판 이름', type: 'i18n', langs: ['ko'], placeholder: '예: KBS판' },
+        { k: 'title', label: '국내 제목', type: 'i18n', langs: ['ko'] },
+        { k: 'channel', label: '방송사·출시사', type: 'text' },
+        { k: 'period', label: '방영 시기', type: 'text', placeholder: '예: 1995 ~ 1996' },
+        { k: 'note', label: '메모', type: 'i18nText', langs: ['ko'], rows: 3 },
+        { k: 'verification', label: '확인 상태', type: 'select', options: VERIF },
+        sourcesField()
+      ]
+    }
+  ], ov, ctx) : null;
+
+  const versionFields = [
+    { k: 'id', label: '판', type: 'select', options: dubOptions(releaseVersions), required: true },
+    { k: 'type', label: '형태', type: 'select', options: { broadcast: 'TV 방송', video: '비디오' } },
+    { k: 'label', label: '판 이름', type: 'i18n', langs: ['ko'] },
+    { k: 'title', label: '국내 제목', type: 'i18n', langs: ['ko'] },
+    { k: 'broadcaster', label: '방송사', type: 'text' },
+    { k: 'period', label: '방영 시기', type: 'text' },
+    { k: 'periodNote', label: '시기 메모', type: 'i18n', langs: ['ko'] },
+    { k: 'episodes', label: '화수', type: 'number' },
+    { k: 'reruns', label: '재방송', type: 'objlist', addLabel: '+ 재방송 추가', summary: (r) => `${r.broadcaster || ''} ${r.period || ''}`, fields: [{ k: 'broadcaster', label: '방송사', type: 'text' }, { k: 'period', label: '시기', type: 'text' }, { k: 'note', label: '메모', type: 'i18n', langs: ['ko'] }] },
+    { k: 'credits', label: '제작 참여', type: 'objlist', compact: true, addLabel: '+ 참여자 추가', fields: [{ k: 'role', label: '역할', type: 'select', options: CREDIT_ROLE }, { k: 'name', label: '이름', type: 'text' }] },
+    { k: 'themesStatus', label: '곡 정보 상태 메모', type: 'i18n', langs: ['ko'] },
+    { k: 'verification', label: '확인 상태', type: 'select', options: VERIF },
+    sourcesField(),
+    themeList('이 판의 주제가')
+  ];
+  const themesForm = themes ? buildForm([
+    { section: '일본 원작 주제가' },
+    {
+      k: 'original', label: '', type: 'obj', fields: [
+        { k: 'label', label: '구분 이름', type: 'i18n', langs: ['ko'] },
+        { k: 'broadcaster', label: '방송사', type: 'i18n', langs: ['ko'] },
+        { k: 'period', label: '방영 기간', type: 'text' },
+        { k: 'episodes', label: '화수', type: 'number' },
+        { k: 'verification', label: '확인 상태', type: 'select', options: VERIF },
+        sourcesField(),
+        themeList('원작 주제가')
+      ]
+    },
+    { section: '한국어판 주제가' },
+    {
+      k: 'korean', label: '', type: 'obj', fields: [
+        { k: 'status', label: '한국어판이 있나요?', type: 'select', options: KO_STATUS, required: true },
+        { k: 'note', label: '설명', type: 'i18nText', langs: ['ko'], rows: 3 },
+        { k: 'versions', label: '한국어판 (판별)', type: 'objlist', addLabel: '+ 한국어판 추가', newTitle: '새 한국어판', summary: (v) => `${DUB_LABEL[v.id] || v.id || '판'} · ${tKo(v.title) || ''}`, newItem: () => ({ id: 'kbs', type: 'broadcast', label: { ko: 'KBS판' }, themes: [], verification: 'checking', sources: [] }), fields: versionFields }
+      ]
+    }
+  ], themes, ctx) : null;
+
+  // ----- 탭 -----
+  const TABS = [
+    ['info', '기본 정보', infoForm.el],
+    ['overview', '작품 소개·방영', overviewForm?.el],
+    ['releases', '국내 방영판', releasesForm?.el],
+    ['themes', '주제가', themesForm?.el]
+  ].filter(([, , el]) => el);
+  const panes = TABS.map(([k, , el]) => h('div', { class: 'panel form-panel tab-pane', 'data-tab': k, hidden: k !== (params.tab || 'info') }, el));
+  const tabBar = h('div', { class: 'tabs-bar', role: 'tablist' }, TABS.map(([k, label]) => h('button', { type: 'button', role: 'tab', class: 'tab-btn', 'aria-selected': String(k === (params.tab || 'info')), onclick: (e) => {
+    for (const b of tabBar.children) b.setAttribute('aria-selected', String(b === e.currentTarget));
+    for (const p of panes) p.hidden = p.dataset.tab !== k;
+  } }, label)));
+  let dirty = false;
+  view.addEventListener('input', () => { dirty = true; view.dataset.dirty = '1'; });
+  view.addEventListener('change', () => { dirty = true; view.dataset.dirty = '1'; });
+
+  const paths = () => (isNew && !item.id ? ['data/series.json'] : ['data/series.json', item.dataFile, item.themesFile].filter(Boolean));
+  const status = h('span');
+  const refresh = async () => put(status, await statusBadge(paths()));
+
+  async function save() {
+    const cur = await getDoc('data/series.json');
+    let next = infoForm.get();
+    if (isNew && !item.id) {
+      next.id = makeId(next.title, cur.series.map((s) => s.id), 'series');
+      checkId(next.id, cur.series.map((s) => s.id));
+      next.order = cur.series.length + 1;
+      next.dataFile = seriesPath(next.id);
+      next.themesFile = themesPath(next.id);
+      next.imagesFile = imagesPath(next.id);
+      await saveDoc(next.dataFile, { id: next.id, overview: { synopsis: { ko: '' }, basis: 'secondary', verification: 'checking', sources: [] }, characters: [], units: [], guides: [] }, { note: '새 작품' });
+      await saveDoc(next.themesFile, { series: next.id, original: { themes: [] }, korean: { status: 'unregistered', versions: [] } }, { note: '새 작품' });
+      await saveDoc(next.imagesFile, { series: next.id, images: [], refs: [] }, { note: '새 작품' });
+      cur.series.push(next);
+    } else {
+      const i = cur.series.findIndex((s) => s.id === item.id);
+      if (i < 0) throw userError('작품 목록에서 이 작품을 찾지 못했습니다. 새로 고쳐 주세요.');
+      cur.series[i] = next;
+    }
+    await saveDoc('data/series.json', cur, { note: `작품 정보: ${tKo(next.title)}` });
+    if (detail) {
+      const d = await getDoc(item.dataFile);
+      const o = overviewForm.get();
+      const r = releasesForm.get();
+      if (r.koreanReleases === undefined) delete o.koreanReleases;
+      else o.koreanReleases = r.koreanReleases;
+      d.overview = o;
+      await saveDoc(item.dataFile, d, { note: '작품 소개·방영 정보' });
+    }
+    if (themes) {
+      const t = themesForm.get();
+      await saveDoc(item.themesFile, t, { note: '주제가 정보' });
+    }
+    const wasNew = isNew && !item.id;
+    item = next;
+    dirty = false;
+    view.dataset.dirty = '0';
+    refresh();
+    if (wasNew) {
+      toast('작품을 만들었습니다. 이제 로봇·인물을 추가할 수 있습니다.');
+      go('series', { id: next.id });
+    }
   }
 
-  // 주제가
-  if (themes) {
-    const th = dualEditor([
-      { k: 'original', label: '일본 원작 original — { label, broadcaster, period, episodes, themes[] }', type: 'json', rows: 14 },
-      { k: 'korean', label: '한국어판 korean — { status: registered|unregistered|none, versions[] }', type: 'json', rows: 18, hint: '한국어판이 없다는 근거가 있을 때만 status: none, 정보를 못 찾았으면 unregistered. 영상 연결은 「주제가·영상」 메뉴에서 합니다.' }
-    ], themes, ctx);
-    const chip = h('span', {}, await docStatusChip(themesPath(id)));
-    const save = h('button', { type: 'button', class: 'btn' }, '임시 저장');
-    const pub = h('button', { type: 'button', class: 'btn btn-primary' }, '저장 후 게시');
-    const doSave = async () => {
-      const next = th.get();
-      const st = next.korean?.status;
-      if (st && !['registered', 'unregistered', 'none'].includes(st)) throw new Error('korean.status는 registered · unregistered · none 중 하나입니다.');
-      await saveDoc(themesPath(id), next, { note: '주제가 수정' });
-    };
-    save.addEventListener('click', () => busy(save, async () => { await doSave(); toast('임시 저장했습니다.'); chip.replaceChildren(await docStatusChip(themesPath(id))); }));
-    pub.addEventListener('click', () => busy(pub, async () => { await doSave(); await publish([themesPath(id)]); toast('게시했습니다.'); chip.replaceChildren(await docStatusChip(themesPath(id))); }));
-    root.append(h('section', { class: 'panel stack' },
-      h('header', { class: 'edit-head' }, h('h3', {}, '오프닝·엔딩 주제가 정보'), h('code', { class: 'muted' }, themesPath(id)), chip,
-        h('a', { class: 'btn btn-sm btn-ghost', href: `../series.html?id=${encodeURIComponent(id)}&preview=1#themes`, target: '_blank', rel: 'noopener' }, '미리보기 ↗')),
-      th.el, h('div', { class: 'edit-actions' }, save, pub)));
-  }
+  add(view, 
+    h('div', { class: 'edit-top' }, h('a', { class: 'back-link', href: '#/series', onclick: (e) => { if (dirty && !confirm('저장하지 않은 내용이 있습니다. 목록으로 갈까요?')) e.preventDefault(); else view.dataset.dirty = '0'; } }, '← 작품 목록'), status),
+    h('h2', { class: 'edit-title' }, isNew ? '새 작품' : tKo(item.title)),
+    isNew ? h('div', { class: 'notice' }, '제목을 입력하고 「저장」하면 작품 소개·방영판·주제가 탭이 생깁니다.') : null,
+    tabBar,
+    ...panes,
+    actionBar({
+      onSave: async () => { await save(); toast('저장했습니다. 아직 홈페이지에는 보이지 않습니다.'); },
+      onPublish: async () => { await save(); await publish(paths()); refresh(); toast('홈페이지에 게시했습니다.'); },
+      onPreview: isNew ? null : () => openPreview(`../series.html?id=${encodeURIComponent(item.id)}`, save),
+      onDelete: async () => {
+        if (isNew) { view.dataset.dirty = '0'; return go('series'); }
+        if (!(await ask(`「${tKo(item.title)}」을(를) 작품 목록에서 뺄까요?\n로봇·인물·주제가 자료는 지우지 않고 남겨 둡니다(다시 추가하면 복원).`, { ok: '목록에서 빼기', danger: true, requireText: tKo(item.title) }))) return;
+        const cur = await getDoc('data/series.json');
+        cur.series = cur.series.filter((s) => s.id !== item.id);
+        cur.series.forEach((s, i) => (s.order = i + 1));
+        await saveDoc('data/series.json', cur, { note: `작품 목록에서 빼기: ${tKo(item.title)}` });
+        toast('작품 목록에서 뺐습니다. 「게시」하면 홈페이지에서도 빠집니다.');
+        view.dataset.dirty = '0';
+        go('series');
+      },
+      deleteLabel: isNew ? '취소' : '목록에서 빼기'
+    }));
+  refresh();
 }
+

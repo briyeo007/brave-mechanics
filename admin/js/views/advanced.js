@@ -1,8 +1,9 @@
+// 고급 설정 (개발자용): 데이터 이전·검증, 백업 내려받기, 변경 이력·되살리기
 // 데이터 이전: 정적 JSON(data/…) → Supabase
 // - data/manifest.json 의 모든 파일을 빠짐없이 옮기고, 옮긴 뒤 내용이 똑같은지 하나하나 비교합니다.
 // - 이미 Supabase에 있는 문서는 기본으로 건너뜁니다. 「다시 가져오기」로 덮어써도 이전 내용은 변경 이력에 남습니다.
 // - 반대로 Supabase 내용을 JSON 백업 파일로 내려받아 저장소의 data/ 에 되돌려 쓸 수 있습니다(tools/apply-backup.mjs).
-import { h, toast, busy, ask, fmtTime } from '../kit.js';
+import { h, toast, busy, ask, fmtTime, add } from '../kit.js';
 import { staticManifest, staticJSON, statusMap, getDoc, saveDoc, publish, listDrafts } from '../store.js';
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -20,10 +21,10 @@ function counts(docs) {
   return { 작품: g('data/series.json')?.series?.length || 0, 로봇: units, 인물: chars, 가이드: guides, 주제가: themes, 이미지: images, 영상: g('data/videos.json')?.videos?.length || 0, 출처: g('data/sources.json')?.sources?.length || 0 };
 }
 
-export default async function (view) {
+async function migrateSection(view) {
   const manifest = await staticManifest();
   if (!manifest.length) {
-    view.append(h('p', { class: 'notice' }, 'data/manifest.json을 읽지 못했습니다. 저장소에서 node tools/build-manifest.mjs 를 실행해 만든 뒤 올려 주세요.'));
+    add(view, h('p', { class: 'notice' }, 'data/manifest.json을 읽지 못했습니다. 저장소에서 node tools/build-manifest.mjs 를 실행해 만든 뒤 올려 주세요.'));
     return;
   }
   let status = await statusMap();
@@ -120,7 +121,7 @@ export default async function (view) {
   btnVerify.addEventListener('click', () => busy(btnVerify, async () => { log.replaceChildren(); await verify(); }));
   btnBackup.addEventListener('click', () => busy(btnBackup, backup));
 
-  view.append(
+  add(view, 
     h('section', { class: 'panel stack' },
       h('p', {}, `저장소의 정적 JSON ${manifest.length}개(작품 목록·작품 상세·가이드·주제가·이미지 등록부·영상 등록부·출처)를 Supabase로 옮깁니다. 기존 파일은 지우지 않으며, Supabase가 응답하지 않을 때 홈페이지가 대신 읽는 예비 데이터로 남습니다.`),
       h('label', { class: 'check' }, publishAfter, ' 가져온 뒤 바로 게시 (게시하지 않으면 홈페이지는 계속 정적 JSON을 보여 줍니다 — 내용이 같으므로 어느 쪽이든 화면은 같습니다)'),
@@ -130,4 +131,19 @@ export default async function (view) {
     h('table', { class: 'adm-table' }, h('thead', {}, h('tr', {}, h('th', {}, '선택'), h('th', {}, '문서'), h('th', {}, '종류'), h('th', {}, '크기'), h('th', {}, 'Supabase'), h('th', {}, '임시 저장'))), tableBody)
   );
   renderTable();
+}
+
+export default async function (view, params, nav) {
+  const tab = params.tab || 'migrate';
+  const T = { migrate: '데이터 이전·검증', history: '변경 이력·되살리기' };
+  add(view, 
+    h('div', { class: 'notice' }, '이 메뉴는 개발·관리용입니다. 평소 콘텐츠 관리에는 쓰지 않아도 됩니다.'),
+    h('div', { class: 'tabs-bar', role: 'tablist' }, Object.entries(T).map(([k, l]) => h('a', { role: 'tab', class: 'tab-btn', href: `#/advanced?tab=${k}`, 'aria-selected': String(k === tab) }, l))));
+  const box = h('div');
+  add(view, box);
+  if (tab === 'history') {
+    const mod = await import('./history.js');
+    return mod.default(box, params, nav);
+  }
+  return migrateSection(box);
 }
