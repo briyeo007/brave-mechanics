@@ -1,0 +1,306 @@
+{
+  "series": "might-gaine",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV 제작 · TV 아사히 계열"
+    },
+    "period": "1993-01-30 ~ 1994-01-22",
+    "episodes": 47,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-might-gaine",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op",
+        "kind": "op",
+        "phase": "all",
+        "title": {
+          "orig": "嵐の勇者（ヒーロー）",
+          "lang": "ja",
+          "ko": "폭풍의 용자(히어로)",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "横山武"
+          },
+          {
+            "role": "music_arr",
+            "name": "樫原伸彦"
+          },
+          {
+            "role": "vocals",
+            "name": "岡柚瑠"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "방송에 쓰인 오프닝 영상은 두 가지이며, 사용 화수 구분은 출처에 없습니다. 시사회용 영상도 따로 있었습니다."
+          },
+          {
+            "ko": "오프닝 콘티 타카마츠 신지, 캐릭터 작화 이시다 아츠코, 메카 작화 오오바리 마사미(나무위키)."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-might-gaine",
+            "locator": "主題歌"
+          },
+          {
+            "id": "namu-1u8uice",
+            "locator": "음악 › 일본판 OP"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed-1",
+        "kind": "ed",
+        "phase": "early",
+        "episodes": "1–26화",
+        "title": {
+          "orig": "危険なゴールド",
+          "lang": "ja",
+          "ko": "위험한 골드",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "横山武"
+          },
+          {
+            "role": "music",
+            "name": "前田克樹"
+          },
+          {
+            "role": "arrangement",
+            "name": "鶴由雄"
+          },
+          {
+            "role": "vocals",
+            "name": "Marie Cochrane",
+            "lang": "en"
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-might-gaine",
+            "locator": "主題歌"
+          },
+          {
+            "id": "namu-1u8uice",
+            "locator": "음악 › ED1"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "등장하는 적 캐릭터 5명을 플레잉 카드에 빗대어 표현한 영상입니다."
+          }
+        ]
+      },
+      {
+        "id": "jp-ed-2",
+        "kind": "ed",
+        "phase": "late",
+        "episodes": "27–46화",
+        "title": {
+          "orig": "Black diamond",
+          "lang": "en",
+          "ko": "블랙 다이아몬드",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "横山武"
+          },
+          {
+            "role": "music_arr",
+            "name": "樫原伸彦"
+          },
+          {
+            "role": "vocals",
+            "name": "PURPLE",
+            "lang": "en"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "작중 인물 퍼플이 부르는 설정입니다. 출처는 실제 가창자를 '불명'으로 적고 있으며, 성우 소속사 기재와 감독 발언이 엇갈립니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "disputed",
+        "sources": [
+          {
+            "id": "wp-ja-might-gaine",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed-final",
+        "kind": "ed",
+        "phase": "final",
+        "episodes": "최종화",
+        "title": {
+          "orig": "嵐の勇者〜recollection〜",
+          "lang": "ja",
+          "ko": "폭풍의 용자 ~recollection~",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "arrangement",
+            "name": "工藤隆"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "오프닝 곡의 피아노 연주(인스트루멘털) 버전입니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-might-gaine",
+            "locator": "主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "note": {
+      "ko": "47화 중 7화가 빠진 40화로 수입되었고, (주)손오공이 KBS 영상사업단에 더빙 제작을 맡겼습니다(번역 윤경아). 비디오판과 KBS판은 같은 더빙이며, 주제가는 일본판 오프닝을 번안했습니다."
+    },
+    "versions": [
+      {
+        "id": "video",
+        "type": "video",
+        "label": {
+          "ko": "VHS 비디오판"
+        },
+        "title": {
+          "ko": "용사특급 마이트가인"
+        },
+        "broadcaster": "VHS 비디오 (대여점 배포)",
+        "period": "1997-12-01",
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ko-might-gaine",
+            "locator": "도입부"
+          },
+          {
+            "id": "namu-1u8uice",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "video-op",
+            "kind": "op",
+            "phase": "all",
+            "title": null,
+            "titleNote": {
+              "ko": "곡 제목과 국내판 작사·가창자 정보는 확인 중입니다. 일본판 오프닝 「嵐の勇者(ヒーロー)」를 한국어로 번안한 곡입니다."
+            },
+            "credits": [],
+            "notes": [
+              {
+                "ko": "「용사특급」 표기가 들어간 1997년 말 이후 비디오판 오프닝으로 추정됩니다(나무위키)."
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "namu-1u8uice",
+                "locator": "음악 › 한국판 › 비디오판 OP"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kbs",
+        "type": "broadcast",
+        "label": {
+          "ko": "KBS 2TV 방영판"
+        },
+        "title": {
+          "ko": "마이트가인"
+        },
+        "broadcaster": "KBS 2TV",
+        "period": "2000-03-27 ~ 2000-07-05",
+        "episodes": 40,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ko-might-gaine",
+            "locator": "정보상자 · 도입부"
+          },
+          {
+            "id": "namu-1u8uice",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "kbs-op",
+            "kind": "op",
+            "phase": "all",
+            "title": null,
+            "titleNote": {
+              "ko": "곡 제목과 국내판 작사·가창자 정보는 확인 중입니다. 일본판 오프닝 「嵐の勇者(ヒーロー)」를 한국어로 번안한 곡입니다."
+            },
+            "credits": [],
+            "notes": [
+              {
+                "ko": "KBS 방영판 오프닝. 제목은 「마이트가인」으로만 나옵니다."
+              },
+              {
+                "ko": "국내에 방영된 용자 시리즈 중 유일하게 원본 오프닝을 번안한 곡입니다. 오프닝 영상은 원판 일부(마이토·가인 단독 샷, 마지막 단체 샷)와 본편 장면을 섞어 편집했습니다."
+              },
+              {
+                "ko": "나무위키에는 TV 버전 외에 「TULA ver.」도 기재되어 있습니다."
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "namu-1u8uice",
+                "locator": "음악 › 한국판 › KBS2판 OP · 해외 공개"
+              }
+            ]
+          }
+        ],
+        "periodNote": {
+          "ko": "월~목 오후 5시 45분(처음 월·화). 40화 방영."
+        }
+      }
+    ]
+  }
+}

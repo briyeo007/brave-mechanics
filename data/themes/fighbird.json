@@ -1,0 +1,207 @@
+{
+  "series": "fighbird",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV 제작 · TV 아사히 계열"
+    },
+    "period": "1991-02-02 ~ 1992-02-01",
+    "episodes": 48,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-fighbird",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op",
+        "kind": "op",
+        "phase": "all",
+        "title": {
+          "orig": "太陽の翼",
+          "lang": "ja",
+          "ko": "태양의 날개",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "大津あきら"
+          },
+          {
+            "role": "music",
+            "name": "YAMATO"
+          },
+          {
+            "role": "arrangement",
+            "name": "岡本洋"
+          },
+          {
+            "role": "vocals",
+            "name": "鴨下泰子"
+          }
+        ],
+        "films": [
+          {
+            "phase": "early",
+            "episodes": "1–31화",
+            "note": {
+              "ko": "전기 오프닝 영상"
+            }
+          },
+          {
+            "phase": "late",
+            "episodes": "32–48화",
+            "note": {
+              "ko": "후기 오프닝 영상. 그랜버드·슈퍼 가디언 합체 장면, 그레이트 파이버드·드라이어스 등 중반 이후 등장 기체가 추가되었습니다."
+            }
+          }
+        ],
+        "notes": [
+          {
+            "ko": "곡은 같고 오프닝 영상만 두 가지입니다. 제5화부터 타이틀 표시에 노란 테두리가 더해졌습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-fighbird",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed",
+        "kind": "ed",
+        "phase": "all",
+        "title": {
+          "orig": "見つめていたい",
+          "lang": "ja",
+          "ko": "바라보고 싶어",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "松宮恭子"
+          },
+          {
+            "role": "music",
+            "name": "水島康宏"
+          },
+          {
+            "role": "arrangement",
+            "name": "西平彰"
+          },
+          {
+            "role": "vocals",
+            "name": "佐藤幸世"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "TV 쇼트 버전은 2절과 후렴을 이어 붙여 편집했습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-fighbird",
+            "locator": "主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "versions": [
+      {
+        "id": "kbs",
+        "type": "broadcast",
+        "label": {
+          "ko": "KBS 2TV 더빙판"
+        },
+        "title": {
+          "ko": "지구용사 선가드"
+        },
+        "broadcaster": "KBS 2TV",
+        "period": "1996-01-01 ~ (정규 방영 1996 ~ 1998)",
+        "periodNote": {
+          "ko": "1996년 1월 1~2일 신정 특선으로 처음 방영된 뒤 정규 편성(나무위키). 위키백과 한국어판 정보상자는 1996~1998로 적고 있습니다."
+        },
+        "reruns": [
+          {
+            "broadcaster": "투니버스",
+            "period": "2000 · 2005",
+            "note": {
+              "ko": "나무위키 기준. 일부 삭제 장면 포함 재방영"
+            }
+          }
+        ],
+        "credits": [
+          {
+            "role": "production",
+            "name": "KBS 영상사업단"
+          }
+        ],
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ko-fighbird",
+            "locator": "정보상자 · 도입부 · '한국어판' 절"
+          },
+          {
+            "id": "namu-2tmaqd",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "kbs-theme",
+            "kind": "theme",
+            "phase": "all",
+            "title": null,
+            "titleNote": {
+              "ko": "곡 제목은 확인 중입니다. 출처에는 '주제가'의 작사·작곡·노래만 적혀 있고 오프닝·엔딩 구분도 없습니다."
+            },
+            "credits": [
+              {
+                "role": "lyrics",
+                "name": "유정",
+                "lang": "ko"
+              },
+              {
+                "role": "music",
+                "name": "이승무",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "기정한, 이재환",
+                "lang": "ko"
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "wp-ko-fighbird",
+                "locator": "한국어판 › 스탭&주제가"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "franchises": [
+    {
+      "id": "brave",
+      "name": {
+        "ko": "용자 시리즈",
+        "ja": "勇者シリーズ",
+        "en": "Brave Series"
+      }
+    }
+  ],
+  "series": [
+    {
+      "id": "exkaiser",
+      "franchise": "brave",
+      "order": 1,
+      "title": {
+        "ko": "용자 엑스카이저",
+        "ja": "勇者エクスカイザー",
+        "en": "Brave Exkaiser"
+      },
+      "year": 1990,
+      "status": "active",
+      "verification": "checking",
+      "dataFile": "data/series/exkaiser.json",
+      "themesFile": "data/themes/exkaiser.json",
+      "period": "1990-02-03 ~ 1991-01-26",
+      "sources": [
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "정보상자"
+        },
+        {
+          "id": "namu-dq2jlf",
+          "locator": "정보상자"
+        }
+      ],
+      "imagesFile": "data/images/exkaiser.json"
+    },
+    {
+      "id": "fighbird",
+      "franchise": "brave",
+      "order": 2,
+      "title": {
+        "ko": "태양의 용자 파이버드",
+        "ja": "太陽の勇者ファイバード",
+        "en": "The Brave Fighter of Sun Fighbird"
+      },
+      "year": 1991,
+      "period": "1991-02-02 ~ 1992-02-01",
+      "status": "active",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "정보상자"
+        },
+        {
+          "id": "namu-2tmaqd",
+          "locator": "정보상자"
+        }
+      ],
+      "dataFile": "data/series/fighbird.json",
+      "themesFile": "data/themes/fighbird.json",
+      "imagesFile": "data/images/fighbird.json"
+    },
+    {
+      "id": "dagarn",
+      "franchise": "brave",
+      "order": 3,
+      "title": {
+        "ko": "전설의 용자 다간",
+        "ja": "伝説の勇者ダ・ガーン",
+        "en": "The Brave Fighter of Legend Da-Garn"
+      },
+      "year": 1992,
+      "period": "1992-02-08 ~ 1993-01-23",
+      "status": "active",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "인포박스"
+        }
+      ],
+      "dataFile": "data/series/dagarn.json",
+      "themesFile": "data/themes/dagarn.json",
+      "imagesFile": "data/images/dagarn.json"
+    },
+    {
+      "id": "might-gaine",
+      "franchise": "brave",
+      "order": 4,
+      "title": {
+        "ko": "용자특급 마이트가인",
+        "ja": "勇者特急マイトガイン",
+        "en": "The Brave Express Might Gaine"
+      },
+      "year": 1993,
+      "period": "1993-01-30 ~ 1994-01-22",
+      "status": "active",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-might-gaine",
+          "locator": "정보상자"
+        },
+        {
+          "id": "namu-1u8uice",
+          "locator": "정보상자"
+        }
+      ],
+      "dataFile": "data/series/might-gaine.json",
+      "themesFile": "data/themes/might-gaine.json",
+      "imagesFile": "data/images/might-gaine.json"
+    },
+    {
+      "id": "j-decker",
+      "franchise": "brave",
+      "order": 5,
+      "title": {
+        "ko": "용자경찰 제이데커",
+        "ja": "勇者警察ジェイデッカー",
+        "en": "Brave Police J-Decker"
+      },
+      "year": 1994,
+      "status": "active",
+      "verification": "checking",
+      "dataFile": "data/series/j-decker.json",
+      "themesFile": "data/themes/j-decker.json",
+      "period": "1994-02-05 ~ 1995-01-28",
+      "sources": [
+        {
+          "id": "wp-ja-j-decker",
+          "locator": "정보상자"
+        },
+        {
+          "id": "namu-1a9nguv",
+          "locator": "정보상자"
+        }
+      ],
+      "imagesFile": "data/images/j-decker.json"
+    },
+    {
+      "id": "goldran",
+      "franchise": "brave",
+      "order": 6,
+      "title": {
+        "ko": "황금용자 골드란",
+        "ja": "黄金勇者ゴルドラン",
+        "en": "The Brave of Gold Goldran"
+      },
+      "year": 1995,
+      "status": "active",
+      "verification": "checking",
+      "dataFile": "data/series/goldran.json",
+      "themesFile": "data/themes/goldran.json",
+      "period": "1995-02-04 ~ 1996-01-27",
+      "sources": [
+        {
+          "id": "wp-ja-goldran",
+          "locator": "정보상자"
+        },
+        {
+          "id": "namu-yrit0x",
+          "locator": "정보상자"
+        }
+      ],
+      "imagesFile": "data/images/goldran.json"
+    },
+    {
+      "id": "dagwon",
+      "franchise": "brave",
+      "order": 7,
+      "title": {
+        "ko": "용자지령 다그온",
+        "ja": "勇者指令ダグオン",
+        "en": "Brave Command Dagwon"
+      },
+      "year": 1996,
+      "status": "active",
+      "verification": "checking",
+      "dataFile": "data/series/dagwon.json",
+      "themesFile": "data/themes/dagwon.json",
+      "period": "1996-02-03 ~ 1997-01-25",
+      "sources": [
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "정보상자"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "정보상자"
+        }
+      ],
+      "imagesFile": "data/images/dagwon.json"
+    },
+    {
+      "id": "gaogaigar",
+      "franchise": "brave",
+      "order": 8,
+      "title": {
+        "ko": "용자왕 가오가이가",
+        "ja": "勇者王ガオガイガー",
+        "en": "The King of Braves GaoGaiGar"
+      },
+      "year": 1997,
+      "status": "active",
+      "verification": "checking",
+      "dataFile": "data/series/gaogaigar.json",
+      "themesFile": "data/themes/gaogaigar.json",
+      "period": "1997-02-01 ~ 1998-01-31",
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar",
+          "locator": "정보상자"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "정보상자"
+        }
+      ],
+      "imagesFile": "data/images/gaogaigar.json"
+    },
+    {
+      "id": "gaogaigar-final",
+      "franchise": "brave",
+      "order": 9,
+      "title": {
+        "ko": "용자왕 가오가이가 FINAL",
+        "ja": "勇者王ガオガイガーFINAL",
+        "en": "The King of Braves GaoGaiGar Final"
+      },
+      "year": 2000,
+      "period": "2000-01-21 ~ 2003-03-21",
+      "status": "active",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-final",
+          "locator": "정보상자"
+        }
+      ],
+      "dataFile": "data/series/gaogaigar-final.json",
+      "themesFile": "data/themes/gaogaigar-final.json",
+      "format": {
+        "ko": "OVA"
+      },
+      "imagesFile": "data/images/gaogaigar-final.json"
+    }
+  ]
+}

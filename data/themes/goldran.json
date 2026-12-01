@@ -1,0 +1,281 @@
+{
+  "series": "goldran",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV 제작 · TV 아사히 계열"
+    },
+    "period": "1995-02-04 ~ 1996-01-27",
+    "episodes": 48,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-goldran",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op",
+        "kind": "op",
+        "phase": "main",
+        "episodes": "2–48화",
+        "title": {
+          "orig": "僕らの冒険（アドベンチャー）",
+          "lang": "ja",
+          "ko": "우리들의 모험(어드벤처)",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "白峰美津子"
+          },
+          {
+            "role": "music",
+            "name": "鶴由雄"
+          },
+          {
+            "role": "arrangement",
+            "name": "田中裕千・武藤祐生"
+          },
+          {
+            "role": "vocals",
+            "name": "A-mi",
+            "lang": "en"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "제1화와 제48화(최종화)에서는 엔딩으로 쓰였습니다. 최종화에서는 각 에피소드 게스트 캐릭터의 메시지로 마무리됩니다."
+          },
+          {
+            "ko": "제14화부터 오프닝 영상의 서브리미널 문구가 삭제되었습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-goldran",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed",
+        "kind": "ed",
+        "phase": "main",
+        "episodes": "2–47화",
+        "title": {
+          "orig": "気楽にいこう！",
+          "lang": "ja",
+          "ko": "편하게 가자!",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "只野菜摘"
+          },
+          {
+            "role": "music",
+            "name": "鴨井学"
+          },
+          {
+            "role": "arrangement",
+            "name": "林有三・CHOKKAKU"
+          },
+          {
+            "role": "vocals",
+            "name": "村田和美"
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-goldran",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed-special",
+        "kind": "ed",
+        "phase": "special",
+        "episodes": "1화 · 48화",
+        "title": {
+          "orig": "僕らの冒険（アドベンチャー）",
+          "lang": "ja",
+          "ko": "우리들의 모험(어드벤처)",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "A-mi",
+            "lang": "en"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "오프닝 곡을 엔딩으로 사용했습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-goldran",
+            "locator": "主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "versions": [
+      {
+        "id": "kbs",
+        "type": "broadcast",
+        "label": {
+          "ko": "KBS 2TV 더빙판"
+        },
+        "title": {
+          "ko": "황금로봇 골드런"
+        },
+        "broadcaster": "KBS 2TV",
+        "period": "1998-07-30 ~ 1999-01-20",
+        "periodNote": {
+          "ko": "수·목 오후 6시 40분. 시작일을 7월 29일로 적은 자료도 있습니다."
+        },
+        "reruns": [
+          {
+            "broadcaster": "투니버스",
+            "period": "",
+            "note": {
+              "ko": "정보상자 '그 외 방송사'에만 기재, 시기 미확인"
+            }
+          }
+        ],
+        "credits": [
+          {
+            "role": "production",
+            "name": "KBS 미디어"
+          }
+        ],
+        "verification": "disputed",
+        "sources": [
+          {
+            "id": "wp-ko-goldran",
+            "locator": "정보상자 · 도입부 · 스탭(한국어판)"
+          },
+          {
+            "id": "namu-yrit0x",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "kbs-op",
+            "kind": "op",
+            "phase": "all",
+            "title": {
+              "orig": "황금로봇 골드런",
+              "lang": "ko"
+            },
+            "credits": [
+              {
+                "role": "lyrics",
+                "name": "소찬휘",
+                "lang": "ko"
+              },
+              {
+                "role": "music",
+                "name": "이승희",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "소찬휘",
+                "lang": "ko"
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "wp-ko-goldran",
+                "locator": "주제가 › 한국어판 주제가 › 오프닝"
+              },
+              {
+                "id": "namu-yrit0x",
+                "locator": "해외 공개 › 대한민국 (주제가)"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "소찬휘의 강렬한 이미지에 맞춘 곡입니다. 소속사 예당컴퍼니의 요청으로 소찬휘가 부르고 가사도 직접 썼습니다(2017년 방송 인터뷰, 나무위키)."
+              },
+              {
+                "ko": "당시 국내 방영 용자 시리즈 가운데 자체 제작 오프닝으로 가장 좋은 반응을 얻은 곡으로 평가됩니다."
+              }
+            ]
+          },
+          {
+            "id": "kbs-ed",
+            "kind": "ed",
+            "phase": "all",
+            "title": {
+              "orig": "Road to 라젠드라",
+              "lang": "ko"
+            },
+            "credits": [
+              {
+                "role": "lyrics",
+                "name": "소찬휘",
+                "lang": "ko"
+              },
+              {
+                "role": "music",
+                "name": "이승희",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "소찬휘",
+                "lang": "ko"
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "wp-ko-goldran",
+                "locator": "주제가 › 한국어판 주제가 › 엔딩"
+              },
+              {
+                "id": "namu-yrit0x",
+                "locator": "해외 공개 › 대한민국 (주제가)"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "오프닝과 달리 부드러운 분위기의 곡입니다."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,4539 @@
+{
+  "id": "dagarn",
+  "nameNote": {
+    "ko": "기본 표시 이름은 SBS 더빙판(1998) 명칭이며, 비디오판·KBS판 명칭과 원작 음역을 함께 적습니다. 국내 더빙판은 판마다 인물 이름과 성우가 다릅니다(나무위키 「전설의 용자 다간」 등장인물 목록 기준). 대표 더빙판은 overview.primaryDub 값으로 바꿀 수 있습니다."
+  },
+  "overview": {
+    "synopsis": {
+      "ko": "행성의 생명 에너지 「플래닛 에너지」를 빼앗아 별을 소멸시키는 오보스 군이 지구를 노립니다. 위기를 느낀 지구는 초등학교 5학년 타카스기 세이지에게 성스러운 돌 「오린」을 맡기고, 세이지는 지구의 분신인 전설의 용자들을 지휘하는 대장이 되어 오보스 군과 싸웁니다."
+    },
+    "broadcast": {
+      "start": "1992-02-08",
+      "end": "1993-01-23",
+      "episodes": 46,
+      "network": {
+        "ko": "나고야TV · TV아사히 계열",
+        "ja": "名古屋テレビ・テレビ朝日系列"
+      },
+      "slot": {
+        "ko": "토요일 17:00–17:30 (일본 시간)"
+      }
+    },
+    "koreanReleases": [
+      {
+        "version": "video",
+        "label": {
+          "ko": "비디오판"
+        },
+        "title": {
+          "ko": "전설의 용사 다간 → 그레이트 다간 → 하이퍼 다간"
+        },
+        "channel": "VHS (장프로덕션)",
+        "period": "1993 ~ 1994",
+        "note": {
+          "ko": "발매 도중 제목이 두 번 바뀌었으며 46화 전편이 더빙되었습니다(나무위키). 위키백과 한국어판은 1994년 비디오 출시로 적고 있어 시기는 확인 중입니다."
+        },
+        "verification": "disputed",
+        "sources": [
+          {
+            "id": "namu-1lp9nqk",
+            "locator": "해외 공개 › 대한민국"
+          },
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "개요"
+          }
+        ]
+      },
+      {
+        "version": "kbs",
+        "label": {
+          "ko": "KBS판"
+        },
+        "title": {
+          "ko": "그레이트 다간"
+        },
+        "channel": "KBS 2TV",
+        "period": "1996-12-09 ~ 1997-04-21",
+        "note": {
+          "ko": "KBS 영상사업단 제작(번역 윤경아, 연출 김웅종). 1995년 1월 31일~2월 1일 오전에 먼저 맛보기 편성이 있었고, 본 방영은 지구용사 선가드 후속으로 월·화 오후 6시 30분. 주제가는 비디오판 곡을 그대로 썼습니다."
+        },
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "namu-1lp9nqk",
+            "locator": "해외 공개 › 대한민국"
+          },
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "개요"
+          }
+        ]
+      },
+      {
+        "version": "sbs",
+        "label": {
+          "ko": "SBS판"
+        },
+        "title": {
+          "ko": "전설의 용사 다간"
+        },
+        "channel": "SBS (6개 지역민방 포함)",
+        "period": "1998-04-08 ~ 1998-06-12",
+        "note": {
+          "ko": "평일 오후 6시 35분, 캡틴 테일러 후속. 시작일을 나무위키는 4월 8일, 위키백과 한국어판은 4월 6일로 적어 서로 다릅니다. 번역 윤경아→이선희, 연출 조희수. 자체 제작 주제가 사용."
+        },
+        "verification": "disputed",
+        "sources": [
+          {
+            "id": "namu-1lp9nqk",
+            "locator": "해외 공개 › 대한민국"
+          },
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "개요"
+          }
+        ]
+      }
+    ],
+    "production": {
+      "ko": "나고야TV · 선라이즈 · 도큐 에이전시",
+      "ja": "名古屋テレビ・サンライズ・東急エージェンシー"
+    },
+    "staff": [
+      {
+        "role": {
+          "ko": "원작"
+        },
+        "name": "矢立肇"
+      },
+      {
+        "role": {
+          "ko": "감독"
+        },
+        "name": "谷田部勝義",
+        "note": {
+          "ko": "영어판 위키백과 본문은 감독을 高松信司로 적고 있어 자료 간 차이가 있습니다."
+        }
+      },
+      {
+        "role": {
+          "ko": "시리즈 디렉터"
+        },
+        "name": "高松信司"
+      },
+      {
+        "role": {
+          "ko": "시리즈 구성"
+        },
+        "name": "五武冬史 · 平野靖士"
+      },
+      {
+        "role": {
+          "ko": "캐릭터 디자인"
+        },
+        "name": "平岡正幸"
+      },
+      {
+        "role": {
+          "ko": "적측 캐릭터 디자인"
+        },
+        "name": "芦田豊雄 · 山内則康 (スタジオ・ライブ)"
+      },
+      {
+        "role": {
+          "ko": "메카닉 디자인"
+        },
+        "name": "大河原邦男"
+      },
+      {
+        "role": {
+          "ko": "음악"
+        },
+        "name": "岩崎文紀"
+      }
+    ],
+    "facts": [
+      {
+        "ko": "용자 시리즈 3번째 작품. 작중 배경은 1993년으로 시리즈 안에서 가장 이른 시점입니다."
+      },
+      {
+        "ko": "용자들은 지구가 스스로를 지키려고 만든 분신입니다. 평소에는 「용자의 돌」 속 영혼으로 잠들어 있다가 오린의 빛을 받으면 주변의 탈것에 깃들어 몸을 얻습니다."
+      },
+      {
+        "ko": "지구의 용자는 다간·세이버즈(제트·점보·셔틀)·랜더즈(빅·터보·마하·드릴)의 8명과, 그보다 오래된 「태고의 용자」 가온·호크 세이버가 있습니다. 외계 와일더 성 출신 세븐 체인저가 후반에 합류합니다."
+      },
+      {
+        "ko": "합체에는 대장 세이지의 다이렉터(오린)를 통한 승인이 필요합니다. 이 설정은 이후 시리즈로 이어졌습니다."
+      },
+      {
+        "ko": "행성마다 플래닛 에너지를 분출하는 「해방점」이 5곳 있으며, 작중에는 아프리카·티베트(빛의 동굴)·남미·호주(에어즈 록)·미도리가하마가 등장합니다."
+      },
+      {
+        "ko": "「전설의 힘」은 생명들이 별을 사랑하는 마음에서 나오는 힘으로, 그레이트 다간 GX의 첫 합체 등에서 발동합니다."
+      },
+      {
+        "ko": "오보스 군 간부마다 메카 스타일이 다릅니다: 레드론(군대풍 로봇), 데 붓쵸(생체 병기 장갑수), 레이디 핑키(여성형 킬러 돌), 비올레체(보석형 쥬얼 아머)."
+      }
+    ],
+    "toyNotes": [
+      {
+        "ko": "국내에서는 손오공이 다간 X·가온·스카이 세이버·호크 세이버·랜드 바이슨·세븐 체인저 DX를 생산했습니다. 레드 가이스트와 GX 버스터 실물 크기 모형은 타카라판에 한글 스티커를 붙여 소량 판매되었습니다."
+      },
+      {
+        "ko": "1994~1996년 초판은 타카라 금형을 그대로 받아 생산해 어스 파이터에 「MADE IN JAPAN」 각인이 남아 스티커로 가렸습니다. 2004~2005년에 재판되었습니다."
+      },
+      {
+        "ko": "손오공 박스는 처음 KBS판 제목·로고를 썼고 SBS 방영 때 「SBS TV 방영」으로 바꾸었으며, 2000년대 재판에서는 SBS판 제목을 썼습니다."
+      },
+      {
+        "ko": "굿스마일 컴퍼니 THE합체 라인으로 다간 X(2020)·가온·세븐 체인저·페가서스 세이버·랜드 바이슨·레드 가이스트가 차례로 제품화되었습니다."
+      }
+    ],
+    "basis": "secondary",
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-dagarn",
+        "locator": "인포박스 · 개요"
+      },
+      {
+        "id": "wp-ko-dagarn",
+        "locator": "개요 · 등장인물 및 메카"
+      },
+      {
+        "id": "namu-1lp9nqk",
+        "locator": "개요 · 줄거리 · 특징 · 설정 · 해외 공개 · 모형화"
+      }
+    ],
+    "primaryDub": "sbs"
+  },
+  "characters": [
+    {
+      "id": "seiji-takasugi",
+      "name": {
+        "ko": "타카스기 세이지",
+        "ja": "高杉 星史（たかすぎ せいじ）",
+        "en": "Seiji Takasugi"
+      },
+      "side": "ally",
+      "role": "protagonist",
+      "voice": "松本梨香",
+      "desc": {
+        "ko": "초등학교 5학년(후반 6학년). 지구에게 오린을 받아 전설의 용자들의 대장이 됩니다. 오린이 끼워진 다이렉터로 명령하며, 합체 명령에는 오린의 빛이 필요합니다. 오린의 힘으로 방호 슈트를 입을 수 있습니다. 세이버즈는 「캡틴」, 랜더즈는 「대장(KBS판 두목, 비디오·SBS판 왕초)」이라고 부릅니다."
+      },
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "登場人物"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Sabers · Landers"
+        },
+        {
+          "id": "namu-ylxqxd",
+          "locator": "개요 · 특징"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물 (한국명: 비디오/KBS/SBS)"
+        },
+        {
+          "id": "namu-473p5s",
+          "locator": "특징 (호칭)"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "장민호"
+        },
+        "kbs": {
+          "ko": "강철"
+        },
+        "sbs": {
+          "ko": "김준영"
+        }
+      },
+      "voiceKo": {
+        "video": "강수진",
+        "kbs": "박영남",
+        "sbs": "손정아"
+      }
+    },
+    {
+      "id": "orbos",
+      "name": {
+        "ko": "오보스",
+        "ja": "オーボス",
+        "en": "Oh-Boss"
+      },
+      "side": "enemy",
+      "role": "final_boss",
+      "voice": "千葉耕市",
+      "desc": {
+        "ko": "오보스 군의 수령이자 최종 보스. 우주의 탄생과 함께 태어난 불로불사에 가까운 존재로, 생명이 사는 별을 파괴하며 「전설의 힘」의 존재를 확인하려 합니다. 진짜 모습은 작중에서 드러나지 않습니다."
+      },
+      "note": {
+        "ko": "KBS판과 SBS판에서는 「검은 마왕」으로 이름이 바뀌었습니다."
+      },
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        },
+        {
+          "id": "namu-bux4j",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물 › 오보스 군"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "오보스"
+        },
+        "kbs": {
+          "ko": "검은 마왕"
+        },
+        "sbs": {
+          "ko": "검은 마왕"
+        }
+      },
+      "voiceKo": {
+        "video": "김준",
+        "kbs": "문관일",
+        "sbs": "한상덕"
+      }
+    },
+    {
+      "id": "redlon",
+      "name": {
+        "ko": "레드론",
+        "ja": "レッドロン",
+        "en": "Redlon"
+      },
+      "nameVariants": [
+        {
+          "ko": "렛드론"
+        }
+      ],
+      "side": "enemy",
+      "role": "villain",
+      "desc": {
+        "ko": "오보스 군이 처음 보낸 사자. 기계를 좋아해 지구의 탈것을 수집하고, 합체 3초의 빈틈을 노리는 레이더나 해방점 탐지 장치 「레드론 아이」를 만듭니다. 군대풍 로봇을 쓰며 후반 전용기는 레드 가이스트입니다."
+      },
+      "related": [
+        "red-geist"
+      ],
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "오보스 군"
+        },
+        {
+          "id": "namu-1fj1d4z",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "voiceKo": {
+        "video": "조동희",
+        "kbs": "장정진(전기) → 문관일(후기)",
+        "sbs": "강구한"
+      }
+    },
+    {
+      "id": "de-buccho",
+      "name": {
+        "ko": "데붓쵸",
+        "ja": "デ・ブッチョ",
+        "en": "De Buccho"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "desc": {
+        "ko": "「단장」 차림의 오보스 군 간부. 기계와 생물을 섞은 생체 병기 「장갑수」를 만들며 여자 이름을 붙여 부릅니다. 20화에서 기지가 파괴되어 사실상 퇴장하지만 끝까지 살아남습니다."
+      },
+      "related": [
+        "armored-beast"
+      ],
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "오보스 군"
+        },
+        {
+          "id": "namu-1en84dy",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "설정 › 오보스 군 기체"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "쿨리"
+        },
+        "kbs": {
+          "ko": "쟈크"
+        }
+      },
+      "voiceKo": {
+        "video": "조동희",
+        "kbs": "온영삼",
+        "sbs": "장승길"
+      }
+    },
+    {
+      "id": "lady-pinky",
+      "name": {
+        "ko": "레이디 핑키",
+        "ja": "レディ・ピンキー",
+        "en": "Lady Pinky"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "desc": {
+        "ko": "레드론의 뒤를 이어 지구 침략을 지휘한 간부이자 비올레체의 직속 부하. 전학생 「야마모토 핑크」와 서커스단의 「매지컬 핑키」로 변장해 활동하며, 명품 브랜드에서 이름을 딴 여성형 로봇 킬러 돌을 조종합니다."
+      },
+      "related": [
+        "killer-doll"
+      ],
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "원판 성우"
+        },
+        {
+          "id": "namu-3yq5tk",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "설정 › 오보스 군 기체"
+        }
+      ],
+      "voiceKo": {
+        "video": "김혜미",
+        "kbs": "김은아",
+        "sbs": "정옥주"
+      },
+      "note": {
+        "ko": "변장 이름 야마모토 핑크는 비디오판 「연핑크」, KBS판 「송지연」입니다."
+      }
+    },
+    {
+      "id": "violetze",
+      "name": {
+        "ko": "비올레체",
+        "ja": "ビオレッツェ",
+        "en": "Violetze"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "desc": {
+        "ko": "지구 침략을 총지휘하는 대간부로 다른 간부를 감시·징계할 권한이 있습니다. 작은 고양이나 늑대로 변신하며, 보석형 로봇 쥬얼 아머를 씁니다. 24화에서 아프리카 해방점을 폭발시킵니다."
+      },
+      "related": [
+        "jewel-armor"
+      ],
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "오보스 군"
+        },
+        {
+          "id": "namu-11tt7td",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "피올레체"
+        },
+        "kbs": {
+          "ko": "피올레체"
+        },
+        "sbs": {
+          "ko": "피올레체"
+        }
+      },
+      "voiceKo": {
+        "video": "이재용",
+        "kbs": "장정진",
+        "sbs": "구자형"
+      }
+    },
+    {
+      "id": "cyan",
+      "name": {
+        "ko": "시안",
+        "ja": "シアン",
+        "en": "Cyan"
+      },
+      "side": "enemy",
+      "role": "leader",
+      "desc": {
+        "ko": "오보스의 오른팔이자 무력 대행자. 평소에는 거대한 UFO, 전투 시에는 군청색 용으로 변신합니다. 후반부터 해방점을 차례로 폭발시키고 다간을 직접 상대합니다."
+      },
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "오보스 일당"
+        },
+        {
+          "id": "namu-65i2o5",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "설정 › 해방점"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "시안"
+        },
+        "kbs": {
+          "ko": "시안"
+        },
+        "sbs": {
+          "ko": "블랙 드래곤"
+        }
+      },
+      "voiceKo": {
+        "video": "한호웅",
+        "kbs": "서광재"
+      }
+    },
+    {
+      "id": "scholar-robo",
+      "name": {
+        "ko": "학자 로보",
+        "ja": "学者ロボ",
+        "en": "Scholar Robo"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "desc": null,
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        }
+      ]
+    },
+    {
+      "id": "bishonen-captain",
+      "name": {
+        "ko": "미소년대 대장",
+        "ja": "美少年隊隊長",
+        "en": "Bishonen-tai Captain"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "desc": {
+        "ko": "안드로이드 부대를 이끄는 간부."
+      },
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "オーボス軍"
+        }
+      ]
+    },
+    {
+      "id": "hikaru-kosaka",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "namu-1mc8oyd",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "name": {
+        "ko": "코우사카 히카루",
+        "ja": "香坂 ひかる",
+        "en": "Hikaru Kosaka"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "山内さゆり",
+      "dubNames": {
+        "video": {
+          "ko": "민희경"
+        },
+        "kbs": {
+          "ko": "유혜리"
+        },
+        "sbs": {
+          "ko": "김가영"
+        }
+      },
+      "voiceKo": {
+        "video": "조진숙",
+        "kbs": "이현선",
+        "sbs": "정미숙"
+      },
+      "desc": {
+        "ko": "세이지의 이웃 소꿉친구이자 동급생. 부모님이 운영하는 음식점 「츠쿠시」의 외동딸로, 발랄하고 운동·공부 모두 잘합니다."
+      }
+    },
+    {
+      "id": "hotaru-sakurakoji",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "namu-12hxd8r",
+          "locator": "개요 · 특징"
+        },
+        {
+          "id": "namu-1jrg94d",
+          "locator": "특징"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "name": {
+        "ko": "사쿠라코지 호타루",
+        "ja": "桜小路 蛍",
+        "en": "Hotaru Sakurakoji"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "白鳥由里",
+      "dubNames": {
+        "video": {
+          "ko": "윤소영"
+        },
+        "kbs": {
+          "ko": "윤지혜"
+        },
+        "sbs": {
+          "ko": "송수민"
+        }
+      },
+      "desc": {
+        "ko": "세이지의 동급생. 과묵하고 신비로운 성격으로 동물과 마음을 나누는 능력이 있으며, 세이버즈 부활과 호크 세이버 각성에 도움을 줍니다. 삽입곡 「LOVE EARTH」를 부릅니다."
+      }
+    },
+    {
+      "id": "yancha",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "namu-1iek4fh",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "name": {
+        "ko": "얀챠",
+        "ja": "ヤンチャー",
+        "en": "Yancha"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "video": {
+          "ko": "응석"
+        },
+        "kbs": {
+          "ko": "아레스"
+        },
+        "sbs": {
+          "ko": "오리온"
+        }
+      },
+      "desc": {
+        "ko": "오보스에게 멸망한 와일더 성의 마지막 생존자이자 왕자. 세이지처럼 오린과 다이렉터를 가진 와일더 성 용자의 대장이며, 세븐 체인저의 주인입니다."
+      },
+      "related": [
+        "seven-changer"
+      ]
+    },
+    {
+      "id": "misuzu-takasugi",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "namu-1n1pavd",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "name": {
+        "ko": "타카스기 미스즈",
+        "ja": "高杉 美鈴",
+        "en": "Misuzu Takasugi"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "video": {
+          "ko": "조미령"
+        },
+        "kbs": {
+          "ko": "박지수"
+        },
+        "sbs": {
+          "ko": "김민주"
+        }
+      },
+      "desc": {
+        "ko": "세이지의 어머니. TV 아나운서로 출장이 잦아 집을 비우는 날이 많습니다."
+      }
+    },
+    {
+      "id": "koichiro-takasugi",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "namu-1potp5f",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "name": {
+        "ko": "타카스기 코이치로",
+        "ja": "高杉 浩一郎",
+        "en": "Koichiro Takasugi"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "video": {
+          "ko": "장강진"
+        },
+        "kbs": {
+          "ko": "강준구"
+        },
+        "sbs": {
+          "ko": "김광호"
+        }
+      },
+      "desc": {
+        "ko": "세이지의 아버지. UN 산하 지구방위기구(GDO) 참모인 대령으로, 후반에 일본지부로 옮깁니다."
+      }
+    },
+    {
+      "id": "tadashi-nemoto",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "namu-1h9w777",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1bph87p",
+          "locator": "특징"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "등장인물"
+        }
+      ],
+      "name": {
+        "ko": "네모토 타다시",
+        "ja": "根元 正",
+        "en": "Tadashi Nemoto"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "video": {
+          "ko": "모두영"
+        },
+        "kbs": {
+          "ko": "조만석"
+        }
+      },
+      "voiceKo": {
+        "video": "김준",
+        "kbs": "장정진",
+        "sbs": "윤기황"
+      },
+      "desc": {
+        "ko": "세이지 집 근처 파출소의 순경. 다간이 깃든 순찰차의 주인으로, 순찰차가 자꾸 없어졌다 돌아온다고 하소연하다가 44화에서 다간의 정체를 알게 됩니다."
+      },
+      "related": [
+        "da-garn"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "da-garn",
+      "name": {
+        "ko": "다간",
+        "ja": "ダ・ガーン",
+        "en": "Da-Garn"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "전설의 용자 · 리더"
+      },
+      "voice": "速水奨",
+      "summary": {
+        "ko": "네모토 순경의 순찰차(람보르기니 디아블로형)에 깃든 지구 용자대의 리더. 어스 파이터·어스 라이너와 합체해 다간 X가 됩니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (순찰차)"
+          },
+          "desc": {
+            "ko": "람보르기니 디아블로를 모델로 한 순찰차. 디자인 단계부터 사이드 미러가 없습니다. 가슴에 세이지를 태우는 공간이 있습니다."
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 5.2,
+              "uom": "m"
+            }
+          ]
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 10,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 13.5,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 150.5,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 60.2,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 125000,
+              "uom": "마력",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "transformNote": {
+        "ko": "차 앞부분(운전석·트렁크)이 뒤로 펼쳐져 다리가 되고, 뒷부분(엔진룸)이 둘로 갈라져 어깨가 되며, 차의 옆면이 팔이 됩니다(나무위키). 관절 회전 방향과 각도는 미등록입니다."
+      },
+      "weapons": [
+        {
+          "name": {
+            "ko": "다간 매그넘",
+            "ja": "ダ・ガーンマグナム"
+          },
+          "desc": {
+            "ko": "오른쪽 허벅지에 수납한 권총형 광선총. 총신 뒤쪽으로 카트리지를 교체하며 1화 묘사상 장탄은 약 9발입니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "다간 네이팜",
+            "ja": "ダ・ガーンナパーム"
+          },
+          "desc": {
+            "ko": "가슴 오른쪽 노란 장식에서 한 발씩, 최대 3발 쏘는 미사일."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "다간 미사일"
+            },
+            "sbs": {
+              "ko": "다간 미사일"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "다간 봄버",
+            "ja": "ダ・ガーンボンバー"
+          },
+          "desc": {
+            "ko": "어깨의 타이어를 던지는 공격. 작중 다간이 처음 쓴 무장입니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "다간 플레임",
+            "ja": "ダ・ガーンフレイム"
+          },
+          "desc": {
+            "ko": "양팔에서 불을 뿜습니다. 4화에서만 사용."
+          }
+        },
+        {
+          "name": {
+            "ko": "다간 래리어트",
+            "ja": "ダ・ガーンラリアット"
+          },
+          "desc": {
+            "ko": "순찰차로 돌진하다 한쪽 팔만 변형해 래리어트를 먹입니다. 4화에서만 사용."
+          }
+        }
+      ],
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "다간 매그넘 디자인"
+          },
+          "anime": {
+            "ko": "초기 안에서 수정된 디자인으로 등장합니다."
+          },
+          "toy": {
+            "ko": "먼저 발매된 완구에 맞추기 위해 디자인을 수정했다고 기술되어 있습니다."
+          },
+          "basis": "secondary"
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "ダ・ガーン"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "다간"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Da-Garn"
+        },
+        {
+          "id": "namu-1bph87p",
+          "locator": "특징 · 무장 · 정보상자"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "다간"
+        },
+        "kbs": {
+          "ko": "다간"
+        },
+        "sbs": {
+          "ko": "다간"
+        }
+      },
+      "guides": [
+        "da-garn-transform"
+      ]
+    },
+    {
+      "id": "earth-fighter",
+      "name": {
+        "ko": "어스 파이터",
+        "ja": "アースファイター",
+        "en": "Earth Fighter"
+      },
+      "side": "ally",
+      "role": "support",
+      "group": {
+        "ko": "전속 서포트기"
+      },
+      "summary": {
+        "ko": "레드론 메카와의 전투로 추락한 지구방위군 신형 전투기에 오린의 빛이 깃든 다간의 서포트 메카. 실제 모델이 없는 가상 디자인입니다. 다간 X의 상반신이 됩니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (시제 전투기)"
+          },
+          "desc": {
+            "ko": "흰색·빨간색·파란색의 전투기(영어판 위키)."
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 25,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 19.2,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최대 비행 속도"
+              },
+              "value": "M3.5",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "발칸포"
+          },
+          "desc": {
+            "ko": "4문 장비. 합체 후 어스 발칸이 됩니다."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "アースファイター"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "어스 파이터"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Earth Fighter"
+        },
+        {
+          "id": "namu-1bph87p",
+          "locator": "서포트 메카 › 어스 파이터"
+        }
+      ],
+      "transformNote": {
+        "ko": "전투기의 발칸포가 다간 X의 양팔(어스 발칸)이 됩니다. 완구에서는 기수를 뒤로 접고 수직 날개를 내린 뒤 뒤집으면 몸통 앞쪽이 됩니다(나무위키, 완구 기준)."
+      },
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "변형"
+          },
+          "anime": {
+            "ko": "상반신으로 변형하며 콕핏 형태가 그려집니다."
+          },
+          "toy": {
+            "ko": "DX는 기수를 뒤로 접고 수직 날개를 내린 뒤 뒤집기만 하면 몸통 앞쪽이 됩니다. 콕핏은 네모난 빨간 유리창으로 단순화되었습니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-1bph87p",
+              "locator": "모형화"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "earth-liner",
+      "name": {
+        "ko": "어스 라이너",
+        "ja": "アースライナー",
+        "en": "Earth Liner"
+      },
+      "side": "ally",
+      "role": "support",
+      "group": {
+        "ko": "전속 서포트기"
+      },
+      "summary": {
+        "ko": "탈선한 300계 신칸센의 선두차와 후미차가 이어진 다간의 서포트 메카. 빛의 레일을 만들어 선로·수면 위를 달릴 수 있지만 지하로는 못 갑니다. 다간 X의 하반신이 됩니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (신칸센)"
+          },
+          "desc": {
+            "ko": "300계 노조미가 디자인 모티프."
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 44,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 33.6,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최대 속도"
+              },
+              "value": 650,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "アースライナー"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "어스라이너"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Earth Liner"
+        },
+        {
+          "id": "namu-1bph87p",
+          "locator": "서포트 메카 › 어스 라이너"
+        }
+      ],
+      "transformNote": {
+        "ko": "가운데를 기준으로 접혀 선두 차량이 왼쪽 다리, 후미 차량이 오른쪽 다리가 됩니다(나무위키)."
+      }
+    },
+    {
+      "id": "da-garn-jet",
+      "name": {
+        "ko": "다간 제트",
+        "ja": "ダ・ガーンジェット",
+        "en": "Da-Garn Jet"
+      },
+      "side": "ally",
+      "role": "combination",
+      "isCombination": true,
+      "summary": {
+        "ko": "어스 파이터를 중심으로 기수 쪽에 어스 라이너, 위에 다간이 붙는 대형 중전투기. 먼 거리 이동에 쓰며 다간은 순찰차·로봇 어느 형태로든 탑승합니다. 이 형태에서 바로 다간 X로 합체하기도 합니다."
+      },
+      "members": [
+        {
+          "unit": "da-garn",
+          "slot": null,
+          "slotNote": {
+            "ko": "결합 위치 미등록"
+          }
+        },
+        {
+          "unit": "earth-fighter",
+          "slot": null,
+          "slotNote": {
+            "ko": "결합 위치 미등록"
+          }
+        },
+        {
+          "unit": "earth-liner",
+          "slot": null,
+          "slotNote": {
+            "ko": "결합 위치 미등록"
+          }
+        }
+      ],
+      "forms": [
+        {
+          "id": "jet",
+          "kind": "jet",
+          "name": {
+            "ko": "제트 형태"
+          },
+          "desc": null,
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 49.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 66.3,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최대 비행 속도"
+              },
+              "value": "M4.5",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "다간 제트"
+        },
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "ダ・ガーンジェット"
+        },
+        {
+          "id": "namu-1bph87p",
+          "locator": "서포트 메카 › 다간 제트"
+        }
+      ]
+    },
+    {
+      "id": "da-garn-x",
+      "name": {
+        "ko": "다간 X",
+        "ja": "ダ・ガーンX",
+        "en": "Da-Garn X"
+      },
+      "side": "ally",
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "지구합체",
+        "ja": "地球合体"
+      },
+      "summary": {
+        "ko": "다간이 어스 파이터(상반신)·어스 라이너(하반신)와 지구합체한 모습. 등의 날개가 X자로 펼쳐져 다간 X라 부릅니다. 용자 시리즈 주역 최초의 3단 합체입니다."
+      },
+      "members": [
+        {
+          "unit": "earth-fighter",
+          "slot": {
+            "ko": "상반신"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "da-garn",
+          "slot": {
+            "ko": "복부"
+          },
+          "slotNote": {
+            "ko": "영어판 위키는 '몸통(torso)'으로 기술"
+          },
+          "color": "#ff5ca8"
+        },
+        {
+          "unit": "earth-liner",
+          "slot": {
+            "ko": "하반신"
+          },
+          "color": "#f6b73c"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "desc": null,
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 22.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 66.3,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 165,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 250.8,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 405000,
+              "uom": "마력",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "다간 블레이드",
+            "ja": "ダ・ガーンブレード"
+          },
+          "desc": {
+            "ko": "왼쪽 사이드 스커트에 수납한 검. 초반 주력 무기."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "다간 양날검 (초반 일부 화)"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "일자가르기",
+            "ja": "一文字斬り"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "다간 블레이드로 점프해 내려베는 초기 필살기. 기술명을 외치지 않습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "십자가르기",
+            "ja": "十文字斬り"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "가로로 벤 뒤 세로로 마무리합니다(5화)."
+          }
+        },
+        {
+          "name": {
+            "ko": "브레스트 어스 버스터",
+            "ja": "ブレストアースバスター"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "가슴의 지구 문양에서 에너지를 빔으로 방출하는 최대 필살기. 첫 사용과 마지막 사용(29화) 때는 에너지가 바닥나는 묘사가 있습니다."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "그레이트 회오리 광선"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "어스 캐논",
+            "ja": "アースキャノン"
+          },
+          "desc": {
+            "ko": "양다리의 파츠를 합쳐 양손으로 드는 포. 다리에 붙인 채 방향만 바꿔 쏠 수도 있습니다."
+          },
+          "finisher": true
+        },
+        {
+          "name": {
+            "ko": "어스 발칸",
+            "ja": "アースバルカン"
+          },
+          "desc": {
+            "ko": "양팔을 어스 파이터의 발칸 부분으로 바꿔 쏘는 견제용 사격 무기. 그레이트 다간 GX에서도 사용."
+          }
+        },
+        {
+          "name": {
+            "ko": "어스 글레이저",
+            "ja": "アースグレイザー"
+          },
+          "desc": {
+            "ko": "가슴 장식에서 가시 모양 빔을 발사(19화 1회)."
+          }
+        },
+        {
+          "name": {
+            "ko": "어스 펀치",
+            "ja": "アースパンチ"
+          },
+          "desc": null
+        },
+        {
+          "name": {
+            "ko": "어스 킥",
+            "ja": "アースキック"
+          },
+          "desc": null
+        },
+        {
+          "name": {
+            "ko": "브레스트 어스 플래시",
+            "ja": "ブレストアースフラッシュ"
+          },
+          "desc": {
+            "ko": "어스 버스터를 양손의 에너지 렌즈로 확산시키는 다수 대응 기술."
+          },
+          "finisher": true
+        },
+        {
+          "name": {
+            "ko": "브레스트 프리징 어택",
+            "ja": "ブレストフリージングアタック"
+          },
+          "desc": {
+            "ko": "가슴 지구의에 모은 냉기를 던져 적을 얼립니다(15화 1회)."
+          }
+        },
+        {
+          "name": {
+            "ko": "블리자드 스톰 디펜스"
+          },
+          "desc": null
+        },
+        {
+          "name": {
+            "ko": "트랙션 빔",
+            "ja": "トラクションビーム"
+          },
+          "desc": {
+            "ko": "모든 지구 용자가 쓰는 에너지 밧줄. 25화에서 갈라진 아프리카 대륙을 붙였습니다."
+          },
+          "dubNames": {
+            "video": {
+              "ko": "트랙션 광선"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "포메이션 어택",
+            "ja": "フォーメーションアタック"
+          },
+          "desc": {
+            "ko": "다간 X·스카이 세이버·랜드 바이슨이 고속 회전하며 적을 관통하는 합체 기술."
+          },
+          "related": [
+            "sky-saber",
+            "land-bison"
+          ],
+          "finisher": true
+        },
+        {
+          "name": {
+            "ko": "어스 플레어"
+          },
+          "desc": {
+            "ko": "어스 파이터 안에 넣은 양손에서 화염구를 쏘는 기술. 애니메이션에서는 쓰지 않았고 PS 게임 「브레이브 사가」에서 사용합니다."
+          },
+          "toyOnly": false,
+          "note": {
+            "ko": "게임 한정"
+          }
+        }
+      ],
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "날개 아랫면 빔 건"
+          },
+          "anime": {
+            "ko": "초기 디자인에 있던 장비. 애니메이션 최종 디자인에서의 처리는 확인 중입니다."
+          },
+          "toy": {
+            "ko": "완구 '지구합체 다간X'에서는 초기 디자인의 날개 아랫면 빔 건을 재현할 수 있다고 기술되어 있습니다."
+          },
+          "basis": "secondary"
+        },
+        {
+          "aspect": {
+            "ko": "가슴·머리 디자인"
+          },
+          "anime": null,
+          "toy": {
+            "ko": "가슴과 머리 디자인 일부가 완구의 실루엣을 고려해 만들어졌다는 완구 개발자의 발언이 인용되어 있습니다."
+          },
+          "basis": "secondary"
+        }
+      ],
+      "separationNote": null,
+      "guides": [
+        "da-garn-x-structure"
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "ダ・ガーンX"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "다간 X"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Da-Garn X"
+        },
+        {
+          "id": "namu-is7fth",
+          "locator": "개요 · 특징 · 무장 · 정보상자"
+        }
+      ],
+      "combineNote": {
+        "ko": "합체 구호 「지구합체」는 22화에서 한 번만 외쳤습니다. 합체에는 세이지의 명령이 필요하지만 분리는 스스로 할 수 있습니다(24화). 공중·지상 두 가지 합체 완료 포즈가 있습니다."
+      }
+    },
+    {
+      "id": "great-da-garn-gx",
+      "name": {
+        "ko": "그레이트 다간 GX",
+        "ja": "グレートダ・ガーンGX",
+        "en": "Great Da-Garn GX"
+      },
+      "side": "ally",
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "전설합체",
+        "ja": "伝説合体"
+      },
+      "voice": "速水奨",
+      "summary": {
+        "ko": "다간 X와 태고의 용자 가온이 전설합체한 최종 형태. 29화에서 「전설의 힘」으로 처음 합체했습니다. 합체 때 바람·파도·번개·화산·햇빛이 이어지는 연출로 유명합니다."
+      },
+      "members": [
+        {
+          "unit": "da-garn-x",
+          "slot": {
+            "ko": "본체"
+          },
+          "slotNote": {
+            "ko": "하반신이 강화되고 머리는 새 머리로 교체"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "ga-orn",
+          "slot": {
+            "ko": "다리 · 등 · 어깨 · 가슴 · 가슴 장식"
+          },
+          "slotNote": {
+            "ko": "상·하반신으로 분리: 하반신 → 다리, 상반신 → 등·어깨·가슴, 머리 → 가슴 장식"
+          },
+          "color": "#f6b73c"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 27.2,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking",
+              "note": {
+                "ko": "안테나 제외"
+              }
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 124.3,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 180.6,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "최대 비행 속도"
+              },
+              "value": "M10.5",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 300,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 1200000,
+              "uom": "마력",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "다간 블레이드"
+          },
+          "desc": {
+            "ko": "왼쪽 허리의 검. 필살 검."
+          }
+        },
+        {
+          "name": {
+            "ko": "GX 버스터"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "G 캐논을 앞, G 발칸을 뒤로 잇고 G 버드를 조준경으로 얹은 최강 무장. 첫 등장에서 핑키의 모함을 한 발에 격추했습니다."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "그레이트 버스터"
+            },
+            "sbs": {
+              "ko": "그레이트 버스터"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "GX 버스터 발칸"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "G 발칸을 앞, G 캐논을 뒤로 이은 형태. 시가지 전투(32·39화)에서 사용했습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "그레이트 바리스터"
+          },
+          "desc": {
+            "ko": "양 어깨 미사일 포트의 초대형 미사일. 가온의 무장을 이어받았습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "그레이트 블래스터"
+          },
+          "desc": {
+            "ko": "가슴의 사자 머리에서 화염을 뿜습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "그레이트 봄버"
+          },
+          "desc": {
+            "ko": "주먹에서 빔을 쏩니다. 빔 에너지로 방어막을 만들기도 합니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "G 캐논"
+          },
+          "desc": {
+            "ko": "가온에게서 이어받은 무장."
+          }
+        },
+        {
+          "name": {
+            "ko": "G 발칸"
+          },
+          "desc": {
+            "ko": "가온에게서 이어받은 무장."
+          }
+        },
+        {
+          "name": {
+            "ko": "어스 발칸"
+          },
+          "desc": {
+            "ko": "다간 X와 같은 방식."
+          }
+        },
+        {
+          "name": {
+            "ko": "어스 캐논"
+          },
+          "desc": {
+            "ko": "왼팔에 장착. 작중 미사용."
+          }
+        },
+        {
+          "name": {
+            "ko": "트리플 포메이션 어택"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "페가서스 세이버·랜드 바이슨과 함께 쓰는 합체 기술(37화)."
+          }
+        }
+      ],
+      "guides": [
+        "great-da-garn-gx-structure"
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "그레이트 다간 GX"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Great Da-Garn GX"
+        },
+        {
+          "id": "namu-1nkoh9a",
+          "locator": "개요 · 특징 · 무장 · 정보상자"
+        }
+      ],
+      "combineNote": {
+        "ko": "합체 명칭은 「전설합체」지만 작중에서는 「합체!」라고만 외칩니다. 지구본 장식이 가슴에서 이마로 옮겨집니다."
+      },
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "등 부분"
+          },
+          "anime": {
+            "ko": "가온 상반신이 등·어깨를 이루며 브라이싱크론으로 크기가 맞춰집니다."
+          },
+          "toy": {
+            "ko": "DX는 가온 상반신이 큰 등짐으로 붙고, 전동 기믹 때문에 더 커졌습니다. 어스 파이터 기수가 꼬리처럼 아래로 내려오고 가온의 양팔이 뒤로 뻗어 나옵니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-1nkoh9a",
+              "locator": "모형화"
+            }
+          ]
+        },
+        {
+          "aspect": {
+            "ko": "팔과 어깨선"
+          },
+          "anime": {
+            "ko": "그레이트 다간 GX 전용의 체형으로 그려집니다."
+          },
+          "toy": {
+            "ko": "DX는 다간 X의 팔이 추가 파츠 없이 그대로 쓰여 팔이 가늘고 어깨선이 낮습니다. THE합체판은 어깨를 키우고 가슴 플레이트를 위로 늘려 개선했습니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-1nkoh9a",
+              "locator": "모형화"
+            }
+          ]
+        },
+        {
+          "aspect": {
+            "ko": "GX 버스터 사용"
+          },
+          "anime": {
+            "ko": "양손으로 들고 발사합니다. 뱅크신에서는 다리에서 G 발칸·G 캐논을 꺼냅니다."
+          },
+          "toy": {
+            "ko": "DX 그레이트 다간 GX는 GX 버스터를 손에 쥐지 못해 어깨에 올려 둡니다(가온 단독은 쥘 수 있음). 남는 부품은 가온 꼬리와 다간 매그넘 정도입니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-1nkoh9a",
+              "locator": "모형화"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-garn-gx",
+      "name": {
+        "ko": "다간 GX",
+        "ja": "ダ・ガーンGX",
+        "en": "Da-Garn GX"
+      },
+      "side": "ally",
+      "role": "combination",
+      "summary": {
+        "ko": "최종 결전에서 전설의 힘과 지구의 돌 에너지를 모두 받아들인 그레이트 다간 GX의 최종 형태. 새로운 합체가 아니라 그레이트 다간 GX의 전설 모드 상태입니다."
+      },
+      "forms": [],
+      "weapons": [
+        {
+          "name": {
+            "ko": "G 캐논 · G 발칸"
+          },
+          "desc": {
+            "ko": "새 무장은 없으며 왼손에 G 캐논, 오른손에 G 발칸을 듭니다."
+          }
+        }
+      ],
+      "related": [
+        "great-da-garn-gx"
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "다간 GX"
+        },
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "最終決戦"
+        }
+      ]
+    },
+    {
+      "id": "ga-orn",
+      "name": {
+        "ko": "가온",
+        "ja": "ガ・オーン",
+        "en": "Ga-Ohn"
+      },
+      "side": "ally",
+      "role": "ancient",
+      "group": {
+        "ko": "태고의 용자"
+      },
+      "summary": {
+        "ko": "대지의 생명을 지켜 온 태고의 용자. 용자의 돌 없이 로봇 모습으로 잠들어 있었고 스스로 깨어날 수 있습니다. 사자(애니멀 모드)와 인디언 전사 모티브의 로봇으로 변형하며, 세이지를 「추장」이라 부릅니다."
+      },
+      "forms": [
+        {
+          "id": "humanoid",
+          "kind": "robot",
+          "name": {
+            "ko": "인간형"
+          },
+          "desc": null,
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 21,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 58,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 200.6,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 350,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        },
+        {
+          "id": "lion",
+          "kind": "beast",
+          "name": {
+            "ko": "애니멀 모드 (사자형)"
+          },
+          "desc": null,
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 14.5,
+              "uom": "m"
+            },
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 14.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 380,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "가온 토마호크"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "양 어깨에 한 자루씩 수납한 손도끼. 베거나 부메랑처럼 던집니다. 구판 DX 완구에는 들어 있지 않았습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "가온 스플릿"
+          },
+          "desc": {
+            "ko": "팔의 발톱을 앵커처럼 발사."
+          }
+        },
+        {
+          "name": {
+            "ko": "가온 배쉬"
+          },
+          "desc": {
+            "ko": "로봇 팔의 발톱으로 공격."
+          }
+        },
+        {
+          "name": {
+            "ko": "가온 배리스터"
+          },
+          "desc": {
+            "ko": "사자 등의 대형 4연장 미사일 포트. 로봇 모드에서는 어깨에 있습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "가온 선더"
+          },
+          "desc": {
+            "ko": "사자의 눈에서 빔을 쏩니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "G 발칸"
+          },
+          "desc": {
+            "ko": "오른쪽 다리에 장비한 연사형 총."
+          },
+          "dubNames": {
+            "video": {
+              "ko": "K 발칸"
+            },
+            "kbs": {
+              "ko": "카온 발칸"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "G 캐논"
+          },
+          "desc": {
+            "ko": "왼쪽 다리에 장비한, 가온 무장 중 가장 강한 에너지 병기."
+          },
+          "dubNames": {
+            "video": {
+              "ko": "K 캐논"
+            },
+            "kbs": {
+              "ko": "카온 캐논"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "G 버드"
+          },
+          "desc": {
+            "ko": "가슴의 G 버드 날개를 떼어 부메랑처럼 던집니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "G 캐논 + G 발칸"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "두 총을 즉석으로 이어 쏜 고위력 사격. 여기에 G 버드를 얹은 것이 GX 버스터입니다."
+          }
+        }
+      ],
+      "toyDiff": [],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "ガ・オーン"
+        },
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "가온"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Ga-Ohn"
+        },
+        {
+          "id": "namu-1vtjmll",
+          "locator": "개요 · 특징 · 무장 · 정보상자"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "가온"
+        },
+        "kbs": {
+          "ko": "카온"
+        },
+        "sbs": {
+          "ko": "카옹"
+        }
+      },
+      "note": {
+        "ko": "이름은 세이지가 포효 소리를 듣고 붙였습니다. 비디오판 초반에는 「커호옹」, KBS판은 「카온」에 가깝게, SBS판은 「카옹」으로 불립니다. 서포트 메카로 새 「G 버드」가 있습니다."
+      }
+    },
+    {
+      "id": "hawk-saber",
+      "name": {
+        "ko": "호크 세이버",
+        "ja": "ホークセイバー",
+        "en": "Hawk Saber"
+      },
+      "side": "ally",
+      "role": "ancient",
+      "group": {
+        "ko": "세이버즈 · 태고의 용자"
+      },
+      "summary": {
+        "ko": "날개 달린 생명을 대표하는 태고의 용자. 용자의 돌 없이 메카 형태로 잠들어 있다가, 17~18화에서 푸른 새의 모습으로 세이버즈를 빛의 동굴로 이끌고 로봇으로 부활합니다. 세이지를 「대장」이라 부릅니다. 용자 시리즈 최초의 동물형 변형 용자입니다."
+      },
+      "forms": [
+        {
+          "id": "bird",
+          "kind": "beast",
+          "name": {
+            "ko": "애니멀 모드 (새형)"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "호크 앵커"
+          },
+          "desc": {
+            "ko": "어깨의 새 발톱 장식에서 쏘는 앵커."
+          }
+        },
+        {
+          "name": {
+            "ko": "호크 다트"
+          },
+          "desc": {
+            "ko": "어깨에서 쏘는 깃털 모양 미사일."
+          }
+        },
+        {
+          "name": {
+            "ko": "호크 기믈렛"
+          },
+          "desc": {
+            "ko": "회전하며 적을 관통하는 필살기(18화 1회)."
+          },
+          "finisher": true
+        },
+        {
+          "name": {
+            "ko": "호크 볼텍스"
+          },
+          "desc": {
+            "ko": "몸을 회전시켜 회오리를 일으킵니다."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "호크 세이버"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Hawk Saber"
+        },
+        {
+          "id": "namu-u9bjbl",
+          "locator": "개요 · 특징 · 무장"
+        },
+        {
+          "id": "namu-rrbb1",
+          "locator": "특징"
+        }
+      ],
+      "transformNote": {
+        "ko": "페가서스 세이버에서 말의 앞쪽 하반신(앞다리)·가슴의 매 머리·날개를 맡고 인격이 됩니다."
+      }
+    },
+    {
+      "id": "jumbo-saber",
+      "name": {
+        "ko": "점보 세이버",
+        "ja": "ジャンボセイバー",
+        "en": "Jumbo Saber"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "세이버즈 (세이버 편대)"
+      },
+      "summary": {
+        "ko": "이집트 유물(미라 관)에 박힌 용자의 돌이 보잉 747 화물기에 깃들어 3화에서 두 번째로 깨어났습니다. 50m 점보기에서 10m 로봇으로 변형하는 「브라이싱크론」의 원조격입니다. 세이버즈의 얼굴마담이며 KBS판에서는 리더로 고정되었습니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (점보제트기)"
+          },
+          "desc": {
+            "ko": "보잉 747이 모티프."
+          },
+          "specs": []
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "점보 애로우"
+          },
+          "desc": {
+            "ko": "등에 수납한 석궁. 주 무장."
+          }
+        },
+        {
+          "name": {
+            "ko": "점보 토네이도"
+          },
+          "desc": {
+            "ko": "양손을 넣고 팔에서 쏘는 강풍."
+          }
+        },
+        {
+          "name": {
+            "ko": "점보 발칸"
+          },
+          "desc": {
+            "ko": "비클 모드 전면의 기관총(10화 1회)."
+          }
+        },
+        {
+          "name": {
+            "ko": "점보 래리어트"
+          },
+          "desc": {
+            "ko": "비클 모드에서 팔만 변형해 래리어트."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "점보 세이버"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Jumbo Saber"
+        },
+        {
+          "id": "namu-1740qip",
+          "locator": "개요 · 특징 · 무장"
+        },
+        {
+          "id": "namu-1jrg94d",
+          "locator": "구성원"
+        }
+      ],
+      "note": {
+        "ko": "세이버즈(국내명 세이버 편대)는 하늘을 지키는 용자들입니다. 모두 고글을 쓰고, 세이지를 「캡틴」이라 부릅니다(호크 세이버는 「대장」)."
+      },
+      "transformNote": {
+        "ko": "스카이 세이버에서 몸통을 맡고, 가슴 문양만 허벅지 쪽에 남아 보입니다."
+      }
+    },
+    {
+      "id": "jet-saber",
+      "name": {
+        "ko": "제트 세이버",
+        "ja": "ジェットセイバー",
+        "en": "Jet Saber"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "세이버즈 (세이버 편대)"
+      },
+      "summary": {
+        "ko": "남극 빙하 속 용자의 돌이 지구방위군(GDO)의 F-14 전투기에 깃들었습니다. 호전적이며 정찰 중 영공침범으로 자주 오해받습니다. 스카이 세이버의 인격 담당으로 설정상 세이버즈의 리더입니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (전투기)"
+          },
+          "desc": {
+            "ko": "그러먼 F-14 톰캣이 모티프인 파란색 복좌 제트기(영어판 위키)."
+          },
+          "specs": []
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "제트 블레이드"
+          },
+          "desc": {
+            "ko": "등에 수납한 검."
+          }
+        },
+        {
+          "name": {
+            "ko": "제트 디스포저"
+          },
+          "desc": {
+            "ko": "양팔에서 쏘는 전자파."
+          }
+        },
+        {
+          "name": {
+            "ko": "제트 실드"
+          },
+          "desc": null
+        },
+        {
+          "name": {
+            "ko": "제트 타이푼"
+          },
+          "desc": {
+            "ko": "어깨에서 일으키는 강풍."
+          }
+        },
+        {
+          "name": {
+            "ko": "제트 발칸"
+          },
+          "desc": {
+            "ko": "비클 모드 기수의 기관총."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "제트 세이버"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Jet Saber"
+        },
+        {
+          "id": "namu-1nw5ivd",
+          "locator": "개요 · 특징 · 무장"
+        },
+        {
+          "id": "namu-1jrg94d",
+          "locator": "개요 · 구성원"
+        }
+      ],
+      "note": {
+        "ko": "세이버즈(국내명 세이버 편대)는 하늘을 지키는 용자들입니다. 모두 고글을 쓰고, 세이지를 「캡틴」이라 부릅니다(호크 세이버는 「대장」)."
+      },
+      "dubNames": {
+        "video": {
+          "ko": "제트 세이버"
+        },
+        "kbs": {
+          "ko": "제트 세이버"
+        },
+        "sbs": {
+          "ko": "제트 세이버"
+        }
+      },
+      "transformNote": {
+        "ko": "스카이 세이버에서 머리·가슴·등·양팔을 맡습니다. 꼬리 날개 부분은 방패로 쓰이며 합체 시 스카이 세이버의 흉판, 페가서스 세이버의 말 허리 장식이 됩니다."
+      }
+    },
+    {
+      "id": "shuttle-saber",
+      "name": {
+        "ko": "셔틀 세이버",
+        "ja": "シャトルセイバー",
+        "en": "Shuttle Saber"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "세이버즈 (세이버 편대)"
+      },
+      "summary": {
+        "ko": "달에서 발견된 용자의 돌이 우주왕복선에 깃들었습니다. 평소 지구 궤도에서 대기하며 지상을 감시하고, 다간을 화물칸에 태워 나르기도 합니다. 30m 셔틀에서 10m 로봇으로 변형합니다."
+      },
+      "voice": "沢木郁也",
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (우주왕복선)"
+          },
+          "desc": {
+            "ko": "NASA 우주왕복선이 모티프(영어판 위키)."
+          },
+          "specs": []
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "셔틀 블래스트"
+          },
+          "desc": {
+            "ko": "양 어깨에서 쏘는 화염."
+          }
+        },
+        {
+          "name": {
+            "ko": "셔틀 플래셔"
+          },
+          "desc": {
+            "ko": "양팔에서 쏘는 광탄."
+          }
+        },
+        {
+          "name": {
+            "ko": "셔틀 랜서"
+          },
+          "desc": {
+            "ko": "오른쪽 정강이에 수납한 장창(4화)."
+          }
+        },
+        {
+          "name": {
+            "ko": "셔틀 부메랑"
+          },
+          "desc": {
+            "ko": "등의 꼬리 날개를 부메랑으로 던집니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "셔틀 발칸"
+          },
+          "desc": {
+            "ko": "비클 모드 기수의 기관총."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "셔틀 세이버"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Shuttle Saber"
+        },
+        {
+          "id": "namu-107vwo9",
+          "locator": "개요 · 특징 · 무장"
+        },
+        {
+          "id": "namu-rrbb1",
+          "locator": "특징"
+        }
+      ],
+      "note": {
+        "ko": "세이버즈(국내명 세이버 편대)는 하늘을 지키는 용자들입니다. 모두 고글을 쓰고, 세이지를 「캡틴」이라 부릅니다(호크 세이버는 「대장」)."
+      },
+      "transformNote": {
+        "ko": "스카이 세이버에서 둘로 나뉘어 양다리가 되고, 페가서스 세이버에서는 뒷다리가 됩니다."
+      }
+    },
+    {
+      "id": "sky-saber",
+      "name": {
+        "ko": "스카이 세이버",
+        "ja": "スカイセイバー",
+        "en": "Sky Saber"
+      },
+      "side": "ally",
+      "role": "combination",
+      "isCombination": true,
+      "group": {
+        "ko": "하늘의 용자"
+      },
+      "summary": {
+        "ko": "제트 세이버(머리·가슴·등·양팔), 점보 세이버(몸통), 셔틀 세이버(양다리)가 합체한 하늘의 용자. 지구 용자 중 가장 빠릅니다. 17화에서 세븐 체인저에게 파괴되었다가 빛의 동굴에서 부활합니다."
+      },
+      "members": [
+        {
+          "unit": "jet-saber",
+          "slot": {
+            "ko": "머리 · 가슴 · 어깨 · 팔"
+          },
+          "slotNote": {
+            "ko": "영어판 위키: 날개·상체·팔"
+          },
+          "color": "#4f8dff"
+        },
+        {
+          "unit": "jumbo-saber",
+          "slot": {
+            "ko": "몸통 · 허벅지"
+          },
+          "color": "#d7e3f4"
+        },
+        {
+          "unit": "shuttle-saber",
+          "slot": {
+            "ko": "다리"
+          },
+          "color": "#ff8a3d"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 23.2,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 93.4,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 280.5,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "최대 비행 속도"
+              },
+              "value": "M15.0",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 1030,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 385000,
+              "uom": "hp",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "세이버 대거"
+          },
+          "desc": {
+            "ko": "양팔의 제트 세이버 발이 변형한 단검. 작중 미사용."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 블래스터"
+          },
+          "desc": {
+            "ko": "팔의 제트 세이버 엔진에서 화염을 방사."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 윙커터"
+          },
+          "desc": {
+            "ko": "날개로 돌진해 베는 필살기. 보통 적을 얼린 뒤 씁니다."
+          },
+          "finisher": true
+        },
+        {
+          "name": {
+            "ko": "세이버 부메랑"
+          },
+          "desc": {
+            "ko": "가슴의 말머리 판을 던지는 주 무장. 페가서스 세이버에서는 말 허리로 옮겨집니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 브레이커"
+          },
+          "desc": {
+            "ko": "이마의 프로펠러로 에너지를 확산시켜 다수를 공격."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 미사일"
+          },
+          "desc": {
+            "ko": "다리에서 쏘는 미사일(15화)."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 블리자드"
+          },
+          "desc": {
+            "ko": "이마의 프로펠러로 냉기를 뿜어 적을 얼립니다(14화)."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "세이버 냉동파"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 랜스"
+          },
+          "toyOnly": true,
+          "desc": {
+            "ko": "제트 블레이드·점보 애로우·셔틀 랜서를 합친 창. 완구 오리지널로 작중에는 나오지 않습니다."
+          }
+        }
+      ],
+      "guides": [
+        "sky-saber-structure"
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "스카이 세이버"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Sky Saber"
+        },
+        {
+          "id": "namu-15cb5gz",
+          "locator": "개요 · 특징 · 무장 · 정보상자"
+        }
+      ],
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "셔틀 세이버 꼬리 날개"
+          },
+          "anime": {
+            "ko": "합체 시 셔틀 세이버의 꼬리 날개가 등에 붙습니다."
+          },
+          "toy": {
+            "ko": "THE합체판에서는 꼬리 날개가 등 대신 발목을 가리는 데 쓰입니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-15cb5gz",
+              "locator": "모형화"
+            }
+          ]
+        },
+        {
+          "aspect": {
+            "ko": "세이버 랜스"
+          },
+          "anime": {
+            "ko": "작중에 나오지 않습니다."
+          },
+          "toy": {
+            "ko": "세이버즈 3인의 개인 무기를 합친 완구 오리지널 창이 들어 있습니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-15cb5gz",
+              "locator": "모형화"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pegasus-saber",
+      "name": {
+        "ko": "페가서스 세이버",
+        "ja": "ペガサスセイバー",
+        "en": "Pegasus Saber"
+      },
+      "side": "ally",
+      "role": "combination",
+      "isCombination": true,
+      "summary": {
+        "ko": "스카이 세이버와 호크 세이버가 합체한 켄타우로스형 용자. 용자 시리즈에서 유일한 4족 보행 합체로, 인격은 호크 세이버가 맡습니다(KBS판은 점보 세이버). 19화 첫 등장, 본격 합체 장면은 23화."
+      },
+      "members": [
+        {
+          "unit": "sky-saber",
+          "slot": null,
+          "slotNote": {
+            "ko": "영어판 위키: 제트 세이버 → 날개·몸통 일부, 점보 세이버 → 몸통, 셔틀 세이버 → 다리"
+          }
+        },
+        {
+          "unit": "hawk-saber",
+          "slot": {
+            "ko": "몸통 · 머리"
+          },
+          "slotNote": {
+            "ko": "영어판 위키 기준"
+          }
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태 (켄타우로스형)"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 25.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 122.4,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 650,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "최대 비행 속도"
+              },
+              "value": "M23.5",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 1200,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 580000,
+              "uom": "hp",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "세이버 애로우"
+          },
+          "desc": {
+            "ko": "주 무장인 활. 줄 달린 실체 화살과 빛의 화살 두 가지가 나옵니다."
+          },
+          "finisher": true
+        },
+        {
+          "name": {
+            "ko": "세이버 템페스트"
+          },
+          "desc": {
+            "ko": "호크 세이버 날개로 강풍을 일으킵니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 디스퍼스"
+          },
+          "desc": {
+            "ko": "매 부리가 열리며 빔 발사."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 블래스터"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 레이저"
+          },
+          "desc": {
+            "ko": "가슴 장식에서 가시 모양 빔 발사."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 스톰"
+          },
+          "desc": {
+            "ko": "템페스트의 강화판."
+          }
+        },
+        {
+          "name": {
+            "ko": "세이버 브레스터"
+          },
+          "desc": {
+            "ko": "가슴의 매 부리를 사출해 원격 공격."
+          }
+        },
+        {
+          "name": {
+            "ko": "트리플 포메이션 어택"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "그레이트 다간 GX·랜드 바이슨과의 합체 기술."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "페가서스 세이버"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Pegasus Saber"
+        },
+        {
+          "id": "namu-rrbb1",
+          "locator": "개요 · 특징 · 무장 · 정보상자"
+        }
+      ],
+      "combineNote": {
+        "ko": "셔틀 세이버가 뒷다리로 옮겨지고, 상반신에 가슴 장식과 날개가 붙은 뒤 머리가 바뀝니다. 나머지 배치는 스카이 세이버와 같습니다(나무위키)."
+      },
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "세이버 애로우"
+          },
+          "anime": {
+            "ko": "활로 실체 화살과 빛의 화살을 쏩니다."
+          },
+          "toy": {
+            "ko": "DX는 날개의 서브 파츠를 떼어 주먹 양쪽에 끼워 활을 만듭니다. 머리는 별도 부품이라 분실에 주의해야 합니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-rrbb1",
+              "locator": "모형화"
+            }
+          ]
+        },
+        {
+          "aspect": {
+            "ko": "다리 배치"
+          },
+          "anime": {
+            "ko": "셔틀 세이버가 뒷다리, 호크 세이버 하반신이 앞다리가 됩니다."
+          },
+          "toy": {
+            "ko": "DX에서는 호크 세이버의 앞다리 부품을 뒷다리로 결합할 수 없습니다(조인트 규격이 다름)."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-rrbb1",
+              "locator": "모형화"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big-lander",
+      "name": {
+        "ko": "빅 랜더",
+        "ja": "ビッグランダー",
+        "en": "Big Lander"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "랜더즈 (랜더 부대)"
+      },
+      "summary": {
+        "ko": "호주 지하 동굴의 공룡 화석 밑에 잠들어 있던 용자의 돌이 대형 캐리어카(켄워스 W900)에 깃들었습니다. 랜더즈의 리더로, 카캐리어에 나머지 셋을 싣고 이동합니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (트레일러)"
+          },
+          "desc": {
+            "ko": "켄워스 T600 세미 트레일러 트럭이 모티프(영어판 위키)."
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 8.5,
+              "uom": "m"
+            },
+            {
+              "key": "lengthTow",
+              "label": {
+                "ko": "견인 시 전장"
+              },
+              "value": 22,
+              "uom": "m"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최고속도"
+              },
+              "value": 280.5,
+              "uom": "km/h"
+            }
+          ]
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "스파이크 슈트"
+          },
+          "desc": {
+            "ko": "옆구리 바퀴에 가시를 펼쳐 던집니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "빅 래리엇"
+          },
+          "desc": {
+            "ko": "비클 모드에서 팔만 변형해 래리어트."
+          }
+        },
+        {
+          "name": {
+            "ko": "빅 클러스터"
+          },
+          "desc": {
+            "ko": "흉부 트럭 그릴에서 쏘는 미사일. 비클 모드에서도 사용."
+          }
+        },
+        {
+          "name": {
+            "ko": "빅 스팅거"
+          },
+          "desc": {
+            "ko": "양팔에서 쏘는 전자파."
+          }
+        },
+        {
+          "name": {
+            "ko": "랜드 캐논"
+          },
+          "desc": {
+            "ko": "배기구가 변형한 두 자루의 장총. 합체 시 무장."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "빅 랜더"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Big Lander"
+        },
+        {
+          "id": "namu-473p5s",
+          "locator": "개요 · 특징 · 무장"
+        },
+        {
+          "id": "namu-1s1yzin",
+          "locator": "특징"
+        }
+      ],
+      "note": {
+        "ko": "랜더즈(국내명 랜더 부대)는 육상 차량에 깃든 4인의 용자입니다. 비행은 못 하지만 물 위를 달릴 수 있고, 성격이 거칠어 말대답도 합니다."
+      },
+      "transformNote": {
+        "ko": "랜드 바이슨에서 하체를 맡고 인격이 됩니다. 트레일러 문짝은 바이슨 실드가 됩니다. 구판 완구의 변형 과정은 G1 옵티머스와 거의 같습니다(나무위키, 완구 기준)."
+      }
+    },
+    {
+      "id": "drill-lander",
+      "name": {
+        "ko": "드릴 랜더",
+        "ja": "ドリルランダー",
+        "en": "Drill Lander"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "랜더즈 (랜더 부대)"
+      },
+      "summary": {
+        "ko": "빅 랜더와 함께 호주 지하 동굴에 잠들어 있다가 드릴 채굴기에 깃들었습니다. 랜더즈 중 입이 가장 험하고, 땅을 파고 다니는 것이 취미입니다. 무한궤도라 바퀴 던지기 기술이 없습니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (드릴 굴착차)"
+          },
+          "desc": null,
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 8.1,
+              "uom": "m"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최대속도"
+              },
+              "value": 76.5,
+              "uom": "km/h"
+            }
+          ]
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "드릴 캐논"
+          },
+          "desc": {
+            "ko": "어깨 장갑을 앞으로 펼쳐 쏘는 기관총."
+          }
+        },
+        {
+          "name": {
+            "ko": "숄더 어택"
+          },
+          "desc": {
+            "ko": "양 어깨 드릴을 회전시키며 돌진."
+          }
+        },
+        {
+          "name": {
+            "ko": "드릴 라이저"
+          },
+          "toyOnly": true,
+          "desc": {
+            "ko": "전용 총. 완구에만 있고 작중 미사용."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "드릴 랜더"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Drill Lander"
+        },
+        {
+          "id": "namu-ejdfjj",
+          "locator": "개요 · 특징 · 무장"
+        },
+        {
+          "id": "namu-67qkt1",
+          "locator": "무장"
+        }
+      ],
+      "note": {
+        "ko": "랜더즈(국내명 랜더 부대)는 육상 차량에 깃든 4인의 용자입니다. 비행은 못 하지만 물 위를 달릴 수 있고, 성격이 거칠어 말대답도 합니다."
+      },
+      "transformNote": {
+        "ko": "랜드 바이슨에서 몸이 반으로 갈라져 양팔이 됩니다. 종아리 부분이 팔뚝이 되어 로켓 펀치로 발사됩니다."
+      }
+    },
+    {
+      "id": "mach-lander",
+      "name": {
+        "ko": "마하 랜더",
+        "ja": "マッハランダー",
+        "en": "Mach Lander"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "랜더즈 (랜더 부대)"
+      },
+      "summary": {
+        "ko": "헨리 가문 문장의 용자의 돌에서 깨어나 노란 F1 경주차에 깃들었습니다. 최대 속도 610km/h. 험지 주행이 어려워 평소에는 대기합니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (F1 레이싱카)"
+          },
+          "desc": {
+            "ko": "페라리 642가 모티프(영어판 위키)."
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 4.3,
+              "uom": "m"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최대속도"
+              },
+              "value": 610,
+              "uom": "km/h"
+            }
+          ]
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "마하 라이플"
+          },
+          "desc": {
+            "ko": "전용 총. 완구에만 있고 작중 미사용."
+          },
+          "toyOnly": true
+        },
+        {
+          "name": {
+            "ko": "윙 커터"
+          },
+          "desc": {
+            "ko": "허리 장갑을 부메랑처럼 던집니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "마하 래리엇"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "마하 스톰"
+          },
+          "desc": {
+            "ko": "흉부 아머의 포문에서 발사."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "마하 랜더"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Mach Lander"
+        },
+        {
+          "id": "namu-bdmkrz",
+          "locator": "개요 · 특징 · 무장"
+        }
+      ],
+      "note": {
+        "ko": "랜더즈(국내명 랜더 부대)는 육상 차량에 깃든 4인의 용자입니다. 비행은 못 하지만 물 위를 달릴 수 있고, 성격이 거칠어 말대답도 합니다."
+      },
+      "transformNote": {
+        "ko": "랜드 바이슨에서 빅 랜더와 터보 랜더를 잇는 허리(고간 장식)를 맡습니다."
+      }
+    },
+    {
+      "id": "turbo-lander",
+      "name": {
+        "ko": "터보 랜더",
+        "ja": "ターボランダー",
+        "en": "Turbo Lander"
+      },
+      "side": "ally",
+      "role": "main",
+      "group": {
+        "ko": "랜더즈 (랜더 부대)"
+      },
+      "summary": {
+        "ko": "영국 헨리 가문의 가보에 붙은 용자의 돌이 줄리아의 스포츠카에 깃들었습니다. 원 소유주의 동의를 받고 넘겨받은 유일한 용자입니다. 평소에는 빅 랜더 안에서 대기합니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클 형태 (스포츠카)"
+          },
+          "desc": {
+            "ko": "쉐보레 콜벳(C3)이 모티프(영어판 위키)."
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 4.7,
+              "uom": "m"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최대속도"
+              },
+              "value": 225,
+              "uom": "km/h"
+            }
+          ]
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "desc": null,
+          "specs": []
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "스파이크 슈트"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "터보 스파이크"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "터보 디스차지"
+          },
+          "desc": {
+            "ko": "팔의 배기 파이프에서 내뿜는 연막."
+          }
+        },
+        {
+          "name": {
+            "ko": "터보 런처"
+          },
+          "desc": {
+            "ko": "양 어깨 배기구를 앞으로 펼쳐 쏘는 기관총."
+          }
+        },
+        {
+          "name": {
+            "ko": "터보 라이플"
+          },
+          "toyOnly": true,
+          "desc": {
+            "ko": "전용 총. 완구에만 있고 작중 미사용."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "터보 랜더"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Turbo Lander"
+        },
+        {
+          "id": "namu-1kmru2z",
+          "locator": "개요 · 특징 · 무장"
+        }
+      ],
+      "note": {
+        "ko": "랜더즈(국내명 랜더 부대)는 육상 차량에 깃든 4인의 용자입니다. 비행은 못 하지만 물 위를 달릴 수 있고, 성격이 거칠어 말대답도 합니다."
+      },
+      "transformNote": {
+        "ko": "보닛이 가슴에 오는 변형 방식입니다. 랜드 바이슨에서 팔을 제외한 상반신과 머리를 맡지만 인격은 빅 랜더가 맡습니다."
+      }
+    },
+    {
+      "id": "land-bison",
+      "name": {
+        "ko": "랜드 바이슨",
+        "ja": "ランドバイソン",
+        "en": "Land Bison"
+      },
+      "side": "ally",
+      "role": "combination",
+      "isCombination": true,
+      "group": {
+        "ko": "대지의 용자"
+      },
+      "summary": {
+        "ko": "빅 랜더(하체)·마하 랜더(허리)·터보 랜더(상체)·드릴 랜더(양팔)가 아래에서부터 차례로 합체한 대지의 용자. 지구 용자 중 가장 힘이 셉니다. 인격은 머리가 있는 터보 랜더가 아니라 빅 랜더입니다."
+      },
+      "members": [
+        {
+          "unit": "turbo-lander",
+          "slot": {
+            "ko": "머리 · 가슴"
+          },
+          "slotNote": {
+            "ko": "영어판 위키: 상체"
+          },
+          "color": "#ff5d5d"
+        },
+        {
+          "unit": "drill-lander",
+          "slot": {
+            "ko": "팔"
+          },
+          "slotNote": {
+            "ko": "영어판 위키: 팔·어깨"
+          },
+          "color": "#9be15d"
+        },
+        {
+          "unit": "mach-lander",
+          "slot": {
+            "ko": "허리"
+          },
+          "slotNote": {
+            "ko": "영어판 위키: 하체"
+          },
+          "color": "#ffd23f"
+        },
+        {
+          "unit": "big-lander",
+          "slot": {
+            "ko": "다리"
+          },
+          "color": "#4f8dff"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 24,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 109.5,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 220.5,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 190,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 552000,
+              "uom": "마력",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "랜드 캐넌"
+          },
+          "desc": {
+            "ko": "양 어깨 위의 빔 캐논. 연사와 충전 사격 모두 가능."
+          }
+        },
+        {
+          "name": {
+            "ko": "바이슨 실드"
+          },
+          "desc": {
+            "ko": "빅 랜더 트레일러 문짝을 떼어 만든 방패. 던져서 빔을 반사시키기도 합니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "랜드 블로어"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "랜드 컨버터"
+          },
+          "desc": {
+            "ko": "흉부에서 빛의 탄환 발사(25화)."
+          }
+        },
+        {
+          "name": {
+            "ko": "랜드 펀치"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "랜드 킥"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "랜드 크래셔"
+          },
+          "desc": {
+            "ko": "어깨 드릴을 회전시켜 발사하거나 들이받습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "랜드 러쉬"
+          },
+          "desc": {
+            "ko": "기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "로켓 펀치"
+          },
+          "desc": {
+            "ko": "드릴 랜더의 종아리인 팔뚝 전체를 발사(23·25화)."
+          }
+        },
+        {
+          "name": {
+            "ko": "트랙션 빔"
+          },
+          "desc": {
+            "ko": "드릴과 연결된 빔으로 발사."
+          }
+        },
+        {
+          "name": {
+            "ko": "트리플 포메이션 어택"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "다간 X(GX)·스카이(페가서스) 세이버와의 합체 기술."
+          }
+        },
+        {
+          "name": {
+            "ko": "바이슨 엘리미네이터"
+          },
+          "toyOnly": true,
+          "desc": {
+            "ko": "터보 라이플·마하 샷·드릴 라이저를 합친 완구 오리지널 무장."
+          }
+        }
+      ],
+      "guides": [
+        "land-bison-structure"
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "랜드 바이슨"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Land Bison"
+        },
+        {
+          "id": "namu-67qkt1",
+          "locator": "개요 · 특징 · 무장 · 정보상자"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "랜드 바이슨"
+        },
+        "kbs": {
+          "ko": "랜드 바이슨"
+        },
+        "sbs": {
+          "ko": "랜드 바이슨"
+        }
+      },
+      "note": {
+        "ko": "KBS판·SBS판에서는 초반에 「랜드 바이킹」으로 불리다가 13화부터 랜드 바이슨이 됩니다. 세이지를 「보스」라 부릅니다."
+      },
+      "combineNote": {
+        "ko": "빅 랜더가 하체를 이루고, 마하 랜더가 그 위에 올라 허리가 되며, 터보 랜더가 상체, 드릴 랜더가 양팔이 됩니다(나무위키 서술 순서)."
+      },
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "트레일러"
+          },
+          "anime": {
+            "ko": "트레일러 문짝을 떼어 바이슨 실드로 씁니다."
+          },
+          "toy": {
+            "ko": "DX에서는 남는 트레일러를 등에 달아 지탱합니다. 완구 오리지널 무장 바이슨 엘리미네이터가 들어 있습니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-67qkt1",
+              "locator": "모형화"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seven-changer",
+      "name": {
+        "ko": "세븐체인저",
+        "ja": "セブンチェンジャー",
+        "en": "Seven Changer"
+      },
+      "side": "neutral",
+      "role": "other",
+      "group": {
+        "ko": "이성(異星)의 용자"
+      },
+      "summary": {
+        "ko": "와일더 성의 용자이자 얀챠 왕자의 부하. 처음에는 오보스 군의 용병으로 다간 일행과 싸우다가 아군이 됩니다. 용자 시리즈 최초의 라이벌 용자로, 인간형을 포함해 7가지 형태로 변형합니다."
+      },
+      "note": {
+        "ko": "나무위키 기준 7형태는 인간형·트레일러·전투기·잠수함·전차·재규어·그리폰입니다. 트레일러 모드는 후반에 등장하며, 설정상 다른 모든 형태의 기본입니다. 무장 이름이 독일어입니다."
+      },
+      "forms": [
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "인간형"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 25.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 75,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 350,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "도약력"
+              },
+              "value": 250.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 745000,
+              "uom": "마력",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        },
+        {
+          "id": "trailer",
+          "kind": "vehicle",
+          "name": {
+            "ko": "트레일러"
+          },
+          "desc": {
+            "ko": "이동 중심 형태. 후반부에 등장합니다."
+          }
+        },
+        {
+          "id": "fighter",
+          "kind": "vehicle",
+          "name": {
+            "ko": "전투기"
+          },
+          "desc": {
+            "ko": "난입 장면에서 주로 쓰는 고속 형태. 발칸포·미사일 사용."
+          }
+        },
+        {
+          "id": "submarine",
+          "kind": "vehicle",
+          "name": {
+            "ko": "잠수함"
+          },
+          "desc": {
+            "ko": "17·18·20화에만 등장하며 위성 궤도 대기 때 쓰였습니다."
+          }
+        },
+        {
+          "id": "tank",
+          "kind": "vehicle",
+          "name": {
+            "ko": "전차"
+          },
+          "desc": {
+            "ko": "포격 중심 형태."
+          }
+        },
+        {
+          "id": "jaguar",
+          "kind": "beast",
+          "name": {
+            "ko": "재규어"
+          },
+          "desc": {
+            "ko": "민첩한 육탄 공격과 화염·광탄 사격."
+          }
+        },
+        {
+          "id": "griffon",
+          "kind": "beast",
+          "name": {
+            "ko": "그리폰"
+          },
+          "desc": {
+            "ko": "전투기에 버금가는 기동성과 입의 광선포. 최종화까지 활약."
+          }
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "체인저 슈베르트"
+          },
+          "desc": {
+            "ko": "전격의 장검. 주 무장(Schwert=검)."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 블레셴"
+          },
+          "desc": {
+            "ko": "양팔의 캐터필러를 사출해 공격. 스카이 세이버를 쓰러뜨린 무장."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 메서"
+          },
+          "desc": {
+            "ko": "가슴 브로치를 떼어 쓰는 소도(Messer=칼)."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 벨퍼"
+          },
+          "desc": {
+            "ko": "인간형에서 쓰는 다리의 대포."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 츠니겐"
+          },
+          "desc": {
+            "ko": "팔 캐터필러 채찍. 소설판에만 등장."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 캐노네"
+          },
+          "desc": {
+            "ko": "전차 형태의 주포."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 라케텐"
+          },
+          "desc": {
+            "ko": "전투기·잠수함 형태의 미사일."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 슈튀르멘"
+          },
+          "desc": {
+            "ko": "가슴판에서 쏘는 광선."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 슈페이르"
+          },
+          "desc": {
+            "ko": "메서를 부메랑으로 합쳐 던집니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "체인저 슈메르첸"
+          },
+          "desc": {
+            "ko": "허벅지 캐터필러로 달리는 롤러 대시."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "세븐체인저"
+        },
+        {
+          "id": "wp-en-dagarn",
+          "locator": "Seven Changer"
+        },
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "セブンチェンジャー"
+        },
+        {
+          "id": "namu-r7jwch",
+          "locator": "개요 · 특징 · 변신 형태 · 무장 · 정보상자"
+        }
+      ],
+      "modes": [
+        {
+          "ko": "인간형"
+        },
+        {
+          "ko": "트레일러"
+        },
+        {
+          "ko": "전투기"
+        },
+        {
+          "ko": "잠수함"
+        },
+        {
+          "ko": "전차"
+        },
+        {
+          "ko": "재규어"
+        },
+        {
+          "ko": "그리폰"
+        }
+      ],
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "그리폰 형태"
+          },
+          "anime": {
+            "ko": "그리폰의 머리와 네 다리가 갖춰진 형태로 그려집니다."
+          },
+          "toy": {
+            "ko": "DX는 전차의 캐터필러가 그대로 뒷다리가 되고 그리폰 머리가 왼쪽 정강이 안쪽에 붙어 있습니다. THE합체판은 뒷다리를 따로 만들고 머리를 둘로 나눠 양 정강이에 넣었습니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-r7jwch",
+              "locator": "모형화"
+            }
+          ]
+        },
+        {
+          "aspect": {
+            "ko": "재규어 형태와 머리 수납"
+          },
+          "anime": {
+            "ko": "재규어 목 아래가 막힌 모습입니다."
+          },
+          "toy": {
+            "ko": "DX는 로봇 머리를 넣기 위해 재규어 목 아래가 비어 있어, 로봇 형태에서 가슴 한가운데가 비어 보입니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-r7jwch",
+              "locator": "모형화"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red-geist",
+      "name": {
+        "ko": "레드 가이스트",
+        "ja": "レッドガイスト",
+        "en": "Red Geist"
+      },
+      "side": "enemy",
+      "role": "villain-mech",
+      "summary": {
+        "ko": "레드론의 두 번째 전용기(32화 첫 등장). 붉은 드래곤과 로봇으로 변형하며, 방패 레드 실드의 방어력이 특히 강합니다. 최종화에서 세븐 체인저와 함께 쓰러집니다."
+      },
+      "pilots": [
+        "redlon"
+      ],
+      "forms": [
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "신장"
+              },
+              "value": 27.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "체중"
+              },
+              "value": 98.5,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "최고 비행 속도"
+              },
+              "value": "M7.9",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "주행 속도"
+              },
+              "value": 280.6,
+              "uom": "km/h",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "jump",
+              "label": {
+                "ko": "점프력"
+              },
+              "value": 650.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        },
+        {
+          "id": "dragon",
+          "kind": "beast",
+          "name": {
+            "ko": "드래곤 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 22,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 35.8,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "speed",
+              "label": {
+                "ko": "최고 속도"
+              },
+              "value": "M20",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "레드 라이플"
+          },
+          "desc": {
+            "ko": "연사력이 뛰어난 주력 화기. 완구 무기(데스자라스의 데스테러)에서 따왔습니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "레드 소드"
+          },
+          "desc": {
+            "ko": "실드에 수납한 검. 최종화에서 한 번 사용."
+          }
+        },
+        {
+          "name": {
+            "ko": "레드 실드"
+          },
+          "desc": {
+            "ko": "드래곤 꼬리가 변형한 방패. 끝의 포구 2개에서 빔을 쏩니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "레드 해머"
+          },
+          "desc": {
+            "ko": "머리 양옆의 발칸."
+          }
+        },
+        {
+          "name": {
+            "ko": "레드 미사일"
+          },
+          "desc": {
+            "ko": "드래곤 모드에서는 입, 로봇 모드에서는 등에서 발사."
+          }
+        },
+        {
+          "name": {
+            "ko": "레드 클로"
+          },
+          "desc": {
+            "ko": "팔꿈치의 드래곤 발톱."
+          }
+        },
+        {
+          "name": {
+            "ko": "레드 홀드"
+          },
+          "desc": {
+            "ko": "드래곤 입의 에너지구로 포박(38화)."
+          }
+        },
+        {
+          "name": {
+            "ko": "레드 플레일"
+          },
+          "desc": {
+            "ko": "팔뚝에서 쏘는 철퇴."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "레드 가이스트"
+        },
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "レッドロン"
+        },
+        {
+          "id": "namu-18ggfer",
+          "locator": "개요 · 무장 · 모형화 · 정보상자"
+        }
+      ],
+      "toyNote": {
+        "ko": "구판 완구는 트랜스포머 데스자라스 금형을 색만 바꿔 출시했습니다. 다간 완구 중 유일하게 손오공 생산판이 없고, 타카라판에 한글 스티커를 붙여 소량 판매되었습니다."
+      },
+      "toyDiff": [
+        {
+          "aspect": {
+            "ko": "설계"
+          },
+          "anime": {
+            "ko": "레드론 전용기로 새로 그려진 디자인입니다."
+          },
+          "toy": {
+            "ko": "구판 완구는 트랜스포머 데스자라스 금형을 색만 바꿔 썼고, 레드 라이플·레드 플레일도 데스자라스 무기에서 왔습니다."
+          },
+          "basis": "toy",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "namu-18ggfer",
+              "locator": "모형화"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eben-broi",
+      "name": {
+        "ko": "에벤브로이"
+      },
+      "side": "enemy",
+      "role": "villain-mech",
+      "summary": {
+        "ko": "거대한 망토를 두른 붉은 기체로 검과 방패를 씁니다. 머신건을 든 녹색 양산형도 있습니다."
+      },
+      "forms": [],
+      "weapons": [
+        {
+          "name": {
+            "ko": "검"
+          },
+          "desc": null
+        },
+        {
+          "name": {
+            "ko": "방패"
+          },
+          "desc": null
+        },
+        {
+          "name": {
+            "ko": "머신건"
+          },
+          "desc": {
+            "ko": "녹색 양산형의 무장."
+          }
+        }
+      ],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "오보스 군"
+        }
+      ]
+    },
+    {
+      "id": "riken-alpha",
+      "name": {
+        "ko": "리켄α"
+      },
+      "side": "enemy",
+      "role": "grunt",
+      "summary": {
+        "ko": "원반형으로 변형하는 정찰 로봇. 형제기로 리켄β가 있습니다."
+      },
+      "forms": [],
+      "weapons": [],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "오보스 군"
+        }
+      ]
+    },
+    {
+      "id": "killer-doll",
+      "name": {
+        "ko": "킬러 돌",
+        "ja": "キラードール",
+        "en": "Killer Doll"
+      },
+      "side": "enemy",
+      "role": "villain-mech",
+      "summary": {
+        "ko": "레이디 핑키가 조종하는 인형형 로봇의 총칭. 여성형이 많고 명품 브랜드에서 이름을 땄습니다(샤넬룬 No.1~3, 브이비통, 주방시, 고르체스 등)."
+      },
+      "pilots": [
+        "lady-pinky"
+      ],
+      "forms": [],
+      "weapons": [],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "킬러 돌"
+        },
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "レディ・ピンキー"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "설정 › 오보스 군 기체"
+        },
+        {
+          "id": "namu-3yq5tk",
+          "locator": "부하"
+        }
+      ],
+      "dubNames": {
+        "video": {
+          "ko": "암살인형"
+        },
+        "kbs": {
+          "ko": "공격로봇"
+        }
+      }
+    },
+    {
+      "id": "jewel-armor",
+      "name": {
+        "ko": "쥬엘아머",
+        "ja": "ジュエルアーマー",
+        "en": "Jewel Armor"
+      },
+      "side": "enemy",
+      "role": "villain-mech",
+      "summary": {
+        "ko": "비올레체가 쓰는 보석형 로봇의 총칭(머스탱 VX, 조인더 MF 등)."
+      },
+      "pilots": [
+        "violetze"
+      ],
+      "forms": [],
+      "weapons": [],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "쥬엘아머"
+        },
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "ビオレッツェ"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "설정 › 오보스 군 기체"
+        }
+      ]
+    },
+    {
+      "id": "armored-beast",
+      "name": {
+        "ko": "장갑수",
+        "ja": "装甲獣",
+        "en": "Armored Beast"
+      },
+      "side": "enemy",
+      "role": "grunt",
+      "summary": {
+        "ko": "데 붓쵸가 만드는, 기계와 생물의 중간 병기. 여자 이름을 붙여 「~짱」으로 부릅니다(조안나, 미저리, 마리 앙투아네트, 플로라 등)."
+      },
+      "pilots": [
+        "de-buccho"
+      ],
+      "forms": [],
+      "weapons": [],
+      "basis": "secondary",
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ko-dagarn",
+          "locator": "장갑수"
+        },
+        {
+          "id": "wp-ja-dagarn",
+          "locator": "デ・ブッチョ"
+        },
+        {
+          "id": "namu-1lp9nqk",
+          "locator": "설정 › 오보스 군 기체"
+        }
+      ]
+    }
+  ],
+  "guides": [
+    "da-garn-transform",
+    "da-garn-x-structure",
+    "great-da-garn-gx-structure",
+    "sky-saber-structure",
+    "land-bison-structure"
+  ]
+}

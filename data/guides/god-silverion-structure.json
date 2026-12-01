@@ -1,0 +1,465 @@
+{
+  "id": "god-silverion-structure",
+  "series": "goldran",
+  "kind": "combine",
+  "subject": "god-silverion",
+  "title": {
+    "ko": "갓 실버리온 합체 구조"
+  },
+  "summary": {
+    "ko": "파이어 실버가 실버리온의 어디에 붙는지 색으로 나눈 구조도입니다."
+  },
+  "orderVerified": false,
+  "reference": "anime",
+  "referenceNote": {
+    "ko": "애니메이션 설정 기준: 나무위키·위키백과의 작중(애니메이션) 서술에서 부위 배정을 가져왔고, 완구의 변형 방식은 쓰지 않았습니다. 애니메이션 장면과 프레임 단위로 대조하지는 않았으며, 순서가 확인되지 않은 단계는 「순서 미확인」으로 표시합니다."
+  },
+  "notice": {
+    "ko": "이 가이드는 실제 합체 순서가 아니라 구성 부위별 설명 순서입니다. 도식은 실제 기체 형상이 아닌 정면 개념도이며, 색상은 각 기체가 담당하는 부위를 나타냅니다. 관절의 접힘·회전 방향과 부품 수납 위치는 출처가 확인되지 않아 표시하지 않았습니다."
+  },
+  "separation": {
+    "available": false
+  },
+  "basis": "secondary",
+  "verification": "checking",
+  "sources": [
+    {
+      "id": "namu-5opq82",
+      "locator": "각주 (분할 구조)"
+    },
+    {
+      "id": "namu-1blllk9",
+      "locator": "파이어 실버"
+    }
+  ],
+  "viewBox": "0 0 800 600",
+  "parts": [
+    {
+      "code": "silverion",
+      "unit": "silverion",
+      "label": {
+        "ko": "실버리온 · 본체"
+      },
+      "color": "#4fd1ff",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 372,
+          "y": 54,
+          "w": 56,
+          "h": 52,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 326,
+          "y": 112,
+          "w": 148,
+          "h": 104,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 258,
+          "y": 104,
+          "w": 70,
+          "h": 42,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 472,
+          "y": 104,
+          "w": 70,
+          "h": 42,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 270,
+          "y": 150,
+          "w": 48,
+          "h": 130,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 482,
+          "y": 150,
+          "w": 48,
+          "h": 130,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 338,
+          "y": 220,
+          "w": 124,
+          "h": 52,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 342,
+          "y": 276,
+          "w": 54,
+          "h": 78,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 404,
+          "y": 276,
+          "w": 54,
+          "h": 78,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 336,
+          "y": 358,
+          "w": 62,
+          "h": 170,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 402,
+          "y": 358,
+          "w": 62,
+          "h": 170,
+          "rx": 6
+        }
+      ],
+      "text": {
+        "x": 400,
+        "y": 164,
+        "value": {
+          "ko": "실버리온"
+        }
+      }
+    },
+    {
+      "code": "fChest",
+      "unit": "fire-silver",
+      "label": {
+        "ko": "파이어 실버 · 흉판"
+      },
+      "color": "#ff5d5d",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 374,
+          "y": 140,
+          "w": 52,
+          "h": 40,
+          "rx": 6
+        }
+      ],
+      "text": {
+        "x": 400,
+        "y": 160,
+        "value": {
+          "ko": "흉판"
+        }
+      }
+    },
+    {
+      "code": "fPack",
+      "unit": "fire-silver",
+      "label": {
+        "ko": "파이어 실버 · 백팩"
+      },
+      "color": "#ff9a3d",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 196,
+          "y": 84,
+          "w": 66,
+          "h": 130,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 538,
+          "y": 84,
+          "w": 66,
+          "h": 130,
+          "rx": 6
+        }
+      ],
+      "text": {
+        "x": 229,
+        "y": 149,
+        "value": {
+          "ko": "백팩"
+        }
+      }
+    },
+    {
+      "code": "fFeet",
+      "unit": "fire-silver",
+      "label": {
+        "ko": "파이어 실버 · 깔창 2개"
+      },
+      "color": "#ffd23f",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 326,
+          "y": 520,
+          "w": 82,
+          "h": 32,
+          "rx": 6
+        },
+        {
+          "t": "rect",
+          "x": 392,
+          "y": 520,
+          "w": 82,
+          "h": 32,
+          "rx": 6
+        }
+      ],
+      "text": {
+        "x": 367,
+        "y": 536,
+        "value": {
+          "ko": "깔창"
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "ko": "구성 기체"
+      },
+      "body": {
+        "ko": "갓 실버리온(국내명 슈퍼 실버리온)은 실버리온에 파이어 실버가 흉판·백팩·깔창으로 나뉘어 붙은 형태입니다."
+      },
+      "highlight": [],
+      "state": {
+        "silverion": {
+          "x": 0,
+          "y": 20,
+          "s": 0.9
+        },
+        "fChest": {
+          "x": 240,
+          "y": -40,
+          "s": 0.85
+        },
+        "fPack": {
+          "x": 0,
+          "y": -200,
+          "s": 0.85
+        },
+        "fFeet": {
+          "x": 240,
+          "y": 0,
+          "s": 0.85
+        }
+      },
+      "movements": []
+    },
+    {
+      "title": {
+        "ko": "실버리온 → 본체"
+      },
+      "body": {
+        "ko": "실버리온이 본체입니다."
+      },
+      "highlight": [
+        "silverion"
+      ],
+      "state": {
+        "fChest": {
+          "x": 240,
+          "y": -40,
+          "s": 0.85
+        },
+        "fPack": {
+          "x": 0,
+          "y": -200,
+          "s": 0.85
+        },
+        "fFeet": {
+          "x": 240,
+          "y": 0,
+          "s": 0.85
+        }
+      },
+      "arrows": [
+        {
+          "from": [
+            400,
+            311
+          ],
+          "to": [
+            400,
+            291
+          ],
+          "curve": 0.2,
+          "label": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "movements": [
+        {
+          "part": "silverion",
+          "kind": "attach",
+          "destination": {
+            "ko": "본체"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "파이어 실버 → 깔창"
+      },
+      "body": {
+        "ko": "파이어 실버의 일부가 양발의 깔창이 됩니다."
+      },
+      "highlight": [
+        "fFeet"
+      ],
+      "state": {
+        "fChest": {
+          "x": 240,
+          "y": -40,
+          "s": 0.85
+        },
+        "fPack": {
+          "x": 0,
+          "y": -200,
+          "s": 0.85
+        }
+      },
+      "arrows": [
+        {
+          "from": [
+            640,
+            536
+          ],
+          "to": [
+            440,
+            536
+          ],
+          "curve": -0.2,
+          "label": {
+            "ko": "깔창"
+          }
+        }
+      ],
+      "movements": [
+        {
+          "part": "fFeet",
+          "kind": "attach",
+          "destination": {
+            "ko": "깔창"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "파이어 실버 → 흉판"
+      },
+      "body": {
+        "ko": "흉판(가슴 장식)이 됩니다."
+      },
+      "highlight": [
+        "fChest"
+      ],
+      "state": {
+        "fPack": {
+          "x": 0,
+          "y": -200,
+          "s": 0.85
+        }
+      },
+      "arrows": [
+        {
+          "from": [
+            640,
+            120
+          ],
+          "to": [
+            440,
+            160
+          ],
+          "curve": -0.2,
+          "label": {
+            "ko": "흉판"
+          }
+        }
+      ],
+      "movements": [
+        {
+          "part": "fChest",
+          "kind": "attach",
+          "destination": {
+            "ko": "흉판"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "파이어 실버 → 백팩"
+      },
+      "body": {
+        "ko": "백팩이 됩니다. 백팩의 정확한 형태는 개념도로만 나타냈습니다."
+      },
+      "highlight": [
+        "fPack"
+      ],
+      "state": {},
+      "arrows": [
+        {
+          "from": [
+            400,
+            -51
+          ],
+          "to": [
+            400,
+            149
+          ],
+          "curve": 0.2,
+          "label": {
+            "ko": "백팩"
+          }
+        }
+      ],
+      "movements": [
+        {
+          "part": "fPack",
+          "kind": "attach",
+          "destination": {
+            "ko": "백팩"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "갓 실버리온"
+      },
+      "body": {
+        "ko": "전고 23.5m, 중량 55.5t. 필살기는 갓 피니시입니다."
+      },
+      "highlight": [
+        "silverion",
+        "fChest",
+        "fPack",
+        "fFeet"
+      ],
+      "state": {},
+      "movements": []
+    }
+  ]
+}

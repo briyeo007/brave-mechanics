@@ -1,0 +1,245 @@
+{
+  "series": "gaogaigar",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV · TV 아사히 계열"
+    },
+    "period": "1997-02-01 ~ 1998-01-31",
+    "episodes": 49,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-gaogaigar",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op-1",
+        "kind": "op",
+        "phase": "early",
+        "episodes": "1–31화, 49화",
+        "title": {
+          "orig": "勇者王誕生!",
+          "lang": "ja",
+          "ko": "용자왕 탄생!",
+          "koBasis": "estimate"
+        },
+        "variant": {
+          "ko": "1절 사용"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸"
+          },
+          {
+            "role": "vocals",
+            "name": "遠藤正明"
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar",
+            "locator": "主題歌 › OP"
+          }
+        ]
+      },
+      {
+        "id": "jp-op-2",
+        "kind": "op",
+        "phase": "late",
+        "episodes": "32–48화",
+        "title": {
+          "orig": "勇者王誕生!",
+          "lang": "ja",
+          "ko": "용자왕 탄생!",
+          "koBasis": "estimate"
+        },
+        "variant": {
+          "ko": "2절 사용"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸"
+          },
+          {
+            "role": "vocals",
+            "name": "遠藤正明"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "같은 곡의 2절을 쓴 후기 오프닝입니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar",
+            "locator": "主題歌 › OP"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed",
+        "kind": "ed",
+        "phase": "all",
+        "title": {
+          "orig": "いつか星の海で",
+          "lang": "ja",
+          "ko": "언젠가 별의 바다에서",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "前田耕一郎"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸"
+          },
+          {
+            "role": "vocals",
+            "name": "下成佐登子"
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar",
+            "locator": "主題歌 › ED"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "versions": [
+      {
+        "id": "kbs",
+        "type": "broadcast",
+        "label": {
+          "ko": "KBS 2TV 더빙판"
+        },
+        "title": {
+          "ko": "사자왕 가오가이거"
+        },
+        "broadcaster": "KBS 2TV",
+        "period": "1999-01-21 ~ 1999-07-07",
+        "reruns": [
+          {
+            "broadcaster": "투니버스",
+            "period": "",
+            "note": {
+              "ko": "'그 외의 방송사'에만 기재, 시기 미확인"
+            }
+          },
+          {
+            "broadcaster": "애니박스",
+            "period": "",
+            "note": {
+              "ko": "'그 외의 방송사'에만 기재, 시기 미확인"
+            }
+          }
+        ],
+        "credits": [
+          {
+            "role": "production",
+            "name": "KBS 미디어"
+          }
+        ],
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ko-gaogaigar",
+            "locator": "정보상자 · 방송 일시 · 그 외의 방송사 · 우리말 제작"
+          },
+          {
+            "id": "namu-1mzx8kj",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "kbs-theme",
+            "kind": "theme",
+            "phase": "all",
+            "title": null,
+            "titleNote": {
+              "ko": "곡 제목과 오프닝·엔딩 구분은 확인 중입니다. 출처의 '주제작 제작' 절에는 작사·작곡·편곡과 노래만 적혀 있습니다."
+            },
+            "credits": [
+              {
+                "role": "all",
+                "name": "이승희",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "무정",
+                "lang": "ko"
+              },
+              {
+                "role": "production",
+                "name": "KBS 미디어 (OST 제작·제공)",
+                "lang": "ko"
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "wp-ko-gaogaigar",
+                "locator": "목소리 출연 › 주제작 제작"
+              },
+              {
+                "id": "namu-1mzx8kj",
+                "locator": "해외 공개 › 대한민국 (주제가)"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "방영 중 가사가 세 번 바뀌었습니다. 리듬은 같고 일부 가사만 달라졌으며, 풀 버전 MP3로 도는 것은 세 번째 개사 버전입니다(나무위키)."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+# OS / 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Node (도구 실행 시 생길 수 있는 파일 — 사이트는 빌드가 없음)
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# 배포·로컬 설정, 비밀 정보
+.vercel/
+.env
+.env.*
+*.local
+.claude/settings.local.json
+
+# 임시·작업 파일
+*.log
+*.tmp
+tmp/
+scratch/

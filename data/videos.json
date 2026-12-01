@@ -1,0 +1,1133 @@
+{
+  "_comment": "YouTube 영상 등록부. 2026-12-01 watch 페이지의 재생 상태(available)와 제목·채널·설명을 확인했습니다. 한국어판 주제가는 화면의 한국어 제목 로고·가사 자막으로 실제 국내판인지 확인한 뒤 등록했습니다. rights: official / label_audio(레이블 공식 음원) / unofficial(개인 업로드, 권리 확인 안 됨) / user_designated(사용자 지정). 주제가는 클릭 시 YouTube 새 탭으로 엽니다. 영상·음원은 저장하지 않습니다.",
+  "rightsLabels": {
+    "official": "권리자 공식 업로드",
+    "label_audio": "레이블 공식 음원 (YouTube Topic)",
+    "user_designated": "사용자 지정 영상 · 권리 확인 안 됨",
+    "unofficial": "개인 업로드 · 권리 확인 안 됨"
+  },
+  "kinds": {
+    "op": "오프닝",
+    "ed": "엔딩",
+    "song": "주제가 음원·공연",
+    "transform": "변형",
+    "combine": "합체",
+    "finisher": "필살기",
+    "final": "최종 합체",
+    "toy": "완구 변형·합체",
+    "promo": "공식 홍보·Blu-ray",
+    "episode": "공식 본편"
+  },
+  "videos": [
+    {
+      "id": "BrEhsJ8sSIg",
+      "series": "gaogaigar",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-theme"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "사자왕 가오가이가 OP",
+      "channel": "남태훈",
+      "rights": "user_designated",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "사용자가 지정한 가오가이거 한국판(KBS) 오프닝. 한국어 제목 로고 「사자왕 가오가이거」와 가사 자막을 확인했습니다. 개인 채널 업로드라 권리자 허락은 확인하지 못했습니다. 다른 영상으로 바꾸지 않습니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "primary": true,
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 89
+    },
+    {
+      "id": "FeIeNyO2grg",
+      "series": "gaogaigar",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-theme"
+      },
+      "kind": "song",
+      "lang": "ko",
+      "title": "가오가이거",
+      "channel": "Release - Topic (KBS Media)",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 미디어 공식 음원. 앨범 『만화보물창고 (KBS TV 만화영화 Best)』(2000) 수록곡 「가오가이거」. 노래만 있는 음원입니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 180
+    },
+    {
+      "id": "OOgpdpGQ5hw",
+      "series": "dagarn",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "그레이트 다간 KBS2 Ver. OP.",
+      "channel": "SUN",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 2TV 방영판 오프닝 녹화 영상(개인 업로드). 화면의 한국어 가사 자막 「폭풍처럼 날아라 전설의 용사 다간」으로 KBS판 오프닝임을 확인했습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 77
+    },
+    {
+      "id": "2_vXXju_wQ4",
+      "series": "dagarn",
+      "target": {
+        "type": "theme",
+        "version": "video",
+        "theme": "video-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "[4K]전설의 용사 다간 비디오판 오프닝 60fps",
+      "channel": "시간관리자",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "비디오판 오프닝(개인 업로드, 업로더가 화질 보정). 한국어 가사 자막을 확인했습니다. 비디오판과 KBS판은 같은 곡입니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 121
+    },
+    {
+      "id": "EVowSSqnLpM",
+      "series": "dagarn",
+      "target": {
+        "type": "theme",
+        "version": "sbs",
+        "theme": "sbs-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "전설의용사 다간 - SBS 오프닝 (남궁만)",
+      "channel": "Alita",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "SBS 방영판 오프닝(개인 업로드). 한국어 제목 로고 「전설의 용사 다간」과 가사 자막, 설명란의 가수(남궁만)가 등록 정보와 일치합니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 72
+    },
+    {
+      "id": "lvZUgHZz9Qs",
+      "series": "dagwon",
+      "target": {
+        "type": "theme",
+        "version": "sbs",
+        "theme": "sbs-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "로봇용사다그온 오프닝",
+      "channel": "쇼콜라",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "SBS 방영판 오프닝(개인 업로드). 한국어 가사 자막과 한국어 제작 크레디트를 확인했습니다. 설명란의 가수 배기성은 그룹 캔의 멤버입니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 61
+    },
+    {
+      "id": "tPq_dyQ3GMw",
+      "series": "j-decker",
+      "target": {
+        "type": "theme",
+        "version": "mbc",
+        "theme": "mbc-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "로봇수사대 K-캅스 한국판 오프닝",
+      "channel": "디케",
+      "rights": "user_designated",
+      "primary": true,
+      "verifiedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 60,
+      "note": {
+        "ko": "사용자가 제이데커 MBC 더빙판 오프닝으로 지정한 영상(개인 업로드, 권리 확인 안 됨). 한국어 가사 자막 「K-캅스 로봇수사대」, 태극 문양 경찰 마크, 「우리말 제작」 크레디트를 확인했습니다. 화면만으로는 MBC 방영분과 1997년 VHS판을 구분할 수 없습니다."
+      }
+    },
+    {
+      "id": "FLiey0ffstk",
+      "series": "j-decker",
+      "target": {
+        "type": "theme",
+        "version": "mbc",
+        "theme": "mbc-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "로봇수사대 K캅스 오프닝",
+      "channel": "쇼콜라",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "MBC 방영판 오프닝(개인 업로드). 한국어 제목 로고 「로봇수사대 K캅스」, 가사 자막 「빛나는 태양이 우릴 부른다」, 설명란 가수(이형석)를 확인했습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 115
+    },
+    {
+      "id": "fCr5pGpkk4k",
+      "series": "goldran",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "황금로봇 골드런 오프닝",
+      "channel": "minrulz",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 방영판 오프닝(개인 업로드). 한국어 제목 로고 「황금로봇 골드런」과 가사 자막을 확인했습니다. 노래 소찬휘."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 82
+    },
+    {
+      "id": "THwAW9fhs10",
+      "series": "goldran",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-op"
+      },
+      "kind": "song",
+      "lang": "ko",
+      "title": "골드런",
+      "channel": "Release - Topic (KBS Media)",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 미디어 공식 음원. 앨범 『만화보물창고 (KBS TV 만화영화 Best)』(2000) 수록곡 「골드런」. 앨범에는 작품당 한 곡이 작품명으로 실려 있어 오프닝으로 판단했습니다(자체 판단)."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 178
+    },
+    {
+      "id": "w9DQz5LHlNA",
+      "series": "goldran",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-ed"
+      },
+      "kind": "ed",
+      "lang": "ko",
+      "title": "황금로봇 골드런 엔딩",
+      "channel": "hyojoo Han",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 방영판 엔딩(개인 업로드). 한국어 가사 자막을 확인했습니다. 노래 소찬휘."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 89
+    },
+    {
+      "id": "wxP8PqtWSpA",
+      "series": "might-gaine",
+      "target": {
+        "type": "theme",
+        "version": "video",
+        "theme": "video-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "용자특급 마이트가인 한국판오프닝",
+      "channel": "멍켓몬",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "VHS 비디오판 오프닝(개인 업로드). 제목 로고에 「용사특급」이 들어 있어 비디오판으로 판단했습니다(KBS판 제목은 「마이트가인」)."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 90
+    },
+    {
+      "id": "TguvodF0Yr8",
+      "series": "might-gaine",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-op"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "용자특급 마이트가인 OST.mp4",
+      "channel": "y207t83",
+      "rights": "user_designated",
+      "primary": true,
+      "verifiedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 90,
+      "verification": "disputed",
+      "note": {
+        "ko": "사용자가 마이트가인 KBS 2TV 방영판 오프닝으로 지정한 영상(개인 업로드, 권리 확인 안 됨). 한국어 가사 자막을 확인했습니다. 화면 제목 로고는 「용사특급 마이트가인」이어서, KBS판 제목이 「마이트가인」으로만 나온다는 나무위키 서술과 다릅니다(판 구분 이견)."
+      }
+    },
+    {
+      "id": "D7OXNAvFRJk",
+      "series": "might-gaine",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-op"
+      },
+      "kind": "song",
+      "lang": "ko",
+      "title": "마이트가인",
+      "channel": "Release - Topic (KBS Media)",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 미디어 공식 음원. 앨범 『짱!짱! 만화짱! (KBS 만화 영화 주제가)』(2002) 수록곡 「마이트가인」. 노래만 있는 음원입니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 143
+    },
+    {
+      "id": "RNPzaWWAv7E",
+      "series": "fighbird",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-theme"
+      },
+      "kind": "op",
+      "lang": "ko",
+      "title": "[고화질] 지구용사 선가드 op",
+      "channel": "레오.",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 방영분을 녹화한 오프닝(개인 업로드). 한국어 제목 로고 「지구용사 선가드」와 가사 자막을 확인했습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 65
+    },
+    {
+      "id": "MmerbAFgdLo",
+      "series": "fighbird",
+      "target": {
+        "type": "theme",
+        "version": "kbs",
+        "theme": "kbs-theme"
+      },
+      "kind": "song",
+      "lang": "ko",
+      "title": "지구용사 썬가드",
+      "channel": "Release - Topic (KBS Media)",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "KBS 미디어 공식 음원. 앨범 『짱!짱! 만화짱! (KBS 만화 영화 주제가)』(2002) 수록곡. 노래만 있는 음원입니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 143
+    },
+    {
+      "id": "4_M6CEMliBE",
+      "series": "fighbird",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-op"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Taiyo no Tsubasa",
+      "channel": "Yasuko Kamoshita - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "가수 카모시타 야스코의 공식 음원(애니메이션 영상 아님)."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 234
+    },
+    {
+      "id": "NT38C4JSQtY",
+      "series": "fighbird",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-ed"
+      },
+      "kind": "ed",
+      "lang": "ja",
+      "title": "Mitsumete itai",
+      "channel": "Yukiyo Sato - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "가수 사토 유키요의 공식 음원(애니메이션 영상 아님)."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 219
+    },
+    {
+      "id": "ufK-puRBQEM",
+      "series": "dagarn",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-op"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Kaze no Mirai e",
+      "channel": "Yuka Sato - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "가수 사토 유카의 공식 음원(애니메이션 영상 아님)."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 219
+    },
+    {
+      "id": "wzcatwiYcCY",
+      "series": "dagarn",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-ed-1"
+      },
+      "kind": "ed",
+      "lang": "ja",
+      "title": "Hallelujah Papaya",
+      "channel": "Yuka Sato - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 248
+    },
+    {
+      "id": "wLJkmP4EcpQ",
+      "series": "dagarn",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-ed-2"
+      },
+      "kind": "ed",
+      "lang": "ja",
+      "title": "Kaze no Mirai e (Chorus Version)",
+      "channel": "Rica Matsumoto - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "사운드트랙 수록 합창 버전. 방송에 쓰인 버전과 파트 구성이 다를 수 있습니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 223
+    },
+    {
+      "id": "zq8_UdhDQww",
+      "series": "might-gaine",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-op"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Arashi no Hero",
+      "channel": "Yuzuru Oka - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 228
+    },
+    {
+      "id": "QkBc3urZbAs",
+      "series": "might-gaine",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-ed-1"
+      },
+      "kind": "ed",
+      "lang": "ja",
+      "title": "Kikenna Gold",
+      "channel": "Marie Cochrane - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 184
+    },
+    {
+      "id": "huFAgoSwMCk",
+      "series": "j-decker",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-op"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Heart to Heart",
+      "channel": "Saiko - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 220
+    },
+    {
+      "id": "ci8Yf1_Xh1E",
+      "series": "goldran",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-op"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Bokura no Adventure",
+      "channel": "A-mi - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 251
+    },
+    {
+      "id": "v8bUU0LPHiI",
+      "series": "dagwon",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-op"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Kagayake!! Dagwon",
+      "channel": "Nieve - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 260
+    },
+    {
+      "id": "Q445TZGi_nI",
+      "series": "gaogaigar",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-op-1"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Yusyaou Tanjo!",
+      "channel": "Masaaki Endoh - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 234
+    },
+    {
+      "id": "w4_5Dn2DWUc",
+      "series": "gaogaigar",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "jp-ed"
+      },
+      "kind": "ed",
+      "lang": "ja",
+      "title": "Itsuka Hoshi no Umi de",
+      "channel": "Satoko Shimonari - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 248
+    },
+    {
+      "id": "lCHmi7DJOjo",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "op-tv"
+      },
+      "kind": "op",
+      "lang": "ja",
+      "title": "Yusyaou Tanjo! (Gathering Mythology Version)",
+      "channel": "Masaaki Endoh - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 236
+    },
+    {
+      "id": "ZWjx79FxtOg",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "theme",
+        "version": "jp",
+        "theme": "ed-final"
+      },
+      "kind": "ed",
+      "lang": "ja",
+      "title": "Itsuka Hoshi no Umi de (Character Version)",
+      "channel": "Guy Shishioh (CV: Nobuyuki Hiyama) - Topic",
+      "rights": "label_audio",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 258
+    },
+    {
+      "id": "bfV58ityn8U",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "pegasus-saber"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "【セイバーズ、発進！】THE合体「ペガサスセイバー」登場！",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "완구 제조사(굿스마일 컴퍼니) 공식 제품 소개 영상. 실제 완구의 변형·합체를 보여 줍니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 104
+    },
+    {
+      "id": "mawf0jJsutw",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "pegasus-saber"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "【メカスマ開発室】徹底解説！ THE合体 ペガサスセイバー",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "제조사 공식 개발 해설 방송(약 48분)."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 2892
+    },
+    {
+      "id": "K-tM2YEtTtA",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "seven-changer"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "【驚異の7段変形動画！】「THE合体 セブンチェンジャー」登場！",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "제조사 공식 영상. 완구의 7단 변형을 보여 줍니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 91
+    },
+    {
+      "id": "GrduIkiVzzs",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-gaine"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "【再販予約開始】完成品合体トイ「THE合体 マイトガイン」",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 68
+    },
+    {
+      "id": "hJRpvwvLMu8",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-kaiser"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "「THE合体 マイトカイザー」開発中サンプルによる変形合体解説‼",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "제조사 공식 영상. 개발 중 샘플로 변형·합체를 해설합니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 753
+    },
+    {
+      "id": "Og111TtmdiI",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "black-might-gaine"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "【定刻破って只今到着！】「THE合体 ブラックマイトガイン」登場！",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 115
+    },
+    {
+      "id": "HjXTxuj0UW8",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "j-decker"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "【ホールドアップ！】THE合体「ジェイデッカー」登場！",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 161
+    },
+    {
+      "id": "HYZADzcwWLI",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "duke-fire"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "THE合体「デュークファイヤー」登場！",
+      "channel": "GOOD SMILE CHANNEL",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 256
+    },
+    {
+      "id": "XvwEjqKSz3U",
+      "series": "j-decker",
+      "target": {
+        "type": "series"
+      },
+      "kind": "promo",
+      "lang": "ja",
+      "title": "「勇者警察ジェイデッカー Blu-ray BOX」HDリマスター比較映像",
+      "channel": "サンライズ SUNRISE Official",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "선라이즈 공식 채널의 Blu-ray HD 리마스터 비교 영상. 본편 장면이 들어 있습니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 97
+    },
+    {
+      "id": "GmFU_E5EyBg",
+      "series": "gaogaigar",
+      "target": {
+        "type": "series"
+      },
+      "kind": "promo",
+      "lang": "ja",
+      "title": "『勇者王ガオガイガー』Blu-ray 高画質比較映像",
+      "channel": "FlyingDog",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "음반·영상 레이블 플라잉독 공식 채널의 Blu-ray 화질 비교 영상. 본편 장면이 들어 있습니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 146
+    },
+    {
+      "id": "H9erp8UmqlQ",
+      "series": "*",
+      "target": {
+        "type": "series"
+      },
+      "kind": "promo",
+      "lang": "ja",
+      "title": "【特報】2025/5/5 勇者SERIES 35th ANNIVERSARY Film Concert",
+      "channel": "SUNRISE Music",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "용자 시리즈 35주년 필름 콘서트 특보(선라이즈 음악 공식 채널)."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 52
+    },
+    {
+      "id": "K-hJN99tbJE",
+      "series": "*",
+      "target": {
+        "type": "series"
+      },
+      "kind": "promo",
+      "lang": "ja",
+      "title": "【GEKIBAN LIVE PROJECT】勇者SERIES 35th Anniversary Film Concert 劇伴予習動画",
+      "channel": "SUNRISE Music",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "35주년 필름 콘서트 극중 음악 예습 영상."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 630
+    },
+    {
+      "id": "8_yBb7Y9xVk",
+      "series": "gaogaigar",
+      "target": {
+        "type": "series"
+      },
+      "kind": "song",
+      "lang": "ja",
+      "title": "勇者王誕生! (勇者王ガオガイガー) <LIVE>",
+      "channel": "遠藤正明 えんちゃんねるTV",
+      "rights": "official",
+      "verifiedAt": "2026-12-01",
+      "note": {
+        "ko": "오프닝 가수 엔도 마사아키 본인 공식 채널의 라이브 영상."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 244
+    },
+    {
+      "verifiedAt": "2026-12-01",
+      "id": "x6VrivGtHBQ",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "gaogaigar"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "超合金魂 勇者王ガオガイガー 変形合体動画 ～勝利の鍵・指南！～",
+      "channel": "バンダイ公式チャンネル BANDAI OFFICIAL",
+      "rights": "official",
+      "note": {
+        "ko": "완구 제조사(반다이) 공식 영상. 초합금혼 가오가이가의 변형·합체 순서를 보여 줍니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 418
+    },
+    {
+      "verifiedAt": "2026-12-01",
+      "id": "i8lObhOllsY",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "gaogaigar"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "2020年9月再販「超合金魂 勇者王ガオガイガー」 変形合体動画！",
+      "channel": "BANDAI SPIRITS",
+      "rights": "official",
+      "note": {
+        "ko": "반다이 스피리츠 공식 영상(2020년 재판 안내)."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 418
+    },
+    {
+      "verifiedAt": "2026-12-01",
+      "id": "zhrz-RB2vKI",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "choryujin"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "「超合金魂 GX-109 超竜神」を紹介！",
+      "channel": "BANDAI SPIRITS",
+      "rights": "official",
+      "note": {
+        "ko": "반다이 스피리츠 공식 해설 영상. 빙룡·염룡의 시스템 체인지와 초룡신 합체(심메트리컬 도킹)를 완구로 보여 줍니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 1312
+    },
+    {
+      "verifiedAt": "2026-12-01",
+      "id": "r6JOYgdBS7M",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "da-garn"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "【SMP】伝説の勇者 ダ・ガーンを企画開発担当にインタビュー！！",
+      "channel": "バンダイ公式チャンネル BANDAI OFFICIAL",
+      "rights": "official",
+      "note": {
+        "ko": "반다이 공식 채널의 슈퍼 미니프라(SMP) 다간 개발 담당자 인터뷰."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 467
+    },
+    {
+      "verifiedAt": "2026-12-01",
+      "id": "49QYJXcXVbE",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "exkaiser"
+      },
+      "kind": "toy",
+      "lang": "ja",
+      "title": "超合金魂 プロジェクトエクスカイザー",
+      "channel": "BANDAI SPIRITS",
+      "rights": "official",
+      "note": {
+        "ko": "반다이 스피리츠 공식 영상(초합금혼 엑스카이저 기획)."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 719
+    },
+    {
+      "verifiedAt": "2026-12-01",
+      "id": "B_amG8h9tT0",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "series"
+      },
+      "kind": "promo",
+      "lang": "ja",
+      "title": "『勇者王ガオガイガーＦＩＮＡＬ＆GGG』Blu-ray BOX CM",
+      "channel": "サンライズ SUNRISE Official",
+      "rights": "official",
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 30
+    },
+    {
+      "verifiedAt": "2026-12-01",
+      "id": "eoqXB5O__GY",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "series"
+      },
+      "kind": "promo",
+      "lang": "ja",
+      "title": "「勇者王ガオガイガー FINAL&GGG」Blu-ray BOX プロモーション映像",
+      "channel": "FlyingDog",
+      "rights": "official",
+      "note": {
+        "ko": "레이블 플라잉독 공식 프로모션 영상. 본편 장면이 들어 있습니다."
+      },
+      "embed": "ok",
+      "embedCheckedAt": "2026-12-01",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-01",
+      "seconds": 104
+    }
+  ],
+  "removed": [
+    {
+      "id": "kbjAThDV6vk",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    },
+    {
+      "id": "bHE9GTw1HDo",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    },
+    {
+      "id": "yUiwbly3K3s",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    },
+    {
+      "id": "wW3XJvuipcA",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    },
+    {
+      "id": "tYaecUMaj6w",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    },
+    {
+      "id": "Wf258UmgSk8",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    },
+    {
+      "id": "-wQFyOgnNzs",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    },
+    {
+      "id": "xcVYF3q71NI",
+      "date": "2026-12-01",
+      "reason": {
+        "ko": "YouTube에서 재생 불가(동영상을 재생할 수 없음). 선라이즈 공식 1화, 공개 종료로 판단."
+      }
+    }
+  ]
+}

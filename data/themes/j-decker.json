@@ -1,0 +1,247 @@
+{
+  "series": "j-decker",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV 제작 · TV 아사히 계열"
+    },
+    "period": "1994-02-05 ~ 1995-01-28",
+    "episodes": 48,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-j-decker",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op",
+        "kind": "op",
+        "phase": "main",
+        "episodes": "1–47화",
+        "title": {
+          "orig": "HEART TO HEART",
+          "lang": "en",
+          "ko": "하트 투 하트",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "渡辺なつみ"
+          },
+          {
+            "role": "music_arr",
+            "name": "鶴由雄"
+          },
+          {
+            "role": "vocals",
+            "name": "彩子"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "유타와 브레이브 폴리스 형사들을 차례로 소개하는 구성입니다. 형사가 늘어날 때마다 영상이 다섯 차례 부분 수정되었습니다."
+          },
+          {
+            "ko": "최종화는 오프닝 없이 시작하고, 이 곡을 엔딩으로 썼습니다."
+          },
+          {
+            "ko": "「태양에 외쳐라!」를 강하게 오마주한 오프닝입니다(나무위키)."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-j-decker",
+            "locator": "主題歌"
+          },
+          {
+            "id": "namu-1a9nguv",
+            "locator": "음악 › 일본판 OP"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed",
+        "kind": "ed",
+        "phase": "main",
+        "episodes": "1–47화",
+        "title": {
+          "orig": "笑顔は君の忘れ物",
+          "lang": "ja",
+          "ko": "미소는 너의 분실물",
+          "koBasis": "secondary"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "横山武"
+          },
+          {
+            "role": "music_arr",
+            "name": "鶴由雄"
+          },
+          {
+            "role": "vocals",
+            "name": "佐藤有香"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "오프닝처럼 형사 증원 등에 맞춰 영상이 여러 차례 부분 수정되었습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-j-decker",
+            "locator": "主題歌"
+          },
+          {
+            "id": "wp-ko-j-decker",
+            "locator": "정보상자 '닫는 곡' (한국어 제목)"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed-final",
+        "kind": "ed",
+        "phase": "final",
+        "episodes": "48화(최종화)",
+        "title": {
+          "orig": "HEART TO HEART",
+          "lang": "en",
+          "ko": "하트 투 하트",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "渡辺なつみ"
+          },
+          {
+            "role": "music_arr",
+            "name": "鶴由雄"
+          },
+          {
+            "role": "vocals",
+            "name": "彩子"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "오프닝 곡을 엔딩으로 사용했습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-j-decker",
+            "locator": "主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "versions": [
+      {
+        "id": "mbc",
+        "type": "broadcast",
+        "label": {
+          "ko": "MBC 더빙판"
+        },
+        "title": {
+          "ko": "로봇수사대 K캅스"
+        },
+        "broadcaster": "MBC",
+        "period": "1996-03-21 ~ 1996-06-04",
+        "reruns": [
+          {
+            "broadcaster": "MBC",
+            "period": "1998-03-13 ~ 1998-06-25"
+          },
+          {
+            "broadcaster": "MBC",
+            "period": "2000",
+            "note": {
+              "ko": "두 차례"
+            }
+          },
+          {
+            "broadcaster": "투니버스",
+            "period": "1990년대 후반 · 2004",
+            "note": {
+              "ko": "1990년대 후반에는 비디오판, 2004년에는 MBC판을 방영(나무위키)"
+            }
+          }
+        ],
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ko-j-decker",
+            "locator": "정보상자 · 도입부"
+          },
+          {
+            "id": "namu-1a9nguv",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "mbc-op",
+            "kind": "op",
+            "phase": "all",
+            "title": null,
+            "titleNote": {
+              "ko": "곡 제목은 확인 중입니다. 일본판 오프닝의 앞부분 전주만 가져와 새로 만든 곡입니다."
+            },
+            "credits": [
+              {
+                "role": "lyrics_music",
+                "name": "성우석",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "이형석",
+                "lang": "ko"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "가사와 곡 분위기가 일본판과 꽤 다르며, 작품 주제를 잘 살린 가사와 편곡으로 호평받았습니다."
+              },
+              {
+                "ko": "국내 방영 때는 오프닝의 대원 소개 장면이 빠졌습니다."
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "namu-1a9nguv",
+                "locator": "음악 › 한국판 OP"
+              }
+            ]
+          }
+        ],
+        "periodNote": {
+          "ko": "월~목 오후 5시 20분, 「나디아」 후속. MBC프로덕션 제작."
+        }
+      }
+    ]
+  }
+}

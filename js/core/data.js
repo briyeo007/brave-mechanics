@@ -1,0 +1,114 @@
+// JSON 데이터 로더. 모든 데이터는 /data 폴더의 정적 JSON 파일입니다.
+const cache = new Map();
+
+export function loadJSON(path) {
+  if (!cache.has(path)) {
+    cache.set(
+      path,
+      fetch(path).then((r) => {
+        if (!r.ok) throw new Error(`${path} (${r.status})`);
+        return r.json();
+      })
+    );
+  }
+  return cache.get(path);
+}
+
+export const getIndex = () => loadJSON('data/series.json');
+
+export async function getSeriesList() {
+  const idx = await getIndex();
+  return [...idx.series].sort((a, b) => a.order - b.order);
+}
+
+// 작품 상세를 읽은 뒤 대표 더빙판(overview.primaryDub)의 명칭을 기본 표시 이름으로 바꿉니다.
+// 원래 한국어 표기는 name.koOrig 에 남습니다. 한 번만 적용됩니다.
+function applyDub(detail) {
+  if (!detail || detail.__dubApplied) return detail;
+  const pd = detail.overview?.primaryDub;
+  if (pd) {
+    for (const x of [...(detail.units || []), ...(detail.characters || [])]) {
+      const dub = x.dubNames?.[pd]?.ko;
+      if (dub && dub !== x.name?.ko) x.name = { ...x.name, koOrig: x.name.ko, ko: dub };
+    }
+  }
+  detail.__dubApplied = true;
+  return detail;
+}
+
+// 작품별 이미지 등록부(data/images/<작품ID>.json)를 기체·인물·작품에 연결합니다.
+// target.slot: main(대표) · form:<형태ID> · toy(완구) · gallery(추가) · keyVisual(작품 대표)
+function applyImages(detail, reg, meta) {
+  if (!detail || !reg || detail.__imgApplied) return detail;
+  const units = new Map((detail.units || []).map((u) => [u.id, u]));
+  const chars = new Map((detail.characters || []).map((c) => [c.id, c]));
+  detail.media = { images: reg.images || [], refs: reg.refs || [] };
+  for (const img of reg.images || []) {
+    for (const tg of img.targets || []) {
+      const slot = tg.slot || 'gallery';
+      if (tg.type === 'series') {
+        if (slot === 'keyVisual' && meta && !meta.keyVisual) meta.keyVisual = img;
+        continue;
+      }
+      const x = tg.type === 'character' ? chars.get(tg.id) : units.get(tg.id);
+      if (!x) continue;
+      if (tg.type === 'character') {
+        if (slot === 'main' && !x.image) x.image = img;
+      } else {
+        x.images ||= {};
+        if (slot !== 'gallery' && !x.images[slot]) x.images[slot] = img;
+      }
+      (x.gallery ||= []).push(img);
+    }
+  }
+  detail.__imgApplied = true;
+  return detail;
+}
+
+const loadDetail = (meta) =>
+  Promise.all([
+    loadJSON(meta.dataFile),
+    meta.imagesFile ? loadJSON(meta.imagesFile).catch(() => null) : null
+  ]).then(([d, reg]) => applyImages(applyDub(d), reg, meta));
+
+export async function getSeries(id) {
+  const list = await getSeriesList();
+  const meta = list.find((s) => s.id === id);
+  if (!meta) return null;
+  const detail = meta.dataFile ? await loadDetail(meta) : null;
+  return { meta, detail };
+}
+
+// 데이터 파일이 있는 모든 작품의 로봇을 하나의 배열로 모읍니다.
+export async function getAllUnits() {
+  const list = await getSeriesList();
+  const withData = list.filter((s) => s.dataFile);
+  const details = await Promise.all(withData.map((s) => loadDetail(s)));
+  return details.flatMap((d, i) =>
+    (d.units || []).map((u) => ({ ...u, series: withData[i].id }))
+  );
+}
+
+export async function getAllCharacters() {
+  const list = await getSeriesList();
+  const withData = list.filter((s) => s.dataFile);
+  const details = await Promise.all(withData.map((s) => loadDetail(s)));
+  return details.flatMap((d, i) =>
+    (d.characters || []).map((c) => ({ ...c, series: withData[i].id }))
+  );
+}
+
+export async function getSourcesMap() {
+  const d = await loadJSON('data/sources.json');
+  return new Map(d.sources.map((s) => [s.id, s]));
+}
+
+const SAFE_ID = /^[a-z0-9-]+$/;
+export const isSafeId = (id) => typeof id === 'string' && SAFE_ID.test(id);
+
+export function getGuide(id) {
+  if (!isSafeId(id)) return Promise.reject(new Error('invalid guide id'));
+  return loadJSON(`data/guides/${id}.json`);
+}
+
+export const qs = (k) => new URLSearchParams(location.search).get(k);

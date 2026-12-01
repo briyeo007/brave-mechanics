@@ -1,0 +1,383 @@
+{
+  "series": "dagarn",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV 제작 · TV 아사히 계열"
+    },
+    "period": "1992-02-08 ~ 1993-01-23",
+    "episodes": 46,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-dagarn",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op",
+        "kind": "op",
+        "phase": "all",
+        "title": {
+          "orig": "風の未来へ",
+          "lang": "ja",
+          "ko": "바람의 미래로",
+          "koBasis": "secondary"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "山田ひろし"
+          },
+          {
+            "role": "music",
+            "name": "井上徳雄"
+          },
+          {
+            "role": "arrangement",
+            "name": "井上日徳"
+          },
+          {
+            "role": "vocals",
+            "name": "佐藤有香"
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-dagarn",
+            "locator": "主題歌"
+          },
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "주제가 (한국어 제목)"
+          },
+          {
+            "id": "namu-1lp9nqk",
+            "locator": "음악 › 주제가 › 일본판 OP"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "다른 용자 시리즈와 달리 전기·후기 영상 차이가 거의 없습니다. 초반의 분리 상태 8용자 장면이 가온과 그레이트 다간 GX로 바뀐 정도입니다."
+          },
+          {
+            "ko": "오프닝 콘티 타카마츠 신지, 캐릭터 작화 이시다 아츠코, 메카닉 작화 오오바리 마사미."
+          }
+        ]
+      },
+      {
+        "id": "jp-ed-1",
+        "kind": "ed",
+        "phase": "main",
+        "episodes": "1–45화",
+        "title": {
+          "orig": "ハレルヤ・パパイヤ",
+          "lang": "ja",
+          "ko": "할렐루야·파파이야",
+          "koBasis": "secondary"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "横山武"
+          },
+          {
+            "role": "music_arr",
+            "name": "鶴由雄"
+          },
+          {
+            "role": "vocals",
+            "name": "佐藤有香"
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-dagarn",
+            "locator": "主題歌"
+          },
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "주제가 (한국어 제목)"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed-2",
+        "kind": "ed",
+        "phase": "final",
+        "episodes": "46화",
+        "title": {
+          "orig": "風の未来へ（合唱バージョン）",
+          "lang": "ja",
+          "ko": "바람의 미래로 (합창 버전)",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "山田ひろし"
+          },
+          {
+            "role": "music",
+            "name": "井上徳雄"
+          },
+          {
+            "role": "arrangement",
+            "name": "井上日徳"
+          },
+          {
+            "role": "vocals",
+            "name": "松本梨香、速水奨、紗ゆり、白鳥由里、高乃麗"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "합창 버전은 사운드트랙 음반에도 실렸지만, 방송에 쓰인 것과는 파트 구성이 다릅니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-dagarn",
+            "locator": "主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "note": {
+      "ko": "국내에는 비디오·KBS·SBS 세 가지 더빙판이 있으며, 판마다 제목·명칭·성우가 다릅니다. 비디오판과 KBS판은 같은 주제가를 썼고 SBS판은 자체 제작 곡을 썼습니다."
+    },
+    "versions": [
+      {
+        "id": "video",
+        "type": "video",
+        "label": {
+          "ko": "비디오판"
+        },
+        "title": {
+          "ko": "전설의 용사 다간 → 그레이트 다간 → 하이퍼 다간"
+        },
+        "broadcaster": "VHS (장프로덕션)",
+        "period": "1993 ~ 1994",
+        "verification": "disputed",
+        "sources": [
+          {
+            "id": "namu-1lp9nqk",
+            "locator": "해외 공개 › 대한민국"
+          },
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "도입부"
+          }
+        ],
+        "themes": [
+          {
+            "id": "video-op",
+            "kind": "op",
+            "phase": "all",
+            "title": null,
+            "titleNote": {
+              "ko": "곡 제목은 확인 중입니다. 위키백과 한국어판은 같은 곡을 KBS판 주제곡 《그레이트 다간》으로 적고 있습니다."
+            },
+            "credits": [
+              {
+                "role": "lyrics",
+                "name": "이종명",
+                "lang": "ko"
+              },
+              {
+                "role": "music",
+                "name": "마상원",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "김태연과 참새들",
+                "lang": "ko"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "같은 곡을 KBS판에서도 그대로 썼습니다."
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "namu-1lp9nqk",
+                "locator": "음악 › 한국판 › 비디오판 OP"
+              }
+            ]
+          }
+        ],
+        "periodNote": {
+          "ko": "나무위키는 1993~1994년, 위키백과 한국어판은 1994년으로 적고 있습니다."
+        }
+      },
+      {
+        "id": "kbs",
+        "type": "broadcast",
+        "label": {
+          "ko": "KBS 2TV 더빙판"
+        },
+        "title": {
+          "ko": "그레이트 다간"
+        },
+        "broadcaster": "KBS 2TV",
+        "period": "1996-12-09 ~ 1997-04-21",
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "도입부"
+          },
+          {
+            "id": "namu-1lp9nqk",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "kbs-op",
+            "kind": "op",
+            "phase": "all",
+            "title": {
+              "orig": "그레이트 다간",
+              "lang": "ko"
+            },
+            "titleNote": {
+              "ko": "위키백과 한국어판은 「주제곡 《그레이트 다간》(KBS판)」으로, 나무위키는 「KBS판 OP」로 적고 있습니다."
+            },
+            "credits": [
+              {
+                "role": "lyrics",
+                "name": "이종명",
+                "lang": "ko"
+              },
+              {
+                "role": "music",
+                "name": "마상원",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "김태연과 참새들",
+                "lang": "ko"
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "wp-ko-dagarn",
+                "locator": "주제가 › 주제곡 (KBS판)"
+              },
+              {
+                "id": "namu-1lp9nqk",
+                "locator": "음악 › 한국판 › KBS판 OP"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "비디오판 노래를 그대로 가져왔습니다. KBS판 오프닝 영상에는 랜더즈가 비중 있게 나옵니다."
+              }
+            ]
+          }
+        ],
+        "periodNote": {
+          "ko": "1995년 1월 31일~2월 1일에 맛보기 편성이 먼저 있었습니다(나무위키)."
+        }
+      },
+      {
+        "id": "sbs",
+        "type": "broadcast",
+        "label": {
+          "ko": "SBS 더빙판"
+        },
+        "title": {
+          "ko": "전설의 용사 다간"
+        },
+        "broadcaster": "SBS",
+        "period": "1998-04-08 ~ 1998-06-12",
+        "verification": "disputed",
+        "sources": [
+          {
+            "id": "wp-ko-dagarn",
+            "locator": "도입부"
+          },
+          {
+            "id": "namu-1lp9nqk",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "sbs-op",
+            "kind": "op",
+            "phase": "all",
+            "title": {
+              "orig": "전설의 용사 다간",
+              "lang": "ko"
+            },
+            "titleNote": {
+              "ko": "위키백과 한국어판은 「주제곡 《전설의 용사 다간》(SBS판)」으로, 나무위키는 「SBS판 OP」로 적고 있습니다."
+            },
+            "credits": [
+              {
+                "role": "lyrics_music",
+                "name": "이장현",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "남궁만",
+                "lang": "ko"
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "wp-ko-dagarn",
+                "locator": "주제가 › 주제곡 (SBS판)"
+              },
+              {
+                "id": "namu-1lp9nqk",
+                "locator": "음악 › 한국판 › SBS판 OP"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "SBS 자체 제작 곡입니다. 오프닝 영상에는 세이버즈가 비중 있게 나옵니다."
+              },
+              {
+                "ko": "인터넷에 SBS판 오프닝으로 돌아다니는 영상은 네티즌 편집본이며, 방영 당시 영상은 일본판 OP·ED와 4화 장면을 편집한 것입니다(나무위키). 2000년대 초 KBS 미디어 주제가 모음집의 다간 곡은 SBS판 곡의 리메이크입니다."
+              }
+            ]
+          }
+        ],
+        "periodNote": {
+          "ko": "시작일이 나무위키는 4월 8일, 위키백과 한국어판은 4월 6일로 서로 다릅니다."
+        }
+      }
+    ]
+  }
+}

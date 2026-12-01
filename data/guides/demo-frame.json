@@ -1,0 +1,385 @@
+{
+  "id": "demo-frame",
+  "demo": true,
+  "series": null,
+  "kind": "transform",
+  "subject": null,
+  "title": {
+    "ko": "뷰어 시연: BM-00 데모 프레임 변형"
+  },
+  "summary": {
+    "ko": "가이드 뷰어의 기능(화살표, 회전 표시, 부위 강조, 단계 이동, 전후 비교)을 보여 주기 위한 가상의 기체입니다."
+  },
+  "orderVerified": true,
+  "notice": {
+    "ko": "BM-00은 이 사이트에서 만든 가상의 시연용 기체입니다. 실제 용자 시리즈 로봇과 관계없습니다."
+  },
+  "basis": "estimate",
+  "verification": "verified",
+  "sources": [],
+  "viewBox": "0 0 800 600",
+  "parts": [
+    {
+      "code": "legs",
+      "label": {
+        "ko": "다리 블록"
+      },
+      "color": "#f6b73c",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 342,
+          "y": 290,
+          "w": 116,
+          "h": 190,
+          "rx": 6
+        },
+        {
+          "t": "path",
+          "d": "M400 300 V480 M342 385 H458",
+          "detail": true
+        }
+      ]
+    },
+    {
+      "code": "armL",
+      "label": {
+        "ko": "왼팔"
+      },
+      "color": "#4fd1ff",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 276,
+          "y": 150,
+          "w": 50,
+          "h": 136,
+          "rx": 6
+        },
+        {
+          "t": "path",
+          "d": "M276 218 H326",
+          "detail": true
+        }
+      ]
+    },
+    {
+      "code": "armR",
+      "label": {
+        "ko": "오른팔"
+      },
+      "color": "#4fd1ff",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 474,
+          "y": 150,
+          "w": 50,
+          "h": 136,
+          "rx": 6
+        },
+        {
+          "t": "path",
+          "d": "M474 218 H524",
+          "detail": true
+        }
+      ]
+    },
+    {
+      "code": "body",
+      "label": {
+        "ko": "동체"
+      },
+      "color": "#3b82f6",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 330,
+          "y": 146,
+          "w": 140,
+          "h": 140,
+          "rx": 8
+        },
+        {
+          "t": "path",
+          "d": "M400 146 V286 M330 216 H470",
+          "detail": true
+        }
+      ],
+      "text": {
+        "x": 400,
+        "y": 206,
+        "value": {
+          "ko": "BM-00"
+        }
+      }
+    },
+    {
+      "code": "head",
+      "label": {
+        "ko": "머리"
+      },
+      "color": "#c9d6ea",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 372,
+          "y": 92,
+          "w": 56,
+          "h": 50,
+          "rx": 6
+        },
+        {
+          "t": "path",
+          "d": "M382 112 H418",
+          "detail": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "ko": "비클 형태"
+      },
+      "body": {
+        "ko": "동체 아래로 다리 블록이 눕혀져 있고, 팔과 머리는 동체 안에 수납되어 있습니다."
+      },
+      "highlight": [],
+      "state": {
+        "head": {
+          "y": 70,
+          "s": 0.6,
+          "o": 0
+        },
+        "armL": {
+          "x": 56,
+          "o": 0.15
+        },
+        "armR": {
+          "x": -56,
+          "o": 0.15
+        },
+        "legs": {
+          "r": -90,
+          "y": -40
+        }
+      },
+      "movements": []
+    },
+    {
+      "title": {
+        "ko": "다리 블록 회전"
+      },
+      "body": {
+        "ko": "다리 블록이 고관절 축을 기준으로 시계 방향으로 90° 회전해 아래로 세워집니다."
+      },
+      "highlight": [
+        "legs"
+      ],
+      "state": {
+        "head": {
+          "y": 70,
+          "s": 0.6,
+          "o": 0
+        },
+        "armL": {
+          "x": 56,
+          "o": 0.15
+        },
+        "armR": {
+          "x": -56,
+          "o": 0.15
+        }
+      },
+      "rotations": [
+        {
+          "center": [
+            400,
+            385
+          ],
+          "radius": 120,
+          "direction": "cw",
+          "angle": 90,
+          "label": "90°"
+        }
+      ],
+      "movements": [
+        {
+          "part": "legs",
+          "kind": "rotate",
+          "direction": "cw",
+          "angle": 90,
+          "axis": "x"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "팔 전개"
+      },
+      "body": {
+        "ko": "동체 측면에 수납되어 있던 양팔이 바깥쪽으로 슬라이드되어 전개됩니다."
+      },
+      "highlight": [
+        "armL",
+        "armR"
+      ],
+      "state": {
+        "head": {
+          "y": 70,
+          "s": 0.6,
+          "o": 0
+        }
+      },
+      "arrows": [
+        {
+          "from": [
+            370,
+            250
+          ],
+          "to": [
+            290,
+            250
+          ],
+          "curve": 0.2
+        },
+        {
+          "from": [
+            430,
+            250
+          ],
+          "to": [
+            510,
+            250
+          ],
+          "curve": -0.2
+        }
+      ],
+      "movements": [
+        {
+          "part": "armL",
+          "kind": "slide",
+          "direction": "out"
+        },
+        {
+          "part": "armR",
+          "kind": "slide",
+          "direction": "out"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "머리 전개"
+      },
+      "body": {
+        "ko": "동체 내부의 머리가 위로 올라오면서 앞뒤가 뒤집혀 얼굴이 정면을 향합니다."
+      },
+      "highlight": [
+        "head"
+      ],
+      "state": {},
+      "arrows": [
+        {
+          "from": [
+            500,
+            230
+          ],
+          "to": [
+            470,
+            150
+          ],
+          "curve": -0.15,
+          "label": {
+            "ko": "위로"
+          }
+        }
+      ],
+      "rotations": [
+        {
+          "center": [
+            400,
+            117
+          ],
+          "radius": 48,
+          "direction": "ccw",
+          "angle": 180,
+          "label": "180°"
+        }
+      ],
+      "movements": [
+        {
+          "part": "head",
+          "kind": "deploy",
+          "direction": "up"
+        },
+        {
+          "part": "head",
+          "kind": "flip",
+          "direction": "ccw",
+          "angle": 180,
+          "axis": "y"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "로봇 형태"
+      },
+      "body": {
+        "ko": "변형이 완료되었습니다. 부위 범례의 항목을 누르면 해당 부위만 강조해 볼 수 있습니다."
+      },
+      "highlight": [],
+      "state": {},
+      "callouts": [
+        {
+          "at": [
+            470,
+            160
+          ],
+          "to": [
+            590,
+            110
+          ],
+          "text": {
+            "ko": "가상 시연 기체"
+          }
+        }
+      ],
+      "movements": []
+    }
+  ],
+  "separation": {
+    "available": true,
+    "note": {
+      "ko": "BM-00의 가상 분리 과정입니다. 실제 기체의 분리 과정은 출처가 확인된 경우에만 등록합니다."
+    },
+    "steps": [
+      {
+        "title": {
+          "ko": "머리 수납"
+        },
+        "body": {
+          "ko": "머리가 180° 뒤집힌 뒤 동체 안으로 내려가 수납됩니다."
+        }
+      },
+      {
+        "title": {
+          "ko": "팔 수납"
+        },
+        "body": {
+          "ko": "양팔이 안쪽으로 슬라이드되어 동체 측면에 들어갑니다."
+        }
+      },
+      {
+        "title": {
+          "ko": "다리 블록 회전"
+        },
+        "body": {
+          "ko": "다리 블록이 반시계 방향으로 90° 회전해 동체 아래에 눕혀지며 비클 형태가 됩니다."
+        }
+      }
+    ]
+  }
+}

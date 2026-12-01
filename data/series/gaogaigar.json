@@ -1,0 +1,2905 @@
+{
+  "id": "gaogaigar",
+  "nameNote": {
+    "ko": "기본 표시 이름은 KBS 더빙판(사자왕 가오가이거) 명칭이며 원작 음역을 함께 적습니다. 국내판은 일본풍 이름과 일부 영어 기술명을 로컬라이징했고, 「용자」를 「영웅」으로 번역했습니다."
+  },
+  "overview": {
+    "primaryDub": "kbs",
+    "synopsis": {
+      "ko": "2005년, 지구에 나타난 기계 생명체 「존더」에 맞서 UN 산하 지구방위기구 GGG가 싸웁니다. 사고로 사이보그가 된 시시오 가이는 외계의 사자 로봇 갈레온과 퓨전하고, 가오 머신과 파이널 퓨전해 가오가이가가 됩니다. 후반에는 존더의 진짜 배후 기계31원종이 지구로 내습합니다."
+    },
+    "broadcast": {
+      "start": "1997-02-01",
+      "end": "1998-01-31",
+      "episodes": 49,
+      "network": {
+        "ko": "나고야 TV · TV 아사히 계열",
+        "ja": "名古屋テレビ・テレビ朝日系列"
+      },
+      "slot": {
+        "ko": "토요일 17:00 (일본 시간)"
+      }
+    },
+    "koreanReleases": [
+      {
+        "version": "kbs",
+        "label": {
+          "ko": "KBS판"
+        },
+        "title": {
+          "ko": "사자왕 가오가이거"
+        },
+        "channel": "KBS 2TV",
+        "period": "1999-01-21 ~ 1999-07-07",
+        "note": {
+          "ko": "황금로봇 골드런 후속. 번역 허상희, 연출 김웅종. 주제가는 가사를 세 번 바꿨습니다. 투니버스·애니박스 등에서도 방영되었습니다."
+        },
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "namu-1mzx8kj",
+            "locator": "해외 공개 › 대한민국"
+          },
+          {
+            "id": "wp-ko-gaogaigar",
+            "locator": "정보상자 · 방송 일시"
+          }
+        ]
+      }
+    ],
+    "production": {
+      "ko": "나고야 TV · 도큐 에이전시 · 선라이즈"
+    },
+    "staff": [
+      {
+        "role": {
+          "ko": "감독"
+        },
+        "name": "米たにヨシトモ"
+      },
+      {
+        "role": {
+          "ko": "프로듀서"
+        },
+        "name": "高橋良輔"
+      },
+      {
+        "role": {
+          "ko": "캐릭터 디자인"
+        },
+        "name": "木村貴宏"
+      },
+      {
+        "role": {
+          "ko": "메카 디자인"
+        },
+        "name": "大河原邦男"
+      },
+      {
+        "role": {
+          "ko": "음악"
+        },
+        "name": "田中公平"
+      }
+    ],
+    "facts": [
+      {
+        "ko": "용자 시리즈 8번째 작품이자 TV 아사히 계열 용자 시리즈의 마지막 작품. 반다이의 선라이즈 인수 이후 시리즈 종결을 받아들이며 만들어졌습니다."
+      },
+      {
+        "ko": "UN 산하 기관 GGG의 지구방위 이야기로, 기지·조직·메카 설정이 리얼로봇물에 가깝게 방대합니다. 과거 명작 로봇 애니메이션 오마주가 많습니다."
+      },
+      {
+        "ko": "주역 메카가 검 대신 망치(골디언 해머)와 드라이버 같은 「툴」을 쓰고, 「용기」라는 단어를 직접 강조합니다."
+      },
+      {
+        "ko": "구성: 1~26화(존더와의 싸움), 27~30화(분기점), 31~47화(기계31원종과의 결전), 48~49화(엑스트라 배틀)."
+      }
+    ],
+    "basis": "secondary",
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "namu-1mzx8kj",
+        "locator": "개요 · 줄거리 · 특징 · 해외 공개"
+      },
+      {
+        "id": "wp-ja-gaogaigar",
+        "locator": "정보상자"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "verification": "checking",
+      "id": "guy-shishioh",
+      "name": {
+        "ko": "시시오 가이",
+        "ja": "獅子王 凱",
+        "en": "Guy Shishioh"
+      },
+      "side": "ally",
+      "role": "protagonist",
+      "voiceKo": {
+        "kbs": "강수진"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "가이"
+        }
+      },
+      "related": [
+        "gaigar",
+        "gaogaigar"
+      ],
+      "desc": {
+        "ko": "우주왕복선 사고로 중상을 입은 뒤 사이보그가 된 GGG 기동대 대장. 갈레온과 퓨전해 가이가, 가오가이가가 됩니다. 국내판 강수진의 열혈 연기가 호평받았습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-4jpsz1",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "해외 공개 › 대한민국"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "mamoru-amami",
+      "name": {
+        "ko": "아마미 마모루",
+        "ja": "天海 護",
+        "en": "Mamoru Amami"
+      },
+      "side": "ally",
+      "role": "protagonist",
+      "dubNames": {
+        "kbs": {
+          "ko": "장한별"
+        }
+      },
+      "desc": {
+        "ko": "작품의 또 다른 주인공인 소년. 존더 핵을 인간으로 되돌리는 「정화(浄解)」를 합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1elm6yr",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "mikoto-utsugi",
+      "name": {
+        "ko": "우츠기 미코토",
+        "ja": "卯都木 命",
+        "en": "Mikoto Utsugi"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "리카"
+        }
+      },
+      "desc": {
+        "ko": "GGG 오퍼레이터. 고등학교 시절부터 가이와 사귄 연인이며, 파스다 낙하 충격으로 부모를 잃었습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1c2g66z",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "kotaro-taiga",
+      "name": {
+        "ko": "타이가 코타로",
+        "ja": "大河 幸太郎",
+        "en": "Kotaro Taiga"
+      },
+      "side": "ally",
+      "role": "other",
+      "voiceKo": {
+        "kbs": "이정구"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "타이거 본부장"
+        }
+      },
+      "desc": {
+        "ko": "GGG 장관. 파이널 퓨전과 골디언 해머 발동을 승인합니다. 국내판 「황금사막작전을 시작한다!」 대사로 유명합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-ymeqh7",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "해외 공개 › 대한민국"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "hana-hatsuno",
+      "name": {
+        "ko": "하츠노 하나",
+        "ja": "初野 華",
+        "en": "Hana Hatsuno"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "새롬"
+        }
+      },
+      "desc": {
+        "ko": "마모루의 소꿉친구이자 또 다른 히로인. 일반인 중 마모루의 정체를 가장 먼저 알아차렸습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1fdtc7h",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "ikumi-kaido",
+      "name": {
+        "ko": "카이도 이쿠미",
+        "ja": "戒道 幾巳",
+        "en": "Ikumi Kaido"
+      },
+      "side": "neutral",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "하늘"
+        }
+      },
+      "desc": {
+        "ko": "마모루의 반 친구인 과묵한 소년(4화 첫 등장). 염력으로 존더를 격퇴하는 등 수상한 행동을 보입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-x1mltj",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "geki-hyuma",
+      "name": {
+        "ko": "휴마 게키",
+        "en": "Geki Hyuma"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "아파치"
+        }
+      },
+      "desc": {
+        "ko": "GGG 대원. 이름은 퓨마와 다그온의 쿠로이와 게키에서 왔습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-it4ge3",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "leo-shishioh",
+      "name": {
+        "ko": "시시오 레오",
+        "en": "Leo Shishioh"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "레오 박사"
+        }
+      },
+      "desc": {
+        "ko": "GGG 초대 슈퍼바이저이자 세계 10대 두뇌의 한 명. 가이의 아버지입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-83g73p",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "설정"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "raiga-shishioh",
+      "name": {
+        "ko": "시시오 라이가",
+        "en": "Raiga Shishioh"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "라이거 박사"
+        }
+      },
+      "desc": {
+        "ko": "GGG 기술개발 담당이자 세계 10대 두뇌."
+      },
+      "sources": [
+        {
+          "id": "namu-1kgr7sj",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "설정"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "kazuo-ushiyama",
+      "name": {
+        "ko": "우시야마 카즈오",
+        "en": "Kazuo Ushiyama"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "태산"
+        }
+      },
+      "desc": {
+        "ko": "용자 로봇과 툴 관리를 맡는 GGG 대원. 밀리터리 마니아입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-qn5dxp",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "swan-white",
+      "name": {
+        "ko": "스완 화이트",
+        "ja": "スワン・ホワイト",
+        "en": "Swan White"
+      },
+      "side": "ally",
+      "role": "other",
+      "desc": {
+        "ko": "시시오 레오 박사의 조수로 GGG 기술 개발에 크게 기여한 천재. 마이크 사운더스 13세 인격의 원본인 스탤리언 화이트의 동생입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1vgpff9",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1n4tl05",
+          "locator": "붐 로봇 모드"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "soldat-j",
+      "name": {
+        "ko": "솔다토 J-002",
+        "ja": "ソルダートJ",
+        "en": "Soldat J-002"
+      },
+      "side": "neutral",
+      "role": "other",
+      "voiceKo": {
+        "kbs": "이정구"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "솔리타드 J"
+        }
+      },
+      "related": [
+        "king-j-der",
+        "j-ark"
+      ],
+      "desc": {
+        "ko": "삼중련 태양계의 전사로 제이 아크 함장. 기계사천왕 핏짜(EI-26)의 정체입니다(위키백과 일본어판 「ピッツア / ソルダートJ」). 사이보그 009의 002 오마주이며, 국내판 성우 기용에는 미스캐스팅이라는 의견도 있습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1xe861q",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "해외 공개 › 대한민국"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG (가츠 가츠 가츠)"
+      },
+      "id": "galeon",
+      "name": {
+        "ko": "갈레온",
+        "ja": "ギャレオン",
+        "en": "Galeon"
+      },
+      "role": "main",
+      "dubNames": {
+        "kbs": {
+          "ko": "가이거"
+        }
+      },
+      "summary": {
+        "ko": "외계에서 온 사자형 로봇. 스스로 의지가 있지만 평소엔 GGG의 명령을 따릅니다. 내부 블랙박스에 오버 테크놀로지 정보가 기록되어 있으며, 2년 전 사고로 중상을 입은 시시오 가이를 구했습니다."
+      },
+      "forms": [
+        {
+          "id": "lion",
+          "kind": "beast",
+          "name": {
+            "ko": "사자 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 9.8,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "무게"
+              },
+              "value": 112.5,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "120,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "최고 비행 속도"
+              },
+              "value": "마하 2.5",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "transformNote": {
+        "ko": "가이와 퓨전해 인간형 메카노이드 「가이가」(전고 23.5m)가 되고, 가오 머신과 파이널 퓨전해 가오가이가의 몸통이 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-94qgyn",
+          "locator": "개요 · 정보상자"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG (가츠 가츠 가츠)"
+      },
+      "id": "gaigar",
+      "name": {
+        "ko": "가이가",
+        "ja": "ガイガー",
+        "en": "Guy-Gar"
+      },
+      "role": "main",
+      "pilots": [
+        "guy-shishioh"
+      ],
+      "summary": {
+        "ko": "사이보그 시시오 가이가 갈레온과 「퓨전」한 인간형 메카노이드. 가오 머신과 파이널 퓨전해 가오가이가가 됩니다."
+      },
+      "forms": [
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "메카노이드"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 23.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "185,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "최고 비행 속도"
+              },
+              "value": "마하 1.0",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-94qgyn",
+          "locator": "정보상자 (가이가)"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "가오 머신 (국내명 가오 삼총사)"
+      },
+      "id": "liner-gao",
+      "name": {
+        "ko": "라이너 가오",
+        "ja": "ライナーガオー",
+        "en": "Liner Gao"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "신칸센 500계를 모델로 한 가오 머신. 바퀴를 바꿔 어떤 레일이든, 레일이 없는 땅이나 하늘도 달립니다. 앞의 만능 연결기로 적을 붙잡기도 합니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        }
+      ],
+      "transformNote": {
+        "ko": "가오가이가 합체 위치: 양 어깨와 상완부. 파이널 퓨전 때 가이가 내부로 들어가는 유일한 가오 머신이라 실패 위험이 가장 큽니다.."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "구성"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "가오 머신 (국내명 가오 삼총사)"
+      },
+      "id": "drill-gao",
+      "name": {
+        "ko": "드릴 가오",
+        "ja": "ドリルガオー",
+        "en": "Drill Gao"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "지중 이동용 드릴 전차. 보통 땅속에서 나타납니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        }
+      ],
+      "transformNote": {
+        "ko": "가오가이가 합체 위치: 양 다리."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "구성"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "가오 머신 (국내명 가오 삼총사)"
+      },
+      "id": "stealth-gao",
+      "name": {
+        "ko": "스텔스 가오",
+        "ja": "ステルスガオー",
+        "en": "Stealth Gao"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "B-2 스텔스 폭격기를 모델로 한 가오 머신. 멀티 파일런에 미사일이나 다른 가오 머신을 실을 수 있습니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "jet",
+          "name": {
+            "ko": "비클"
+          }
+        }
+      ],
+      "transformNote": {
+        "ko": "가오가이가 합체 위치: 등 날개와 하완부(팔뚝)."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "구성"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG (가츠 가츠 가츠)"
+      },
+      "id": "gaogaigar",
+      "name": {
+        "ko": "가오가이가",
+        "ja": "ガオガイガー",
+        "en": "GaoGaiGar"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "파이널 퓨전",
+        "ja": "ファイナルフュージョン"
+      },
+      "voiceKo": "강수진",
+      "dubNames": {
+        "kbs": {
+          "ko": "가오가이거"
+        }
+      },
+      "pilots": [
+        "guy-shishioh"
+      ],
+      "summary": {
+        "ko": "가이가와 가오 머신 3기가 파이널 퓨전한 슈퍼 메카노이드. 원거리 무장은 브로큰 매그넘뿐이고 근접 격투가 중심입니다. 존더 로보의 핵을 맨손으로 뽑아내는 「헬 앤드 헤븐」이 대표 기술입니다."
+      },
+      "members": [
+        {
+          "unit": "gaigar",
+          "slot": {
+            "ko": "몸통·머리 (가슴 사자 머리)"
+          },
+          "color": "#f6b73c"
+        },
+        {
+          "unit": "liner-gao",
+          "slot": {
+            "ko": "양 어깨·상완부"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "drill-gao",
+          "slot": {
+            "ko": "양 다리"
+          },
+          "color": "#ff5d5d"
+        },
+        {
+          "unit": "stealth-gao",
+          "slot": {
+            "ko": "등 날개·하완부"
+          },
+          "color": "#9be15d"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 31.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 630,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "7,500,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "최고 비행 속도"
+              },
+              "value": "마하 3.0",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking",
+              "note": {
+                "ko": "보조 로켓 분사 시"
+              }
+            }
+          ]
+        }
+      ],
+      "combineNote": {
+        "ko": "파이널 퓨전은 GGG 본부(타이거 본부장)의 승인이 필요합니다. 라이너 가오가 양 어깨·상완부(가이가 내부로 진입), 드릴 가오가 양 다리, 스텔스 가오가 등 날개·하완부를 이룹니다(나무위키)."
+      },
+      "weapons": [
+        {
+          "name": {
+            "ko": "브로큰 매그넘"
+          },
+          "desc": {
+            "ko": "오른팔을 회전시켜 발사하는 로켓 펀치. 가오가이가의 유일한 원거리 무장."
+          }
+        },
+        {
+          "name": {
+            "ko": "드릴 니"
+          },
+          "desc": {
+            "ko": "양 무릎 드릴을 회전시켜 박는 니킥."
+          }
+        },
+        {
+          "name": {
+            "ko": "프로텍트 셰이드"
+          },
+          "desc": {
+            "ko": "방어 기술. 세부 설명은 확인 중입니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "헬 앤드 헤븐"
+          },
+          "desc": {
+            "ko": "공격(헬)과 방어(헤븐)의 에너지를 합쳐 존더 로보의 핵을 뽑아내는 필살기."
+          },
+          "finisher": true
+        },
+        {
+          "name": {
+            "ko": "디바이딩 드라이버"
+          },
+          "desc": {
+            "ko": "공간을 일시적으로 갈라 전장을 만드는 툴."
+          }
+        },
+        {
+          "name": {
+            "ko": "골디언 해머"
+          },
+          "desc": {
+            "ko": "골디마그가 변형한 해머로 대상을 광자로 분해하는 최강 툴. 발동에 GGG 승인이 필요합니다."
+          },
+          "finisher": true,
+          "dubNames": {
+            "kbs": {
+              "ko": "정의의 황금망치 (승인 명령은 「황금 사막 작전」)"
+            }
+          }
+        }
+      ],
+      "guides": [
+        "gaogaigar-structure"
+      ],
+      "sources": [
+        {
+          "id": "namu-f81t0f",
+          "locator": "정보상자 · 특징 · 무장"
+        },
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "해외 공개 › 대한민국"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "가오 머신 (국내명 가오 삼총사)"
+      },
+      "id": "stealth-gao-2",
+      "name": {
+        "ko": "스텔스 가오 II",
+        "ja": "ステルスガオーII",
+        "en": "Stealth Gao II"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "원종 침공 뒤 우주전을 위해 스텔스 가오에 울테크 엔진 추진 탱크와 팬텀 링·월 링을 단 기체. 거대한 탱크 때문에 스텔스 능력은 잃었습니다."
+      },
+      "forms": [
+        {
+          "id": "jet",
+          "kind": "jet",
+          "name": {
+            "ko": "비클"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "스텔스 가오 II"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG (가츠 가츠 가츠)"
+      },
+      "id": "star-gaogaigar",
+      "name": {
+        "ko": "스타 가오가이가",
+        "ja": "スターガオガイガー",
+        "en": "Star GaoGaiGar"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "dubNames": {
+        "kbs": {
+          "ko": "스타 가오가이거"
+        }
+      },
+      "summary": {
+        "ko": "스텔스 가오 대신 스텔스 가오 II와 파이널 퓨전한 우주전용 형태. 팬텀 링을 쓴 브로큰 매그넘 강화판 「브로큰 팬텀」(국내명 매그넘 핵 펀치)을 씁니다. 초기 기획의 「그레이트 가오가이가」는 감독 뜻에 따라 이 형태로 바뀌었습니다."
+      },
+      "members": [
+        {
+          "unit": "gaigar",
+          "slot": {
+            "ko": "몸통"
+          },
+          "color": "#f6b73c"
+        },
+        {
+          "unit": "liner-gao",
+          "slot": {
+            "ko": "양 어깨·상완부"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "drill-gao",
+          "slot": {
+            "ko": "양 다리"
+          },
+          "color": "#ff5d5d"
+        },
+        {
+          "unit": "stealth-gao-2",
+          "slot": {
+            "ko": "등 날개·하완부·추진 탱크"
+          },
+          "color": "#9be15d"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "3.8×10⁹",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "브로큰 팬텀"
+          },
+          "desc": {
+            "ko": "팬텀 링으로 강화한 브로큰 매그넘."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "매그넘 핵 펀치"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-qklwa9",
+          "locator": "개요 · 무장"
+        },
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "스텔스 가오 II"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "hyoryu",
+      "name": {
+        "ko": "빙룡",
+        "en": "Hyoryu"
+      },
+      "role": "support",
+      "dubNames": {
+        "kbs": {
+          "ko": "블루건"
+        }
+      },
+      "summary": {
+        "ko": "형식 번호 GBR-2. 크레인차로 변형하는 용신로보의 맏이(용자 시리즈 마지막 크레인형)."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "225,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-i9g5fi",
+          "locator": "개요 · 정보상자"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "enryu",
+      "name": {
+        "ko": "염룡",
+        "en": "Enryu"
+      },
+      "role": "support",
+      "dubNames": {
+        "kbs": {
+          "ko": "레드건"
+        }
+      },
+      "summary": {
+        "ko": "형식 번호 GBR-3. 소방차로 변형하는 용신로보(용자 시리즈 마지막 소방차형). 빙룡보다 5초 늦게 기동한 차남이며, 미러 실드를 가집니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "225,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1vs9r69",
+          "locator": "개요 · 정보상자"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "furyu",
+      "name": {
+        "ko": "풍룡",
+        "en": "Furyu"
+      },
+      "role": "support",
+      "dubNames": {
+        "kbs": {
+          "ko": "윈드건"
+        }
+      },
+      "summary": {
+        "ko": "형식 번호 GBR-6. 중국과학성에서 GGG로 온 용신로보로 레미콘 트럭으로 변형합니다. 국내명 윈드 드래건(윈드건)."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "340,000",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-5j19vf",
+          "locator": "개요 · 정보상자"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "rairyu",
+      "name": {
+        "ko": "뇌룡",
+        "en": "Rairyu"
+      },
+      "role": "support",
+      "dubNames": {
+        "kbs": {
+          "ko": "플래쉬건"
+        }
+      },
+      "summary": {
+        "ko": "형식 번호 GBR-7. 중국과학성에서 GGG로 온 용신로보로 덤프트럭으로 변형합니다. 국내명 플래시 드래건(플래시건)."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "340,000",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1cpigam",
+          "locator": "개요 · 정보상자"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "choryujin",
+      "name": {
+        "ko": "초룡신",
+        "ja": "超竜神",
+        "en": "Choryujin"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "심메트리컬 도킹"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "썬더 바이킹"
+        }
+      },
+      "summary": {
+        "ko": "빙룡과 염룡이 심메트리컬 도킹한 로봇. 국내판 합체 구호는 「블루건, 레드건, 좌우로 합체!」. 인격은 두 인격을 합쳐 나눈 듯해 목소리는 염룡, 말투는 빙룡에 가깝습니다. 출력은 GGG 최고치지만 구조용이라 무장이 빈약하고, 이레이저 헤드로 존더 로보의 폭발을 우주로 보내는 지원을 맡습니다."
+      },
+      "members": [
+        {
+          "unit": "hyoryu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "enryu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#ff5d5d"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "6,000,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "더블 건"
+          },
+          "desc": {
+            "ko": "팔의 멜팅 건·프리징 건 교차 사격."
+          }
+        },
+        {
+          "name": {
+            "ko": "더블 라이플"
+          },
+          "desc": {
+            "ko": "허리의 멜팅·프리징 라이플(후에 울테크 라이플)."
+          }
+        },
+        {
+          "name": {
+            "ko": "더블 톤파"
+          },
+          "desc": {
+            "ko": "크레인 톤파와 래더 톤파."
+          }
+        },
+        {
+          "name": {
+            "ko": "미러 실드"
+          },
+          "desc": {
+            "ko": "염룡의 가슴 방패. 에너지 병기를 집속·반사."
+          }
+        },
+        {
+          "name": {
+            "ko": "이레이저 헤드"
+          },
+          "desc": {
+            "ko": "폭발 에너지를 우주로 보내는 툴."
+          }
+        }
+      ],
+      "guides": [
+        "choryujin-structure"
+      ],
+      "sources": [
+        {
+          "id": "namu-v26lra",
+          "locator": "개요 · 특징 · 무장"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "gekiryujin",
+      "name": {
+        "ko": "격룡신",
+        "ja": "撃龍神",
+        "en": "Gekiryujin"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "심메트리컬 도킹"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "썬더 카이저"
+        }
+      },
+      "summary": {
+        "ko": "풍룡(국내명 윈드건)과 뇌룡(국내명 플래쉬건)의 싱크로율이 90% 이상일 때 심메트리컬 도킹으로 합체하는 로봇."
+      },
+      "members": [
+        {
+          "unit": "furyu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#9be15d"
+        },
+        {
+          "unit": "rairyu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#f6b73c"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "9,500,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "실드형 방전기"
+          },
+          "desc": {
+            "ko": "뇌룡에게서 이어받아 가슴판의 방패가 됩니다."
+          }
+        },
+        {
+          "name": {
+            "ko": "믹서 건틀릿"
+          },
+          "desc": {
+            "ko": "풍룡에게서 이어받은 오른팔 대체 무장. 공기탄과 회오리를 쏩니다."
+          }
+        }
+      ],
+      "guides": [
+        "gekiryujin-structure"
+      ],
+      "sources": [
+        {
+          "id": "namu-1j36jwt",
+          "locator": "개요 · 무장"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "genryujin",
+      "name": {
+        "ko": "환룡신",
+        "en": "Genryujin"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "심메트리컬 도킹"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "썬더 마커스"
+        }
+      },
+      "voiceKo": "김익태",
+      "summary": {
+        "ko": "빙룡과 뇌룡의 싱크로율이 200%에 이르렀을 때 용기로 심메트리컬 도킹에 성공한 로봇. 주도권은 빙룡에게 있어 초룡신처럼 냉정침착합니다. 46화 아이캐치 기준 싱크로율 180~200% 이상."
+      },
+      "members": [
+        {
+          "unit": "hyoryu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "rairyu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#f6b73c"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "width",
+              "label": {
+                "ko": "전폭"
+              },
+              "value": 18,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": null,
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking",
+              "note": {
+                "ko": "측정 불가"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-udepzq",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보"
+      },
+      "id": "kouryujin",
+      "name": {
+        "ko": "강룡신",
+        "en": "Kouryujin"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "심메트리컬 도킹"
+      },
+      "summary": {
+        "ko": "더 파워의 힘을 지닌 염룡과 풍룡의 싱크로율이 200%에 이르렀을 때 심메트리컬 도킹에 성공한 로봇. 원래 합체 프로그램이 없었지만, 빙룡이 동형기끼리 합체하자고 제안해 성공했습니다. 측정 불가의 파워를 냅니다."
+      },
+      "members": [
+        {
+          "unit": "enryu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#ff5d5d"
+        },
+        {
+          "unit": "furyu",
+          "slot": {
+            "ko": "좌우 반신 중 한쪽"
+          },
+          "color": "#9be15d"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "width",
+              "label": {
+                "ko": "전폭"
+              },
+              "value": 18,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": null,
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking",
+              "note": {
+                "ko": "측정 불가"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1vj84nt",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG 첩보부"
+      },
+      "id": "volfogg",
+      "name": {
+        "ko": "볼포그",
+        "ja": "ボルフォッグ",
+        "en": "Volfogg"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "GGG 첩보부 소속의 초AI 비클 로봇(소형 경찰차). 건머신 2대를 원격 조작합니다. 국내판에서는 「보라돌이 로봇」이라 불리기도 했습니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "소형 경찰차"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 10.7,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "100,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-dtogvr",
+          "locator": "개요 · 정보상자"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG 첩보부 · 건머신"
+      },
+      "id": "gun-dober",
+      "name": {
+        "ko": "건도벨",
+        "ja": "ガンドーベル",
+        "en": "Gun Dober"
+      },
+      "role": "support",
+      "dubNames": {
+        "kbs": {
+          "ko": "건호버"
+        }
+      },
+      "summary": {
+        "ko": "볼포그를 지원하는 소형 건머신(드론). 초AI 없이 볼포그가 원격 조작합니다. 건머신 2대는 헬기와 오토바이이며, 건도벨이 어느 쪽인지는 열람한 서술에서 확인 중입니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-dtogvr",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-neqwon",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG 첩보부 · 건머신"
+      },
+      "id": "gun-gle",
+      "name": {
+        "ko": "건글",
+        "ja": "ガングルー",
+        "en": "Gun Glue"
+      },
+      "role": "support",
+      "dubNames": {
+        "kbs": {
+          "ko": "헬리거"
+        }
+      },
+      "summary": {
+        "ko": "볼포그를 지원하는 소형 건머신(드론). 건머신 2대는 헬기와 오토바이이며, 건글이 어느 쪽인지는 확인 중입니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "비클"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-dtogvr",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-3xwcrd",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG 첩보부"
+      },
+      "id": "big-volfogg",
+      "name": {
+        "ko": "빅 볼포그",
+        "ja": "ビッグボルフォッグ",
+        "en": "Big Volfogg"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "삼신일체 (국내판 거인합체)",
+        "ja": "三身一体"
+      },
+      "summary": {
+        "ko": "볼포그와 건머신 2대가 「삼신일체」(국내판 「거인합체」)로 합체한 전투 형태. 작은 덩치 덕에 지하·시가지 같은 좁은 곳에서 강합니다. 소형 경찰차가 20m가 넘는 몸통·다리가 되는 등 브라이싱크론이 극심합니다."
+      },
+      "members": [
+        {
+          "unit": "volfogg",
+          "slot": {
+            "ko": "동체·다리"
+          },
+          "color": "#a78bfa"
+        },
+        {
+          "unit": "gun-dober",
+          "slot": {
+            "ko": "오른팔"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "gun-gle",
+          "slot": {
+            "ko": "왼팔"
+          },
+          "color": "#f6b73c"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "1,000,000+ (총합)",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "4000 매그넘"
+          },
+          "desc": {
+            "ko": "건도벨 배기구에서 쏘는 주력 견제 무장."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "거인 기관포"
+            }
+          }
+        },
+        {
+          "name": {
+            "ko": "초분신살법"
+          },
+          "desc": {
+            "ko": "미러 코팅 상태로 분리·합체를 반복하며 공격."
+          },
+          "finisher": true
+        }
+      ],
+      "guides": [
+        "big-volfogg-structure"
+      ],
+      "sources": [
+        {
+          "id": "namu-1olpprk",
+          "locator": "개요 · 특징 · 무장"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG"
+      },
+      "id": "goldymarg",
+      "name": {
+        "ko": "골디마그",
+        "ja": "ゴルディーマーグ",
+        "en": "Goldymarg"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "해머 툴 「골디언 해머」로 변형하는 용자 로봇. 가오가이가의 양팔을 못 쓰는 약점을 보완합니다."
+      },
+      "forms": [
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "750,000",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        },
+        {
+          "id": "hammer",
+          "kind": "weapon",
+          "name": {
+            "ko": "골디언 해머 (마그 핸드와 함께)"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-62xakh",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-xi3mgd",
+          "locator": "개요"
+        }
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG (미국 출신)"
+      },
+      "id": "mic-sounders",
+      "name": {
+        "ko": "마이크 사운더스 13세",
+        "ja": "マイク・サウンダース13世",
+        "en": "Mic Sounders the 13th"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "미국에서 온 음악 로봇. 평소의 코스모 로보 모드에서 인간형 「붐 모드」로 변형하며, 프로텍트가 걸려 있었습니다. 인격 베이스는 스완 화이트의 오빠 스탤리언입니다. 기타 툴로 디스크를 연주해 기계를 마비시키는 등 음향 공격을 합니다."
+      },
+      "forms": [
+        {
+          "id": "cosmo",
+          "kind": "robot",
+          "name": {
+            "ko": "코스모 로보 모드"
+          }
+        },
+        {
+          "id": "boom",
+          "kind": "robot",
+          "name": {
+            "ko": "붐 로봇 모드"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": "155,000",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1n4tl05",
+          "locator": "개요 · 특징 · 붐 로봇 모드"
+        }
+      ]
+    },
+    {
+      "side": "neutral",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "삼중련 태양계"
+      },
+      "id": "j-ark",
+      "name": {
+        "ko": "제이 아크",
+        "ja": "Jアーク",
+        "en": "J-Ark"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "솔다토 J가 함장인 함선. 킹 제이더로 합체합니다."
+      },
+      "forms": [
+        {
+          "id": "ship",
+          "kind": "vehicle",
+          "name": {
+            "ko": "함선"
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 107,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1c5i8a7",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-6gz8vs",
+          "locator": "제원"
+        }
+      ]
+    },
+    {
+      "side": "neutral",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "삼중련 태양계"
+      },
+      "id": "king-j-der",
+      "name": {
+        "ko": "킹 제이더",
+        "ja": "キングジェイダー",
+        "en": "King J-Der"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "pilots": [
+        "soldat-j"
+      ],
+      "summary": {
+        "ko": "제이 아크와 제이더가 합체한 거대 전함 용자(전고 101m). 캡틴 샤크 이후 두 번째 우주전함 용자로, 적이었다가 협력하는 가오가이가의 라이벌입니다. 주력 무기가 양팔에 몰려 있어 팔을 못 쓰면 전투력이 크게 떨어집니다."
+      },
+      "members": [
+        {
+          "unit": "j-ark",
+          "slot": {
+            "ko": "주체"
+          },
+          "color": "#ff5d5d"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "신장"
+              },
+              "value": 101,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 33700,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking",
+              "note": {
+                "ko": "제이쿼스 980t 포함"
+              }
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "출력"
+              },
+              "value": "243,750,000",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        },
+        {
+          "id": "jder",
+          "kind": "robot",
+          "name": {
+            "ko": "제이더"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 25.3,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 204,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "반중간자포"
+          },
+          "desc": {
+            "ko": "제이버드 상부 8문. 원자 구조를 붕괴시키는 주포."
+          }
+        },
+        {
+          "name": {
+            "ko": "제이쿼스"
+          },
+          "desc": {
+            "ko": "불새 모양으로 날아가는 활 무장."
+          },
+          "dubNames": {
+            "kbs": {
+              "ko": "날아라 불새"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-6gz8vs",
+          "locator": "개요 · 특징 · 제원 · 장비"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "pasder",
+      "name": {
+        "ko": "파스다",
+        "ja": "パスダー",
+        "en": "Pasder"
+      },
+      "role": "leader",
+      "dubNames": {
+        "kbs": {
+          "ko": "데블 마스터"
+        }
+      },
+      "summary": {
+        "ko": "EI-01. 존더리안의 수장으로 알려졌지만 실제로는 기계31원종의 첨병이었습니다. 국내판은 EI 명칭을 빼고 「데블 마스터」로 바꿨습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-8wp7ln",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-01"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-pizza",
+      "name": {
+        "ko": "핏짜"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-26 (정체는 솔다토 J). 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-26 (정체는 솔다토 J)"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-penchinon",
+      "name": {
+        "ko": "펜치논"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-27. 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-27"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-polonaise",
+      "name": {
+        "ko": "폴로네즈"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-28. 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-28"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-primada",
+      "name": {
+        "ko": "프리마다"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-29. 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-29"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계31원종"
+      },
+      "id": "machine-primevals",
+      "name": {
+        "ko": "기계31원종",
+        "ja": "機界31原種",
+        "en": "Machine Primevals"
+      },
+      "role": "final_boss",
+      "summary": {
+        "ko": "후반부(31화~)에 지구권에 직접 내습한 진정한 적 31기. 늑골원종·간장원종처럼 신체 부위 이름을 가지며, 국내판에서는 번호로 부릅니다(「젠타 전사 31」)."
+      },
+      "sources": [
+        {
+          "id": "namu-1xq3l1q",
+          "locator": "개요 · 목록"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "줄거리"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-02",
+      "name": {
+        "ko": "존더 EI-02",
+        "en": "Zonder EI-02"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "도청 출입 건설업자 코다카라야마 킨조(국내판 한심해)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-02"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-03",
+      "name": {
+        "ko": "존더 EI-03",
+        "en": "Zonder EI-03"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "악역 프로레슬러 봄버 사신(국내판 불타는 저승사자 하데스)이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-03"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-04-05",
+      "name": {
+        "ko": "존더 EI-04&05",
+        "en": "Zonder EI-04&05"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "지친 철도 동호인 청년이 소체. 목성탐사용 스페이스 셔틀(EI-05)로 진화."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-04&05"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-06",
+      "name": {
+        "ko": "존더 EI-06",
+        "en": "Zonder EI-06"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "트럭 운전수가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-06"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-07",
+      "name": {
+        "ko": "존더 EI-07",
+        "en": "Zonder EI-07"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "유조선 선장이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-07"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-08",
+      "name": {
+        "ko": "존더 EI-08",
+        "en": "Zonder EI-08"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "빚을 지고 도망치던 국회의원(국내판 조돈만)이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-08"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-09",
+      "name": {
+        "ko": "존더 EI-09",
+        "en": "Zonder EI-09"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "무기력한 샐러리맨(추정)이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-09"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-10",
+      "name": {
+        "ko": "존더 EI-10",
+        "en": "Zonder EI-10"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "피자 배달부가 소체. 사람 형태와 존더화를 오가는 드문 사례."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-10"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-11",
+      "name": {
+        "ko": "존더 EI-11",
+        "en": "Zonder EI-11"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "심해잠수정 전문가(국내판 오만해)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-11"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-12",
+      "name": {
+        "ko": "존더 EI-12",
+        "en": "Zonder EI-12"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "입자가속기 이졸데 설계자 노자키 토오루(국내판 알렉세이)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-12"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-13",
+      "name": {
+        "ko": "존더 EI-13",
+        "en": "Zonder EI-13"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "해양유원지 마스코트 인형탈 알바 청년이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-13"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-14",
+      "name": {
+        "ko": "존더 EI-14",
+        "en": "Zonder EI-14"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "전략게임 마니아 미군 병사(국내판 마이클)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-14"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-15",
+      "name": {
+        "ko": "존더 EI-15",
+        "en": "Zonder EI-15"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "가오 머신과 융합한 가오 존더."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-15"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-16",
+      "name": {
+        "ko": "존더 EI-16",
+        "en": "Zonder EI-16"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "재수생이 소체(열차포 존더)."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-16"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-17",
+      "name": {
+        "ko": "존더 EI-17",
+        "en": "Zonder EI-17"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "소체 인간이 등장하는 존더."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-17"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-18",
+      "name": {
+        "ko": "존더 EI-18",
+        "en": "Zonder EI-18"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "우주개발공단 직원이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-18"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-19",
+      "name": {
+        "ko": "존더 EI-19",
+        "en": "Zonder EI-19"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "초등학교 교감이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-19"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-20",
+      "name": {
+        "ko": "존더 EI-20",
+        "en": "Zonder EI-20"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "중력 조작 연구자 히라타 아키코(국내판 명석한)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-20"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-21",
+      "name": {
+        "ko": "존더 EI-21",
+        "en": "Zonder EI-21"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "폭격기 시뮬레이션 게임을 하던 남자가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-21"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-22",
+      "name": {
+        "ko": "존더 EI-22",
+        "en": "Zonder EI-22"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "기상캐스터가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-22"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-23",
+      "name": {
+        "ko": "존더 EI-23",
+        "en": "Zonder EI-23"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "아이스크림 장수가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-23"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-24",
+      "name": {
+        "ko": "존더 EI-24",
+        "en": "Zonder EI-24"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "출근 시간대 승객이 지시를 듣지 않아 존더화한 사례."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-24"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-25",
+      "name": {
+        "ko": "존더 EI-25",
+        "en": "Zonder EI-25"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "바닷가에서 놀던 소년 토오루가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-25"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-30-71",
+      "name": {
+        "ko": "존더 EI-30~71",
+        "en": "Zonder EI-30~71"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "만리장성 관광객 전원이 소체가 된 대량 존더."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-30~71"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-74",
+      "name": {
+        "ko": "존더 EI-74",
+        "en": "Zonder EI-74"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "방송국 PD가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-74"
+        }
+      ]
+    }
+  ],
+  "guides": [
+    "gaogaigar-structure",
+    "choryujin-structure",
+    "gekiryujin-structure",
+    "big-volfogg-structure"
+  ]
+}

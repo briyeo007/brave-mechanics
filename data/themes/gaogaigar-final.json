@@ -1,0 +1,434 @@
+{
+  "series": "gaogaigar-final",
+  "original": {
+    "label": {
+      "ko": "일본 원작 (OVA · TV판 GGG)"
+    },
+    "broadcaster": {
+      "ko": "OVA 발매 / TV판은 TV 도쿄"
+    },
+    "period": "2000-01-21 ~ 2003-03-21 (OVA) · 2005-04-11 ~ 06-27 (TV판)",
+    "episodes": 8,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-gaogaigar-final",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "op-1",
+        "kind": "op",
+        "phase": "main",
+        "episodes": "OVA 1~6화",
+        "title": {
+          "orig": "勇者王誕生!-神話（マイソロジー）ヴァージョン-",
+          "lang": "ja",
+          "ko": "용자왕 탄생! -신화 버전-",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸、田中公平"
+          },
+          {
+            "role": "vocals",
+            "name": "遠藤正明"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "op-2",
+        "kind": "op",
+        "phase": "late",
+        "episodes": "OVA 7화",
+        "title": {
+          "orig": "勇者王誕生!-究極神話（マイソロジー）ヴァージョン-",
+          "lang": "ja",
+          "ko": "용자왕 탄생! -궁극 신화 버전-",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸、田中公平"
+          },
+          {
+            "role": "vocals",
+            "name": "遠藤正明&GGG少女歌激部隊"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "op-3",
+        "kind": "op",
+        "phase": "final",
+        "episodes": "OVA 8화",
+        "title": {
+          "orig": "勇者王誕生!〜ピアノソロ・ヴァージョン〜",
+          "lang": "ja",
+          "ko": "용자왕 탄생! ~피아노 솔로 버전~",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "島健 (연주)"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "op-tv",
+        "kind": "op",
+        "phase": "special",
+        "episodes": "TV판 GGG 1~11화 (1절 1~8화, 2절 9~11화)",
+        "title": {
+          "orig": "勇者王誕生!-集大成神話（ギャザリングマイソロジー）ヴァージョン-",
+          "lang": "ja",
+          "ko": "용자왕 탄생! -집대성 신화 버전-",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸、田中公平"
+          },
+          {
+            "role": "vocals",
+            "name": "遠藤正明&スリージーズ2005"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "ed-1",
+        "kind": "ed",
+        "phase": "main",
+        "episodes": "OVA 1~6화 · TV판 1~3, 5~7, 11화",
+        "title": {
+          "orig": "獅子の女王（リオン・レーヌ）",
+          "lang": "ja",
+          "ko": "사자의 여왕(리온 레느)",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ、貴三優大"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "宮崎慎二"
+          },
+          {
+            "role": "vocals",
+            "name": "鈴木佐江子"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "ed-hyper",
+        "kind": "ed",
+        "phase": "late",
+        "episodes": "OVA 7화 · TV판 10화",
+        "title": {
+          "orig": "獅子の女王（リオン・レーヌ）-ハイパーモード-",
+          "lang": "ja",
+          "ko": "사자의 여왕 -하이퍼 모드-",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ、貴三優大"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "宮崎慎二"
+          },
+          {
+            "role": "vocals",
+            "name": "MIQ"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "ed-final",
+        "kind": "ed",
+        "phase": "final",
+        "episodes": "OVA 8화 · TV판 12화",
+        "title": {
+          "orig": "いつか星の海で -Character Version-",
+          "lang": "ja",
+          "ko": "언젠가 별의 바다에서 -캐릭터 버전-",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "前田耕一郎"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸"
+          },
+          {
+            "role": "vocals",
+            "name": "獅子王凱(檜山修之)·卯都木命·天海護·戒道幾巳·初野華·パピヨン・ノワール·ルネ・カーディフ・獅子王"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "ed-tv4",
+        "kind": "ed",
+        "phase": "special",
+        "episodes": "TV판 4화",
+        "title": {
+          "orig": "いつか星の海で",
+          "lang": "ja",
+          "ko": "언젠가 별의 바다에서",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "前田耕一郎"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "根岸貴幸"
+          },
+          {
+            "role": "vocals",
+            "name": "下成佐登子"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "ed-tv8",
+        "kind": "ed",
+        "phase": "special",
+        "episodes": "TV판 8화",
+        "title": {
+          "orig": "ねがい星、かなえ星",
+          "lang": "ja",
+          "ko": "소원별, 이뤄지는 별",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ"
+          },
+          {
+            "role": "music_arr",
+            "name": "岩崎文紀"
+          },
+          {
+            "role": "vocals",
+            "name": "初野華(吉田古奈美)"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "ed-tv9",
+        "kind": "ed",
+        "phase": "special",
+        "episodes": "TV판 9화",
+        "title": {
+          "orig": "獅子の女王 -リオン・レーヌ-（French Version）",
+          "lang": "ja",
+          "ko": "사자의 여왕 (프랑스어 버전)",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "米たにヨシトモ、貴三優大 (프랑스어 번역 Jam Als)"
+          },
+          {
+            "role": "music",
+            "name": "田中公平"
+          },
+          {
+            "role": "arrangement",
+            "name": "岸村正実"
+          },
+          {
+            "role": "vocals",
+            "name": "Lige"
+          }
+        ],
+        "notes": [],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-gaogaigar-final",
+            "locator": "主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "versions": [
+      {
+        "id": "anibox",
+        "type": "broadcast",
+        "label": {
+          "ko": "애니박스 더빙판"
+        },
+        "title": {
+          "ko": "용자왕 가오가이거 파이널"
+        },
+        "broadcaster": "애니박스",
+        "period": "2006-11 ~",
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "namu-7svyln",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themesStatus": {
+          "ko": "애니박스판 주제가 정보는 열람한 자료에서 찾지 못해 미등록입니다."
+        },
+        "themes": []
+      }
+    ]
+  }
+}

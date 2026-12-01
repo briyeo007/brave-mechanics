@@ -1,0 +1,3315 @@
+{
+  "sources": [
+    {
+      "id": "wp-ja-dagarn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "伝説の勇者ダ・ガーン",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%9D%E8%AA%AC%E3%81%AE%E5%8B%87%E8%80%85%E3%83%80%E3%83%BB%E3%82%AC%E3%83%BC%E3%83%B3",
+      "accessed": "2026-12-01",
+      "revision": "열람 시점 문서 최종 갱신일: 2026-10-03",
+      "note": {
+        "ko": "일본어 2차 자료. 본문 앞부분(약 40,000자)에서 직접 확인한 기술만 사용했습니다. 주제가 정보는 2026-12-01에 문서 원문(위키 텍스트) 전체를 받아 「主題歌」·「주제가」 절에서 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-dagarn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "전설의 용자 다간",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%84%A4%EC%9D%98_%EC%9A%A9%EC%9E%90_%EB%8B%A4%EA%B0%84",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 국내판 제목·방영 정보와 한국어 표기, 기체별 합체 부위·무장 표기의 근거입니다. 성우 목록 후반부(비디오·KBS·SBS판 성우)는 직접 확인하지 못해 사용하지 않았습니다. 주제가 정보는 2026-12-01에 문서 원문(위키 텍스트) 전체를 받아 「主題歌」·「주제가」 절에서 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-en-dagarn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "en",
+      "title": "The Brave Fighter of Legend Da-Garn",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "영어 2차 자료. 영어 명칭과 비클 모델(실차·실기 모티프), 합체 부위 교차 확인에 사용했습니다."
+      }
+    },
+    {
+      "id": "wp-ja-exkaiser",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "勇者エクスカイザー",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8B%87%E8%80%85%E3%82%A8%E3%82%AF%E3%82%B9%E3%82%AB%E3%82%A4%E3%82%B6%E3%83%BC",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 정보상자와 「主題歌」 절을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-exkaiser",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자 엑스카이저",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%9E%90_%EC%97%91%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 국내 방영·더빙판·주제가 기술을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ja-fighbird",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "太陽の勇者ファイバード",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E3%81%AE%E5%8B%87%E8%80%85%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%83%BC%E3%83%89",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 정보상자와 「主題歌」 절을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-fighbird",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "태양의 용자 파이버드",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%EC%96%91%EC%9D%98_%EC%9A%A9%EC%9E%90_%ED%8C%8C%EC%9D%B4%EB%B2%84%EB%93%9C",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 국내 방영·더빙판·주제가 기술을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ja-might-gaine",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "勇者特急マイトガイン",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8B%87%E8%80%85%E7%89%B9%E6%80%A5%E3%83%9E%E3%82%A4%E3%83%88%E3%82%AC%E3%82%A4%E3%83%B3",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 정보상자와 「主題歌」 절을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-might-gaine",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자특급 마이트가인",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89_%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 국내 방영·더빙판·주제가 기술을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ja-j-decker",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "勇者警察ジェイデッカー",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8B%87%E8%80%85%E8%AD%A6%E5%AF%9F%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%87%E3%83%83%E3%82%AB%E3%83%BC",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 정보상자와 「主題歌」 절을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-j-decker",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자경찰 제이데커",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%9E%90%EA%B2%BD%EC%B0%B0_%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 국내 방영·더빙판·주제가 기술을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ja-goldran",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "黄金勇者ゴルドラン",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E5%8B%87%E8%80%85%E3%82%B4%E3%83%AB%E3%83%89%E3%83%A9%E3%83%B3",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 정보상자와 「主題歌」 절을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-goldran",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "황금용자 골드런",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%ED%99%A9%EA%B8%88%EC%9A%A9%EC%9E%90_%EA%B3%A8%EB%93%9C%EB%9F%B0",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 국내 방영·더빙판·주제가 기술을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ja-dagwon",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "勇者指令ダグオン",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8B%87%E8%80%85%E6%8C%87%E4%BB%A4%E3%83%80%E3%82%B0%E3%82%AA%E3%83%B3",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 정보상자와 「主題歌」 절을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-dagwon",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자지령 다그온",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%9E%90%EC%A7%80%EB%A0%B9_%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 국내 방영·더빙판·주제가 기술을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ja-gaogaigar",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "勇者王ガオガイガー",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8B%87%E8%80%85%E7%8E%8B%E3%82%AC%E3%82%AA%E3%82%AC%E3%82%A4%E3%82%AC%E3%83%BC",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 정보상자와 「主題歌」 절을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "wp-ko-gaogaigar",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자왕 가오가이가",
+      "publisher": "위키백과 한국어판",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%9E%90%EC%99%95_%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "한국어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 국내 방영·더빙판·주제가 기술을 직접 확인했습니다."
+      }
+    },
+    {
+      "id": "phileweb-2020-brave-yt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "『勇者シリーズ』8作品をサンライズ公式YouTubeチャンネルで無料配信",
+      "publisher": "PHILE WEB (2020-01-31)",
+      "url": "https://www.phileweb.com/news/hobby/202001/31/2858.html",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "2020년 1월 31일부터 선라이즈 공식 YouTube 채널에서 8개 작품의 오프닝 영상이 기간 한정(2020년 5월 31일까지)으로 공개되었다는 보도입니다. 개별 영상 주소는 실려 있지 않습니다."
+      }
+    },
+    {
+      "id": "sunrise-yt",
+      "kind": "web",
+      "tier": "official",
+      "lang": "ja",
+      "title": "SUNRISE Official (YouTube)",
+      "publisher": "선라이즈 공식 YouTube 채널",
+      "url": "https://www.youtube.com/channel/UCmDLyFjSutfb1MK7F6cMVSA",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "권리자 공식 채널. 현재 공개 중인 용자 시리즈 주제가 영상은 확인하지 못했습니다."
+      }
+    },
+    {
+      "id": "namu-1lp9nqk",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "전설의 용자 다간",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A0%84%EC%84%A4%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%EB%8B%A4%EA%B0%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1bph87p",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "다간",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8B%A4%EA%B0%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-is7fth",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "다간 X",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8B%A4%EA%B0%84%20X",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1nkoh9a",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "그레이트 다간 GX",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%20%EB%8B%A4%EA%B0%84%20GX",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1vtjmll",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가온(전설의 용자 다간)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EC%98%A8(%EC%A0%84%EC%84%A4%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%EB%8B%A4%EA%B0%84)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1jrg94d",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "세이버즈",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%84%B8%EC%9D%B4%EB%B2%84%EC%A6%88",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-15cb5gz",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "스카이 세이버",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%A4%EC%B9%B4%EC%9D%B4%20%EC%84%B8%EC%9D%B4%EB%B2%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-u9bjbl",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "호크 세이버",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%98%B8%ED%81%AC%20%EC%84%B8%EC%9D%B4%EB%B2%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-rrbb1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "페가서스 세이버",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8E%98%EA%B0%80%EC%84%9C%EC%8A%A4%20%EC%84%B8%EC%9D%B4%EB%B2%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1740qip",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "점보 세이버",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A0%90%EB%B3%B4%20%EC%84%B8%EC%9D%B4%EB%B2%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1nw5ivd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "제트 세이버",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A0%9C%ED%8A%B8%20%EC%84%B8%EC%9D%B4%EB%B2%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-107vwo9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "셔틀 세이버",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%85%94%ED%8B%80%20%EC%84%B8%EC%9D%B4%EB%B2%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1s1yzin",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "랜더즈",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%9E%9C%EB%8D%94%EC%A6%88",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-67qkt1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "랜드 바이슨",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%9E%9C%EB%93%9C%20%EB%B0%94%EC%9D%B4%EC%8A%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-473p5s",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "빅 랜더",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%85%20%EB%9E%9C%EB%8D%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1kmru2z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "터보 랜더",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%84%B0%EB%B3%B4%20%EB%9E%9C%EB%8D%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-bdmkrz",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마하 랜더",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%ED%95%98%20%EB%9E%9C%EB%8D%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-ejdfjj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "드릴 랜더",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%9C%EB%A6%B4%20%EB%9E%9C%EB%8D%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-r7jwch",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "세븐 체인저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%84%B8%EB%B8%90%20%EC%B2%B4%EC%9D%B8%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-18ggfer",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "레드 가이스트",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A0%88%EB%93%9C%20%EA%B0%80%EC%9D%B4%EC%8A%A4%ED%8A%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-ylxqxd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "타카스기 세이지",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%83%80%EC%B9%B4%EC%8A%A4%EA%B8%B0%20%EC%84%B8%EC%9D%B4%EC%A7%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1mc8oyd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "코우사카 히카루",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4%20%ED%9E%88%EC%B9%B4%EB%A3%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-12hxd8r",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "사쿠라코지 호타루",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%82%AC%EC%BF%A0%EB%9D%BC%EC%BD%94%EC%A7%80%20%ED%98%B8%ED%83%80%EB%A3%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1iek4fh",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "얀챠",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%96%80%EC%B1%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1n1pavd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "타카스기 미스즈",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%83%80%EC%B9%B4%EC%8A%A4%EA%B8%B0%20%EB%AF%B8%EC%8A%A4%EC%A6%88",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1potp5f",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "타카스기 코이치로",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%83%80%EC%B9%B4%EC%8A%A4%EA%B8%B0%20%EC%BD%94%EC%9D%B4%EC%B9%98%EB%A1%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1h9w777",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "네모토 타다시",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%84%A4%EB%AA%A8%ED%86%A0%20%ED%83%80%EB%8B%A4%EC%8B%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1opgvhp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "전설의 용자 다간/기타 등장인물",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A0%84%EC%84%A4%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%EB%8B%A4%EA%B0%84%2F%EA%B8%B0%ED%83%80%20%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-bux4j",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "오보스",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%98%A4%EB%B3%B4%EC%8A%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-65i2o5",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "시안(전설의 용자 다간)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8B%9C%EC%95%88(%EC%A0%84%EC%84%A4%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%EB%8B%A4%EA%B0%84)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-11tt7td",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "비올레체",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%84%EC%98%AC%EB%A0%88%EC%B2%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1fj1d4z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "레드론",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A0%88%EB%93%9C%EB%A1%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1en84dy",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "데 붓쵸",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8D%B0%20%EB%B6%93%EC%B5%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-3yq5tk",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "레이디 핑키",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A0%88%EC%9D%B4%EB%94%94%20%ED%95%91%ED%82%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1dawhjv",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "오보스 군",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%98%A4%EB%B3%B4%EC%8A%A4%20%EA%B5%B0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1v3gnqt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "오린(전설의 용자 다간)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%98%A4%EB%A6%B0(%EC%A0%84%EC%84%A4%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%EB%8B%A4%EA%B0%84)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1u8uice",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자특급 마이트가인",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1l1m94z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마이트가인",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1a47vfn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가인(용자특급 마이트가인)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EC%9D%B8(%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1xo6oxl",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마이트카이저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%EC%9D%B4%ED%8A%B8%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1ylfsjx",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "그레이트 마이트가인",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-fx3ds1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "다이버즈",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8B%A4%EC%9D%B4%EB%B2%84%EC%A6%88",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1r1j1s7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "봄버즈",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B4%84%EB%B2%84%EC%A6%88",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-19n68nr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마이트건너",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B1%B4%EB%84%88",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-17iv85b",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마이트스테이션",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%EC%9D%B4%ED%8A%B8%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-mfn0nf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "조인트 드래곤 파이어",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A1%B0%EC%9D%B8%ED%8A%B8%20%EB%93%9C%EB%9E%98%EA%B3%A4%20%ED%8C%8C%EC%9D%B4%EC%96%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-vrvp4i",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "블랙 가인",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B8%94%EB%9E%99%20%EA%B0%80%EC%9D%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-10b6vc0",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "비룡(용자특급 마이트가인)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%84%EB%A3%A1(%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1279kdh",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "굉룡(용자특급 마이트가인)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B5%89%EB%A3%A1(%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-cb79p3",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "센푸지 마이토",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%84%BC%ED%91%B8%EC%A7%80%20%EB%A7%88%EC%9D%B4%ED%86%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-3uyeg7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "요시나가 사리",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%94%EC%8B%9C%EB%82%98%EA%B0%80%20%EC%82%AC%EB%A6%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1n3zw5p",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "하마다 미츠히코",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%95%98%EB%A7%88%EB%8B%A4%20%EB%AF%B8%EC%B8%A0%ED%9E%88%EC%BD%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-rn4uun",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "아오키 케이이치로",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%95%84%EC%98%A4%ED%82%A4%20%EC%BC%80%EC%9D%B4%EC%9D%B4%EC%B9%98%EB%A1%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1wd1zqp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마츠바라 이즈미",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%EC%B8%A0%EB%B0%94%EB%9D%BC%20%EC%9D%B4%EC%A6%88%EB%AF%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1o9eu30",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "블랙 느와르(용자특급 마이트가인)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B8%94%EB%9E%99%20%EB%8A%90%EC%99%80%EB%A5%B4(%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1y45q91",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "에그제브",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%97%90%EA%B7%B8%EC%A0%9C%EB%B8%8C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-gyroj7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "퍼플(용자특급 마이트가인)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8D%BC%ED%94%8C(%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-wljxdt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "볼프강 박사",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B3%BC%ED%94%84%EA%B0%95%20%EB%B0%95%EC%82%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1dgidi9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "라이바루 죠",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EB%B0%94%EB%A3%A8%20%EC%A3%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1068xxn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "유리우스(용자특급 마이트가인)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%EC%9A%B0%EC%8A%A4(%EC%9A%A9%EC%9E%90%ED%8A%B9%EA%B8%89%20%EB%A7%88%EC%9D%B4%ED%8A%B8%EA%B0%80%EC%9D%B8)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-hmgydt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "호이 코우 로우",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%98%B8%EC%9D%B4%20%EC%BD%94%EC%9A%B0%20%EB%A1%9C%EC%9A%B0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-rbwlks",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "카트리느 비통",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B9%B4%ED%8A%B8%EB%A6%AC%EB%8A%90%20%EB%B9%84%ED%86%B5",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1cln5i9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "쇼군 미후네",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%87%BC%EA%B5%B0%20%EB%AF%B8%ED%9B%84%EB%84%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1a9nguv",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자경찰 제이데커",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EA%B2%BD%EC%B0%B0%20%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-94cb66",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자경찰 제이데커/등장인물",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EA%B2%BD%EC%B0%B0%20%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4%2F%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-85lrsn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "데커드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8D%B0%EC%BB%A4%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1jvhhrd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "제이데커",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1n5usz1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파이어 제이데커",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EC%96%B4%20%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-e42a5k",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "듀크(용자경찰 제이데커)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%80%ED%81%AC(%EC%9A%A9%EC%9E%90%EA%B2%BD%EC%B0%B0%20%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-uqkbzp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "듀크 파이어",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%80%ED%81%AC%20%ED%8C%8C%EC%9D%B4%EC%96%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-fcno3z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "빌드팀",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%8C%EB%93%9C%ED%8C%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-tkncap",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "빌드 타이거",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%8C%EB%93%9C%20%ED%83%80%EC%9D%B4%EA%B1%B0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-q53hgn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "슈퍼 빌드 타이거",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%88%ED%8D%BC%20%EB%B9%8C%EB%93%9C%20%ED%83%80%EC%9D%B4%EA%B1%B0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-objqjj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "맥클레인(용자경찰 제이데커)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%A5%ED%81%B4%EB%A0%88%EC%9D%B8(%EC%9A%A9%EC%9E%90%EA%B2%BD%EC%B0%B0%20%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1t6lae7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파워죠",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%9B%8C%EC%A3%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-rjc2mf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "덤프슨",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8D%A4%ED%94%84%EC%8A%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1tu4udp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "드릴보이",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%9C%EB%A6%B4%EB%B3%B4%EC%9D%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1nea13v",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "섀도우마루",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%84%80%EB%8F%84%EC%9A%B0%EB%A7%88%EB%A3%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-mfyn1e",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "건맥스",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B1%B4%EB%A7%A5%EC%8A%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-179c46w",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "카게로우(용자경찰 제이데커)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B9%B4%EA%B2%8C%EB%A1%9C%EC%9A%B0(%EC%9A%A9%EC%9E%90%EA%B2%BD%EC%B0%B0%20%EC%A0%9C%EC%9D%B4%EB%8D%B0%EC%BB%A4)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-7qqqmt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "토모나가 유우타",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%86%A0%EB%AA%A8%EB%82%98%EA%B0%80%20%EC%9C%A0%EC%9A%B0%ED%83%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-ey20kj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "레지나 아르진",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A0%88%EC%A7%80%EB%82%98%20%EC%95%84%EB%A5%B4%EC%A7%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1pt8nt3",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "사에지마 쥬조",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%82%AC%EC%97%90%EC%A7%80%EB%A7%88%20%EC%A5%AC%EC%A1%B0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1o4puqf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "치프턴",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B9%98%ED%94%84%ED%84%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-17bq1s4",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "빅팀 오랜드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%85%ED%8C%80%20%EC%98%A4%EB%9E%9C%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-rr88oh",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "에바 포르초이크",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%97%90%EB%B0%94%20%ED%8F%AC%EB%A5%B4%EC%B4%88%EC%9D%B4%ED%81%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-12t6xxj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "노이바 포르초이크",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%85%B8%EC%9D%B4%EB%B0%94%20%ED%8F%AC%EB%A5%B4%EC%B4%88%EC%9D%B4%ED%81%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-yrit0x",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "황금용자 골드란",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%99%A9%EA%B8%88%EC%9A%A9%EC%9E%90%20%EA%B3%A8%EB%93%9C%EB%9E%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1s63flt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "드란",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%9C%EB%9E%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1vaka2r",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "골드란",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B3%A8%EB%93%9C%EB%9E%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-8iz987",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "스카이 골드란",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%A4%EC%B9%B4%EC%9D%B4%20%EA%B3%A8%EB%93%9C%EB%9E%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-6aih71",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "그레이트 골드란",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%20%EA%B3%A8%EB%93%9C%EB%9E%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1lyrfwp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "골곤",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B3%A8%EA%B3%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1ijuff1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "소라카게",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%86%8C%EB%9D%BC%EC%B9%B4%EA%B2%8C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1y21mmu",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "레온(황금용자 골드란)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A0%88%EC%98%A8(%ED%99%A9%EA%B8%88%EC%9A%A9%EC%9E%90%20%EA%B3%A8%EB%93%9C%EB%9E%80)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1t02rn9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "레온 카이저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A0%88%EC%98%A8%20%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-xrqipd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "어드벤저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%96%B4%EB%93%9C%EB%B2%A4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1c092nc",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "캡틴 샤크",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%BA%A1%ED%8B%B4%20%EC%83%A4%ED%81%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1blllk9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "실버 나이츠",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8B%A4%EB%B2%84%20%EB%82%98%EC%9D%B4%EC%B8%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-cqa6g9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "실버리온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8B%A4%EB%B2%84%EB%A6%AC%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-5opq82",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "갓 실버리온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%93%20%EC%8B%A4%EB%B2%84%EB%A6%AC%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1slvij2",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파워스톤(황금용자 골드란)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%9B%8C%EC%8A%A4%ED%86%A4(%ED%99%A9%EA%B8%88%EC%9A%A9%EC%9E%90%20%EA%B3%A8%EB%93%9C%EB%9E%80)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-9b3ahx",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "월터 왈자크",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9B%94%ED%84%B0%20%EC%99%88%EC%9E%90%ED%81%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-rr8wpl",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "시리어스 왈자크",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8B%9C%EB%A6%AC%EC%96%B4%EC%8A%A4%20%EC%99%88%EC%9E%90%ED%81%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1y08ga3",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "트레저 왈자크",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%A0%80%20%EC%99%88%EC%9E%90%ED%81%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1ut41zb",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "샤란라 시스루",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%83%A4%EB%9E%80%EB%9D%BC%20%EC%8B%9C%EC%8A%A4%EB%A3%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1v3fs0d",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "우사린 Mk2",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%B0%EC%82%AC%EB%A6%B0%20Mk2",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-co4ve7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "데스개리건",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8D%B0%EC%8A%A4%EA%B0%9C%EB%A6%AC%EA%B1%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1t9sv4b",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "소드라 시리즈",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%86%8C%EB%93%9C%EB%9D%BC%20%EC%8B%9C%EB%A6%AC%EC%A6%88",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-uamfw8",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마리아(황금용자 골드란)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%EB%A6%AC%EC%95%84(%ED%99%A9%EA%B8%88%EC%9A%A9%EC%9E%90%20%EA%B3%A8%EB%93%9C%EB%9E%80)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-qei7hr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "드란의 아이들",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%9C%EB%9E%80%EC%9D%98%20%EC%95%84%EC%9D%B4%EB%93%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1whknxn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자지령 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EC%A7%80%EB%A0%B9%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-ip6pwv",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "다이도우지 엔",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8B%A4%EC%9D%B4%EB%8F%84%EC%9A%B0%EC%A7%80%20%EC%97%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-55vm6v",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파이어 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EC%96%B4%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-yzdtht",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "슈퍼 파이어 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%88%ED%8D%BC%20%ED%8C%8C%EC%9D%B4%EC%96%B4%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-15vq1u1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파워 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%9B%8C%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-rv33gx",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "히로세 카이",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%9E%88%EB%A1%9C%EC%84%B8%20%EC%B9%B4%EC%9D%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1oib5gh",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "사와무라 신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%82%AC%EC%99%80%EB%AC%B4%EB%9D%BC%20%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1fctnxd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "카자마츠리 요쿠",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B9%B4%EC%9E%90%EB%A7%88%EC%B8%A0%EB%A6%AC%20%EC%9A%94%EC%BF%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1avyllp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "라이너팀",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EB%84%88%ED%8C%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-tw3azn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "라이너 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EB%84%88%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-hqtnyt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "슈퍼 라이너 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%88%ED%8D%BC%20%EB%9D%BC%EC%9D%B4%EB%84%88%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-sjsppj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "쿠로이와 게키",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%BF%A0%EB%A1%9C%EC%9D%B4%EC%99%80%20%EA%B2%8C%ED%82%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1li7hz3",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "섀도우 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%84%80%EB%8F%84%EC%9A%B0%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-148exf9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "우츠미 라이",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%B0%EC%B8%A0%EB%AF%B8%20%EB%9D%BC%EC%9D%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-5wwdw1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "썬더 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8D%AC%EB%8D%94%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-gzbcsm",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "갤럭시 루나",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A3%A8%EB%82%98",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1jhaszq",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "라이안(용자지령 다그온)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EC%95%88(%EC%9A%A9%EC%9E%90%EC%A7%80%EB%A0%B9%20%EB%8B%A4%EA%B7%B8%EC%98%A8)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-togrkr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "건키드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B1%B4%ED%82%A4%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-7x5idx",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "토베 마리아",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%86%A0%EB%B2%A0%20%EB%A7%88%EB%A6%AC%EC%95%84",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-k3ftbd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "다그 베이스",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8B%A4%EA%B7%B8%20%EB%B2%A0%EC%9D%B4%EC%8A%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-3r670z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "와루가이아 3형제",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%99%80%EB%A3%A8%EA%B0%80%EC%9D%B4%EC%95%84%203%ED%98%95%EC%A0%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1v54pkf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "초생명체 제노사이드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B4%88%EC%83%9D%EB%AA%85%EC%B2%B4%20%EC%A0%9C%EB%85%B8%EC%82%AC%EC%9D%B4%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-wb0tpc",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자지령 다그온/우주인",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EC%A7%80%EB%A0%B9%20%EB%8B%A4%EA%B7%B8%EC%98%A8%2F%EC%9A%B0%EC%A3%BC%EC%9D%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-9k6qxr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "하시바 류",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%95%98%EC%8B%9C%EB%B0%94%20%EB%A5%98",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1mzx8kj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자왕 가오가이가",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EC%99%95%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1k8k8oa",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자왕 가오가이가/등장인물",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EC%99%95%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80%2F%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-94qgyn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "갈레온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%88%EB%A0%88%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-f81t0f",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가오가이가",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1ph6hmr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가오 머신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EC%98%A4%20%EB%A8%B8%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-qklwa9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "스타 가오가이가",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%A4%ED%83%80%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-i9g5fi",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "빙룡(용자왕 가오가이가)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%99%EB%A3%A1(%EC%9A%A9%EC%9E%90%EC%99%95%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1vs9r69",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "염룡(용자왕 가오가이가)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%97%BC%EB%A3%A1(%EC%9A%A9%EC%9E%90%EC%99%95%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-v26lra",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "초룡신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B4%88%EB%A3%A1%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1j36jwt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "격룡신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B2%A9%EB%A3%A1%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-5j19vf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "풍룡",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%92%8D%EB%A3%A1",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1cpigam",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "뇌룡",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%87%8C%EB%A3%A1",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-dtogvr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "볼포그",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B3%BC%ED%8F%AC%EA%B7%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1olpprk",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "빅 볼포그",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B9%85%20%EB%B3%BC%ED%8F%AC%EA%B7%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-wm0egj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "건머신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B1%B4%EB%A8%B8%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-neqwon",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "건도벨",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B1%B4%EB%8F%84%EB%B2%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-3xwcrd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "건글",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B1%B4%EA%B8%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-62xakh",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "골디마그",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B3%A8%EB%94%94%EB%A7%88%EA%B7%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-xi3mgd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "골디언 해머",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B3%A8%EB%94%94%EC%96%B8%20%ED%95%B4%EB%A8%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1n4tl05",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "마이크 사운더스",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%88%EC%9D%B4%ED%81%AC%20%EC%82%AC%EC%9A%B4%EB%8D%94%EC%8A%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-6gz8vs",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "킹 제이더",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%82%B9%20%EC%A0%9C%EC%9D%B4%EB%8D%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1c5i8a7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "제이 아크",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A0%9C%EC%9D%B4%20%EC%95%84%ED%81%AC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1xe861q",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "솔다토 J-002",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%86%94%EB%8B%A4%ED%86%A0%20J-002",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1xq3l1q",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "기계31원종",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B8%B0%EA%B3%8431%EC%9B%90%EC%A2%85",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1fljp3p",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "존더",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A1%B4%EB%8D%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-126zkfc",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "존더/목록",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A1%B4%EB%8D%94%2F%EB%AA%A9%EB%A1%9D",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-uoji1o",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "기계사천왕",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B8%B0%EA%B3%84%EC%82%AC%EC%B2%9C%EC%99%95",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-8wp7ln",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파스다",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%8A%A4%EB%8B%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-4jpsz1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "시시오 가이",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8B%9C%EC%8B%9C%EC%98%A4%20%EA%B0%80%EC%9D%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1elm6yr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "아마미 마모루",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%95%84%EB%A7%88%EB%AF%B8%20%EB%A7%88%EB%AA%A8%EB%A3%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1c2g66z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "우츠기 미코토",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%B0%EC%B8%A0%EA%B8%B0%20%EB%AF%B8%EC%BD%94%ED%86%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-ymeqh7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "타이가 코타로",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%83%80%EC%9D%B4%EA%B0%80%20%EC%BD%94%ED%83%80%EB%A1%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1fdtc7h",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "하츠노 하나",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%95%98%EC%B8%A0%EB%85%B8%20%ED%95%98%EB%82%98",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-x1mltj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "카이도 이쿠미",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EC%9D%B4%EC%BF%A0%EB%AF%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-it4ge3",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "휴마 게키",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%9C%B4%EB%A7%88%20%EA%B2%8C%ED%82%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-83g73p",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "시시오 레오",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8B%9C%EC%8B%9C%EC%98%A4%20%EB%A0%88%EC%98%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1vgpff9",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "스완 화이트",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%A4%EC%99%84%20%ED%99%94%EC%9D%B4%ED%8A%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-qn5dxp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "우시야마 카즈오",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%B0%EC%8B%9C%EC%95%BC%EB%A7%88%20%EC%B9%B4%EC%A6%88%EC%98%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1kgr7sj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "시시오 라이가",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8B%9C%EC%8B%9C%EC%98%A4%20%EB%9D%BC%EC%9D%B4%EA%B0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-udepzq",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "환룡신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%99%98%EB%A3%A1%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1vj84nt",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "강룡신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%95%EB%A3%A1%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-7svyln",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자왕 가오가이가 FINAL",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EC%99%95%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80%20FINAL",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-oggjzw",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자왕 가오가이가 FINAL GRAND GLORIOUS GATHERING",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%EC%99%95%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80%20FINAL%20GRAND%20GLORIOUS%20GATHERING",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-18sf8uz",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가오파이가",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EC%98%A4%ED%8C%8C%EC%9D%B4%EA%B0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-9dmnwg",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "제네식 가오가이가",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%A0%9C%EB%84%A4%EC%8B%9D%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1q7of1m",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "천룡신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B2%9C%EB%A3%A1%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1pizcrr",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "광룡",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B4%91%EB%A3%A1",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-3rxgxy",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "암룡",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%95%94%EB%A3%A1",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-j7ch1z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "골디온 크러셔",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B3%A8%EB%94%94%EC%98%A8%20%ED%81%AC%EB%9F%AC%EC%85%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-np1tzy",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "솔 11 유성주",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%86%94%2011%20%EC%9C%A0%EC%84%B1%EC%A3%BC",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-24naut",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "르네 카디프 시시오",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A5%B4%EB%84%A4%20%EC%B9%B4%EB%94%94%ED%94%84%20%EC%8B%9C%EC%8B%9C%EC%98%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-q5gaf5",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "피사 솔",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%94%BC%EC%82%AC%20%EC%86%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1lnq28s",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파스Q머신",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%8A%A4Q%EB%A8%B8%EC%8B%A0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-hujpss",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "아벨(용자왕 가오가이가)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%95%84%EB%B2%A8(%EC%9A%A9%EC%9E%90%EC%99%95%20%EA%B0%80%EC%98%A4%EA%B0%80%EC%9D%B4%EA%B0%80)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-djwpg5",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "피아데켐",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%94%BC%EC%95%84%EB%8D%B0%EC%BC%90",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1qmdspo",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가오파이가 프로젝트",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EC%98%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "wp-ja-gaogaigar-final",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "勇者王ガオガイガーFINAL",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8B%87%E8%80%85%E7%8E%8B%E3%82%AC%E3%82%AA%E3%82%AC%E3%82%A4%E3%82%AC%E3%83%BCFINAL",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "일본어 2차 자료. 정보상자(발매·방송)와 「主題歌」 절을 원문으로 확인했습니다."
+      }
+    },
+    {
+      "id": "namu-dq2jlf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "용자 엑스카이저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%A9%EC%9E%90%20%EC%97%91%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1cjgvnk",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "엑스카이저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%97%91%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-zc2vvv",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "킹 엑스카이저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%82%B9%20%EC%97%91%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1xksga7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "드래곤 카이저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%9C%EB%9E%98%EA%B3%A4%20%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-zs1nru",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "그레이트 엑스카이저",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%20%EC%97%91%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%A0%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-cdmhg1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "카이저스",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B9%B4%EC%9D%B4%EC%A0%80%EC%8A%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1ssfoxh",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "레이커 브라더스",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A0%88%EC%9D%B4%EC%BB%A4%20%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1c9px7o",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "맥스팀",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%A7%A5%EC%8A%A4%ED%8C%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-vm3mqk",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "킹 로더",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%82%B9%20%EB%A1%9C%EB%8D%94",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-ve730m",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "우주해적 가이스터",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%9A%B0%EC%A3%BC%ED%95%B4%EC%A0%81%20%EA%B0%80%EC%9D%B4%EC%8A%A4%ED%84%B0",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-91g839",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "다이노 가이스트",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%8B%A4%EC%9D%B4%EB%85%B8%20%EA%B0%80%EC%9D%B4%EC%8A%A4%ED%8A%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-2tmaqd",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "태양의 용자 파이버드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%83%9C%EC%96%91%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%ED%8C%8C%EC%9D%B4%EB%B2%84%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-iix9cl",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파이버드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B2%84%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1vfveru",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "그랑버드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B7%B8%EB%9E%91%EB%B2%84%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1jnexdn",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "그레이트 파이버드",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%20%ED%8C%8C%EC%9D%B4%EB%B2%84%EB%93%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1h8w9vf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가드팀",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EB%93%9C%ED%8C%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-w2ey80",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "가디언(태양의 용자 파이버드)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EA%B0%80%EB%94%94%EC%96%B8(%ED%83%9C%EC%96%91%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%ED%8C%8C%EC%9D%B4%EB%B2%84%EB%93%9C)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-d8vqal",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "슈퍼 가디언",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%88%ED%8D%BC%20%EA%B0%80%EB%94%94%EC%96%B8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-vrm9p7",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "바론팀",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%B0%94%EB%A1%A0%ED%8C%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-15zrskj",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "드라이어스",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EB%93%9C%EB%9D%BC%EC%9D%B4%EC%96%B4%EC%8A%A4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-xn5tg1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "슈라&조르",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%8A%88%EB%9D%BC%26%EC%A1%B0%EB%A5%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1wcw4sp",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "카토리 유우타로",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%B9%B4%ED%86%A0%EB%A6%AC%20%EC%9C%A0%EC%9A%B0%ED%83%80%EB%A1%9C",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-pe0fv1",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "아마노 켄타",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%95%84%EB%A7%88%EB%85%B8%20%EC%BC%84%ED%83%80",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-1f6b5qf",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "아마노 하루카",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%95%84%EB%A7%88%EB%85%B8%20%ED%95%98%EB%A3%A8%EC%B9%B4",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "namu-pby600",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "아마노 히로시(태양의 용자 파이버드)",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%EC%95%84%EB%A7%88%EB%85%B8%20%ED%9E%88%EB%A1%9C%EC%8B%9C(%ED%83%9C%EC%96%91%EC%9D%98%20%EC%9A%A9%EC%9E%90%20%ED%8C%8C%EC%9D%B4%EB%B2%84%EB%93%9C)",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
+    },
+    {
+      "id": "wp-en-j-decker",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "en",
+      "title": "Brave Police J-Decker",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Brave_Police_J-Decker",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "영어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 적 메카 목록과 영어 명칭을 확인했습니다. 국내 표기가 없는 적 메카의 이름은 이 자료의 영문명을 음역했습니다."
+      }
+    },
+    {
+      "id": "wp-en-might-gaine",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "en",
+      "title": "The Brave Express Might Gaine",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+      "accessed": "2026-12-01",
+      "note": {
+        "ko": "영어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 적 메카 목록과 영어 명칭을 확인했습니다. 국내 표기가 없는 적 메카의 이름은 이 자료의 영문명을 음역했습니다."
+      }
+    }
+  ]
+}

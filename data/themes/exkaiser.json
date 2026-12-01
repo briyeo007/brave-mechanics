@@ -1,0 +1,126 @@
+{
+  "series": "exkaiser",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV 제작 · TV 아사히 계열"
+    },
+    "period": "1990-02-03 ~ 1991-01-26",
+    "episodes": 48,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-exkaiser",
+        "locator": "정보상자 · 放送局/放送開始/放送終了/話数"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op",
+        "kind": "op",
+        "phase": "all",
+        "title": {
+          "orig": "Gatherway",
+          "lang": "en",
+          "ko": "개더웨이",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "Azusa"
+          },
+          {
+            "role": "music",
+            "name": "井上ヨシマサ"
+          },
+          {
+            "role": "arrangement",
+            "name": "山本健司"
+          },
+          {
+            "role": "vocals",
+            "name": "三浦秀美"
+          }
+        ],
+        "notes": [
+          {
+            "ko": "오프닝 자막에는 「ギャザウェイ」로 표기되었습니다."
+          },
+          {
+            "ko": "풀 사이즈와 TV 사이즈는 전주가 다릅니다. 제24화에서는 삽입곡으로도 쓰였습니다."
+          },
+          {
+            "ko": "용자 시리즈 중 이 작품만 음악 제작과 주제가 발매처가 킹레코드입니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-exkaiser",
+            "locator": "主題歌"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed",
+        "kind": "ed",
+        "phase": "all",
+        "title": {
+          "orig": "これからのあなたへ",
+          "lang": "ja",
+          "ko": "앞으로의 당신에게",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "Azusa"
+          },
+          {
+            "role": "music",
+            "name": "井上ヨシマサ"
+          },
+          {
+            "role": "arrangement",
+            "name": "山本健司"
+          },
+          {
+            "role": "vocals",
+            "name": "三浦秀美"
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-exkaiser",
+            "locator": "主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "none",
+    "note": {
+      "ko": "용자 시리즈 중 유일하게 한국에 수입되지 않은 작품입니다(나무위키 「대한민국 방영 무산」). 한국어 더빙판과 한국어 주제가가 없습니다."
+    },
+    "sources": [
+      {
+        "id": "namu-dq2jlf",
+        "locator": "대한민국 방영 무산"
+      },
+      {
+        "id": "wp-ko-exkaiser",
+        "locator": "국내 방영 기술 없음"
+      }
+    ],
+    "versions": []
+  }
+}

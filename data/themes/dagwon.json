@@ -1,0 +1,214 @@
+{
+  "series": "dagwon",
+  "original": {
+    "label": {
+      "ko": "일본 원작"
+    },
+    "broadcaster": {
+      "ko": "나고야 TV 제작 · TV 아사히 계열"
+    },
+    "period": "1996-02-03 ~ 1997-01-25",
+    "episodes": 48,
+    "verification": "checking",
+    "sources": [
+      {
+        "id": "wp-ja-dagwon",
+        "locator": "정보상자"
+      }
+    ],
+    "themes": [
+      {
+        "id": "jp-op",
+        "kind": "op",
+        "phase": "all",
+        "title": {
+          "orig": "輝け!!ダグオン",
+          "lang": "ja",
+          "ko": "빛나라!! 다그온",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "谷穂ちろる"
+          },
+          {
+            "role": "music_arr",
+            "name": "矢野立美"
+          },
+          {
+            "role": "vocals",
+            "name": "Nieve",
+            "lang": "en"
+          }
+        ],
+        "films": [
+          {
+            "phase": "early",
+            "episodes": "1–30화",
+            "note": {
+              "ko": "전기 오프닝 영상"
+            }
+          },
+          {
+            "phase": "late",
+            "episodes": "31화~",
+            "note": {
+              "ko": "후기 오프닝 영상. 메카 액션 등 일부에 효과음이 붙었습니다."
+            }
+          }
+        ],
+        "notes": [
+          {
+            "ko": "용자 시리즈 주제가 중 처음으로 남성 보컬이 부른 오프닝입니다."
+          },
+          {
+            "ko": "영어 버전 「WE ARE DAGWON」이 있으며, 제11화 변형·합체 장면 등에서 삽입곡으로 쓰였습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-dagwon",
+            "locator": "主題歌・挿入歌 › 主題歌"
+          }
+        ]
+      },
+      {
+        "id": "jp-ed",
+        "kind": "ed",
+        "phase": "all",
+        "title": {
+          "orig": "風の中のプリズム",
+          "lang": "ja",
+          "ko": "바람 속의 프리즘",
+          "koBasis": "estimate"
+        },
+        "credits": [
+          {
+            "role": "lyrics",
+            "name": "谷穂ちろる"
+          },
+          {
+            "role": "music_arr",
+            "name": "矢野立美"
+          },
+          {
+            "role": "vocals",
+            "name": "Nieve",
+            "lang": "en"
+          }
+        ],
+        "films": [
+          {
+            "phase": "early",
+            "episodes": "1–30화",
+            "note": {
+              "ko": "전기 엔딩 영상"
+            }
+          },
+          {
+            "phase": "late",
+            "episodes": "31화~",
+            "note": {
+              "ko": "후기 엔딩 영상"
+            }
+          }
+        ],
+        "notes": [
+          {
+            "ko": "영어 버전 「PRISM IN THE WIND」가 있습니다."
+          }
+        ],
+        "image": null,
+        "video": null,
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ja-dagwon",
+            "locator": "主題歌・挿入歌 › 主題歌"
+          }
+        ]
+      }
+    ]
+  },
+  "korean": {
+    "status": "registered",
+    "versions": [
+      {
+        "id": "sbs",
+        "type": "broadcast",
+        "label": {
+          "ko": "SBS 더빙판"
+        },
+        "title": {
+          "ko": "로봇용사 다그온"
+        },
+        "broadcaster": "SBS",
+        "period": "2001-11-27 ~ 2002-07-16",
+        "periodNote": {
+          "ko": "매주 화요일 오후 6시 15분, SBS와 8개 지역민방. 2002 월드컵 등으로 결방이 잦았습니다(나무위키)."
+        },
+        "reruns": [
+          {
+            "broadcaster": "재능TV",
+            "period": "",
+            "note": {
+              "ko": "정보상자 '그외방송사'에만 기재, 시기 미확인"
+            }
+          }
+        ],
+        "verification": "checking",
+        "sources": [
+          {
+            "id": "wp-ko-dagwon",
+            "locator": "정보상자 · 도입부"
+          },
+          {
+            "id": "namu-1whknxn",
+            "locator": "해외 공개 › 대한민국"
+          }
+        ],
+        "themes": [
+          {
+            "id": "sbs-op",
+            "kind": "op",
+            "phase": "all",
+            "title": null,
+            "titleNote": {
+              "ko": "곡 제목은 확인 중입니다."
+            },
+            "credits": [
+              {
+                "role": "lyrics_music",
+                "name": "준스드림",
+                "lang": "ko"
+              },
+              {
+                "role": "vocals",
+                "name": "캔",
+                "lang": "ko"
+              }
+            ],
+            "notes": [
+              {
+                "ko": "자체 제작 곡이지만 캔의 시원한 가창력을 살리지 못한 차분한 곡이라, 원판 오프닝 번안이 나았을 것이라는 의견이 많습니다(나무위키)."
+              }
+            ],
+            "image": null,
+            "video": null,
+            "verification": "checking",
+            "sources": [
+              {
+                "id": "namu-1whknxn",
+                "locator": "해외 공개 › 대한민국"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
