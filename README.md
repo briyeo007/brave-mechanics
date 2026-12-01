@@ -26,12 +26,78 @@ JSON을 `fetch`로 읽기 때문에 HTML 파일을 더블클릭(file://)하면 �
 - **Node**: `npx serve .`
 - **Python**: `python -m http.server 8000`
 
-## 배포 (Vercel)
+## 배포
 
-설정 파일 없이 정적 사이트로 배포됩니다.
-1. 이 폴더를 GitHub 저장소에 올립니다.
-2. Vercel에서 *Add New Project* → 저장소 선택 → Framework Preset: **Other**, Build Command 비움, Output Directory 비움(루트) → Deploy.
-   (또는 `npx vercel` 로 폴더에서 바로 배포)
+경로를 모두 상대 경로로 쓰므로 GitHub Pages의 저장소 하위 경로(`https://<계정>.github.io/brave-mechanics/`)와 Vercel 루트 어디서나 그대로 동작합니다. 빌드 과정이 없습니다.
+
+### GitHub Pages
+1. 저장소 *Settings → Pages* → Source: **Deploy from a branch**, Branch: `main` / `(root)` → Save.
+2. 몇 분 뒤 `https://briyeo007.github.io/brave-mechanics/` 에서 열립니다. 관리자 페이지는 `…/brave-mechanics/admin/`.
+   (`.nojekyll` 파일이 있어 Jekyll 처리 없이 그대로 배포됩니다.)
+
+### Vercel
+*Add New Project* → 저장소 선택 → Framework Preset: **Other**, Build Command 비움, Output Directory 비움(루트) → Deploy.
+
+## 관리자 CMS (Supabase)
+
+`/admin/` 에서 로그인한 관리자가 작품·로봇·등장인물·가이드·이미지·주제가 영상·출처를 추가·수정·삭제하고, **임시 저장 → 미리보기 → 게시** 순서로 홈페이지에 반영합니다. 게시하면 GitHub에 다시 push하지 않아도 바로 홈페이지에 보입니다.
+
+### 동작 방식
+- 사이트의 JSON 파일 하나가 Supabase 문서 하나입니다(경로 그대로, 예: `data/series/dagarn.json`).
+  - `bm_drafts` 임시 저장본(관리자만) · `bm_published` 게시본(누구나 읽기) · `bm_revisions` 변경 이력(문서마다 최근 40건, 되살리기 가능)
+- 홈페이지는 게시본이 있으면 그것을, 없거나 Supabase가 4초 안에 응답하지 않으면 저장소의 `data/*.json`을 읽습니다. 그래서 Supabase를 설정하기 전에도, Supabase가 멈춰도 사이트는 동작합니다.
+- 미리보기: 관리자 화면의 「미리보기」 또는 아무 페이지 주소에 `?preview=1`을 붙이면, 로그인한 관리자에게만 임시 저장본이 보입니다(위쪽 노란 막대). `?preview=0` 또는 막대의 「미리보기 끝내기」로 끕니다.
+- 이미지: 관리자 「이미지」에서 파일을 고르면 브라우저에서 WebP(긴 변 최대 1200px)로 바꿔 Storage 버킷 `bm-images/<작품ID>/<이미지ID>.webp`에 올립니다. 같은 이미지를 다시 올리면 교체됩니다. 원작 애니메이션 확인·사용 권한 확인에 체크해야 저장됩니다.
+- 영상: 「주제가·영상」에 YouTube 주소(watch?v=·youtu.be·shorts·embed)를 붙여 넣으면 ID·제목·채널을 채웁니다. 대상(주제가 판·곡 ID 또는 기체)을 고르고 게시하면 주제가 카드·기체 페이지에 자동 연결됩니다. 사용자 지정 영상(가오가이거 KBS OP `BrEhsJ8sSIg` 등 3편)은 대상 변경이 막혀 있고, 삭제하려면 영상 ID를 직접 입력해야 합니다. 삭제한 영상은 `removed`에 사유와 함께 남습니다.
+- 표시 순서: 목록의 ↑↓로 작품(order)·로봇·인물·이미지(갤러리)·영상·가이드 순서를 바꿉니다.
+- 폼에 없는 필드(가이드 부위·단계, 방영 정보 등)는 각 편집기의 「JSON 전체」 탭에서 고칩니다. 폼으로 열고 저장해도 기존 필드는 바뀌거나 사라지지 않습니다.
+
+### 처음 설정 (한 번만)
+1. [Supabase](https://supabase.com)에서 새 프로젝트를 만듭니다.
+2. **SQL Editor** → New query → `supabase/schema.sql` 내용을 모두 붙여 넣고 **Run**. (테이블·RLS·게시 함수·Storage 버킷 `bm-images`가 만들어집니다. 다시 실행해도 안전합니다.)
+3. **Authentication → Sign In / Providers**: Email 사용, **Allow new users to sign up 끄기**(회원가입 차단).
+4. **Authentication → Users → Add user → Create new user**: 관리자 이메일·비밀번호 입력, *Auto Confirm User* 체크.
+5. SQL Editor에서 관리자로 등록합니다(이메일을 바꿔 실행):
+   ```sql
+   insert into public.bm_admins (user_id, email)
+     select id, email from auth.users where email = '관리자@이메일'
+     on conflict (user_id) do nothing;
+   ```
+6. **Authentication → URL Configuration**: Site URL에 `https://briyeo007.github.io/brave-mechanics/admin/`, Redirect URLs에 같은 주소(와 로컬 테스트 주소)를 추가합니다(비밀번호 재설정 메일용).
+7. **Project Settings → API**(또는 *API Keys*)에서 **Project URL**과 **anon public**(또는 publishable) 키를 복사해 `js/config.js`에 넣고 commit·push 합니다. 이 두 값은 공개되도록 만든 값이고 보호는 RLS가 맡습니다.
+   > ⚠️ **service_role / secret 키는 절대 `js/config.js`나 저장소 어디에도 넣지 마세요.** 그 키는 RLS를 무시합니다. 이 CMS는 그 키가 필요 없습니다.
+8. `https://briyeo007.github.io/brave-mechanics/admin/` → 로그인 → **데이터 이전** → 「가져온 뒤 바로 게시」 체크 → **아직 없는 문서 모두 가져오기**. 끝나면 자동 검증 결과(일치 67/67, 항목 수 정적→Supabase 동일)가 나옵니다.
+
+이후로는 관리자 페이지에서 고치고 게시만 하면 됩니다.
+
+### 보안 요약
+| 대상 | 방문자(anon) | 로그인했지만 관리자 아님 | 관리자(`bm_admins`) |
+|---|---|---|---|
+| `bm_published` 게시본 | 읽기 | 읽기 | 읽기·쓰기 |
+| `bm_drafts` 임시 저장본 · `bm_revisions` 이력 | ✕ | ✕ | 읽기·쓰기 |
+| Storage `bm-images` | 공개 URL로 보기 | 보기 | 업로드·교체·삭제 |
+| `bm_save`·`bm_publish`·`bm_unpublish` 함수 | ✕ | 거부(관리자 검사) | 실행 |
+
+### 정적 JSON과 맞추기
+- 관리자 → 데이터 이전 → **Supabase 내용 백업(JSON) 내려받기** → `node tools/apply-backup.mjs <백업파일>` (먼저 `--dry`로 바뀔 파일 확인) → commit. Supabase가 멈췄을 때 보이는 예비 데이터가 최신이 됩니다.
+- 반대로 스크립트로 `data/*.json`을 고쳤으면 push한 뒤 데이터 이전의 **선택 문서 다시 가져오기**로 반영합니다(덮어쓴 이전 내용은 변경 이력에 남습니다).
+- `data/`에 JSON 파일을 추가·삭제했으면 `node tools/build-manifest.mjs`로 `data/manifest.json`을 다시 만듭니다.
+
+### 관리자 파일 구조
+```
+admin/index.html        관리자 페이지 (해시 라우팅: #/dashboard, #/units?series=dagarn&id=da-garn …)
+admin/admin.css         관리자 스타일 (css/main.css 토큰 사용)
+admin/js/app.js         로그인·로그아웃·비밀번호 재설정·메뉴
+admin/js/sb.js          supabase-js 클라이언트 (anon 키)
+admin/js/store.js       문서 읽기·임시 저장(충돌 검사)·게시·이력·Storage
+admin/js/kit.js         폼 빌더(필드 정의 → 입력란, 정의 안 된 필드 보존), 확인 창, 알림
+admin/js/collection.js  목록+편집기 공용 화면 (검색·순서·추가·수정·삭제·미리보기·게시)
+admin/js/views/         dashboard · series · units · characters · guides · images · videos · sources · migrate · history
+js/config.js            Supabase URL·anon 키 (비어 있으면 정적 JSON만 사용)
+js/core/remote.js       공개 페이지의 게시본 읽기·미리보기 모드
+supabase/schema.sql     테이블·RLS·함수·Storage 정책
+tools/build-manifest.mjs · tools/apply-backup.mjs
+```
 
 ## 폴더 구조
 

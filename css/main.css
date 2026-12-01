@@ -797,3 +797,13 @@ a.video-title:hover, a.video-title:focus-visible { color: var(--cyan); text-deco
 .video-alt a { color: var(--muted); }
 .video-alt a:hover { color: var(--cyan); }
 .theme-video-top { display: grid; gap: .4rem; }
+
+/* 관리자 미리보기 안내 막대 (?preview=1) */
+.preview-banner {
+  position: sticky; top: 0; z-index: 100;
+  padding: .55rem 1rem; text-align: center; font-size: .88rem;
+  background: rgba(246, 183, 60, .14); border-bottom: 1px solid rgba(246, 183, 60, .5); color: var(--text);
+  backdrop-filter: blur(6px);
+}
+.preview-banner strong { color: var(--amber); margin-right: .5rem; letter-spacing: .04em; }
+.preview-banner a { margin-left: .5rem; }

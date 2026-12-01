@@ -4,9 +4,11 @@
 
 ## 기술
 - HTML5 · CSS3 · Vanilla JavaScript(ES Modules) · JSON · SVG만 사용합니다.
-- Next.js, React, TypeScript, Tailwind, Supabase, Docker 등은 쓰지 않습니다. 빌드 과정 없음, 관리자·회원가입·DB 없음.
-- Live Server 같은 로컬 서버와 Vercel 정적 배포로 동작해야 합니다 (`fetch`로 JSON을 읽으므로 file:// 불가).
-- 기존 구조와 디자인(다크 블루프린트 톤, `css/main.css` 토큰)을 유지하고, 모든 작품에 같은 디자인과 기능을 적용합니다.
+- Next.js, React, TypeScript, Tailwind, Docker 등은 쓰지 않습니다. 빌드 과정이 없습니다.
+- 콘텐츠 관리는 `/admin/` 관리자 CMS로 합니다(2026-12-01 추가). Supabase Database(문서 저장)·Auth(관리자 로그인)·Storage(이미지)를 쓰며, supabase-js는 CDN ES 모듈로만 불러옵니다. 회원가입은 없고 관리자 계정은 Supabase 대시보드에서만 만듭니다(`bm_admins`에 등록된 계정만 수정 가능, RLS로 강제).
+- `js/config.js`에는 Project URL과 anon(public) 키만 넣습니다. **service_role(secret) 키는 프런트엔드·저장소 어디에도 두지 않습니다.**
+- GitHub Pages(저장소 하위 경로 `/brave-mechanics/`)와 Vercel 정적 배포, Live Server 모두에서 동작해야 합니다. 경로는 모두 상대 경로로 씁니다(`fetch`로 JSON을 읽으므로 file:// 불가).
+- 기존 구조와 디자인(다크 블루프린트 톤, `css/main.css` 토큰)을 유지하고, 모든 작품에 같은 디자인과 기능을 적용합니다. 관리자 화면(`admin/admin.css`)도 같은 토큰을 씁니다.
 
 ## 개발 순서
 다간을 먼저 완성한 뒤 다음 순서로 진행합니다. 한 작품의 등록이 끝나면 PROGRESS.md를 갱신하고 다음 작품으로 넘어갑니다.
@@ -59,7 +61,7 @@
 - 나무위키를 우선 참고하되 원작 애니메이션 이미지인지 반드시 확인합니다. 나무위키 문서에는 완구·프라모델 사진도 섞여 있습니다.
 - 사용 권한이 확인된 경우에만 등록합니다(`license`: self_made, licensed, permission_granted, public_domain, cc0, cc-by, cc-by-sa, cc-by-nc, cc-by-nc-sa). 원작 이미지의 권리는 저작권자(선라이즈 등)에게 있으므로, 보통은 저작권자의 이용 허락(`licensed`/`permission_granted`)이 필요합니다.
 - 적절한 이미지를 확보하지 못하면 관련 없는 이미지로 대체하지 않고 '미등록'으로 둡니다. 출처 링크(나무위키 문서 등)만 붙일 수 있습니다.
-- 이미지 파일은 `assets/images/<작품ID>/*.webp`(최대 1200px)에 둡니다. 메타데이터(저작권자·라이선스·원본 주소·화수·대상 기체)는 `data/images/<작품ID>.json`에 기록합니다.
+- 이미지 파일은 `assets/images/<작품ID>/*.webp`(최대 1200px) 또는 관리자 페이지로 올린 Supabase Storage `bm-images/<작품ID>/*.webp`(업로드 때 WebP·긴 변 1200px로 자동 변환)에 둡니다. 메타데이터(저작권자·라이선스·원본 주소·화수·대상 기체)는 `data/images/<작품ID>.json`(이전 후에는 같은 경로의 Supabase 문서)에 기록합니다.
 - 기체·장면을 특정할 근거가 없으면 기체에 붙이지 않습니다. 기존 등록 이미지는 기준이 바뀔 때마다 전수 검사합니다.
 
 ### 변형·합체 가이드 기준
@@ -96,3 +98,10 @@
 - `data/videos.json` 영상 등록부 · `data/images/<id>.json` 이미지 등록부 · `assets/images/<id>/` 이미지 파일(WebP)
 - 가이드 생성: `tools/build-guides.mjs`
 - 자세한 스키마는 README.md 참고. 진행 상황은 PROGRESS.md에 기록합니다.
+
+### Supabase와 정적 JSON의 관계
+- JSON 파일 하나 = Supabase 문서 하나(`path`가 파일 경로와 같음). 임시 저장본 `bm_drafts`, 게시본 `bm_published`, 이력 `bm_revisions`.
+- 홈페이지(`js/core/data.js` → `js/core/remote.js`)는 **게시본이 있으면 게시본을, 없거나 Supabase가 응답하지 않으면 `data/*.json`을** 읽습니다. `data/*.json`은 예비 데이터로 계속 저장소에 둡니다.
+- 이전을 마친 뒤 `tools/patches/` 스크립트 등으로 `data/*.json`을 고쳤다면, 관리자 「데이터 이전 → 선택 문서 다시 가져오기」로 Supabase에 반영하고 게시해야 홈페이지에 보입니다. 반대로 관리자에서 고친 내용은 「백업 내려받기」 → `node tools/apply-backup.mjs <파일>`로 `data/`에 되돌려 씁니다.
+- `data/` 아래에 JSON 파일을 추가·삭제했으면 `node tools/build-manifest.mjs`로 `data/manifest.json`을 다시 만듭니다(데이터 이전 목록).
+- 관리자 CMS에서도 위 규칙(원작 애니메이션 이미지만, 출처·basis·verification, 미확인 정보 비워 두기, 사용자 지정 영상 유지)을 그대로 따릅니다. 이미지 등록은 원작 확인·권한 확인 체크 없이는 저장되지 않습니다.

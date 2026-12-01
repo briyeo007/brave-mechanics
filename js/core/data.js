@@ -1,14 +1,21 @@
-// JSON 데이터 로더. 모든 데이터는 /data 폴더의 정적 JSON 파일입니다.
+// JSON 데이터 로더.
+// 관리자 페이지에서 게시한 문서가 Supabase에 있으면 그 내용을, 없으면 /data 폴더의 정적 JSON 파일을 읽습니다.
+// (경로는 모두 상대 경로라 GitHub Pages 하위 경로·Vercel 루트 어디서든 동작합니다.)
+import { remoteDoc } from './remote.js';
+
 const cache = new Map();
+
+const fetchStatic = (path) =>
+  fetch(path).then((r) => {
+    if (!r.ok) throw new Error(`${path} (${r.status})`);
+    return r.json();
+  });
 
 export function loadJSON(path) {
   if (!cache.has(path)) {
     cache.set(
       path,
-      fetch(path).then((r) => {
-        if (!r.ok) throw new Error(`${path} (${r.status})`);
-        return r.json();
-      })
+      remoteDoc(path).then((doc) => (doc !== undefined && doc !== null ? doc : fetchStatic(path)))
     );
   }
   return cache.get(path);

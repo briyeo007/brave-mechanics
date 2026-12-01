@@ -1,0 +1,407 @@
+{
+ "generated": "2026-12-01",
+ "files": [
+  {
+   "path": "data/guides/battle-bomber-structure.json",
+   "kind": "guide",
+   "bytes": 6387,
+   "sha1": "8f0f35705bfe2c43626178f517b7b17a4eaa1f80"
+  },
+  {
+   "path": "data/guides/big-volfogg-structure.json",
+   "kind": "guide",
+   "bytes": 7698,
+   "sha1": "3de84710c8442fbe66d26b675dafcff2d2f24d00"
+  },
+  {
+   "path": "data/guides/build-tiger-structure.json",
+   "kind": "guide",
+   "bytes": 8163,
+   "sha1": "90691e582df6f5f40f27c21c830eb37354c7efb6"
+  },
+  {
+   "path": "data/guides/choryujin-structure.json",
+   "kind": "guide",
+   "bytes": 6886,
+   "sha1": "4f904afb2e0f66153cc862145f0325e066262c94"
+  },
+  {
+   "path": "data/guides/da-garn-transform.json",
+   "kind": "guide",
+   "bytes": 10385,
+   "sha1": "91fa02f61a2302e900c21f0897429703f27c9e72"
+  },
+  {
+   "path": "data/guides/da-garn-x-structure.json",
+   "kind": "guide",
+   "bytes": 9078,
+   "sha1": "a2a04ec144d1b6ffe42868990daed467189f1ca7"
+  },
+  {
+   "path": "data/guides/demo-frame.json",
+   "kind": "guide",
+   "bytes": 7645,
+   "sha1": "af5efd1854ac42d08b6e3f85379ebdbf1b5126f3"
+  },
+  {
+   "path": "data/guides/drias-structure.json",
+   "kind": "guide",
+   "bytes": 8365,
+   "sha1": "9187c19f6a5745520c21104c836ec42881a73363"
+  },
+  {
+   "path": "data/guides/duke-fire-structure.json",
+   "kind": "guide",
+   "bytes": 6539,
+   "sha1": "8e1d73dbc1d58ba1570fef60a543c8e013cc9584"
+  },
+  {
+   "path": "data/guides/fire-dagwon-structure.json",
+   "kind": "guide",
+   "bytes": 9084,
+   "sha1": "8f3f67fce478b426ab476b1455b702c480923da4"
+  },
+  {
+   "path": "data/guides/fire-j-decker-structure.json",
+   "kind": "guide",
+   "bytes": 8942,
+   "sha1": "cf924654189bde91ea3983b4e36c663edff47197"
+  },
+  {
+   "path": "data/guides/gaogaigar-structure.json",
+   "kind": "guide",
+   "bytes": 9395,
+   "sha1": "d84360a3f6527b817e75796d07c720d9ef1674ca"
+  },
+  {
+   "path": "data/guides/gekiryujin-structure.json",
+   "kind": "guide",
+   "bytes": 6823,
+   "sha1": "fc378c977c500c4deb4a617d5f9c85af6cdc1d10"
+  },
+  {
+   "path": "data/guides/god-max-structure.json",
+   "kind": "guide",
+   "bytes": 7161,
+   "sha1": "2d84d69dd5134e9022da6d149e462950d0e6381a"
+  },
+  {
+   "path": "data/guides/god-silverion-structure.json",
+   "kind": "guide",
+   "bytes": 9164,
+   "sha1": "1a585ef5acddc9b6745ebd826358bfa1d54eea86"
+  },
+  {
+   "path": "data/guides/goldran-structure.json",
+   "kind": "guide",
+   "bytes": 6743,
+   "sha1": "9a372f5820843c7f1f08cd2fe3b2abc35aa79b81"
+  },
+  {
+   "path": "data/guides/great-da-garn-gx-structure.json",
+   "kind": "guide",
+   "bytes": 10825,
+   "sha1": "2f0bf2f9361ab62a2956a6cd66afc89e33359a27"
+  },
+  {
+   "path": "data/guides/great-goldran-structure.json",
+   "kind": "guide",
+   "bytes": 9637,
+   "sha1": "4aa475f15e9ded012f6ee224575ef151045f0caf"
+  },
+  {
+   "path": "data/guides/great-might-gaine-structure.json",
+   "kind": "guide",
+   "bytes": 16599,
+   "sha1": "9ffc547606e94e31c09d482ca380a44fb7a501b1"
+  },
+  {
+   "path": "data/guides/guard-diver-structure.json",
+   "kind": "guide",
+   "bytes": 8678,
+   "sha1": "fda39eabc4cae29d529154fab53b8e2991ae9746"
+  },
+  {
+   "path": "data/guides/guardion-structure.json",
+   "kind": "guide",
+   "bytes": 7167,
+   "sha1": "49db74063292a4cbd98e03dd087ca3a7e2eb0524"
+  },
+  {
+   "path": "data/guides/j-decker-structure.json",
+   "kind": "guide",
+   "bytes": 5974,
+   "sha1": "03f830a39ed159a486a72e6fce6783948f69708f"
+  },
+  {
+   "path": "data/guides/land-bison-structure.json",
+   "kind": "guide",
+   "bytes": 8506,
+   "sha1": "31ac153e9460751823eb463b06f7eb3a2669ff58"
+  },
+  {
+   "path": "data/guides/liner-dagwon-structure.json",
+   "kind": "guide",
+   "bytes": 7641,
+   "sha1": "bd58b4332cbb56bc6e6953e0a1584ddc5f8296cf"
+  },
+  {
+   "path": "data/guides/mad-geister-structure.json",
+   "kind": "guide",
+   "bytes": 8784,
+   "sha1": "c7d9ddee7dd3882b2bc3d584eefb5f5095251253"
+  },
+  {
+   "path": "data/guides/might-gaine-structure.json",
+   "kind": "guide",
+   "bytes": 7660,
+   "sha1": "29b9240538312a18b691c5d62efd0d0f4ddff007"
+  },
+  {
+   "path": "data/guides/might-kaiser-structure.json",
+   "kind": "guide",
+   "bytes": 13724,
+   "sha1": "3d331cc67eded2ba773d7b1f1b82777125d160d1"
+  },
+  {
+   "path": "data/guides/shadow-dagwon-structure.json",
+   "kind": "guide",
+   "bytes": 9903,
+   "sha1": "3f4a2858f53b94ba8fbd583ff757dbb552ec2708"
+  },
+  {
+   "path": "data/guides/silverion-structure.json",
+   "kind": "guide",
+   "bytes": 8336,
+   "sha1": "cccdef9587387478caf90ce50b6b1cdd5a8d646a"
+  },
+  {
+   "path": "data/guides/sky-goldran-structure.json",
+   "kind": "guide",
+   "bytes": 6013,
+   "sha1": "25039fae57513c895d8a504a7654ab50d69d9b25"
+  },
+  {
+   "path": "data/guides/sky-saber-structure.json",
+   "kind": "guide",
+   "bytes": 7593,
+   "sha1": "6fa314074a80a80d06f82134912c702126430ead"
+  },
+  {
+   "path": "data/guides/super-build-tiger-structure.json",
+   "kind": "guide",
+   "bytes": 6376,
+   "sha1": "1c66e444899a98c3130946d6fd5185110956a146"
+  },
+  {
+   "path": "data/guides/super-fire-dagwon-structure.json",
+   "kind": "guide",
+   "bytes": 7052,
+   "sha1": "2d7196c5168ec15b3b3f24d95511b75595fa0fac"
+  },
+  {
+   "path": "data/guides/super-liner-dagwon-structure.json",
+   "kind": "guide",
+   "bytes": 6362,
+   "sha1": "de2cc9d9955a43c558f510859e357b4b605777cb"
+  },
+  {
+   "path": "data/guides/thunder-dagwon-structure.json",
+   "kind": "guide",
+   "bytes": 6154,
+   "sha1": "c19882727176472fb6af8f853bb5f474e4af273a"
+  },
+  {
+   "path": "data/guides/tri-bomber-structure.json",
+   "kind": "guide",
+   "bytes": 7902,
+   "sha1": "822f3adde1913f67198ca5a6ce4250ef4982693a"
+  },
+  {
+   "path": "data/guides/ultra-raker-structure.json",
+   "kind": "guide",
+   "bytes": 7272,
+   "sha1": "a31c88c61086614073ee392c8869bc375a7ab8ea"
+  },
+  {
+   "path": "data/images/dagarn.json",
+   "kind": "images",
+   "bytes": 1700,
+   "sha1": "c504741571db280a5a53bc9c086add5e80461370"
+  },
+  {
+   "path": "data/images/dagwon.json",
+   "kind": "images",
+   "bytes": 1696,
+   "sha1": "273dcc301ae045469190ddfeb1f274c314ac1fdb"
+  },
+  {
+   "path": "data/images/exkaiser.json",
+   "kind": "images",
+   "bytes": 1698,
+   "sha1": "de71836b8c6429c44ea2552ef92a5e878c0a1864"
+  },
+  {
+   "path": "data/images/fighbird.json",
+   "kind": "images",
+   "bytes": 1726,
+   "sha1": "8901d68f155996e8779693b19aa5d664568cbb67"
+  },
+  {
+   "path": "data/images/gaogaigar-final.json",
+   "kind": "images",
+   "bytes": 1631,
+   "sha1": "a79a698904c7c54c370d3706d87f314890acea1f"
+  },
+  {
+   "path": "data/images/gaogaigar.json",
+   "kind": "images",
+   "bytes": 1954,
+   "sha1": "bf40e1dd3f7732e2742d4705a9ab11d783d97c1c"
+  },
+  {
+   "path": "data/images/goldran.json",
+   "kind": "images",
+   "bytes": 1697,
+   "sha1": "87c3b18341aa07bf2c40530b867c379912057fea"
+  },
+  {
+   "path": "data/images/j-decker.json",
+   "kind": "images",
+   "bytes": 1710,
+   "sha1": "73a5565121eabcbc8b2bee8289304d2664b1d570"
+  },
+  {
+   "path": "data/images/might-gaine.json",
+   "kind": "images",
+   "bytes": 1725,
+   "sha1": "68f8de0a027021f04e962917234d284118be589a"
+  },
+  {
+   "path": "data/series/dagarn.json",
+   "kind": "series",
+   "bytes": 124442,
+   "sha1": "54f23be238ece1671b017067cacd660a7043f3f2"
+  },
+  {
+   "path": "data/series/dagwon.json",
+   "kind": "series",
+   "bytes": 87253,
+   "sha1": "12b3b9311556e973e0536b46d098fa50bbbc3da7"
+  },
+  {
+   "path": "data/series/exkaiser.json",
+   "kind": "series",
+   "bytes": 43734,
+   "sha1": "7e5a819be04a61d1e3a3c65254a3091a101be40b"
+  },
+  {
+   "path": "data/series/fighbird.json",
+   "kind": "series",
+   "bytes": 65656,
+   "sha1": "a78341eec6cb235746c69313f0164d3883d04b2b"
+  },
+  {
+   "path": "data/series/gaogaigar-final.json",
+   "kind": "series",
+   "bytes": 18608,
+   "sha1": "9edfc9ceb443c8efa902203ba165fa279fd2d419"
+  },
+  {
+   "path": "data/series/gaogaigar.json",
+   "kind": "series",
+   "bytes": 71449,
+   "sha1": "f8cef72fc2c976f6c78a42ea81154562e663ee47"
+  },
+  {
+   "path": "data/series/goldran.json",
+   "kind": "series",
+   "bytes": 101847,
+   "sha1": "aee4904d2cdc1a319cc88426815ae34f069d85c9"
+  },
+  {
+   "path": "data/series/j-decker.json",
+   "kind": "series",
+   "bytes": 80066,
+   "sha1": "17b9a39889d0ab51b945870f209b7effdcc490df"
+  },
+  {
+   "path": "data/series/might-gaine.json",
+   "kind": "series",
+   "bytes": 129635,
+   "sha1": "86076809fbb961e13282720e1b9023fbaa591559"
+  },
+  {
+   "path": "data/series.json",
+   "kind": "index",
+   "bytes": 6549,
+   "sha1": "c0f24578145388e34c68f9a416ecde9c6e1b1484"
+  },
+  {
+   "path": "data/sources.json",
+   "kind": "sources",
+   "bytes": 135601,
+   "sha1": "f78e5d53da178efe657ba9e8766a3fdc5d464843"
+  },
+  {
+   "path": "data/themes/dagarn.json",
+   "kind": "themes",
+   "bytes": 10957,
+   "sha1": "d06d9b360944a2c075be762674ab779dafb5b615"
+  },
+  {
+   "path": "data/themes/dagwon.json",
+   "kind": "themes",
+   "bytes": 5456,
+   "sha1": "6857b532be20129b62c3c417cdd37979466ad62f"
+  },
+  {
+   "path": "data/themes/exkaiser.json",
+   "kind": "themes",
+   "bytes": 3099,
+   "sha1": "287bc4e01e93adf08dbc37c37c62ee78f590f2f5"
+  },
+  {
+   "path": "data/themes/fighbird.json",
+   "kind": "themes",
+   "bytes": 5350,
+   "sha1": "fe5e58d0f6550bd62228652a0fdaa794881a1d75"
+  },
+  {
+   "path": "data/themes/gaogaigar-final.json",
+   "kind": "themes",
+   "bytes": 10993,
+   "sha1": "19df84d99e69d304f412c879f2ec32736621a679"
+  },
+  {
+   "path": "data/themes/gaogaigar.json",
+   "kind": "themes",
+   "bytes": 6156,
+   "sha1": "745b2ed92afa005064830e6f569b4e2504478390"
+  },
+  {
+   "path": "data/themes/goldran.json",
+   "kind": "themes",
+   "bytes": 7429,
+   "sha1": "da903ab153999aa645c3a3142bb83558ce81ecab"
+  },
+  {
+   "path": "data/themes/j-decker.json",
+   "kind": "themes",
+   "bytes": 6418,
+   "sha1": "8f6f0fe5979431465a7b68ea0c7f13eec9d97e63"
+  },
+  {
+   "path": "data/themes/might-gaine.json",
+   "kind": "themes",
+   "bytes": 8589,
+   "sha1": "0dc89b55a8fd3c9ea198efe7b43d8b5b0e58beca"
+  },
+  {
+   "path": "data/videos.json",
+   "kind": "videos",
+   "bytes": 34247,
+   "sha1": "35e13c30980380dc853fdce61d74fe5fced8c3d2"
+  }
+ ]
+}
