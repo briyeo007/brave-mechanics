@@ -17,9 +17,23 @@ export const RIGHTS = {
 export const PLAYABLE = Object.keys(RIGHTS);
 
 export const VIDEO_KIND = {
-  op: '오프닝', ed: '엔딩', episode: '공식 본편', song: '주제가 음원·공연', transform: '변형', combine: '합체',
-  finisher: '필살기', final: '최종 합체', toy: '완구 변형·합체', promo: '공식 홍보·Blu-ray'
+  op: '오프닝', ed: '엔딩', episode: '공식 본편', song: '주제가 음원·공연', anime: '변형·합체 및 필살기', promo: '공식 홍보·Blu-ray'
 };
+
+// 로봇 영상은 「변형·합체 및 필살기」 한 가지로 통합했습니다(2026-12-02).
+// - 예전 분류(transform·combine·finisher·final)는 같은 항목으로 읽습니다.
+// - 완구 영상(toy)은 더 이상 보여 주지 않습니다(등록부의 removed 로 옮김). Supabase 문서를 아직 이전하지 않았어도 화면에서 빠집니다.
+export const UNIT_SCENE_KIND = 'anime';
+const LEGACY_SCENE_KINDS = new Set(['transform', 'combine', 'finisher', 'final']);
+const HIDDEN_KINDS = new Set(['toy']);
+export const isSceneKind = (k) => k === UNIT_SCENE_KIND || LEGACY_SCENE_KINDS.has(k);
+
+/** 등록부 항목 정리: 완구 영상은 빼고, 예전 로봇 영상 분류는 「변형·합체 및 필살기」로 맞춥니다. 원본은 바꾸지 않습니다. */
+export function normalizeVideos(list) {
+  return (list || [])
+    .filter((v) => v && !HIDDEN_KINDS.has(v.kind))
+    .map((v) => (LEGACY_SCENE_KINDS.has(v.kind) ? { ...v, kind: UNIT_SCENE_KIND, legacyKind: v.kind } : v));
+}
 export const VIDEO_LANG = { ko: '한국어판', ja: '일본어판' };
 
 export const isPlayable = (v) => !!(v && YT_ID.test(v.id || '') && PLAYABLE.includes(v.rights) && v.available !== 'gone');
@@ -30,19 +44,21 @@ let indexP;
 export function getVideoIndex() {
   indexP ||= loadJSON('data/videos.json')
     .then((d) => {
-      const list = (d.videos || []).filter((v) => YT_ID.test(v.id || ''));
+      const list = normalizeVideos(d.videos).filter((v) => YT_ID.test(v.id || ''));
       const bySeries = new Map();
       const byUnit = new Map();
       const byTheme = new Map();
       for (const v of list) {
         const push = (m, k) => (m.get(k) || m.set(k, []).get(k)).push(v);
         push(bySeries, v.series);
-        if (v.target?.type === 'unit') push(byUnit, v.target.unit);
+        if (v.target?.type === 'unit' && isSceneKind(v.kind)) push(byUnit, v.target.unit);
         if (v.target?.type === 'theme') push(byTheme, `${v.series}:${v.target.version}:${v.target.theme}`);
       }
       // 주제가별 정렬: 지정(primary) → 실제 방영 영상 → 공식 음원
       const rank = (v) => (v.primary ? 0 : v.kind === 'song' ? 2 : 1);
       for (const l of byTheme.values()) l.sort((a, b) => rank(a) - rank(b));
+      // 로봇별: 지정(primary) 영상을 먼저, 나머지는 등록 순서
+      for (const l of byUnit.values()) l.sort((a, b) => (b.primary ? 1 : 0) - (a.primary ? 1 : 0));
       return { list, bySeries, byUnit, byTheme };
     })
     .catch(() => ({ list: [], bySeries: new Map(), byUnit: new Map(), byTheme: new Map(), failed: true }));
@@ -112,11 +128,11 @@ export function videoCard(v, { label = '', empty = '영상 미등록', showTitle
 }
 
 /**
- * 주제가용 링크 카드: 썸네일·중앙 재생 버튼·제목을 누르면 YouTube 영상 페이지가 새 탭으로 열립니다.
+ * 링크 카드(주제가·로봇 「변형·합체 및 필살기」 영상): 썸네일·중앙 재생 버튼·제목을 누르면 YouTube 영상 페이지가 새 탭으로 열립니다.
  * (검색 결과가 아닌 watch?v= 주소로만 연결)
  */
-export function videoLinkCard(v, { label = '' } = {}) {
-  if (!isPlayable(v)) return videoCard(null, { label, empty: '영상 미등록' });
+export function videoLinkCard(v, { label = '', empty = '영상 미등록' } = {}) {
+  if (!isPlayable(v)) return videoCard(null, { label, empty });
   const r = RIGHTS[v.rights];
   const url = watchUrl(v.id);
   const title = label ? `${label} — ${v.title}` : v.title;

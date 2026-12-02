@@ -267,6 +267,18 @@ body.nav-open .adm-nav { transform: none; box-shadow: var(--shadow); }
 .refs-panel { margin-top: 1.5rem; display: grid; gap: .8rem; }
 
 /* ---------- 영상 ---------- */
+/* 로봇 편집: 변형·합체 및 필살기 영상 */
+.vid-panel { grid-template-columns: minmax(0, 1fr) !important; margin-top: 1rem; }
+.vid-head h3 { margin: 0 0 .3rem; }
+.vid-head p { margin: 0 0 .6rem; }
+.vid-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
+.vid-item { display: grid; gap: .6rem; padding: .6rem; border: 1px solid var(--line-2); border-radius: 10px; background: var(--bg-2); }
+@media (min-width: 560px) { .vid-item { grid-template-columns: 200px minmax(0, 1fr); align-items: start; } }
+.vid-thumb { max-width: none; aspect-ratio: 16 / 9; }
+.vid-thumb img { height: 100%; object-fit: cover; }
+.vid-info { display: grid; gap: .3rem; min-width: 0; }
+.vid-info strong { overflow-wrap: anywhere; }
+.vid-info .btn { min-height: 44px; }
 .quick-add { margin-bottom: 1rem; display: grid; gap: .6rem; }
 .quick-add h3 { margin: 0; }
 .yt-preview { position: relative; display: block; max-width: 420px; border-radius: 10px; overflow: hidden; border: 1px solid var(--line-2); }
@@ -344,7 +356,7 @@ body.nav-open .adm-nav { transform: none; box-shadow: var(--shadow); }
 .toast-ok { border-color: rgba(74, 222, 128, .55); }
 .toast-error { border-color: rgba(255, 107, 107, .7); color: #ffe1e1; }
 @keyframes toast-in { from { transform: translateY(8px); opacity: 0; } }
-.adm-dialog { border: 1px solid var(--line-2); border-radius: 14px; background: var(--panel); color: var(--text); padding: 1.2rem; width: min(520px, calc(100vw - 1.2rem)); max-height: calc(100dvh - 1.2rem); overflow-y: auto; box-shadow: var(--shadow); }
+.adm-dialog { border: 1px solid var(--line-2); border-radius: 14px; background: var(--panel); color: var(--text); padding: 1.2rem; width: min(520px, calc(100vw - 1.2rem)); max-height: calc(100dvh - 1.2rem); overflow-y: auto; scroll-padding-bottom: 5rem; box-shadow: var(--shadow); }
 .adm-dialog.dlg-wide { width: min(860px, calc(100vw - 1.2rem)); }
 .adm-dialog::backdrop { background: rgba(0, 0, 0, .65); }
 .dlg-title { margin: 0 0 .8rem; font-size: 1.15rem; }

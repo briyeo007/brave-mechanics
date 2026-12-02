@@ -5,7 +5,7 @@ import {
   sourceRefs, unregistered, unitCard, loading, errorState, fetchErrorHint, badgeVerif
 } from '../core/ui.js';
 import { imageSlot, isUsable, setupLightbox, galleryGrid } from '../core/media.js';
-import { getVideoIndex, videoCard, setupVideos, VIDEO_KIND, VIDEO_LANG } from '../core/video.js';
+import { getVideoIndex, videoLinkCard, setupVideos, VIDEO_LANG } from '../core/video.js';
 import { buildScene, applyState } from '../core/scene.js';
 
 renderShell('units');
@@ -40,15 +40,6 @@ try {
   const refSrc = (unit.sources || []).map((r) => sources.get(r.id)).filter((x) => x?.url);
   const refDoc = refSrc.find((x) => x.id.startsWith('namu-')) || refSrc[0];
   const ref = refDoc ? { url: refDoc.url, label: `${refDoc.publisher || '출처'}에서 원작 이미지 보기` } : null;
-  const isCombo = unit.isCombination || unit.role === 'combination';
-  const isFinal = isCombo && !units.some((u) => (u.members || []).some((m) => m.unit === unit.id));
-  const wanted = [
-    ['transform', '변형 영상', (unit.forms || []).length > 1],
-    ['combine', '합체 영상', isCombo],
-    ['final', '최종 합체 영상', isCombo && isFinal && (unit.members || []).length > 1],
-    ['finisher', '필살기 영상', (unit.weapons || []).some((w) => w.finisher)],
-    ['toy', '완구 변형·합체 영상', true]
-  ].filter((x) => x[2]);
 
   setMeta(`${t(unit.name)}${unit.name.ja ? ` (${unit.name.ja})` : ''}`, `${t(unit.name)} — ${t(unit.summary)}`);
 
@@ -110,7 +101,7 @@ try {
     <a href="#structure">합체 구조</a>
     <a href="#guides">가이드</a>
     <a href="#toy">애니 vs 완구</a>
-    <a href="#videos">영상 <span class="count">${unitVideos.length}</span></a>
+    <a href="#videos">변형·합체·필살기 영상 <span class="count">${unitVideos.length}</span></a>
     <a href="#related">관련 로봇</a>
     <a href="#sources">출처</a>
   </nav>
@@ -224,24 +215,15 @@ try {
   </section>
 
   <section class="container section" id="videos">
-    <header class="section-head"><p class="kicker mono">F2 · VIDEOS</p><h2>영상</h2>
-      <p class="muted">권리자 공식 채널 등 재생이 허용된 YouTube 영상만 이 페이지 안에서 재생합니다. 외부 재생이 막힌 영상은 「YouTube에서 보기」로 열립니다.</p></header>
+    <header class="section-head"><p class="kicker mono">F2 · ANIME SCENES</p><h2>변형·합체 및 필살기 영상</h2>
+      <p class="muted">원작 애니메이션의 변형·합체·무기·필살기 장면을 모은 YouTube 영상입니다. 누르면 YouTube 새 탭에서 열립니다. 완구·프라모델·게임·팬메이드 영상은 싣지 않습니다.</p></header>
     ${
       unitVideos.length
         ? `<div class="video-grid">${unitVideos
-            .map((v) => `<div class="video-item"><div class="card-tags"><span class="tag">${esc(VIDEO_KIND[v.kind] || v.kind)}</span><span class="tag tag-muted">${esc(VIDEO_LANG[v.lang] || '')}</span></div>${videoCard(v)}</div>`)
+            .map((v) => `<div class="video-item"><div class="card-tags"><span class="tag">원작 애니메이션</span>${v.lang ? `<span class="tag tag-muted">${esc(VIDEO_LANG[v.lang] || v.lang)}</span>` : ''}</div>${videoLinkCard(v)}</div>`)
             .join('')}</div>`
-        : ''
+        : `<p class="video-none">${unregistered('영상 미등록')}</p>`
     }
-    <div class="table-wrap"><table class="compare-table media-coverage">
-      <caption class="sr-only">영상 등록 현황</caption>
-      <tbody>${wanted
-        .map(([k, l]) => {
-          const n = unitVideos.filter((v) => v.kind === k).length;
-          return `<tr><th scope="row">${esc(l)}</th><td>${n ? `<strong class="mono">${n}</strong>` : unregistered('미등록 · 공식 영상 확인 안 됨')}</td></tr>`;
-        })
-        .join('')}</tbody>
-    </table></div>
   </section>
 
   <section class="container section" id="related">

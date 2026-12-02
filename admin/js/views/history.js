@@ -2,7 +2,7 @@
 import { h, toast, busy, ask, fmtTime, add } from '../kit.js';
 import { revisions, revisionContent, saveDoc, getDoc, unpublish, statusMap, publishedContent } from '../store.js';
 
-const ACTION = { save: '저장', import: '가져오기', restore: '되살리기', delete: '삭제', publish: '게시', unpublish: '게시 취소' };
+const ACTION = { save: '저장', import: '가져오기', restore: '되살리기', delete: '삭제', publish: '게시', unpublish: '게시 취소', migrate: '기준 변경', backup: '백업' };
 
 export default async function (view, params, { go }) {
   const status = await statusMap();
@@ -38,7 +38,7 @@ export default async function (view, params, { go }) {
     h('table', { class: 'adm-table' },
       h('thead', {}, h('tr', {}, h('th', {}, '시각'), h('th', {}, '동작'), h('th', {}, '문서'), h('th', {}, '메모'), h('th', {}, ''))),
       h('tbody', {}, revs.map((r) => {
-        const hasContent = ['save', 'import', 'restore', 'delete'].includes(r.action);
+        const hasContent = ['save', 'import', 'restore', 'delete', 'migrate', 'backup'].includes(r.action);
         const viewBtn = hasContent ? h('button', { type: 'button', class: 'btn btn-sm btn-ghost' }, '보기') : null;
         const restoreBtn = hasContent ? h('button', { type: 'button', class: 'btn btn-sm' }, '이 내용으로 되살리기') : null;
         viewBtn?.addEventListener('click', () => busy(viewBtn, async () => showJson(`${r.path} · ${fmtTime(r.created_at)}`, await revisionContent(r.id))));

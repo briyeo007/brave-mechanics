@@ -1,6 +1,9 @@
 // 주제가·영상 관리: data/videos.json 의 videos[]
 // YouTube 주소만 붙여 넣으면 영상 ID·제목·채널을 읽어 채우고, 연결할 곳(곡·로봇)을 고르면 됩니다.
+// 로봇에 연결하는 영상은 「변형·합체 및 필살기」(kind: anime) 한 가지입니다. 로봇 편집 화면에서도 바로 추가할 수 있습니다.
 import { h, today, ask, busy, DUB_LABEL, userError } from '../kit.js';
+import { parseYouTube, oembed, YT_ID } from '../youtube.js';
+import { UNIT_KIND, LEGACY_KIND } from '../unitvideos.js';
 import { getDoc, themesPath, seriesPath } from '../store.js';
 import { collectionPage } from '../page.js';
 import { pickSeries, nameOf, seriesTop } from './common.js';
@@ -18,35 +21,12 @@ const RIGHTS = {
   user_designated: '직접 지정한 영상 (권리 확인 안 됨)',
   unofficial: '개인 업로드 (권리 확인 안 됨)'
 };
-const KIND = { op: '오프닝', ed: '엔딩', song: '주제가 음원·공연', episode: '공식 본편', transform: '변형 장면', combine: '합체 장면', finisher: '필살기 장면', final: '최종 합체', toy: '완구 변형·합체', promo: '공식 홍보·Blu-ray' };
+const KIND = { op: '오프닝', ed: '엔딩', song: '주제가 음원·공연', episode: '공식 본편', [UNIT_KIND]: '변형·합체 및 필살기 (로봇)', promo: '공식 홍보·Blu-ray' };
+/** 종류 메뉴: 예전 분류 값이면 그 값도 보여 주어 그대로 저장되게 합니다(데이터 보존). */
+const kindOptions = (v) => (v?.kind && LEGACY_KIND[v.kind] ? { ...KIND, [v.kind]: `${LEGACY_KIND[v.kind]} (예전 분류)` } : KIND);
+const KIND_LABEL = { ...KIND, ...LEGACY_KIND };
 const LANG = { ko: '한국어판', ja: '일본어판' };
-const YT_ID = /^[A-Za-z0-9_-]{11}$/;
 const THEME_KIND = { op: '오프닝', ed: '엔딩', theme: '주제곡' };
-
-export function parseYouTube(input) {
-  const s = (input || '').trim();
-  if (YT_ID.test(s)) return { id: s };
-  let u;
-  try { u = new URL(s); } catch { return null; }
-  const host = u.hostname.replace(/^(www|m|music)\./, '');
-  let id = null;
-  if (host === 'youtu.be') id = u.pathname.slice(1, 12);
-  else if (host === 'youtube.com' || host === 'youtube-nocookie.com') id = u.searchParams.get('v') || (u.pathname.match(/^\/(?:embed|shorts|live|v)\/([A-Za-z0-9_-]{11})/) || [])[1];
-  if (!id || !YT_ID.test(id)) return null;
-  const t = u.searchParams.get('t') || u.searchParams.get('start');
-  return { id, start: t ? parseInt(t, 10) || undefined : undefined };
-}
-
-async function oembed(id) {
-  try {
-    const r = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(`https://www.youtube.com/watch?v=${id}`)}`);
-    if (!r.ok) return { ok: false, status: r.status };
-    const j = await r.json();
-    return { ok: true, title: j.title, channel: j.author_name };
-  } catch {
-    return { ok: null };
-  }
-}
 
 /** 작품의 연결 대상 목록: 곡(판별)·로봇·작품 영상 탭 */
 async function targetOptions(seriesId) {
@@ -58,14 +38,14 @@ async function targetOptions(seriesId) {
   out.push({ value: JSON.stringify({ type: 'series' }), label: '작품 페이지 「영상·이미지」 탭' });
   const s = await getDoc(seriesPath(seriesId), { optional: true });
   const pd = s?.overview?.primaryDub;
-  for (const u of s?.units || []) out.push({ value: JSON.stringify({ type: 'unit', unit: u.id }), label: `로봇 · ${nameOf(u, pd)}` });
+  for (const u of s?.units || []) out.push({ value: JSON.stringify({ type: 'unit', unit: u.id }), label: `로봇 · ${nameOf(u, pd)} (변형·합체 및 필살기)`, kind: UNIT_KIND });
   return out;
 }
 
 /** 연결 대상 선택: 원래 값과 같으면 원래 객체를 그대로 돌려줍니다(필드 순서 보존). */
 const targetField = (options) => ({
   k: 'target', label: '어디에 연결할까요?', type: 'custom', wide: true,
-  hint: '곡을 고르면 홈페이지 주제가 카드에, 로봇을 고르면 로봇 페이지에 영상이 나옵니다.',
+  hint: '곡을 고르면 홈페이지 주제가 카드에, 로봇을 고르면 로봇 페이지 「변형·합체 및 필살기 영상」에 나옵니다.',
   make: (def, v) => {
     const cur = v ? JSON.stringify({ type: v.type, ...(v.version ? { version: v.version } : {}), ...(v.theme ? { theme: v.theme } : {}), ...(v.unit ? { unit: v.unit } : {}) }) : '';
     const list = [...options];
@@ -91,13 +71,13 @@ const urlField = {
   }
 };
 
-export const videoFields = (targets, isNew) => [
+export const videoFields = (targets, isNew, v) => [
   { section: '영상' },
   isNew ? urlField : null,
   { k: 'title', label: '영상 제목', type: 'text', placeholder: 'YouTube 주소를 넣으면 자동으로 채워집니다' },
   { k: 'channel', label: '올린 채널', type: 'text' },
   targetField(targets),
-  { k: 'kind', label: '영상 종류', type: 'select', options: KIND, required: true },
+  { k: 'kind', label: '영상 종류', type: 'select', options: kindOptions(v), required: true, hint: '로봇을 고르면 「변형·합체 및 필살기」로 자동 저장됩니다. 원작 애니메이션 장면만 등록하고 완구·프라모델·게임·팬메이드 영상은 넣지 않습니다.' },
   { k: 'lang', label: '언어', type: 'select', options: LANG, required: true, hint: '한국어판은 화면의 한국어 제목 로고·가사 자막·크레디트와 설명란(방송사·가수)으로 확인한 경우에만 고릅니다.' },
   { k: 'rights', label: '권리 상태', type: 'select', options: RIGHTS, required: true },
   { k: 'primary', label: '이 곡의 대표 영상으로 맨 앞에 보여 주기', type: 'bool', wide: true },
@@ -147,17 +127,17 @@ export default async function (view, params, { go }) {
     cardOf: (v) => ({
       title: v.title || v.id,
       sub: targets.find((t) => { try { const o = JSON.parse(t.value); return o.type === v.target?.type && (o.theme || o.unit || '') === (v.target?.theme || v.target?.unit || '') && (o.version || '') === (v.target?.version || ''); } catch { return false; } })?.label || '',
-      tags: [PROTECTED[v.id] ? '★ 지정 영상' : '', LANG[v.lang], KIND[v.kind], v.primary ? '대표' : '', v.available === 'gone' ? '재생 불가' : '', /unofficial|user_designated/.test(v.rights) ? '권리 미확인' : ''],
+      tags: [PROTECTED[v.id] ? '★ 지정 영상' : '', LANG[v.lang], KIND_LABEL[v.kind] || v.kind, v.primary ? '대표' : '', v.available === 'gone' ? '재생 불가' : '', /unofficial|user_designated/.test(v.rights) ? '권리 미확인' : ''],
       img: YT_ID.test(v.id) ? thumb(v.id) : null
     }),
     searchText: (v) => `${v.id} ${v.title} ${v.channel}`,
     scope: (v) => v.series === s.id || v.series === '*',
     filters: [
       { label: '언어', options: LANG, test: (v, x) => v.lang === x },
-      { label: '종류', options: KIND, test: (v, x) => v.kind === x }
+      { label: '종류', options: KIND, test: (v, x) => v.kind === x || (x === UNIT_KIND && !!LEGACY_KIND[v.kind] && v.kind !== 'toy') }
     ],
     listNote: '한 곡에 영상이 여러 개면 「대표」 → 방영 영상 → 공식 음원 순으로 보여 줍니다.',
-    fields: (v, { isNew }) => videoFields(targets, isNew),
+    fields: (v, { isNew }) => videoFields(targets, isNew, v),
     newItem: () => {
       const p = JSON.parse(sessionStorage.getItem('bm-new-video') || '{}');
       sessionStorage.removeItem('bm-new-video');
@@ -171,7 +151,10 @@ export default async function (view, params, { go }) {
       if (!YT_ID.test(v.id || '')) throw userError('YouTube 주소를 확인해 주세요.');
       // 곡을 골랐으면 종류·언어를 곡에 맞춰 줍니다
       const t = targets.find((o) => { try { return JSON.stringify(JSON.parse(o.value)) === JSON.stringify(v.target); } catch { return false; } });
-      if (isNew && t?.kind) { if (t.kind !== 'theme') v.kind = t.kind; v.lang = t.lang; }
+      if (isNew && t?.kind) { if (t.kind !== 'theme') v.kind = t.kind; if (t.lang) v.lang = t.lang; }
+      // 로봇에 연결한 영상은 「변형·합체 및 필살기」로 저장합니다(예전 분류 값은 손대지 않음)
+      if (v.target?.type === 'unit' && !LEGACY_KIND[v.kind]) v.kind = UNIT_KIND;
+      if (v.target?.type !== 'unit' && v.kind === UNIT_KIND) throw userError('「변형·합체 및 필살기」 영상은 로봇에 연결해 주세요.');
       if (isNew && doc.videos.some((x) => x.id === v.id && JSON.stringify(x.target) === JSON.stringify(v.target))) throw userError('같은 곳에 같은 영상이 이미 있습니다.');
       if (prev && PROTECTED[prev.id] && JSON.stringify(prev.target) !== JSON.stringify(v.target)) throw userError(`「${PROTECTED[prev.id]}」는 직접 지정한 영상이라 연결할 곳을 바꿀 수 없습니다.`);
     },

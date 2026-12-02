@@ -2,7 +2,7 @@ import { loadJSON, getAllUnits, getSeriesList } from '../core/data.js';
 import { t, label, LABELS } from '../core/i18n.js';
 import { renderShell, setMeta, esc, tx, badgeBasis, badgeVerif, loading, fetchErrorHint } from '../core/ui.js';
 import { LICENSE_LABEL } from '../core/media.js';
-import { RIGHTS, VIDEO_KIND, watchUrl } from '../core/video.js';
+import { RIGHTS, VIDEO_KIND, watchUrl, normalizeVideos } from '../core/video.js';
 
 renderShell('sources');
 setMeta('출처 및 자료 기준', '데이터 출처 목록과 정보 표기 기준');
@@ -11,6 +11,14 @@ loading(root);
 
 try {
   const [{ sources }, units, series, vids] = await Promise.all([loadJSON('data/sources.json'), getAllUnits(), getSeriesList(), loadJSON('data/videos.json').catch(() => ({ videos: [] }))]);
+  // 같은 영상이 여러 로봇에 연결돼 있으면 한 줄로 묶습니다. 완구 영상은 목록에서 빠집니다.
+  const unitName = (id) => t(units.find((u) => u.id === id)?.name) || id;
+  const videoRows = [];
+  for (const v of normalizeVideos(vids.videos)) {
+    const prev = videoRows.find((x) => x.id === v.id && x.kind === v.kind && x.series === v.series);
+    if (prev && v.target?.type === 'unit') { prev.units.push(v.target.unit); continue; }
+    videoRows.push({ ...v, units: v.target?.type === 'unit' ? [v.target.unit] : [] });
+  }
   const regs = await Promise.all(series.map((x) => (x.imagesFile ? loadJSON(x.imagesFile).catch(() => null) : null)));
   const images = regs.flatMap((r) => (r?.images || []).map((i) => ({ ...i, series: r.series })));
   const sTitle = (id) => (id === '*' ? '공통' : t(series.find((x) => x.id === id)?.title) || id);
@@ -76,7 +84,7 @@ try {
         <li>영상과 음원은 내려받거나 저장하지 않고 YouTube 임베드로만 재생합니다. 권리자·제조사·레이블 공식 채널 영상을 우선하며, 사용자가 지정한 영상은 '권리 확인 안 됨'으로 표시합니다. 외부 재생이 막힌 영상은 YouTube로 연결만 합니다.</li>
         <li>2차 자료(위키 등)만으로 등록된 정보는 1차 자료와의 대조가 끝날 때까지 '확인 중' 상태를 유지합니다.</li>
       </ul>
-      <p class="muted small">수록 작품 ${series.length}개 · 등록 기체 ${units.length}기 · 등록 출처 ${sources.length}건 · 이미지 ${images.length}장 · 영상 ${vids.videos.length}편</p>
+      <p class="muted small">수록 작품 ${series.length}개 · 등록 기체 ${units.length}기 · 등록 출처 ${sources.length}건 · 이미지 ${images.length}장 · 영상 ${new Set(videoRows.map((v) => v.id)).size}편</p>
     </div>
   </section>
 
@@ -96,13 +104,13 @@ try {
 
   <section class="container section" id="video-credits">
     <header class="section-head"><p class="kicker mono">06 · VIDEO SOURCES</p><h2>영상 출처·권리 상태</h2>
-      <p class="muted">2026-12-01 YouTube에서 존재·채널·외부 재생 가능 여부를 확인했습니다. 재생 위치(초)는 확인하지 않아 적지 않았습니다.</p></header>
+      <p class="muted">2026-12-01·02 YouTube에서 존재·채널·재생 가능 여부를 확인했습니다. 로봇의 「변형·합체 및 필살기」 영상은 영상 장면 캡처로 원작 애니메이션 장면인지 확인했고, 장면 시작 시각은 영상 설명란에 적힌 것만 메모에 옮겼습니다. 완구 영상은 2026-12-02부터 싣지 않습니다.</p></header>
     <div class="table-wrap"><table class="compare-table">
-      <thead><tr><th scope="col">작품</th><th scope="col">종류</th><th scope="col">제목</th><th scope="col">채널</th><th scope="col">권리 상태</th><th scope="col">외부 재생</th></tr></thead>
-      <tbody>${vids.videos
+      <thead><tr><th scope="col">작품</th><th scope="col">종류</th><th scope="col">제목</th><th scope="col">연결 로봇</th><th scope="col">채널</th><th scope="col">권리 상태</th><th scope="col">외부 재생</th></tr></thead>
+      <tbody>${videoRows
         .map((v) => `<tr><td>${esc(sTitle(v.series))}</td><td>${esc(VIDEO_KIND[v.kind] || v.kind)}</td>
-          <td><a href="${watchUrl(v.id)}" target="_blank" rel="noopener noreferrer">${esc(v.title)} ↗</a></td><td>${esc(v.channel)}</td>
-          <td>${esc(RIGHTS[v.rights]?.label || v.rights)}</td><td>${v.embed === 'ok' ? '가능' : v.embed === 'blocked' ? '<span class="unreg">제한</span>' : '확인 중'}</td></tr>`)
+          <td><a href="${watchUrl(v.id)}" target="_blank" rel="noopener noreferrer">${esc(v.title)} ↗</a></td><td>${v.units.length ? esc(v.units.map(unitName).join(', ')) : '—'}</td><td>${esc(v.channel)}</td>
+          <td>${esc(RIGHTS[v.rights]?.label || v.rights)}</td><td>${v.kind === 'anime' ? '새 탭 링크' : v.embed === 'ok' ? '가능' : v.embed === 'blocked' ? '<span class="unreg">제한</span>' : '확인 중'}</td></tr>`)
         .join('')}</tbody>
     </table></div>
   </section>`;

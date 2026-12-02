@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "files": [
   {
    "path": "data/guides/battle-bomber-structure.json",
@@ -400,8 +400,8 @@
   {
    "path": "data/videos.json",
    "kind": "videos",
-   "bytes": 34247,
-   "sha1": "35e13c30980380dc853fdce61d74fe5fced8c3d2"
+   "bytes": 170699,
+   "sha1": "177e7cb0d21c9c50bb06d35f4058d68e78eab23d"
   }
  ]
 }

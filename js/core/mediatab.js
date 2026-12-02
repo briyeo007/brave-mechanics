@@ -1,22 +1,41 @@
 // 작품 상세의 「영상·이미지」 탭
 // - 한국어판/일본어판/전체 전환 (영상 언어 필터)
-// - 종류별 영상(오프닝·엔딩·변형·합체·필살기·최종 합체·완구·홍보)과 등록 현황표
+// - 종류별 영상(오프닝·엔딩·변형·합체 및 필살기·홍보)과 등록 현황표
+// - 로봇 영상은 「변형·합체 및 필살기」 하나로 통합. 여러 로봇에 연결된 같은 영상은 한 번만 보여 주고 로봇 이름을 모두 붙입니다.
 // - 사용 권한이 확인된 이미지 갤러리(확대·이전/다음), 권한 미확인 자료는 출처 링크만
 import { esc, tx, unregistered } from './ui.js';
 import { videoCard, videoLinkCard, VIDEO_KIND, VIDEO_LANG, isPlayable } from './video.js';
 import { galleryGrid, isUsable, SUBJECT_LABEL } from './media.js';
 
-const ORDER = ['episode', 'op', 'ed', 'song', 'transform', 'combine', 'finisher', 'final', 'toy', 'promo'];
+const ORDER = ['episode', 'op', 'ed', 'song', 'anime', 'promo'];
 const SUBJECT = SUBJECT_LABEL;
 
 function targetLabel(v, unitName) {
+  if (v.units?.length) return v.units.map(unitName).join(' · ');
   if (v.target?.type === 'unit') return unitName(v.target.unit);
   if (v.series === '*') return '용자 시리즈 공통';
   return '';
 }
 
+/** 로봇 영상(anime)은 같은 YouTube 영상을 한 장으로 묶습니다. */
+function mergeUnitVideos(list) {
+  const out = [];
+  const seen = new Map();
+  for (const v of list) {
+    if (v.kind !== 'anime' || v.target?.type !== 'unit') { out.push(v); continue; }
+    const m = seen.get(v.id);
+    if (m) { if (!m.units.includes(v.target.unit)) m.units.push(v.target.unit); continue; }
+    const item = { ...v, units: [v.target.unit] };
+    seen.set(v.id, item);
+    out.push(item);
+  }
+  return out;
+}
+
 export function renderMediaTab({ seriesId, videos, detail, unitName }) {
-  const list = (videos || []).filter(isPlayable);
+  const all = (videos || []).filter(isPlayable);
+  const list = mergeUnitVideos(all);
+  const unitsWithVideo = new Set(all.filter((v) => v.kind === 'anime' && v.target?.type === 'unit').map((v) => v.target.unit));
   const byKind = Object.fromEntries(ORDER.map((k) => [k, list.filter((v) => v.kind === k)]));
   const imgs = (detail?.media?.images || []).filter(isUsable);
   const refs = detail?.media?.refs || [];
@@ -30,12 +49,9 @@ export function renderMediaTab({ seriesId, videos, detail, unitName }) {
     ['한국어판 오프닝·엔딩', count('op', 'ko') + count('ed', 'ko')],
     ['한국어판 공식 음원', count('song', 'ko')],
     ['일본어판 오프닝·엔딩', count('op', 'ja') + count('ed', 'ja')],
-    ['로봇 변형 영상', count('transform')],
-    ['로봇 합체 영상', count('combine')],
-    ['필살기 영상', count('finisher')],
-    ['최종 합체 영상', count('final')],
-    ['완구 변형·합체 영상', count('toy')],
-        ['공식 홍보·Blu-ray 영상', count('promo')],
+    ['변형·합체 및 필살기 영상 (원작 애니메이션)', count('anime')],
+    ['영상이 있는 로봇', `${unitsWithVideo.size} / ${nUnits}`],
+    ['공식 홍보·Blu-ray 영상', count('promo')],
     ['원작 이미지 (사용 권한 확인)', imgs.length],
     ['이미지가 있는 로봇', `${unitsWithImg.size} / ${nUnits}`],
     ['이미지가 있는 인물', `${charsWithImg.size} / ${nChars}`]
@@ -53,7 +69,7 @@ export function renderMediaTab({ seriesId, videos, detail, unitName }) {
             <div class="card-tags"><span class="tag">${esc(VIDEO_LANG[v.lang] || v.lang || '')}</span>${
               targetLabel(v, unitName) ? `<span class="tag tag-muted">${esc(targetLabel(v, unitName))}</span>` : ''
             }</div>
-            ${v.target?.type === 'theme' ? videoLinkCard(v) : videoCard(v)}
+            ${v.target?.type === 'theme' || v.kind === 'anime' ? videoLinkCard(v) : videoCard(v)}
           </div>`
         )
         .join('')}</div>
@@ -104,7 +120,7 @@ export function renderMediaTab({ seriesId, videos, detail, unitName }) {
     <aside class="note small">
       이미지는 <strong>원작 애니메이션</strong>의 작중 장면과 공식 애니메이션 설정화만 싣습니다. 완구(DX·SMP·프라모델)·피규어 사진, 팬아트, AI 생성 이미지, 게임 화면, 원작과 디자인이 다른 이미지는 쓰지 않습니다.
       원작 이미지의 권리는 저작권자(선라이즈 등)에게 있으며, 이용 허락이 확인된 것만 게시합니다. 아래 링크에서 원작 이미지를 볼 수 있습니다.
-      영상 목록의 「완구 변형·합체」는 제조사 공식 영상으로, 원작 애니메이션과 구조가 다를 수 있습니다.
+      「변형·합체 및 필살기」 영상은 원작 애니메이션 장면을 모은 YouTube 영상만 싣고, 완구·프라모델·피규어·게임·팬메이드 영상은 싣지 않습니다. 누르면 YouTube 새 탭에서 열립니다.
     </aside>
   </div>`;
 }

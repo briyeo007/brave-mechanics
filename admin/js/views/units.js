@@ -3,6 +3,7 @@ import { tKo, evidenceFields, sourcesField, checkId, makeId, BASIS, VERIF, userE
 import { seriesPath } from '../store.js';
 import { collectionPage } from '../page.js';
 import { imagePanel, loadImages, thumbMap } from '../media.js';
+import { unitVideoPanel } from '../unitvideos.js';
 import { pickSeries, editCtx, allUnitIds, nameOf, seriesTop, sideAccent, SIDE, UNIT_ROLE, FORM_KIND } from './common.js';
 
 const SPEC_KEYS = { height: '전고(키)', weight: '중량', speed: '속도', flight: '비행 속도', jump: '도약력', power: '출력', length: '전장(길이)', width: '전폭' };
@@ -151,8 +152,11 @@ export default async function (view, params, { go }) {
       if (isNew) checkId(u.id, [...others, ...doc.units.map((x) => x.id)]);
       for (const m of u.members || []) if (m.unit === u.id) throw userError('자기 자신을 합체 참여 로봇으로 넣을 수 없습니다.');
     },
-    panels: (u, { isNew }) => (isNew ? null : imagePanel({ seriesId: s.id, type: 'unit', id: u.id, name: nameOf(u, ctx.primaryDub) })),
-    notice: (u, { isNew }) => (isNew ? '이름과 진영을 입력하고 「저장」하면 사진도 올릴 수 있습니다.' : null),
+    panels: (u, { isNew }) => (isNew ? null : [
+      imagePanel({ seriesId: s.id, type: 'unit', id: u.id, name: nameOf(u, ctx.primaryDub) }),
+      unitVideoPanel({ seriesId: s.id, unitId: u.id, name: nameOf(u, ctx.primaryDub) })
+    ]),
+    notice: (u, { isNew }) => (isNew ? '이름과 진영을 입력하고 「저장」하면 사진과 변형·합체 및 필살기 영상도 넣을 수 있습니다.' : null),
     previewUrl: (u) => `../unit.html?id=${encodeURIComponent(u.id)}`,
     emptyText: '아직 등록된 로봇이 없습니다.'
   });
