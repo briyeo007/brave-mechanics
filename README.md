@@ -279,6 +279,7 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 | unit | `nameBasis: "estimate"` | 국내 표기가 없어 영문명을 음역한 경우 |
 | unit·character | `nameUser` | 사용자 지정 한국어 대표 명칭 `{ ko }`. 방영판 이름(`primaryDub`)보다 먼저 쓰고, 원래 `name.ko`는 `name.koOrig`(원작 기준 보조 명칭)로 함께 표시 |
 | video | `designatedUrl` · `designatedAt` | 사용자가 지정한 영상의 받은 주소·날짜(`rights: user_designated`와 함께). `startBasis: user`는 사용자가 지정한 시작 시각 |
+| video | `vtype` · `dub` · `caption` · `lang: und` | 영상 유형(anime/combine/transform/armed/weapon/skill/debut) · 더빙 구분(kbs/mbc/video/sbs/anibox/ja) · 표시 이름 · 언어 미확인. 정의: `js/core/videotypes.js` |
 | themes `korean.status` | `none` | 한국어판이 없다는 근거가 있을 때(예: 엑스카이저 국내 미수입) |
 
 ## 로봇 분류·합체 계보 (v6, 2026-12-02)

@@ -6,7 +6,8 @@ import { getSeriesList, getSeries, getAllUnits, getAllCharacters, getSourcesMap,
 import { t, label, LABELS } from '../core/i18n.js';
 import { renderShell, setMeta, esc, tx, emblem, evidence, sideTag, specTable, sourceRefs, unregistered, loading, errorState, fetchErrorHint } from '../core/ui.js';
 import { imageSlot, isUsable, setupLightbox, galleryGrid } from '../core/media.js';
-import { getVideoIndex, videoLinkCard, setupVideos, VIDEO_LANG } from '../core/video.js';
+import { getVideoIndex, videoLinkCard, setupVideos } from '../core/video.js';
+import { videoTypeLabel, dubLabel, isDesignated } from '../core/videotypes.js';
 import { buildScene, applyState } from '../core/scene.js';
 import { buildLineage, MEMBER_ROLES } from '../core/lineage.js';
 
@@ -34,7 +35,8 @@ try {
   const pilots = (unit.pilots || []).map((p) => charById.get(p)).filter(Boolean);
   const imgs = unit.images || {};
   const photos = (unit.gallery || []).filter((g) => isUsable(g) && g !== unit.images?.main);
-  const showVideos = L.showVideos(unit);
+  // 영상 영역: 합체 형태는 자동으로 보이고, 개별 로봇이라도 사용자 지정 영상이 있으면 보입니다(showVideos: false 면 숨김).
+  const showVideos = unit.showVideos === false ? false : L.showVideos(unit) || (vidx.byUnit.get(unit.id) || []).some(isDesignated);
   const unitVideos = showVideos ? vidx.byUnit.get(unit.id) || [] : [];
   const refSrc = (unit.sources || []).map((r) => sources.get(r.id)).filter((x) => x?.url);
   const refDoc = refSrc.find((x) => x.id.startsWith('namu-')) || refSrc[0];
@@ -217,7 +219,7 @@ try {
       </article>`).join('') + (unit.toyNote ? `<p class="note"><strong>완구 메모</strong> · ${tx(unit.toyNote)}</p>` : ''), '애니메이션 설정을 우선하며, 완구 구조는 별도로 구분해 표시합니다.') : ''}
 
   ${showVideos ? sec('videos', 'I · ANIME SCENES', '변형·합체 및 필살기 영상', unitVideos.length
-      ? `<div class="video-grid">${unitVideos.map((v) => `<div class="video-item"><div class="card-tags"><span class="tag">원작 애니메이션</span>${v.lang ? `<span class="tag tag-muted">${esc(VIDEO_LANG[v.lang] || v.lang)}</span>` : ''}${v.start ? `<span class="tag tag-muted mono">${Math.floor(v.start / 60)}:${String(v.start % 60).padStart(2, '0')}부터</span>` : ''}</div>${videoLinkCard(v)}</div>`).join('')}</div>`
+      ? `<div class="video-grid">${unitVideos.map((v) => `<div class="video-item"><div class="card-tags"><span class="tag">${esc(videoTypeLabel(v))}</span>${dubLabel(v) ? `<span class="tag tag-muted">${esc(dubLabel(v))}</span>` : ''}${isDesignated(v) ? '<span class="tag tag-muted">사용자 지정</span>' : ''}${v.start ? `<span class="tag tag-muted mono">${Math.floor(v.start / 60)}:${String(v.start % 60).padStart(2, '0')}부터</span>` : ''}</div>${videoLinkCard(v)}</div>`).join('')}</div>`
       : `<p class="video-none">${unregistered('영상 미등록')}</p>`, '원작 애니메이션의 변형·합체·무기·필살기 장면을 모은 YouTube 영상입니다. 누르면 YouTube 새 탭에서 열립니다(시작 시각이 있으면 그 위치부터).') : ''}
 
   ${sec('sources', 'J · REFERENCES', '이미지 및 정보 출처', `${sourceRefs(unit.sources, sources)}

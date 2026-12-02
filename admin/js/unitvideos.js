@@ -5,6 +5,7 @@
 import { h, put, toast, ask, busy, userError, tKo, today } from './kit.js';
 import { getDoc, saveDoc, seriesPath } from './store.js';
 import { buildLineage } from '../../js/core/lineage.js';
+import { VIDEO_TYPES, VIDEO_DUBS, videoTypeLabel, dubLabel } from '../../js/core/videotypes.js';
 import { parseYouTube, oembed, watchUrl, thumbUrl } from './youtube.js';
 
 export const VIDEOS_PATH = 'data/videos.json';
@@ -12,13 +13,16 @@ export const UNIT_KIND = 'anime';
 /** 예전 로봇 영상 분류. 화면에는 「변형·합체 및 필살기」로 묶어 보여 주고, 완구(toy)는 홈페이지에 나오지 않습니다. */
 export const LEGACY_KIND = { transform: '변형 장면', combine: '합체 장면', finisher: '필살기 장면', final: '최종 합체', toy: '완구 변형·합체' };
 const SCENE = new Set([UNIT_KIND, 'transform', 'combine', 'finisher', 'final']);
-const LANG = { ko: '한국어 더빙판', ja: '일본어 원작' };
+const LANG = { ko: '한국어', ja: '일본어', und: '언어 미확인' };
+const DUBS = { '': '판 미확인 / 해당 없음', ...VIDEO_DUBS };
 const RIGHTS = {
   unofficial: '개인 업로드 (권리 확인 안 됨)',
   official: '권리자 공식 채널',
   rights_holder_permitted: '권리자 허락 확인',
   user_designated: '직접 지정한 영상 (권리 확인 안 됨)'
 };
+/** 권리 메뉴에는 「직접 지정」을 빼고, 아래 「사용자 지정 영상으로 보호」 체크로 고릅니다. */
+const RIGHTS_MENU = Object.fromEntries(Object.entries(RIGHTS).filter(([k]) => k !== 'user_designated'));
 
 const isUnitOf = (v, unitId) => v?.target?.type === 'unit' && v.target.unit === unitId;
 /** 초 → 「분:초」 */
@@ -41,7 +45,11 @@ function videoDialog(v, { title, name, isNew }) {
     const tIn = txt(v.title, '영상 제목');
     const cIn = txt(v.channel, '올린 채널');
     const langIn = sel(LANG, v.lang || 'ja');
-    const rightsIn = sel(RIGHTS, v.rights || 'unofficial');
+    const rightsIn = sel(RIGHTS_MENU, v.rights && v.rights !== 'user_designated' ? v.rights : 'unofficial');
+    const vtypeIn = sel(VIDEO_TYPES, v.vtype || 'anime');
+    const dubIn = sel(DUBS, v.dub || '');
+    const capIn = txt(tKo(v.caption), '예: 첫 등장 및 변형 영상 (비우면 영상 유형)');
+    const protectIn = h('input', { type: 'checkbox', checked: v.rights === 'user_designated' });
     const noteIn = h('textarea', { class: 'input', rows: 3, placeholder: '예: 2:37부터 합체 장면 (설명란 기준)' });
     noteIn.value = tKo(v.note);
     const primaryIn = h('input', { type: 'checkbox', checked: !!v.primary });
@@ -67,8 +75,12 @@ function videoDialog(v, { title, name, isNew }) {
               h('label', { class: 'check' }, chkMatch, h('span', {}, `「${name}」이(가) 실제로 나오는 영상입니다.`))) : null,
             row('영상 제목', tIn),
             row('올린 채널', cIn),
-            row('음성', langIn),
+            row('영상 유형', vtypeIn),
+            row('표시 이름 (선택)', capIn, '홈페이지 영상 위 꼬리표에 영상 유형 대신 보여 줄 말. 비우면 영상 유형이 보입니다.'),
+            row('영상 언어', langIn),
+            row('더빙 구분', dubIn, '우선순위: 사용자 지정 → KBS → MBC → 비디오판 → 일본어 원작. 판을 확인하지 못했으면 「판 미확인」.'),
             row('권리 상태', rightsIn, '개인 업로드 영상은 홈페이지에 「권리 확인 안 됨」으로 표시됩니다.'),
+            h('label', { class: 'check' }, protectIn, h('span', {}, '사용자가 직접 지정한 영상으로 보호 (자동 교체 안 함 · 지울 때 로봇 이름 입력 · 개별 로봇이어도 영상 영역 표시)')),
             row('시작 시각 (분:초)', startIn, '이 로봇 장면이 시작되는 위치. 영상 설명란이나 직접 보고 확인한 경우에만 적습니다. 홈페이지에서 누르면 이 위치부터 재생됩니다.'),
             row('메모 (장면 위치 등)', noteIn, '영상 설명란이나 직접 본 내용으로 확인한 것만 적습니다.'),
             h('label', { class: 'check' }, primaryIn, h('span', {}, '이 로봇의 대표 영상으로 맨 앞에 보여 주기')),
@@ -89,7 +101,8 @@ function videoDialog(v, { title, name, isNew }) {
     dlg.addEventListener('close', () => {
       const ok = dlg.returnValue === 'ok';
       const out = ok ? {
-        title: tIn.value.trim(), channel: cIn.value.trim() || undefined, lang: langIn.value, rights: rightsIn.value,
+        title: tIn.value.trim(), channel: cIn.value.trim() || undefined, lang: langIn.value, rights: protectIn.checked ? 'user_designated' : rightsIn.value,
+        vtype: vtypeIn.value, dub: dubIn.value, caption: capIn.value.trim(),
         note: noteIn.value.trim(), primary: primaryIn.checked, start: parseStart(startIn.value), hidden: hiddenIn.checked
       } : null;
       dlg.remove();
@@ -109,19 +122,33 @@ export async function bulkLinkDialog({ seriesId, video, linked = [], preselect =
   const pd = sd.overview?.primaryDub;
   const L = buildLineage((sd.units || []).map((x) => ({ ...x, series: seriesId })), new Map([[seriesId, sd.families || []]]));
   const nm = (u) => u?.nameUser?.ko || u?.dubNames?.[pd]?.ko || tKo(u?.name) || u?.id;
+  // 기본은 합체 형태만 보여 주고, 「개별 로봇도 보기」를 켜면 개별 로봇·구성원·지원 메카도 고를 수 있습니다.
   const pickable = (u) => L.isCombo(u) || preselect.includes(u.id) || linked.includes(u.id);
-  const fams = [...L.families.values()].filter((f) => f.units.some(pickable));
+  const fams = [...L.families.values()].filter((f) => f.units.length);
   return new Promise((resolve) => {
     const rows = [];
     const famEls = fams.map((f) => h('fieldset', { class: 'bulk-fam' }, h('legend', {}, f.name),
-      f.units.filter(pickable).map((u) => {
+      f.units.map((u) => {
         const already = linked.includes(u.id);
         const cb = h('input', { type: 'checkbox', checked: already || preselect.includes(u.id), disabled: already });
         const st = h('input', { type: 'text', class: 'input input-sm', inputmode: 'numeric', placeholder: '시작 (예: 1:30)', 'aria-label': nm(u) + ' 시작 시각', disabled: already });
         rows.push({ u, cb, st, already });
         const sub = ' · ' + L.typeLabels(u).join('·') + (already ? ' · 이미 연결됨' : '');
-        return h('div', { class: 'bulk-row' }, h('label', { class: 'check' }, cb, h('span', {}, nm(u), h('small', { class: 'muted' }, sub))), st);
+        return h('div', { class: 'bulk-row' + (pickable(u) ? '' : ' bulk-extra'), hidden: !pickable(u) }, h('label', { class: 'check' }, cb, h('span', {}, nm(u), h('small', { class: 'muted' }, sub))), st);
       })));
+    for (const fs of famEls) if (![...fs.querySelectorAll('.bulk-row')].some((r) => !r.hidden)) fs.hidden = true;
+    const allIn = h('input', { type: 'checkbox' });
+    allIn.addEventListener('change', () => {
+      for (const r of document.querySelectorAll('dialog[open] .bulk-extra')) r.hidden = !allIn.checked;
+      for (const fs of famEls) fs.hidden = ![...fs.querySelectorAll('.bulk-row')].some((r) => !r.hidden);
+    });
+    // 새 영상(주소로 등록)일 때만: 유형·언어·더빙·보호 설정
+    const sel = (opts, val) => h('select', { class: 'input' }, Object.entries(opts).map(([k, l]) => h('option', { value: k, selected: k === val }, l)));
+    const vtypeIn = sel(VIDEO_TYPES, 'anime');
+    const langIn = sel(LANG, 'ko');
+    const dubIn = sel(DUBS, '');
+    const protectIn = h('input', { type: 'checkbox' });
+    const fld = (label, el) => h('label', { class: 'fld' }, h('span', { class: 'fld-label' }, label), el);
     const chkAnime = h('input', { type: 'checkbox' });
     const chkMatch = h('input', { type: 'checkbox' });
     const okBtn = h('button', { type: 'submit', value: 'ok', class: 'btn btn-primary' }, '고른 로봇에 연결');
@@ -133,6 +160,9 @@ export async function bulkLinkDialog({ seriesId, video, linked = [], preselect =
         needChecks ? h('div', { class: 'warn-box' },
           h('label', { class: 'check' }, chkAnime, h('span', {}, '실제 원작 애니메이션 장면입니다(완구·게임·팬메이드 아님).')),
           h('label', { class: 'check' }, chkMatch, h('span', {}, '고른 로봇들이 이 영상에 실제로 나옵니다.'))) : null,
+        needChecks ? h('div', { class: 'bulk-opts' }, fld('영상 유형', vtypeIn), fld('영상 언어', langIn), fld('더빙 구분', dubIn),
+          h('label', { class: 'check' }, protectIn, h('span', {}, '사용자가 직접 지정한 영상으로 보호'))) : null,
+        h('label', { class: 'check' }, allIn, h('span', {}, '개별 로봇·합체 구성원·지원 메카도 보기')),
         famEls,
         h('div', { class: 'dlg-actions' }, h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => dlg.close('cancel') }, '취소'), okBtn)));
     okBtn.addEventListener('click', (e) => {
@@ -144,6 +174,7 @@ export async function bulkLinkDialog({ seriesId, video, linked = [], preselect =
     });
     dlg.addEventListener('close', () => {
       const out = dlg.returnValue === 'ok' ? rows.filter((r) => r.cb.checked && !r.already).map((r) => ({ unit: r.u.id, start: parseStart(r.st.value) })) : null;
+      if (out && needChecks) out.opts = { vtype: vtypeIn.value === 'anime' ? undefined : vtypeIn.value, lang: langIn.value, dub: dubIn.value || undefined, rights: protectIn.checked ? 'user_designated' : undefined };
       dlg.remove();
       resolve(out);
     });
@@ -160,6 +191,7 @@ export function addToUnits(d, seriesId, base, picks) {
     const v = { id: base.id, series: seriesId, target: { type: 'unit', unit }, kind: UNIT_KIND, lang: base.lang || 'ko', title: base.title, channel: base.channel, rights: base.rights || 'unofficial', verifiedAt: today() };
     if (base.available) { v.available = base.available; v.availableCheckedAt = today(); }
     if (base.seconds) v.seconds = base.seconds;
+    for (const k of ['vtype', 'dub', 'caption']) if (base[k]) v[k] = JSON.parse(JSON.stringify(base[k]));
     if (start) { v.start = start; v.startBasis = 'manual'; }
     d.videos.push(v);
     n++;
@@ -176,6 +208,12 @@ function applyForm(v, f) {
   if (f.note !== tKo(v.note)) {
     if (f.note) v.note = { ...(v.note && typeof v.note === 'object' ? v.note : {}), ko: f.note };
     else delete v.note;
+  }
+  if ('vtype' in f && f.vtype !== (v.vtype || 'anime')) { if (f.vtype === 'anime') delete v.vtype; else v.vtype = f.vtype; }
+  if ('dub' in f && f.dub !== (v.dub || '')) { if (f.dub) v.dub = f.dub; else delete v.dub; }
+  if ('caption' in f && f.caption !== tKo(v.caption)) {
+    if (f.caption) v.caption = { ...(v.caption && typeof v.caption === 'object' ? v.caption : {}), ko: f.caption };
+    else delete v.caption;
   }
   if (f.primary !== !!v.primary) { if (f.primary) v.primary = true; else delete v.primary; }
   if ('start' in f && (f.start ?? null) !== (Number.isFinite(v.start) ? v.start : null)) {
@@ -200,7 +238,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
       const sd = await getDoc(seriesPath(seriesId));
       const L = buildLineage((sd.units || []).map((x) => ({ ...x, series: seriesId })));
       const me = L.byId.get(unitId);
-      if (me) shown = L.showVideos(me);
+      if (me) shown = me.showVideos === false ? false : L.showVideos(me) || all.some((v) => v.rights === 'user_designated');
     } catch { /* 문서를 못 읽으면 안내만 생략 */ }
     const mine = all.filter((v) => SCENE.has(v.kind));
     const toys = all.filter((v) => v.kind === 'toy');
@@ -225,14 +263,14 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
           h('img', { src: thumbUrl(v.id), alt: '', loading: 'lazy' }), h('span', { class: 'yt-play', 'aria-hidden': 'true' }, '▶')),
         h('div', { class: 'vid-info' },
           h('strong', {}, v.title || v.id),
-          h('span', { class: 'small muted' }, [v.channel, LANG[v.lang], v.rights === 'unofficial' || v.rights === 'user_designated' ? '권리 확인 안 됨' : RIGHTS[v.rights], fmtStart(v.start) ? `${fmtStart(v.start)}부터` : '', v.primary ? '대표' : '', v.hidden ? '홈페이지에 숨김' : '', v.available === 'gone' ? '재생 불가' : ''].filter(Boolean).join(' · ')),
+          h('span', { class: 'small muted' }, [videoTypeLabel(v), v.channel, dubLabel(v), v.rights === 'user_designated' ? '사용자 지정(보호)' : '', v.rights === 'unofficial' || v.rights === 'user_designated' ? '권리 확인 안 됨' : RIGHTS[v.rights], fmtStart(v.start) ? `${fmtStart(v.start)}부터` : '', v.primary ? '대표' : '', v.hidden ? '홈페이지에 숨김' : '', v.available === 'gone' ? '재생 불가' : ''].filter(Boolean).join(' · ')),
           tKo(v.note) ? h('span', { class: 'small muted' }, tKo(v.note)) : null,
           h('div', { class: 'btn-row' }, up, down, edit, multi, del)));
     };
 
     put(box,
       h('div', { class: 'vid-head' },
-        h('h3', {}, '변형·합체 및 필살기 영상'),
+        h('h3', {}, '로봇 영상 (변형·합체·필살기·변신·첫 등장)'),
         h('p', { class: 'small muted' }, '원작 애니메이션의 변형·합체·무기·필살기 장면을 모은 YouTube 영상입니다. 홈페이지에서 누르면 YouTube 새 탭으로 열립니다. 추가·수정은 바로 저장되며 「홈페이지에 게시」를 눌러야 방문자에게 보입니다.'),
         shown ? null : h('div', { class: 'warn-box' }, h('strong', {}, '지금은 홈페이지에 영상 영역이 보이지 않습니다'), h('p', {}, '개별 로봇·합체 구성 메카·지원 메카는 영상 영역을 자동으로 숨깁니다. 보여 주려면 위쪽 「분류·합체 계열」의 「영상 영역」을 「항상 보이기」로 바꾸고 저장하세요.')),
         h('div', { class: 'row' }, urlIn, addBtn, bulkBtn),
@@ -288,7 +326,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
     const picks = await bulkLinkDialog({ seriesId, video: { id: p.id, title: info.title }, linked, preselect: [unitId] });
     if (!picks) return;
     let n = 0;
-    await update((d) => { n = addToUnits(d, seriesId, { id: p.id, title: info.title || p.id, channel: info.channel, available: info.ok ? 'ok' : undefined }, picks); }, '로봇 영상 일괄 등록: ' + picks.length + '기');
+    await update((d) => { n = addToUnits(d, seriesId, { id: p.id, title: info.title || p.id, channel: info.channel, available: info.ok ? 'ok' : undefined, ...(picks.opts || {}) }, picks); }, '로봇 영상 일괄 등록: ' + picks.length + '기');
     toast(n + '개 로봇에 연결했습니다. 「홈페이지에 게시」를 누르면 방문자에게 보입니다.');
     await render();
   }

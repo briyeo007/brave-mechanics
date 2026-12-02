@@ -88,6 +88,8 @@ export function mergeKbsVideos(draft, stat) {
     return true;
   });
   const has = new Set(draft.videos.filter((v) => v.target?.type === 'unit').map(key));
+  // 관리자가 지웠거나 정리로 뺀 연결(removed)은 다시 넣지 않습니다.
+  for (const r of draft.removed || []) if (r.unit) has.add(`${r.id}~${r.unit}`);
   for (const sv of stat.videos || []) {
     if (sv.kind !== 'anime' || sv.target?.type !== 'unit' || has.has(key(sv))) continue;
     draft.videos.push(clone(sv));
@@ -113,15 +115,20 @@ export function mergeVideoStarts(draft, stat) {
  * 사용자 지정 영상(rights: user_designated)을 Supabase 임시 저장본에 더합니다. 다른 내용은 바꾸지 않습니다.
  * 관리자가 이미 지운(removed 에 entry 가 있는) 지정 영상은 다시 넣지 않습니다.
  */
-export function mergeUserNames(draft, stat) {
+/** 작품 문서의 [옛 이름, 사용자 지정 이름] 목록 */
+export const userNamePairs = (doc) => (doc?.units || []).filter((x) => x.nameUser?.ko && x.name?.ko && x.name.ko !== x.nameUser.ko).map((x) => [x.name.ko, x.nameUser.ko]);
+
+/** extraPairs: 다른 작품의 [옛 이름, 사용자 지정 이름] (예: FINAL 문장 속 가오가이거 로봇 이름) */
+export function mergeUserNames(draft, stat, extraPairs = []) {
   let n = 0;
   const byId = new Map((draft.units || []).map((u, i) => [u.id, i]));
   for (const su of stat.units || []) {
-    if (!su.nameUser) continue;
+    if (!su.nameUser && typeof su.showVideos !== 'boolean') continue;
     const i = byId.get(su.id);
     if (i === undefined) continue;
     let u = draft.units[i];
-    if (!same(u.nameUser, su.nameUser)) {
+    if (typeof su.showVideos === 'boolean' && u.showVideos === undefined) { u.showVideos = su.showVideos; n++; }
+    if (su.nameUser && !same(u.nameUser, su.nameUser)) {
       const out = {};
       for (const [k, v] of Object.entries(u)) { if (k === 'nameUser') continue; out[k] = v; if (k === 'name') out.nameUser = clone(su.nameUser); }
       if (!('nameUser' in out)) out.nameUser = clone(su.nameUser);
@@ -132,21 +139,71 @@ export function mergeUserNames(draft, stat) {
       if (!u.dubNames?.[ver]) { u.dubNames = { ...(u.dubNames || {}), [ver]: clone(dn) }; n++; }
     }
   }
+  // 설명 문장 속 옛 이름 → 사용자 지정 이름: 저장소 문장이 「옛 이름만 바꾼 것」과 정확히 같을 때만 바꿉니다(관리자가 고친 문장은 그대로).
+  const pairs = [...userNamePairs(stat), ...extraPairs];
+  const sById = new Map((stat.units || []).map((x) => [x.id, x]));
+  const walk = (d, st, top) => {
+    if (!d || !st || typeof d !== 'object' || typeof st !== 'object') return;
+    for (const [k, v] of Object.entries(d)) {
+      if (top && (k === 'name' || k === 'koOrig')) continue;
+      if (typeof v === 'string' && typeof st[k] === 'string' && v !== st[k]) {
+        let t = v;
+        for (const [o, nw] of pairs) t = t.split(o).join(nw);
+        if (t === st[k]) { d[k] = t; n++; }
+      } else if (v && typeof v === 'object') walk(v, st[k], false);
+    }
+  };
+  if (pairs.length) for (const u of draft.units || []) walk(u, sById.get(u.id), true);
   return n;
 }
 
+/**
+ * 사용자 지정 영상 합치기. 결과: 추가·정리·승격 건수.
+ * - 정리: 저장소 removed 에 「사용자 지정 정리」로 기록된 연결을 임시 저장본에서도 빼서 removed(원래 항목 포함)로 옮깁니다. 지정 영상은 빼지 않습니다.
+ * - 추가: 저장소의 지정 영상(rights: user_designated) 중 임시 저장본에 없는 것. 관리자가 지운 지정 영상은 다시 넣지 않습니다.
+ * - 승격: 같은 영상·로봇이 일반 항목으로 있으면 지정 영상으로 바꾸고 원래 항목은 removed 에 남깁니다.
+ *         이미 지정 영상이면 비어 있는 유형·더빙 정보만 채웁니다(관리자가 고친 값 유지).
+ * - 지정 채널 KBS·MBC판 항목에 더빙 구분(dub)을 채웁니다.
+ */
 export function mergeUserVideos(draft, stat) {
   const key = (v) => `${v.id}~${v.target?.unit || v.unit || ''}`;
+  const TAG = /^사용자 지정 정리/;
   draft.videos ||= [];
-  const has = new Set(draft.videos.map(key));
-  const deleted = new Set((draft.removed || []).filter((r) => r.entry?.rights === 'user_designated').map((r) => `${r.id}~${r.unit}`));
-  let added = 0;
+  draft.removed ||= [];
+  let added = 0, removed = 0, upgraded = 0;
+  const drop = new Map((stat.removed || []).filter((r) => TAG.test(r.reason?.ko || '')).map((r) => [`${r.id}~${r.unit}`, r]));
+  draft.videos = draft.videos.filter((v) => {
+    const r = v.target?.type === 'unit' && v.rights !== 'user_designated' && drop.get(key(v));
+    if (!r) return true;
+    draft.removed.push({ ...clone(r), entry: v });
+    removed++;
+    return false;
+  });
+  const deleted = new Set(draft.removed.filter((r) => r.entry?.rights === 'user_designated').map((r) => `${r.id}~${r.unit}`));
   for (const sv of stat.videos || []) {
-    if (sv.rights !== 'user_designated' || sv.target?.type !== 'unit' || has.has(key(sv)) || deleted.has(key(sv))) continue;
-    if (sv.primary) for (const x of draft.videos) if (x.target?.unit === sv.target.unit && x.kind === 'anime' && x.id !== sv.id && x.primary) delete x.primary;
+    if (sv.rights !== 'user_designated' || sv.target?.type !== 'unit' || deleted.has(key(sv))) continue;
+    const i = draft.videos.findIndex((x) => key(x) === key(sv));
+    if (i >= 0) {
+      const cur = draft.videos[i];
+      if (cur.rights === 'user_designated') {
+        let ch = false;
+        for (const k of ['vtype', 'dub', 'caption', 'designatedUrl', 'designatedAt']) if (sv[k] !== undefined && cur[k] === undefined) { cur[k] = clone(sv[k]); ch = true; }
+        if (ch) upgraded++;
+        continue;
+      }
+      draft.removed.push({ id: cur.id, date: sv.designatedAt || '', series: cur.series, title: cur.title, unit: cur.target.unit, reason: { ko: '사용자 지정 영상으로 승격(원래 항목 보존)' }, entry: cur });
+      draft.videos[i] = clone(sv);
+      upgraded++;
+      continue;
+    }
+    if (sv.primary) for (const x of draft.videos) if (x.target?.unit === sv.target.unit && x.kind === 'anime' && x.id !== sv.id && x.primary && x.rights !== 'user_designated') delete x.primary;
     draft.videos.push(clone(sv));
-    has.add(key(sv));
     added++;
   }
-  return added;
+  for (const v of draft.videos) {
+    if (v.target?.type !== 'unit' || v.dub || v.lang !== 'ko') continue;
+    const m = / \[(KBS|MBC)판\]/.exec(v.title || '');
+    if (m) { v.dub = m[1].toLowerCase(); upgraded++; }
+  }
+  return { added, removed, upgraded };
 }

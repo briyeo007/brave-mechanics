@@ -6,7 +6,7 @@
 import { h, toast, busy, ask, fmtTime, add } from '../kit.js';
 import { staticManifest, staticJSON, statusMap, getDoc, saveDoc, publish, listDrafts } from '../store.js';
 import { mergeVideoRegistry, VIDEOS_PATH } from '../unitvideos.js';
-import { mergeSeriesDoc, mergeSources, mergeVideoStarts, mergeKbsVideos, mergeUserNames, mergeUserVideos } from '../merge-lineage.js';
+import { mergeSeriesDoc, mergeSources, mergeVideoStarts, mergeKbsVideos, mergeUserNames, mergeUserVideos, userNamePairs } from '../merge-lineage.js';
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
@@ -193,18 +193,25 @@ async function migrateSection(view) {
     const ok = await ask('사용자가 직접 지정한 로봇 이름(예: 썬더 자이언트)과 지정 영상을 Supabase 임시 저장본에 더합니다. 다른 내용은 바꾸지 않고, 바꾸기 전 내용은 변경 이력에 남습니다. 계속할까요?', { ok: '합치기' });
     if (!ok) return;
     const changed = [];
-    for (const f of manifest.filter((x) => /^data\/series\/[a-z0-9-]+\.json$/.test(x.path))) {
-      const sv = await staticJSON(f.path);
-      if (!(sv.units || []).some((u) => u.nameUser)) continue;
-      if (!status.get(f.path)?.draft) { say(`건너뜀 ${f.path} (Supabase에 아직 없음 → 「아직 없는 문서 모두 가져오기」만 하면 됩니다)`); continue; }
+    const seriesFiles = manifest.filter((x) => /^data\/series\/[a-z0-9-]+\.json$/.test(x.path));
+    const statics = new Map();
+    for (const f of seriesFiles) statics.set(f.path, await staticJSON(f.path));
+    // 다른 작품 문장 속 이름도 바꾸도록 모든 작품의 [옛 이름, 사용자 지정 이름]을 모읍니다.
+    const allPairs = [...statics.values()].flatMap(userNamePairs);
+    for (const f of seriesFiles) {
+      const sv = statics.get(f.path);
+      if (!status.get(f.path)?.draft) {
+        if ((sv.units || []).some((u) => u.nameUser || typeof u.showVideos === 'boolean')) say(`건너뜀 ${f.path} (Supabase에 아직 없음 → 「아직 없는 문서 모두 가져오기」만 하면 됩니다)`);
+        continue;
+      }
       const d = await getDoc(f.path, { fresh: true });
-      const n = mergeUserNames(d, sv);
+      const n = mergeUserNames(d, sv, allPairs);
       if (n) { await saveDoc(f.path, d, { action: 'migrate', note: '사용자 지정 명칭 ' + n + '건' }); changed.push(f.path); say(`${f.path}: 이름 ${n}건`, 'ok'); }
     }
     if (status.get(VIDEOS_PATH)?.draft) {
       const d = await getDoc(VIDEOS_PATH, { fresh: true });
-      const a = mergeUserVideos(d, await staticJSON(VIDEOS_PATH));
-      if (a) { await saveDoc(VIDEOS_PATH, d, { action: 'migrate', note: '사용자 지정 영상 ' + a + '건' }); changed.push(VIDEOS_PATH); say(`영상 등록부: 지정 영상 ${a}건`, 'ok'); }
+      const r = mergeUserVideos(d, await staticJSON(VIDEOS_PATH));
+      if (r.added || r.removed || r.upgraded) { await saveDoc(VIDEOS_PATH, d, { action: 'migrate', note: `사용자 지정 영상: 추가 ${r.added} · 정리 ${r.removed} · 보완 ${r.upgraded}` }); changed.push(VIDEOS_PATH); say(`영상 등록부: 지정 영상 추가 ${r.added}건 · 잘못된 연결 정리 ${r.removed}건(삭제 기록에 보존) · 승격·보완 ${r.upgraded}건`, 'ok'); }
     } else say('Supabase에 영상 등록부가 아직 없습니다. 「아직 없는 문서 모두 가져오기」를 누르면 지정 영상이 그대로 들어갑니다.', 'warn');
     if (!changed.length) return say('바꿀 것이 없습니다. 이미 반영되어 있습니다.', 'ok');
     if (publishAfter.checked) { await publish(changed); say('게시했습니다.'); } else say('「홈페이지에 게시」를 누르면 방문자에게 보입니다.');
@@ -219,7 +226,7 @@ async function migrateSection(view) {
       h('div', { class: 'edit-actions' }, btnNew, btnSel, btnVerify, btnBackup),
       h('div', { class: 'warn-box' },
         h('strong', {}, '사용자 지정 명칭·영상 (2026-12-02)'),
-        h('p', {}, '강룡신의 대표 이름이 「썬더 자이언트」로 바뀌고, 썬더 바이킹 계열 합체 4기와 빅 볼포그에 사용자가 지정한 영상이 연결되었습니다. Supabase에 문서가 이미 있으면 이 버튼을 누르세요.'),
+        h('p', {}, '사용자가 지정한 이름(썬더 자이언트·골디맥)과 지정 영상(가오가이거·FINAL·K캅스·골드런·다그온·다간 31건), 잘못 연결된 영상 정리 14건이 저장소에 들어왔습니다. Supabase에 문서가 이미 있으면 이 버튼을 누르세요. 여러 번 눌러도 결과가 같습니다.'),
         btnUser,
         h('strong', {}, '로봇 영상 KBS·MBC판 교체 (2026-12-02)'),
         h('p', {}, '로봇 영상이 지정 채널(GD-GX)의 KBS·MBC판 장면 모음 27편(로봇 48건 연결)으로 바뀌었습니다. 아래 두 버튼을 위에서부터 차례로 누른 뒤 게시하세요.'),

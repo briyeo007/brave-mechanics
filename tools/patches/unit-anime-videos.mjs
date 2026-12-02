@@ -239,7 +239,7 @@ if (isMain) {
   const doc = JSON.parse(readFileSync(PATH, 'utf8'));
   const add = newEntries();
   const r = migrate(doc, add);
-  doc._comment = 'YouTube 영상 등록부. 2026-12-01·02 watch 페이지의 재생 상태(available)와 제목·채널·설명을 확인했습니다. 한국어판 주제가는 화면의 한국어 제목 로고·가사 자막으로 실제 국내판인지 확인한 뒤 등록했습니다. 로봇 영상은 「변형·합체 및 필살기」(kind: anime) 하나로, 원작 애니메이션 장면을 모은 영상만 등록합니다(완구·프라모델·피규어·게임·팬메이드 제외, 2026-12-02). rights: official / label_audio(레이블 공식 음원) / unofficial(개인 업로드, 권리 확인 안 됨) / user_designated(사용자 지정). 주제가와 로봇 영상은 클릭 시 YouTube 새 탭으로 엽니다. 영상·음원은 저장하지 않습니다.';
+  if (!/사용자 지정 영상/.test(doc._comment || '')) doc._comment = 'YouTube 영상 등록부. 2026-12-01·02 watch 페이지의 재생 상태(available)와 제목·채널·설명을 확인했습니다. 한국어판 주제가는 화면의 한국어 제목 로고·가사 자막으로 실제 국내판인지 확인한 뒤 등록했습니다. 로봇 영상은 「변형·합체 및 필살기」(kind: anime) 하나로, 원작 애니메이션 장면을 모은 영상만 등록합니다(완구·프라모델·피규어·게임·팬메이드 제외, 2026-12-02). rights: official / label_audio(레이블 공식 음원) / unofficial(개인 업로드, 권리 확인 안 됨) / user_designated(사용자 지정). 주제가와 로봇 영상은 클릭 시 YouTube 새 탭으로 엽니다. 영상·음원은 저장하지 않습니다.';
   doc.kinds = { op: '오프닝', ed: '엔딩', song: '주제가 음원·공연', anime: '변형·합체 및 필살기 (원작 애니메이션 장면)', promo: '공식 홍보·Blu-ray', episode: '공식 본편' };
   writeFileSync(PATH, `${JSON.stringify(doc, null, 2)}\n`);
   writeFileSync(SQL_PATH, sql(add));

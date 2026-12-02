@@ -34,7 +34,7 @@ export function normalizeVideos(list) {
     .filter((v) => v && !HIDDEN_KINDS.has(v.kind) && v.hidden !== true)
     .map((v) => (LEGACY_SCENE_KINDS.has(v.kind) ? { ...v, kind: UNIT_SCENE_KIND, legacyKind: v.kind } : v));
 }
-export const VIDEO_LANG = { ko: '한국어판', ja: '일본어판' };
+export const VIDEO_LANG = { ko: '한국어판', ja: '일본어판', und: '언어 미확인' };
 
 export const isPlayable = (v) => !!(v && YT_ID.test(v.id || '') && PLAYABLE.includes(v.rights) && v.available !== 'gone');
 /** YouTube 영상 페이지 주소(검색 결과 주소가 아님). start(초)가 있으면 그 위치부터 */

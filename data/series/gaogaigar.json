@@ -894,7 +894,7 @@
             "ko": "골디언 해머"
           },
           "desc": {
-            "ko": "골디마그가 변형한 해머로 대상을 광자로 분해하는 최강 툴. 발동에 GGG 승인이 필요합니다."
+            "ko": "골디맥가 변형한 해머로 대상을 광자로 분해하는 최강 툴. 발동에 GGG 승인이 필요합니다."
           },
           "finisher": true,
           "dubNames": {
@@ -1964,6 +1964,9 @@
         "ja": "ゴルディーマーグ",
         "en": "Goldymarg"
       },
+      "nameUser": {
+        "ko": "골디맥"
+      },
       "role": "support",
       "summary": {
         "ko": "해머 툴 「골디언 해머」로 변형하는 용자 로봇. 가오가이가의 양팔을 못 쓰는 약점을 보완합니다."
@@ -2009,7 +2012,8 @@
       "types": [
         "individual",
         "support_mecha"
-      ]
+      ],
+      "showVideos": false
     },
     {
       "side": "ally",

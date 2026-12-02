@@ -1,5 +1,5 @@
 {
-  "_comment": "YouTube 영상 등록부. 2026-12-01·02 watch 페이지의 재생 상태(available)와 제목·채널·설명을 확인했습니다. 한국어판 주제가는 화면의 한국어 제목 로고·가사 자막으로 실제 국내판인지 확인한 뒤 등록했습니다. 로봇 영상은 「변형·합체 및 필살기」(kind: anime) 하나로, 원작 애니메이션 장면을 모은 영상만 등록합니다(완구·프라모델·피규어·게임·팬메이드 제외, 2026-12-02). rights: official / label_audio(레이블 공식 음원) / unofficial(개인 업로드, 권리 확인 안 됨) / user_designated(사용자 지정). 주제가와 로봇 영상은 클릭 시 YouTube 새 탭으로 엽니다. 영상·음원은 저장하지 않습니다.",
+  "_comment": "YouTube 영상 등록부. 2026-12-01·02 watch 페이지의 재생 상태(available)와 제목·채널·설명을 확인했습니다. 한국어판 주제가는 화면의 한국어 제목 로고·가사 자막으로 실제 국내판인지 확인한 뒤 등록했습니다. 로봇 영상은 「변형·합체 및 필살기」(kind: anime) 하나로, 지정 채널(GD-GX @Great-Dagarn-GX)의 KBS·MBC판(국내 더빙) 장면 모음만 등록합니다(2026-12-02). rights: official / label_audio(레이블 공식 음원) / unofficial(개인 업로드, 권리 확인 안 됨) / user_designated(사용자 지정). 주제가와 로봇 영상은 클릭 시 YouTube 새 탭으로 엽니다. 영상·음원은 저장하지 않습니다. 로봇 영상 우선순위: 사용자 지정 영상(rights: user_designated, 자동 교체 금지) → KBS → MBC → 비디오판 → 일본어 원작. 유형(vtype)·더빙 구분(dub)·표시 이름(caption)은 js/core/videotypes.js.",
   "rightsLabels": {
     "official": "권리자 공식 업로드",
     "label_audio": "레이블 공식 음원 (YouTube Topic)",
@@ -811,7 +811,8 @@
       "seconds": 250,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 선가드 합체. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "UzJR-IgpHqc",
@@ -833,7 +834,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:56부터 무장 합체(1:16 「무장 합체」 자막). 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "UmykuNw_CAA",
@@ -853,7 +855,8 @@
       "seconds": 154,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 슈퍼 선가드 합체(0:28 자막)."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "UmykuNw_CAA",
@@ -875,7 +878,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:36 「브레스터 제트」 자막, 0:48 「제트 합체」 → 전신무장 슈퍼 선가드."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "XI59lhdcaVM",
@@ -895,7 +899,8 @@
       "seconds": 145,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 그레이트 선가드 합체·필살기."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "cVYhbcIX1YM",
@@ -917,7 +922,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:12부터 가드팀 폼 업(0:32 「3체 합체」, 0:36 「가디언」 자막). 0:00~0:11은 업로더 안내 화면."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "cVYhbcIX1YM",
@@ -939,7 +945,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 1:24 구간 경계 뒤 1:28부터 가드 윙 합류·슈퍼 가디언."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "2iwYobc-xVQ",
@@ -959,7 +966,8 @@
       "seconds": 177,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 썬더 바론 합체(0:40 자막)·필살기."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "wCVOsZDMwMA",
@@ -979,7 +987,8 @@
       "seconds": 356,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 데스 이글·데스 타이거·데스 드래곤 합체 → 드라이어스."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "j5FdSb_gxg0",
@@ -999,7 +1008,8 @@
       "seconds": 239,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 「렛츠 마이트가인」 합체·동륜검. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "UjxznnREMiY",
@@ -1019,7 +1029,8 @@
       "seconds": 104,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 마이트카이저 합체·무장. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "MCXgIeogKdE",
@@ -1039,7 +1050,8 @@
       "seconds": 357,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 초특급 합체(1:10 완성)."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "MCXgIeogKdE",
@@ -1061,7 +1073,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 2:40 조준 화면부터 퍼펙트 캐논(2:10 「초전도포」 자막 뒤)."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "6clJzW3S1dg",
@@ -1081,7 +1094,8 @@
       "seconds": 82,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 트라이 봄버 합체."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "6clJzW3S1dg",
@@ -1103,7 +1117,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:40 구간 경계 뒤 0:42부터 혼 봄버 합류(1:02 「배틀 봄버」 자막)."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "4XmPRpHZpuE",
@@ -1123,7 +1138,8 @@
       "seconds": 58,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 긴급 4체 합체(0:21 자막)·무장."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "Y8YWOS3vYLg",
@@ -1143,137 +1159,8 @@
       "seconds": 427,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 블랙 마이트가인 합체·전투."
-      }
-    },
-    {
-      "id": "Y8YWOS3vYLg",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "guard-diver"
       },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "블랙 마이트 가인 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 427,
-      "start": 70,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 1:10부터 가드 다이버 전투 장면."
-      }
-    },
-    {
-      "id": "Y8YWOS3vYLg",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "might-gaine"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "블랙 마이트 가인 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 427,
-      "start": 220,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 3:40부터 마이트가인과의 대결."
-      }
-    },
-    {
-      "id": "b_ILrDxuDDA",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "great-might-gaine"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 119,
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 합체 방해 장면."
-      }
-    },
-    {
-      "id": "b_ILrDxuDDA",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "guard-diver"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 119,
-      "start": 34,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:34 합체 상태로 등장(「나머지도 미리 합체하고 옴」 자막)."
-      }
-    },
-    {
-      "id": "b_ILrDxuDDA",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "battle-bomber"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 119,
-      "start": 34,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:34 합체 상태로 등장."
-      }
-    },
-    {
-      "id": "b_ILrDxuDDA",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "joint-dragon-fire"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 119,
-      "start": 64,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 1:04부터 조인트 드래곤 파이어(합체기)."
-      }
+      "dub": "kbs"
     },
     {
       "id": "pg7dkA8ABMM",
@@ -1293,29 +1180,8 @@
       "seconds": 191,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 비룡 등장·변형."
-      }
-    },
-    {
-      "id": "pg7dkA8ABMM",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "might-gaine"
       },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "비룡 [KBS판] [4K 블루레이]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 191,
-      "start": 152,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 2:32부터 마이트가인과의 전투."
-      }
+      "dub": "kbs"
     },
     {
       "id": "b0MWghemY8Q",
@@ -1335,51 +1201,8 @@
       "seconds": 750,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 영상 제목의 「창룡」은 굉룡 영상(같은 채널 일본어판 「Gouryuu」와 같은 길이·장면)."
-      }
-    },
-    {
-      "id": "b0MWghemY8Q",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "might-kaiser"
       },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "창룡 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 750,
-      "start": 30,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:30부터 마이트카이저 전투."
-      }
-    },
-    {
-      "id": "b0MWghemY8Q",
-      "series": "might-gaine",
-      "target": {
-        "type": "unit",
-        "unit": "great-might-gaine"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "창룡 [KBS판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 750,
-      "start": 480,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 8:00부터 그레이트 마이트가인."
-      }
+      "dub": "kbs"
     },
     {
       "id": "hQBZsyELOdU",
@@ -1399,29 +1222,8 @@
       "seconds": 296,
       "note": {
         "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 경찰 합체 제이데커(3:48 맥스 캐논 모드 포함)."
-      }
-    },
-    {
-      "id": "hQBZsyELOdU",
-      "series": "j-decker",
-      "target": {
-        "type": "unit",
-        "unit": "build-tiger"
       },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "제이데커 [MBC판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 296,
-      "start": 54,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 0:54부터 빌드 타이거 전투 장면."
-      }
+      "dub": "mbc"
     },
     {
       "id": "02wL3nm1lhA",
@@ -1443,73 +1245,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 0:04부터 제이데커 합체 방해."
-      }
-    },
-    {
-      "id": "02wL3nm1lhA",
-      "series": "j-decker",
-      "target": {
-        "type": "unit",
-        "unit": "build-tiger"
       },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 211,
-      "start": 44,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 0:44 「빌드 타이거」 자막부터 합체 실패."
-      }
-    },
-    {
-      "id": "02wL3nm1lhA",
-      "series": "j-decker",
-      "target": {
-        "type": "unit",
-        "unit": "super-build-tiger"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 211,
-      "start": 116,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 1:56 「슈퍼 빌드 타이거」 자막부터."
-      }
-    },
-    {
-      "id": "02wL3nm1lhA",
-      "series": "j-decker",
-      "target": {
-        "type": "unit",
-        "unit": "duke-fire"
-      },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 211,
-      "start": 152,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 2:32 「슈퍼 빌드 타이거 + 듀크 파이어」 자막부터."
-      }
+      "dub": "mbc"
     },
     {
       "id": "YNqg8wFDmPw",
@@ -1529,7 +1266,8 @@
       "seconds": 97,
       "note": {
         "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 구급 합체(0:22 자막)·파이어 소드."
-      }
+      },
+      "dub": "mbc"
     },
     {
       "id": "GxzXF62c33M",
@@ -1549,7 +1287,8 @@
       "seconds": 326,
       "note": {
         "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 그레이트 합체(1:10 자막), 5:05 맥스 캐논 모드."
-      }
+      },
+      "dub": "mbc"
     },
     {
       "id": "jbLNn_4n3P0",
@@ -1569,29 +1308,8 @@
       "seconds": 182,
       "note": {
         "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 건설 합체(1:00 자막)."
-      }
-    },
-    {
-      "id": "jbLNn_4n3P0",
-      "series": "j-decker",
-      "target": {
-        "type": "unit",
-        "unit": "j-decker"
       },
-      "kind": "anime",
-      "lang": "ko",
-      "title": "빌드 타이거 [MBC판] [4K 블루레이 60F]",
-      "channel": "GD-GX",
-      "rights": "unofficial",
-      "verifiedAt": "2026-12-02",
-      "available": "ok",
-      "availableCheckedAt": "2026-12-02",
-      "seconds": 182,
-      "start": 104,
-      "startBasis": "storyboard",
-      "note": {
-        "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 1:44부터 제이데커 등장."
-      }
+      "dub": "mbc"
     },
     {
       "id": "NzrFzSSug4E",
@@ -1611,7 +1329,8 @@
       "seconds": 51,
       "note": {
         "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 체인지 → 건맥스 아머(0:06 자막)·리볼버·샷건."
-      }
+      },
+      "dub": "mbc"
     },
     {
       "id": "H47k_uFBaSY",
@@ -1631,7 +1350,8 @@
       "seconds": 205,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 황금 합체 골드런. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "H47k_uFBaSY",
@@ -1653,7 +1373,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 2:04부터 스카이호크(소라카게) 합체 → 스카이 골드런. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "TBUSM5k-IXk",
@@ -1673,7 +1394,8 @@
       "seconds": 105,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 수왕 합체(0:54 자막)·무장."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "bycNFUKT8E4",
@@ -1693,7 +1415,8 @@
       "seconds": 172,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 황금수합체(1:04 자막)·필살기. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "sztaTtvuLxo",
@@ -1713,7 +1436,8 @@
       "seconds": 153,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 실버 나이츠 폼 업 → 실버리온. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "sztaTtvuLxo",
@@ -1735,7 +1459,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 1:16 구간 경계 뒤 1:20부터 파이어 실버 합류 → 슈퍼 실버리온. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "U_bGlHrRVtU",
@@ -1746,15 +1471,19 @@
       },
       "kind": "anime",
       "lang": "ko",
+      "dub": "kbs",
       "title": "캡틴 샤크 [KBS판] [4K UHD 60F]",
       "channel": "GD-GX",
-      "rights": "unofficial",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=U_bGlHrRVtU",
+      "designatedAt": "2026-12-02",
       "verifiedAt": "2026-12-02",
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
       "seconds": 151,
       "note": {
-        "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 캡틴 샤크 변형·무장, 1:28 하이퍼 갤럭티카 버스터 모드(어드벤저와 합체기)."
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 KBS판. 캡틴 샤크 변형·무장, 1:28 하이퍼 갤럭티카 버스터 모드(어드벤저와 합체기)."
       }
     },
     {
@@ -1775,7 +1504,8 @@
       "seconds": 522,
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 파이널 퓨전(1:10 「가오가이거」 자막), 5:10 이후 골디언 해머. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "-tPHL_rq23A",
@@ -1797,7 +1527,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 2:10부터 두 번째 파이널 퓨전(스텔스 가오 II) → 스타 가오가이거. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "sCFMXJMkifk",
@@ -1820,7 +1551,8 @@
       "seconds": 514,
       "note": {
         "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 0:05부터 첫 번째 심메트리컬 도킹(0:35 「썬더 바이킹 [초룡신]」 자막). 처음부터 재생."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "sCFMXJMkifk",
@@ -1845,7 +1577,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 2:50 구간 경계(도킹 화면)부터 두 번째 심메트리컬 도킹(3:25 「썬더 카이저 [격룡신]」 자막)."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "sCFMXJMkifk",
@@ -1870,7 +1603,8 @@
       "startBasis": "user",
       "note": {
         "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 사용자 지정 시작 시각 4:42(282초) 유지. 4:15 구간 경계부터 세 번째 도킹(4:35 「썬더 마커스 [환룡신]」 자막)."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "sCFMXJMkifk",
@@ -1895,7 +1629,8 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 5:30 「심메트리컬 도킹」 자막부터 네 번째 도킹(5:55 「썬더 자이언트 [강룡신]」 자막)."
-      }
+      },
+      "dub": "kbs"
     },
     {
       "id": "Ql7ceJN6quo",
@@ -1918,6 +1653,620 @@
       "seconds": 131,
       "note": {
         "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 볼포그 변형·무장 장면 뒤 후반에 3단 합체 → 빅 볼포그."
+      },
+      "dub": "kbs"
+    },
+    {
+      "id": "o34sgyEmV7k",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "king-j-der"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "kbs",
+      "title": "킹 제이더 [4K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=o34sgyEmV7k&list=PLsfaeAwWWZ4AxLJk1IelYLiag6dV56q7Z&index=10",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 251,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란: KBS [1999] · Anibox [2006]. 킹 제이더."
+      }
+    },
+    {
+      "id": "jdLRbhpWYiI",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "mic-sounders"
+      },
+      "kind": "anime",
+      "vtype": "skill",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Mic Sounders The 13th",
+      "channel": "Vachidra",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=jdLRbhpWYiI",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 68,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 원작 장면(설명란: 「System Change」). 마이크 사운더스 13세의 변신(시스템 체인지)·기술. 합체 로봇 영상 규칙의 예외로 등록."
+      }
+    },
+    {
+      "id": "sCFMXJMkifk",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "unit",
+        "unit": "tenryujin"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "kbs",
+      "title": "?룡신 [2K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=sCFMXJMkifk&t=282s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 514,
+      "start": 420,
+      "startBasis": "storyboard",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란: KBS판 [1999] · AniBox판 [2006]. 7:00 구간 경계(도킹 화면)부터 광룡·암룡의 심메트리컬 도킹(7:30 「천룡신」 자막). 사용자 지정 영상 「?룡신」의 천룡신 구간임을 확인."
+      }
+    },
+    {
+      "id": "GupCzyYL2NA",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "unit",
+        "unit": "gaofighgar"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "anibox",
+      "title": "가오파이거 [4K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=GupCzyYL2NA&list=PLsfaeAwWWZ4AxLJk1IelYLiag6dV56q7Z&index=9",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 340,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란: AniBox판 [2006]. 가오파이거."
+      }
+    },
+    {
+      "id": "QrjVKlcQyJg",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "unit",
+        "unit": "genesic-gaogaigar"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "anibox",
+      "title": "제네식 가오가이거 [Anibox판] [4K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=QrjVKlcQyJg&list=PLsfaeAwWWZ4AxLJk1IelYLiag6dV56q7Z&index=11",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 454,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란: Anibox판 [2006]. 제네식 가오가이거."
+      }
+    },
+    {
+      "id": "qRa9stiXHXw",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "super-build-tiger"
+      },
+      "kind": "anime",
+      "vtype": "combine",
+      "lang": "und",
+      "title": "슈퍼빌드 타이거",
+      "channel": "응답하라1992",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=qRa9stiXHXw",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 56,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 합체 장면만 있는 짧은 영상. 음성 판은 확인하지 못함. 슈퍼 빌드 타이거 합체."
+      }
+    },
+    {
+      "id": "GDgHilFHRPs",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-maru"
+      },
+      "kind": "anime",
+      "lang": "und",
+      "title": "쉐도우Z",
+      "channel": "응답하라1992",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=GDgHilFHRPs",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 30,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 짧은 장면 영상(제목은 국내판 이름 「섀도우 Z」). 음성 판은 확인하지 못함. 섀도우 Z(섀도우마루)."
+      }
+    },
+    {
+      "id": "YdbL53Kb9aI",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "advenger"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Advenger",
+      "channel": "Vachidra",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=YdbL53Kb9aI",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 45,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 한국어 영상이 없어 일본어 원작 영상 사용(사용자 지정). 어드벤저."
+      }
+    },
+    {
+      "id": "_7WCuDEq_Go",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "title": "파이어 다그온 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=_7WCuDEq_Go&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=9",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 197,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 파이어 다그온."
+      }
+    },
+    {
+      "id": "prqUPmMliiA",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "power-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "title": "파워 다그온 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=prqUPmMliiA&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=6",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 250,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 파워 다그온."
+      }
+    },
+    {
+      "id": "dnr6oNJqU_8",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "super-fire-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "title": "슈퍼 파이어 다그온 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=dnr6oNJqU_8&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=7",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 489,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 슈퍼 파이어 다그온."
+      }
+    },
+    {
+      "id": "9IpHrt5Nh0w",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "liner-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "title": "(슈퍼) 라이너 다그온 [SBS판] [2K QHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=9IpHrt5Nh0w&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=11",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 312,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 라이너 다그온 합체."
+      }
+    },
+    {
+      "id": "9IpHrt5Nh0w",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "super-liner-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "title": "(슈퍼) 라이너 다그온 [SBS판] [2K QHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=9IpHrt5Nh0w&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=11",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 312,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 1:20 무렵부터 슈퍼 라이너 합체 장면(2:25 「슈퍼 라이너 다그온」 자막). 구간 경계가 분명하지 않아 시작 시각은 비워 둠."
+      }
+    },
+    {
+      "id": "pZgZW3yGnoI",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "title": "섀도우 다그온 [SBS판] [2K QHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=pZgZW3yGnoI&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=12",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 95,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 섀도우 다그온."
+      }
+    },
+    {
+      "id": "VwwYE2cxLzM",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "title": "썬더 다그온 [SBS판] [2K QHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=VwwYE2cxLzM&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=17",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 103,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 썬더 다그온."
+      }
+    },
+    {
+      "id": "j7kNmwHyHTs",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "da-garn-x"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Da-Garn X [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=j7kNmwHyHTs&list=PLsfaeAwWWZ4DIsQyzXyQeKyidgZDddpDS&index=3",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 321,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 다간 X."
+      }
+    },
+    {
+      "id": "DbAzkThVU4Q",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "ga-orn"
+      },
+      "kind": "anime",
+      "vtype": "debut",
+      "caption": {
+        "ko": "첫 등장 및 변형 영상"
+      },
+      "lang": "und",
+      "title": "다간 명장면)지구의 위기를 막는 가온의 등장",
+      "channel": "chu man",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=DbAzkThVU4Q&t=127s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 376,
+      "start": 127,
+      "startBasis": "user",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 카옹(가온) 첫 등장 장면. 음성 판은 확인하지 못함. 사용자 지정 시작 시각 2:07(127초) 유지."
+      }
+    },
+    {
+      "id": "lAYUo1r-5SM",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "great-da-garn-gx"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Great Da-Garn GX [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=lAYUo1r-5SM&list=PLsfaeAwWWZ4DIsQyzXyQeKyidgZDddpDS&index=4",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 348,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 그레이트 다간 GX(다간 X + 가온) 무장·필살기."
+      }
+    },
+    {
+      "id": "l1x-TbE_sVY",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "da-garn-gx"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Legendary Da-Garn GX [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=l1x-TbE_sVY&list=PLsfaeAwWWZ4DIsQyzXyQeKyidgZDddpDS&index=5",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 141,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 「Legendary Da-Garn GX」 — 최종 결전의 전설 모드(황금빛) 다간 GX. 도감의 「다간 GX」(그레이트 다간 GX의 특수 강화 형태) 항목."
+      }
+    },
+    {
+      "id": "z_A25_6_5_k",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "land-bison"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Land Bison [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=z_A25_6_5_k",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 107,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 랜드 바이슨."
+      }
+    },
+    {
+      "id": "IB5focwjm14",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "sky-saber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Sky + Pegasus Saber [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=IB5focwjm14&t=5s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 209,
+      "start": 5,
+      "startBasis": "user",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 설명란 시각표: 00:00 Sky Saber · 01:23 Pegasus Saber. 사용자 지정 시작 시각 0:05 유지."
+      }
+    },
+    {
+      "id": "LxbnTY_H1as",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "pegasus-saber"
+      },
+      "kind": "anime",
+      "vtype": "combine",
+      "lang": "ko",
+      "dub": "video",
+      "title": "🐴🪽🤖4️⃣#페가수스세이버 #페가서스세이버 #페가수스 #세이버 #Pegasussaber #Pegasus #Saber 😍😍😍😍😍",
+      "channel": "조타Toy",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=LxbnTY_H1as",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 46,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 한국어 비디오판 페가서스 세이버 합체 장면(채널 이름과 달리 완구가 아닌 애니메이션 화면임을 스토리보드로 확인). 한국어 비디오판을 먼저 보여 줌(대표)."
+      }
+    },
+    {
+      "id": "IB5focwjm14",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "pegasus-saber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Sky + Pegasus Saber [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "designatedUrl": "https://www.youtube.com/watch?v=IB5focwjm14&t=5s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 209,
+      "start": 83,
+      "startBasis": "description",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 설명란 시각표: 00:00 Sky Saber · 01:23 Pegasus Saber. 설명란 시각표 01:23 Pegasus Saber부터(사용자 지정 0:05는 스카이 세이버 구간). 일본어 원작판."
+      }
+    },
+    {
+      "id": "PqJsswKLC60",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "seven-changer"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Seven Changer + Red Geist [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=PqJsswKLC60",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 489,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 설명란 시각표: 00:00 7 Changer · 03:40 Red Geist. 세븐체인저(0:00~)."
+      }
+    },
+    {
+      "id": "PqJsswKLC60",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "red-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "dub": "ja",
+      "title": "Seven Changer + Red Geist [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=PqJsswKLC60",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 489,
+      "start": 220,
+      "startBasis": "description",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 설명란에 원작(1992)·하이퍼 다간(VHS)·그레이트 다간(KBS)·SBS판이 함께 적힌 원작 Blu-ray 장면 모음. 사용자가 일본어 영상으로 지정. 설명란 시각표: 00:00 7 Changer · 03:40 Red Geist. 설명란 시각표 03:40 Red Geist부터."
       }
     }
   ],
@@ -4420,6 +4769,452 @@
       "unit": "thunder-jet",
       "reason": {
         "ko": "지정 채널(GD-GX @Great-Dagarn-GX) KBS·MBC판 영상으로 교체 (2026-12-02). 원래 항목은 backups/unit-videos-2026-12-02.json 에 보존"
+      }
+    },
+    {
+      "id": "Y8YWOS3vYLg",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "블랙 마이트 가인 [KBS판] [4K 블루레이 60F]",
+      "unit": "guard-diver",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 블랙 마이트가인 영상이 가드 다이버에 잘못 연결됨(사용자 요청). 블랙 마이트가인 페이지에만 둠"
+      },
+      "entry": {
+        "id": "Y8YWOS3vYLg",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "guard-diver"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "블랙 마이트 가인 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 427,
+        "start": 70,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 1:10부터 가드 다이버 전투 장면."
+        }
+      }
+    },
+    {
+      "id": "Y8YWOS3vYLg",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "블랙 마이트 가인 [KBS판] [4K 블루레이 60F]",
+      "unit": "might-gaine",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 블랙 마이트가인 영상 — 마이트가인은 전투 장면으로만 나옴(영상은 영상 제목의 로봇에만 연결)"
+      },
+      "entry": {
+        "id": "Y8YWOS3vYLg",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "might-gaine"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "블랙 마이트 가인 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 427,
+        "start": 220,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 3:40부터 마이트가인과의 대결."
+        }
+      }
+    },
+    {
+      "id": "b_ILrDxuDDA",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+      "unit": "great-might-gaine",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 「마이트가인 합체 방해 + 합체기」 영상 전체 제거(사용자 요청)"
+      },
+      "entry": {
+        "id": "b_ILrDxuDDA",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "great-might-gaine"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 119,
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 합체 방해 장면."
+        }
+      }
+    },
+    {
+      "id": "b_ILrDxuDDA",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+      "unit": "guard-diver",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 「마이트가인 합체 방해 + 합체기」 영상 전체 제거(사용자 요청)"
+      },
+      "entry": {
+        "id": "b_ILrDxuDDA",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "guard-diver"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 119,
+        "start": 34,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:34 합체 상태로 등장(「나머지도 미리 합체하고 옴」 자막)."
+        }
+      }
+    },
+    {
+      "id": "b_ILrDxuDDA",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+      "unit": "battle-bomber",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 「마이트가인 합체 방해 + 합체기」 영상 전체 제거(사용자 요청)"
+      },
+      "entry": {
+        "id": "b_ILrDxuDDA",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "battle-bomber"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 119,
+        "start": 34,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:34 합체 상태로 등장."
+        }
+      }
+    },
+    {
+      "id": "b_ILrDxuDDA",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+      "unit": "joint-dragon-fire",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 「마이트가인 합체 방해 + 합체기」 영상 전체 제거(사용자 요청)"
+      },
+      "entry": {
+        "id": "b_ILrDxuDDA",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "joint-dragon-fire"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "마이트가인 합체 방해 + 합체기 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 119,
+        "start": 64,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 1:04부터 조인트 드래곤 파이어(합체기)."
+        }
+      }
+    },
+    {
+      "id": "pg7dkA8ABMM",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "비룡 [KBS판] [4K 블루레이]",
+      "unit": "might-gaine",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 비룡 영상 — 마이트가인은 전투 장면으로만 나옴(영상은 영상 제목의 로봇에만 연결)"
+      },
+      "entry": {
+        "id": "pg7dkA8ABMM",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "might-gaine"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "비룡 [KBS판] [4K 블루레이]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 191,
+        "start": 152,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 2:32부터 마이트가인과의 전투."
+        }
+      }
+    },
+    {
+      "id": "b0MWghemY8Q",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "창룡 [KBS판] [4K 블루레이 60F]",
+      "unit": "might-kaiser",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 창룡(굉룡) 영상 — 마이트카이저는 전투 장면으로만 나옴(영상은 영상 제목의 로봇에만 연결)"
+      },
+      "entry": {
+        "id": "b0MWghemY8Q",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "might-kaiser"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "창룡 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 750,
+        "start": 30,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 0:30부터 마이트카이저 전투."
+        }
+      }
+    },
+    {
+      "id": "b0MWghemY8Q",
+      "date": "2026-12-02",
+      "series": "might-gaine",
+      "title": "창룡 [KBS판] [4K 블루레이 60F]",
+      "unit": "great-might-gaine",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 창룡(굉룡) 영상 — 그레이트 마이트가인은 전투 장면으로만 나옴(영상은 영상 제목의 로봇에만 연결)"
+      },
+      "entry": {
+        "id": "b0MWghemY8Q",
+        "series": "might-gaine",
+        "target": {
+          "type": "unit",
+          "unit": "great-might-gaine"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "창룡 [KBS판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 750,
+        "start": 480,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 8:00부터 그레이트 마이트가인."
+        }
+      }
+    },
+    {
+      "id": "hQBZsyELOdU",
+      "date": "2026-12-02",
+      "series": "j-decker",
+      "title": "제이데커 [MBC판] [4K 블루레이 60F]",
+      "unit": "build-tiger",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 제이데커 영상은 제이데커 페이지에만 연결(사용자 요청)"
+      },
+      "entry": {
+        "id": "hQBZsyELOdU",
+        "series": "j-decker",
+        "target": {
+          "type": "unit",
+          "unit": "build-tiger"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "제이데커 [MBC판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 296,
+        "start": 54,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 0:54부터 빌드 타이거 전투 장면."
+        }
+      }
+    },
+    {
+      "id": "02wL3nm1lhA",
+      "date": "2026-12-02",
+      "series": "j-decker",
+      "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
+      "unit": "build-tiger",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 제이데커 영상은 제이데커 페이지에만 연결(사용자 요청)"
+      },
+      "entry": {
+        "id": "02wL3nm1lhA",
+        "series": "j-decker",
+        "target": {
+          "type": "unit",
+          "unit": "build-tiger"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 211,
+        "start": 44,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 0:44 「빌드 타이거」 자막부터 합체 실패."
+        }
+      }
+    },
+    {
+      "id": "02wL3nm1lhA",
+      "date": "2026-12-02",
+      "series": "j-decker",
+      "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
+      "unit": "super-build-tiger",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 제이데커 영상은 제이데커 페이지에만 연결(사용자 요청)"
+      },
+      "entry": {
+        "id": "02wL3nm1lhA",
+        "series": "j-decker",
+        "target": {
+          "type": "unit",
+          "unit": "super-build-tiger"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 211,
+        "start": 116,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 1:56 「슈퍼 빌드 타이거」 자막부터."
+        }
+      }
+    },
+    {
+      "id": "02wL3nm1lhA",
+      "date": "2026-12-02",
+      "series": "j-decker",
+      "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
+      "unit": "duke-fire",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 제이데커 영상은 제이데커 페이지에만 연결(사용자 요청)"
+      },
+      "entry": {
+        "id": "02wL3nm1lhA",
+        "series": "j-decker",
+        "target": {
+          "type": "unit",
+          "unit": "duke-fire"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "제이데커 합체 방해 + 실패 [MBC판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 211,
+        "start": 152,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 2:32 「슈퍼 빌드 타이거 + 듀크 파이어」 자막부터."
+        }
+      }
+    },
+    {
+      "id": "jbLNn_4n3P0",
+      "date": "2026-12-02",
+      "series": "j-decker",
+      "title": "빌드 타이거 [MBC판] [4K 블루레이 60F]",
+      "unit": "j-decker",
+      "reason": {
+        "ko": "사용자 지정 정리 (2026-12-02): 빌드 타이거 영상은 빌드 타이거 페이지에만 연결(사용자 요청)"
+      },
+      "entry": {
+        "id": "jbLNn_4n3P0",
+        "series": "j-decker",
+        "target": {
+          "type": "unit",
+          "unit": "j-decker"
+        },
+        "kind": "anime",
+        "lang": "ko",
+        "title": "빌드 타이거 [MBC판] [4K 블루레이 60F]",
+        "channel": "GD-GX",
+        "rights": "unofficial",
+        "verifiedAt": "2026-12-02",
+        "available": "ok",
+        "availableCheckedAt": "2026-12-02",
+        "seconds": 182,
+        "start": 104,
+        "startBasis": "storyboard",
+        "note": {
+          "ko": "지정 채널 MBC판(국내 더빙) 장면 모음. 1:44부터 제이데커 등장."
+        }
       }
     }
   ]

@@ -379,3 +379,6 @@ body.nav-open .adm-nav { transform: none; box-shadow: var(--shadow); }
 .bulk-row { display: grid; grid-template-columns: minmax(0, 1fr) 130px; gap: .5rem; align-items: center; padding: .2rem 0; }
 .bulk-row .input-sm { min-height: 44px; font-size: 16px; }
 @media (max-width: 420px) { .bulk-row { grid-template-columns: 1fr; } }
+.bulk-row[hidden], .bulk-fam[hidden] { display: none; }
+.bulk-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .5rem; align-items: end; margin: .6rem 0; }
+.bulk-opts .check { grid-column: 1 / -1; }
