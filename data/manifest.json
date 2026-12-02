@@ -400,8 +400,8 @@
   {
    "path": "data/videos.json",
    "kind": "videos",
-   "bytes": 178267,
-   "sha1": "86875be9d2584732dedaa864386edff02b74ac53"
+   "bytes": 148809,
+   "sha1": "de0fb5501ee48d0ea3884dc4fbcebb24d994b998"
   }
  ]
 }

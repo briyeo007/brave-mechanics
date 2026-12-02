@@ -315,7 +315,8 @@ const base = (id) => V.videos.find((v) => v.id === id);
 const link = (id, series, unit, ts) => {
   if (V.videos.some((v) => v.id === id && v.target?.unit === unit)) return;
   const b = base(id);
-  if (!b) throw new Error(`영상 ${id} 없음`);
+  // 2026-12-02 KBS·MBC판 교체로 빠진 영상(removed 에 기록)은 다시 넣지 않습니다.
+  if (!b || (V.removed || []).some((r) => r.id === id && r.unit === unit)) return;
   const [mm, ss] = (ts || '0:00').split(':').map(Number);
   const sec = mm * 60 + ss;
   const note = b.channel === 'GD-GX' ? '원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다.' : '원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상.';

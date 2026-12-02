@@ -6,7 +6,7 @@
 import { h, toast, busy, ask, fmtTime, add } from '../kit.js';
 import { staticManifest, staticJSON, statusMap, getDoc, saveDoc, publish, listDrafts } from '../store.js';
 import { mergeVideoRegistry, VIDEOS_PATH } from '../unitvideos.js';
-import { mergeSeriesDoc, mergeSources, mergeVideoStarts } from '../merge-lineage.js';
+import { mergeSeriesDoc, mergeSources, mergeVideoStarts, mergeKbsVideos } from '../merge-lineage.js';
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
@@ -138,6 +138,23 @@ async function migrateSection(view) {
   btnVerify.addEventListener('click', () => busy(btnVerify, async () => { log.replaceChildren(); await verify(); }));
   btnBackup.addEventListener('click', () => busy(btnBackup, backup));
 
+  // 로봇 영상 지정 채널(KBS·MBC판) 교체 합치기 (2026-12-02)
+  const btnKbs = h('button', { type: 'button', class: 'btn btn-primary' }, '로봇 영상 KBS·MBC판 교체 합치기');
+  btnKbs.addEventListener('click', () => busy(btnKbs, async () => {
+    log.replaceChildren();
+    if (!status.get(VIDEOS_PATH)?.draft) return say('Supabase에 영상 등록부가 아직 없습니다. 「아직 없는 문서 모두 가져오기」를 누르면 새 영상 목록이 그대로 들어갑니다.', 'warn');
+    const ok = await ask('로봇 「변형·합체 및 필살기 영상」을 지정 채널(GD-GX)의 KBS·MBC판 영상으로 바꿉니다. 바뀌는 예전 영상은 삭제 기록(removed)에 원래 내용째 남고, 바꾸기 전 문서는 변경 이력에도 남습니다. 주제가 영상과 관리자가 따로 넣은 영상은 그대로 둡니다. 계속할까요?', { ok: '교체 합치기' });
+    if (!ok) return;
+    const d = await getDoc(VIDEOS_PATH, { fresh: true });
+    const r = mergeKbsVideos(d, await staticJSON(VIDEOS_PATH));
+    if (!r.removed && !r.added) return say('바꿀 것이 없습니다. 이미 교체되어 있습니다.', 'ok');
+    await saveDoc(VIDEOS_PATH, d, { action: 'migrate', note: '로봇 영상 KBS·MBC판 교체: 예전 ' + r.removed + '건 기록으로 · 새로 ' + r.added + '건' });
+    say('예전 로봇 영상 ' + r.removed + '건을 기록으로 옮기고, KBS·MBC판 ' + r.added + '건을 연결했습니다.', 'ok');
+    if (publishAfter.checked) { await publish([VIDEOS_PATH]); say('게시했습니다.'); } else say('「홈페이지에 게시」를 누르면 방문자에게 보입니다.');
+    status = await statusMap();
+    renderTable();
+  }));
+
   // 로봇 분류·합체 계보 합치기 (2026-12-02): 작품 상세·출처·영상 등록부를 덮어쓰지 않고 새 내용만 더합니다.
   const btnMergeLineage = h('button', { type: 'button', class: 'btn' }, '로봇 분류·합체 계보 합치기 (덮어쓰지 않음)');
   btnMergeLineage.addEventListener('click', () => busy(btnMergeLineage, async () => {
@@ -175,6 +192,9 @@ async function migrateSection(view) {
       h('label', { class: 'check' }, publishAfter, ' 가져온 뒤 바로 게시 (게시하지 않으면 홈페이지는 계속 정적 JSON을 보여 줍니다 — 내용이 같으므로 어느 쪽이든 화면은 같습니다)'),
       h('div', { class: 'edit-actions' }, btnNew, btnSel, btnVerify, btnBackup),
       h('div', { class: 'warn-box' },
+        h('strong', {}, '로봇 영상 KBS·MBC판 교체 (2026-12-02)'),
+        h('p', {}, '로봇 영상이 지정 채널(GD-GX)의 KBS·MBC판 장면 모음 27편(로봇 48건 연결)으로 바뀌었습니다. 아래 두 버튼을 위에서부터 차례로 누른 뒤 게시하세요.'),
+        btnKbs,
         h('strong', {}, '로봇 분류·합체 계보 개선 (2026-12-02)'),
         h('p', {}, '로봇 유형(개별·합체·무장 합체·전신무장·최종 합체 등), 새로 찾은 로봇·합체 형태 34기, 바로잡은 합체 관계, 영상 시작 시각이 저장소에 들어왔습니다. Supabase에 문서가 이미 있으면 아래 버튼으로 합치세요.'),
         btnMergeLineage,

@@ -373,3 +373,9 @@ body.nav-open .adm-nav { transform: none; box-shadow: var(--shadow); }
 .lin-preview { margin: 0 0 .8rem; padding-left: 1.2rem; display: grid; gap: .35rem; font-size: .92rem; overflow-wrap: anywhere; }
 .lin-preview li.is-current { color: var(--amber); }
 .lin-preview .lin-arrow { color: var(--amber); font-weight: 700; }
+/* 여러 로봇에 한 번에 연결 */
+.bulk-fam { border: 1px solid var(--line-2); border-radius: 10px; padding: .5rem .7rem; margin: .6rem 0; min-width: 0; }
+.bulk-fam legend { font-weight: 700; padding: 0 .3rem; }
+.bulk-row { display: grid; grid-template-columns: minmax(0, 1fr) 130px; gap: .5rem; align-items: center; padding: .2rem 0; }
+.bulk-row .input-sm { min-height: 44px; font-size: 16px; }
+@media (max-width: 420px) { .bulk-row { grid-template-columns: 1fr; } }

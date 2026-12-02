@@ -1,0 +1,4265 @@
+{
+  "_comment": "2026-12-02 지정 채널 KBS·MBC판으로 교체하기 전의 로봇 「변형·합체 및 필살기」 영상 전체(원래 항목 그대로). 되살리려면 data/videos.json 의 videos 에 다시 넣으세요.",
+  "videos": [
+    {
+      "id": "j7kNmwHyHTs",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "da-garn-x"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Da-Garn X [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 321
+    },
+    {
+      "id": "lAYUo1r-5SM",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "great-da-garn-gx"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Great Da-Garn GX [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 348
+    },
+    {
+      "id": "l1x-TbE_sVY",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "da-garn-gx"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Legendary Da-Garn GX [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 141
+    },
+    {
+      "id": "PqJsswKLC60",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "seven-changer"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Seven Changer + Red Geist [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 489
+    },
+    {
+      "id": "PqJsswKLC60",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "red-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Seven Changer + Red Geist [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 3:40부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 489,
+      "start": 220,
+      "startBasis": "description"
+    },
+    {
+      "id": "pgdeyjTAjPg",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "ga-orn"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Ga-Orn [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 226
+    },
+    {
+      "id": "IB5focwjm14",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "sky-saber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Sky + Pegasus Saber [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 209
+    },
+    {
+      "id": "IB5focwjm14",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "pegasus-saber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Sky + Pegasus Saber [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 1:23부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 209,
+      "start": 83,
+      "startBasis": "description"
+    },
+    {
+      "id": "z_A25_6_5_k",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "land-bison"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Land Bison [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 107
+    },
+    {
+      "id": "7-sGrmfDcNQ",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "land-bison"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "陸の四体合体シーン　ランドバイソン",
+      "channel": "近藤ヒヨコ",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 26
+    },
+    {
+      "id": "OKJI7xs3w1Y",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "killer-doll"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Da-Garn Enemy Unit [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 3:03부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 1313,
+      "start": 183,
+      "startBasis": "description"
+    },
+    {
+      "id": "OKJI7xs3w1Y",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "armored-beast"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Da-Garn Enemy Unit [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 8:23부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 1313,
+      "start": 503,
+      "startBasis": "description"
+    },
+    {
+      "id": "OKJI7xs3w1Y",
+      "series": "dagarn",
+      "target": {
+        "type": "unit",
+        "unit": "jewel-armor"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Da-Garn Enemy Unit [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 13:55부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 1313,
+      "start": 835,
+      "startBasis": "description"
+    },
+    {
+      "id": "vfEFaPYuvrI",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-gaine"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Might Gaine [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 339
+    },
+    {
+      "id": "wmm8klRP6Jg",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-gaine"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(1)　アバン & OP & マイトガイン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
+    },
+    {
+      "id": "wmm8klRP6Jg",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "gaine"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(1)　アバン & OP & マイトガイン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
+    },
+    {
+      "id": "wmm8klRP6Jg",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-wing"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(1)　アバン & OP & マイトガイン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
+    },
+    {
+      "id": "wmm8klRP6Jg",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "locomolizer"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(1)　アバン & OP & マイトガイン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
+    },
+    {
+      "id": "Jiy_d00egnk",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-kaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Might Kaiser [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 169
+    },
+    {
+      "id": "7VdEbmHqI3E",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-kaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(4)　マイトカイザー & 轟龍",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 301
+    },
+    {
+      "id": "7VdEbmHqI3E",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "goryu"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(4)　マイトカイザー & 轟龍",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:13부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 301,
+      "start": 133,
+      "startBasis": "description"
+    },
+    {
+      "id": "RJS9QbUdGD8",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "great-might-gaine"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Great Might Gaine [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 304
+    },
+    {
+      "id": "DUxvF8eA9vM",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "great-might-gaine"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(5)　グレートマイトガイン & マイトガンナー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 289
+    },
+    {
+      "id": "DUxvF8eA9vM",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "might-gunner"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(5)　グレートマイトガイン & マイトガンナー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:03부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 289,
+      "start": 183,
+      "startBasis": "description"
+    },
+    {
+      "id": "Mj6J4TTLJhg",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "guard-diver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Guard Diver [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 63
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "tri-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "lio-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "bird-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "dino-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "guard-diver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:09부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "fire-diver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:09부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "police-diver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:09부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "jet-diver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:09부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
+    },
+    {
+      "id": "NKppggGTpo0",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "drill-diver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(2)　トライボンバー & ガードダイバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:09부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
+    },
+    {
+      "id": "RM2c6SbCi38",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "tri-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Tri + Battle Bomber [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 89
+    },
+    {
+      "id": "RM2c6SbCi38",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "battle-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Tri + Battle Bomber [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 89
+    },
+    {
+      "id": "FQMgyn1VKkQ",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "hiryu"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(3)　飛龍 & バトルボンバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 236
+    },
+    {
+      "id": "FQMgyn1VKkQ",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "horn-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(3)　飛龍 & バトルボンバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:54부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 236,
+      "start": 114,
+      "startBasis": "description"
+    },
+    {
+      "id": "FQMgyn1VKkQ",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "battle-bomber"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(3)　飛龍 & バトルボンバー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:54부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 236,
+      "start": 114,
+      "startBasis": "description"
+    },
+    {
+      "id": "uv8Br31nATc",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "hiryu"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Hiryuu [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 589
+    },
+    {
+      "id": "LEzX28WTpdw",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "goryu"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Gouryuu [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 733
+    },
+    {
+      "id": "ZPPZ4W9ly9M",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "black-might-gaine"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Black Might Gaine [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 307
+    },
+    {
+      "id": "Pf8ZS0TQCiI",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "joint-dragon-fire"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Joint Dragon Fire [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 297
+    },
+    {
+      "id": "Y9AEc6v8o7o",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "j-decker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "J-Decker [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 245
+    },
+    {
+      "id": "uTPwCbvsGwE",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "j-decker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(1)　アバン & OP & ジェイデッカー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:10부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 385,
+      "start": 130,
+      "startBasis": "description"
+    },
+    {
+      "id": "uTPwCbvsGwE",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "deckard"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(1)　アバン & OP & ジェイデッカー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:10부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 385,
+      "start": 130,
+      "startBasis": "description"
+    },
+    {
+      "id": "uTPwCbvsGwE",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "j-loader"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(1)　アバン & OP & ジェイデッカー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:10부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 385,
+      "start": 130,
+      "startBasis": "description"
+    },
+    {
+      "id": "BGkn37pBhlQ",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "deckard"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "J-Decker All Detective [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 480
+    },
+    {
+      "id": "BGkn37pBhlQ",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "duke"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "J-Decker All Detective [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 1:17부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 480,
+      "start": 77,
+      "startBasis": "description"
+    },
+    {
+      "id": "BGkn37pBhlQ",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gunmax"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "J-Decker All Detective [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 4:11부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 480,
+      "start": 251,
+      "startBasis": "description"
+    },
+    {
+      "id": "BGkn37pBhlQ",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-maru"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "J-Decker All Detective [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 5:27부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 480,
+      "start": 327,
+      "startBasis": "description"
+    },
+    {
+      "id": "mshl3udoNak",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "fire-j-decker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Fire J-Decker [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 335
+    },
+    {
+      "id": "0woGPwL0w60",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "duke"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(4)　デュークファイヤー & ファイヤージェイデッカー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 455
+    },
+    {
+      "id": "0woGPwL0w60",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "fire-loader"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(4)　デュークファイヤー & ファイヤージェイデッカー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 455
+    },
+    {
+      "id": "0woGPwL0w60",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "duke-fire"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(4)　デュークファイヤー & ファイヤージェイデッカー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 455
+    },
+    {
+      "id": "0woGPwL0w60",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "fire-j-decker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(4)　デュークファイヤー & ファイヤージェイデッカー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:37부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 455,
+      "start": 157,
+      "startBasis": "description"
+    },
+    {
+      "id": "uSzfKq2oTOE",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "duke-fire"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Duke Fire [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 86
+    },
+    {
+      "id": "Kry73Pq4-Dc",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "build-tiger"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(Super) Build Tiger [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 311
+    },
+    {
+      "id": "Kry73Pq4-Dc",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "super-build-tiger"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(Super) Build Tiger [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 1:22부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 311,
+      "start": 82,
+      "startBasis": "description"
+    },
+    {
+      "id": "6pP3_Xb6jC8",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "mccrane"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(2)　ビルドタイガー & シャドウ丸",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 407
+    },
+    {
+      "id": "6pP3_Xb6jC8",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "power-joe"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(2)　ビルドタイガー & シャドウ丸",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 407
+    },
+    {
+      "id": "6pP3_Xb6jC8",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "dumpson"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(2)　ビルドタイガー & シャドウ丸",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 407
+    },
+    {
+      "id": "6pP3_Xb6jC8",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "build-tiger"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(2)　ビルドタイガー & シャドウ丸",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 407
+    },
+    {
+      "id": "6pP3_Xb6jC8",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-maru"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(2)　ビルドタイガー & シャドウ丸",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:07부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 407,
+      "start": 247,
+      "startBasis": "description"
+    },
+    {
+      "id": "af9W-aFJXQw",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "drill-boy"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(3)　スーパービルドタイガー & ガンマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 486
+    },
+    {
+      "id": "af9W-aFJXQw",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "super-build-tiger"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(3)　スーパービルドタイガー & ガンマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 486
+    },
+    {
+      "id": "af9W-aFJXQw",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gunmax"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(3)　スーパービルドタイガー & ガンマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:08부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 486,
+      "start": 248,
+      "startBasis": "description"
+    },
+    {
+      "id": "af9W-aFJXQw",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gun-bike"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(3)　スーパービルドタイガー & ガンマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:08부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 486,
+      "start": 248,
+      "startBasis": "description"
+    },
+    {
+      "id": "T3jH3xKloko",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gunmax"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Gunmax Armor [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 32
+    },
+    {
+      "id": "XEfNfYTsfOU",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "jd-satan-j-decker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Satan J-Decker [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 233
+    },
+    {
+      "id": "wr5WdvHUBhs",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "dran"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(1)　アバン & OP & ゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:12부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 541,
+      "start": 192,
+      "startBasis": "description"
+    },
+    {
+      "id": "wr5WdvHUBhs",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "golgon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(1)　アバン & OP & ゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:12부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 541,
+      "start": 192,
+      "startBasis": "description"
+    },
+    {
+      "id": "wr5WdvHUBhs",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "goldran"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(1)　アバン & OP & ゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:12부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 541,
+      "start": 192,
+      "startBasis": "description"
+    },
+    {
+      "id": "bNhDsMICF5U",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "sorakage"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(4)　空影 & スカイゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 292
+    },
+    {
+      "id": "bNhDsMICF5U",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "sky-goldran"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(4)　空影 & スカイゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:07부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 292,
+      "start": 127,
+      "startBasis": "description"
+    },
+    {
+      "id": "NYRB4rIH3xw",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "leon-kaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Leon Kaiser [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 103
+    },
+    {
+      "id": "YdzbadaWkEw",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "leon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(6)　レオンカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 320
+    },
+    {
+      "id": "YdzbadaWkEw",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "kaiser-gr"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(6)　レオンカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 320
+    },
+    {
+      "id": "YdzbadaWkEw",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "leon-kaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(6)　レオンカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 320
+    },
+    {
+      "id": "YdzbadaWkEw",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "usarin-mk2"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(6)　レオンカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 5:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 320,
+      "start": 300,
+      "startBasis": "description"
+    },
+    {
+      "id": "r_29uCMh7rs",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "great-goldran"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Great Goldran [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 117
+    },
+    {
+      "id": "IDNWnqlZrtc",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "death-garrygun"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(8)　デスギャリガン & グレートゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 510
+    },
+    {
+      "id": "IDNWnqlZrtc",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "gr-revivaron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(8)　デスギャリガン & グレートゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 510
+    },
+    {
+      "id": "IDNWnqlZrtc",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "great-goldran"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(8)　デスギャリガン & グレートゴルドラン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:21부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 510,
+      "start": 261,
+      "startBasis": "description"
+    },
+    {
+      "id": "4ZUQchlVcfM",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "advenger"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(2)　アドベンジャー & シルバーナイツ",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 520
+    },
+    {
+      "id": "4ZUQchlVcfM",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "jet-silver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(2)　アドベンジャー & シルバーナイツ",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:35부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 520,
+      "start": 155,
+      "startBasis": "description"
+    },
+    {
+      "id": "4ZUQchlVcfM",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "drill-silver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(2)　アドベンジャー & シルバーナイツ",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:51부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 520,
+      "start": 291,
+      "startBasis": "description"
+    },
+    {
+      "id": "4ZUQchlVcfM",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "star-silver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(2)　アドベンジャー & シルバーナイツ",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 6:39부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 520,
+      "start": 399,
+      "startBasis": "description"
+    },
+    {
+      "id": "qaFKZeOwxEc",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "silverion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(God) Silverion [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 156
+    },
+    {
+      "id": "qaFKZeOwxEc",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "god-silverion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(God) Silverion [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 156
+    },
+    {
+      "id": "EgnM99VwUgE",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "silverion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(3)　シルバリオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:41부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 368,
+      "start": 161,
+      "startBasis": "description"
+    },
+    {
+      "id": "C7BQvviIXec",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "fire-silver"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(5)　ファイヤーシルバー & ゴッドシルバリオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 444
+    },
+    {
+      "id": "C7BQvviIXec",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "god-silverion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(5)　ファイヤーシルバー & ゴッドシルバリオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:05부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 444,
+      "start": 125,
+      "startBasis": "description"
+    },
+    {
+      "id": "rbkGUXb7zM4",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "captain-shark"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Captain Shark [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 146
+    },
+    {
+      "id": "R2OYoYR3fVg",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "captain-shark"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "黄金勇者(9)　キャプテンシャーク",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:42부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 529,
+      "start": 282,
+      "startBasis": "description"
+    },
+    {
+      "id": "1hvFjGwtLUk",
+      "series": "goldran",
+      "target": {
+        "type": "unit",
+        "unit": "death-garrygun"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Death Garrygun [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 374
+    },
+    {
+      "id": "XLqsUQP0tHU",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Fire Dagwon [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 310
+    },
+    {
+      "id": "epz6ZkuyaQg",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-stratos"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(1)　アバン & OP & ファイヤーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:11부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 277,
+      "start": 131,
+      "startBasis": "description"
+    },
+    {
+      "id": "epz6ZkuyaQg",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-fire"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(1)　アバン & OP & ファイヤーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:11부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 277,
+      "start": 131,
+      "startBasis": "description"
+    },
+    {
+      "id": "epz6ZkuyaQg",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-jumbo"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(1)　アバン & OP & ファイヤーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:41부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
+    },
+    {
+      "id": "epz6ZkuyaQg",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-ladder"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(1)　アバン & OP & ファイヤーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:41부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
+    },
+    {
+      "id": "epz6ZkuyaQg",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-rescue"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(1)　アバン & OP & ファイヤーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:41부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
+    },
+    {
+      "id": "epz6ZkuyaQg",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(1)　アバン & OP & ファイヤーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:41부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
+    },
+    {
+      "id": "DB9KY_mmvjI",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "super-fire-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Super Fire Dagwon [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 500
+    },
+    {
+      "id": "kzN0wYez1DE",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "super-fire-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(5)　スーパーファイヤーダグオン & ダグベース & ED",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 511
+    },
+    {
+      "id": "kzN0wYez1DE",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-base"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(5)　スーパーファイヤーダグオン & ダグベース & ED",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:54부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 511,
+      "start": 234,
+      "startBasis": "description"
+    },
+    {
+      "id": "dpxycSqO_wE",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "liner-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(Super) Liner Dagwon [HQ]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 317
+    },
+    {
+      "id": "dpxycSqO_wE",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "super-liner-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(Super) Liner Dagwon [HQ]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 317
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "turbo-liner"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "armor-liner"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "wing-liner"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-turbo"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:46부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 46,
+      "startBasis": "description"
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-armor"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:13부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 73,
+      "startBasis": "description"
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-wing"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:41부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 101,
+      "startBasis": "description"
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "liner-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:07부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 127,
+      "startBasis": "description"
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-jet"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:21부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 201,
+      "startBasis": "description"
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-shadow"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:21부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 201,
+      "startBasis": "description"
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-guard"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:36부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 276,
+      "startBasis": "description"
+    },
+    {
+      "id": "KNqiw1tQlU4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(2)　ライナーダグオン & シャドーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:52부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 377,
+      "start": 292,
+      "startBasis": "description"
+    },
+    {
+      "id": "DCMMBDN1O3w",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "shadow-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Shadow Dagwon [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 100
+    },
+    {
+      "id": "ywfogawrna0",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "drill-liner"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(3)　スーパーライナーダグオン & サンダーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 350
+    },
+    {
+      "id": "ywfogawrna0",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-drill"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(3)　スーパーライナーダグオン & サンダーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 350
+    },
+    {
+      "id": "ywfogawrna0",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "super-liner-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(3)　スーパーライナーダグオン & サンダーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:27부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 350,
+      "start": 87,
+      "startBasis": "description"
+    },
+    {
+      "id": "ywfogawrna0",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-bike"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(3)　スーパーライナーダグオン & サンダーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:32부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 350,
+      "start": 212,
+      "startBasis": "description"
+    },
+    {
+      "id": "ywfogawrna0",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-thunder"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(3)　スーパーライナーダグオン & サンダーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:32부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 350,
+      "start": 212,
+      "startBasis": "description"
+    },
+    {
+      "id": "ywfogawrna0",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-shuttle"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(3)　スーパーライナーダグオン & サンダーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:20부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 350,
+      "start": 260,
+      "startBasis": "description"
+    },
+    {
+      "id": "ywfogawrna0",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(3)　スーパーライナーダグオン & サンダーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:20부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 350,
+      "start": 260,
+      "startBasis": "description"
+    },
+    {
+      "id": "oTZ0_j3jhb4",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Thunder Dagwon [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 107
+    },
+    {
+      "id": "Bdofr2l2WBk",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "power-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Power Dagwon [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 189
+    },
+    {
+      "id": "vOiIYK1X8Bc",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "lian"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(4)　ライアン & ガンキッド & パワーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 294
+    },
+    {
+      "id": "vOiIYK1X8Bc",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "gunkid"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(4)　ライアン & ガンキッド & パワーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 294
+    },
+    {
+      "id": "vOiIYK1X8Bc",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "fire-shovel"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(4)　ライアン & ガンキッド & パワーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:43부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 294,
+      "start": 163,
+      "startBasis": "description"
+    },
+    {
+      "id": "vOiIYK1X8Bc",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "power-dagwon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者指令(4)　ライアン & ガンキッド & パワーダグオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:43부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 294,
+      "start": 163,
+      "startBasis": "description"
+    },
+    {
+      "id": "R87OCLZlU70",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "gaogaigar"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "【勇者王】合体、攻撃、爆砕ガオガイガーアツいシーン集",
+      "channel": "マツダハチ公の研究ラボ",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 664
+    },
+    {
+      "id": "R87OCLZlU70",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "goldymarg"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "【勇者王】合体、攻撃、爆砕ガオガイガーアツいシーン集",
+      "channel": "マツダハチ公の研究ラボ",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 664
+    },
+    {
+      "id": "DHfcT6ERh-4",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "gaogaigar"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "ガオガイガー合体シーン",
+      "channel": "kaleidostar2003",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 48
+    },
+    {
+      "id": "yV-O8zQnGos",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "choryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "? Ryuu jin [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 521
+    },
+    {
+      "id": "yV-O8zQnGos",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "gekiryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "? Ryuu jin [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 2:50부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 521,
+      "start": 170,
+      "startBasis": "description"
+    },
+    {
+      "id": "yV-O8zQnGos",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "genryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "? Ryuu jin [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 4:14부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 521,
+      "start": 254,
+      "startBasis": "description"
+    },
+    {
+      "id": "yV-O8zQnGos",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "kouryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "? Ryuu jin [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 5:28부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 521,
+      "start": 328,
+      "startBasis": "description"
+    },
+    {
+      "id": "PljJ0yyiLmk",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "choryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Choryujin & Gekiryujin",
+      "channel": "Blitz Knight ID",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 28
+    },
+    {
+      "id": "PljJ0yyiLmk",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "gekiryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Choryujin & Gekiryujin",
+      "channel": "Blitz Knight ID",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 28
+    },
+    {
+      "id": "s2GOawMQprQ",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "genryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Genryujin & Gouryujin",
+      "channel": "Blitz Knight ID",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 36
+    },
+    {
+      "id": "s2GOawMQprQ",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "kouryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Genryujin & Gouryujin",
+      "channel": "Blitz Knight ID",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 36
+    },
+    {
+      "id": "SJ6-rbVF3io",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "big-volfogg"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Big Volfogg [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 145
+    },
+    {
+      "id": "SJ6-rbVF3io",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "volfogg"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Big Volfogg [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 145
+    },
+    {
+      "id": "FOAo5pLaUkA",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "king-j-der"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "King J-Der [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 274
+    },
+    {
+      "id": "FOAo5pLaUkA",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "j-ark"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "King J-Der [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 274
+    },
+    {
+      "id": "yV-O8zQnGos",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "unit",
+        "unit": "tenryujin"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "? Ryuu jin [4K Blu-Ray 60F]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다. 설명란 기준 6:59부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 521,
+      "start": 419,
+      "startBasis": "description"
+    },
+    {
+      "id": "abVsSppHZ-w",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "unit",
+        "unit": "genesic-gaogaigar"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Genesic GaoGaiGar [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 113
+    },
+    {
+      "id": "jwxs4jUb2QY",
+      "series": "gaogaigar-final",
+      "target": {
+        "type": "unit",
+        "unit": "genesic-gaogaigar"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "ジェネシックガオガイガー合体シーン",
+      "channel": "kaleidostar2003",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 애니메이션 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 109
+    },
+    {
+      "id": "zJXd5hYJbLQ",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "exkaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(1)　アバン & OP & エクスカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:04부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 385,
+      "start": 124,
+      "startBasis": "description"
+    },
+    {
+      "id": "zJXd5hYJbLQ",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "king-loader"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(1)　アバン & OP & エクスカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:04부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 385,
+      "start": 124,
+      "startBasis": "description"
+    },
+    {
+      "id": "zJXd5hYJbLQ",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "king-exkaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(1)　アバン & OP & エクスカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:04부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 385,
+      "start": 124,
+      "startBasis": "description"
+    },
+    {
+      "id": "BH3YcXfhSUw",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "dragon-kaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Dragon Kaiser [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 293
+    },
+    {
+      "id": "U8j0tumZZyI",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "dragon-jet"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(4)　ドラゴンカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 200
+    },
+    {
+      "id": "U8j0tumZZyI",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "dragon-kaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(4)　ドラゴンカイザー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:50부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 200,
+      "start": 50,
+      "startBasis": "description"
+    },
+    {
+      "id": "_R7x0iXT8Rc",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "great-exkaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Great Exkaiser [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 258
+    },
+    {
+      "id": "ybDg_oMWITc",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "great-exkaiser"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(5)　グレートエクスカイザー & ED",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:51부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 374,
+      "start": 111,
+      "startBasis": "description"
+    },
+    {
+      "id": "GQboVB_SM-8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "blue-raker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(2)　ウルトラレイカー & ゴッドマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 212
+    },
+    {
+      "id": "GQboVB_SM-8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "green-raker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(2)　ウルトラレイカー & ゴッドマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 212
+    },
+    {
+      "id": "GQboVB_SM-8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "ultra-raker"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(2)　ウルトラレイカー & ゴッドマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 212
+    },
+    {
+      "id": "GQboVB_SM-8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "dash-max"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(2)　ウルトラレイカー & ゴッドマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:54부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
+    },
+    {
+      "id": "GQboVB_SM-8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "drill-max"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(2)　ウルトラレイカー & ゴッドマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:54부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
+    },
+    {
+      "id": "GQboVB_SM-8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "sky-max"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(2)　ウルトラレイカー & ゴッドマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:54부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
+    },
+    {
+      "id": "GQboVB_SM-8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "god-max"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(2)　ウルトラレイカー & ゴッドマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:54부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
+    },
+    {
+      "id": "RMWqhWo7xJw",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "dino-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Dino Geist [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 271
+    },
+    {
+      "id": "Qfz5bnpHvr8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "horn-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(3)　ガイスター四将 & ダイノガイスト",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 323
+    },
+    {
+      "id": "Qfz5bnpHvr8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "ptera-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(3)　ガイスター四将 & ダイノガイスト",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 323
+    },
+    {
+      "id": "Qfz5bnpHvr8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "armor-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(3)　ガイスター四将 & ダイノガイスト",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 323
+    },
+    {
+      "id": "Qfz5bnpHvr8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(3)　ガイスター四将 & ダイノガイスト",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 323
+    },
+    {
+      "id": "Qfz5bnpHvr8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "pteder"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(3)　ガイスター四将 & ダイノガイスト",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:06부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 323,
+      "start": 66,
+      "startBasis": "description"
+    },
+    {
+      "id": "Qfz5bnpHvr8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "horn-armor"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(3)　ガイスター四将 & ダイノガイスト",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:06부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 323,
+      "start": 66,
+      "startBasis": "description"
+    },
+    {
+      "id": "Qfz5bnpHvr8",
+      "series": "exkaiser",
+      "target": {
+        "type": "unit",
+        "unit": "dino-geist"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者(3)　ガイスター四将 & ダイノガイスト",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 1:25부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 323,
+      "start": 85,
+      "startBasis": "description"
+    },
+    {
+      "id": "w8vcqCHEpvg",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "fighbird"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(1)　アバン & OP & ファイバード & リスター",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 404,
+      "start": 120,
+      "startBasis": "description"
+    },
+    {
+      "id": "w8vcqCHEpvg",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "armed-fighbird"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(1)　アバン & OP & ファイバード & リスター",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 404,
+      "start": 120,
+      "startBasis": "description"
+    },
+    {
+      "id": "yUYrru1NHy0",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "granbird"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Granbird [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 165
+    },
+    {
+      "id": "q4KA5ZTIqsg",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "granbird"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(4)　グランバード & グレートファイバード & ED",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 484
+    },
+    {
+      "id": "q4KA5ZTIqsg",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "jet-granbird"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(4)　グランバード & グレートファイバード & ED",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 484
+    },
+    {
+      "id": "q4KA5ZTIqsg",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "great-fighbird"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(4)　グランバード & グレートファイバード & ED",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:40부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 484,
+      "start": 220,
+      "startBasis": "description"
+    },
+    {
+      "id": "it2flnHM4qU",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "guardion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(Super) Guardion [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 202
+    },
+    {
+      "id": "it2flnHM4qU",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "super-guardion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "(Super) Guardion [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 202
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-baron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "ace-baron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "drill-baron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "road-baron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "aqua-baron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "sky-baron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "guard-fire"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:37부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "guard-rescue"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:37부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "guard-star"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:37부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "guardion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:37부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
+    },
+    {
+      "id": "5r7AFCGiqPQ",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-baron"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Thunder Baron [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 177
+    },
+    {
+      "id": "bj7n3GpLa2Y",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "death-eagle"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(3)　ドライアス & スーパーガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 269
+    },
+    {
+      "id": "bj7n3GpLa2Y",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "death-dragon"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(3)　ドライアス & スーパーガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 269
+    },
+    {
+      "id": "bj7n3GpLa2Y",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "death-tiger"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(3)　ドライアス & スーパーガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 269
+    },
+    {
+      "id": "bj7n3GpLa2Y",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "drias"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(3)　ドライアス & スーパーガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 269
+    },
+    {
+      "id": "bj7n3GpLa2Y",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "guard-wing"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(3)　ドライアス & スーパーガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:06부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 269,
+      "start": 126,
+      "startBasis": "description"
+    },
+    {
+      "id": "bj7n3GpLa2Y",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "super-guardion"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(3)　ドライアス & スーパーガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 2:06부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 269,
+      "start": 126,
+      "startBasis": "description"
+    },
+    {
+      "id": "bYxebIf-Cjg",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "drias"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Draias [4K]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 356
+    },
+    {
+      "id": "T3jH3xKloko",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gunmax-armor"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Gunmax Armor [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 32
+    },
+    {
+      "id": "af9W-aFJXQw",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gunmax-armor"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(3)　スーパービルドタイガー & ガンマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:08부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 486,
+      "start": 248,
+      "startBasis": "description"
+    },
+    {
+      "id": "DUxvF8eA9vM",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "great-might-gaine-perfect"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(5)　グレートマイトガイン & マイトガンナー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:03부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 289,
+      "start": 183,
+      "startBasis": "description"
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-jet"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
+    }
+  ]
+}

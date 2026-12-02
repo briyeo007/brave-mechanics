@@ -66,6 +66,37 @@ export function mergeSources(draft, stat) {
   return { added };
 }
 
+/**
+ * 로봇 영상 지정 채널(KBS·MBC판) 교체 합치기 (2026-12-02)
+ * - 저장소에서 「지정 채널 … 교체」 사유로 removed 에 들어간 (영상, 로봇) 조합만 임시 저장본에서 빼고, 원래 항목은 removed.entry 로 보존합니다.
+ * - 관리자가 따로 넣은 다른 로봇 영상은 그대로 둡니다. 저장소의 새 KBS·MBC판 로봇 영상 중 없는 것만 더합니다.
+ */
+export function mergeKbsVideos(draft, stat) {
+  const isReplace = (r) => /지정 채널\(GD-GX/.test(r.reason?.ko || '');
+  const gone = new Set((stat.removed || []).filter(isReplace).map((r) => `${r.id}~${r.unit}`));
+  const key = (v) => `${v.id}~${v.target?.unit || ''}`;
+  draft.videos ||= [];
+  draft.removed ||= [];
+  let removed = 0, added = 0;
+  draft.videos = draft.videos.filter((v) => {
+    if (v.kind && v.target?.type === 'unit' && gone.has(key(v))) {
+      const r = (stat.removed || []).find((x) => isReplace(x) && `${x.id}~${x.unit}` === key(v));
+      draft.removed.push({ ...clone(r), entry: v });
+      removed++;
+      return false;
+    }
+    return true;
+  });
+  const has = new Set(draft.videos.filter((v) => v.target?.type === 'unit').map(key));
+  for (const sv of stat.videos || []) {
+    if (sv.kind !== 'anime' || sv.target?.type !== 'unit' || has.has(key(sv))) continue;
+    draft.videos.push(clone(sv));
+    has.add(key(sv));
+    added++;
+  }
+  return { removed, added };
+}
+
 /** 영상 등록부: 시작 시각이 비어 있는 로봇 영상에 저장소의 시작 시각을 채움 */
 export function mergeVideoStarts(draft, stat) {
   let filled = 0;
