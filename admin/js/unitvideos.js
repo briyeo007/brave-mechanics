@@ -108,7 +108,7 @@ export async function bulkLinkDialog({ seriesId, video, linked = [], preselect =
   const sd = await getDoc(seriesPath(seriesId));
   const pd = sd.overview?.primaryDub;
   const L = buildLineage((sd.units || []).map((x) => ({ ...x, series: seriesId })), new Map([[seriesId, sd.families || []]]));
-  const nm = (u) => u?.dubNames?.[pd]?.ko || tKo(u?.name) || u?.id;
+  const nm = (u) => u?.nameUser?.ko || u?.dubNames?.[pd]?.ko || tKo(u?.name) || u?.id;
   const pickable = (u) => L.isCombo(u) || preselect.includes(u.id) || linked.includes(u.id);
   const fams = [...L.families.values()].filter((f) => f.units.some(pickable));
   return new Promise((resolve) => {
@@ -328,7 +328,9 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
   }
 
   async function removeVideo(v) {
-    if (!(await ask(`「${v.title || v.id}」 영상을 ${name}에서 뺄까요? 지운 내용은 「고급 설정 → 변경 이력」에서 되살릴 수 있습니다.`, { ok: '삭제', danger: true }))) return;
+    // 사용자가 직접 지정한 영상은 로봇 이름을 입력해야 지워집니다.
+    const designated = v.rights === 'user_designated';
+    if (!(await ask(`「${v.title || v.id}」 영상을 ${name}에서 뺄까요?${designated ? ' 사용자가 직접 지정한 영상입니다.' : ''} 지운 내용은 「고급 설정 → 변경 이력」에서 되살릴 수 있습니다.`, { ok: '삭제', danger: true, ...(designated ? { requireText: name } : {}) }))) return;
     const reason = await ask('지우는 이유를 적어 주세요. (영상 기록에 남습니다)', { prompt: true, placeholder: '예: 다른 로봇 영상이었음', ok: '기록하고 삭제' });
     await update((d) => {
       const x = find(d, v);

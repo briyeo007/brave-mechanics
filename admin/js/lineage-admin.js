@@ -6,7 +6,7 @@ import { getDoc, seriesPath } from './store.js';
 import { buildLineage, UNIT_TYPES, TYPE_KEYS, MEMBER_ROLES } from '../../js/core/lineage.js';
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-const nameOf = (u, pd) => u?.dubNames?.[pd]?.ko || tKo(u?.name) || u?.id || '';
+const nameOf = (u, pd) => u?.nameUser?.ko || u?.dubNames?.[pd]?.ko || tKo(u?.name) || u?.id || '';
 
 /** 유형 체크박스(여러 개) */
 export const typesField = {

@@ -15,7 +15,8 @@ export async function pickSeries(params, go, route) {
   return { id, meta: list.find((s) => s.id === id), chips, list };
 }
 
-export const nameOf = (x, primaryDub) => x?.dubNames?.[primaryDub]?.ko || tKo(x?.name) || x?.id || '';
+/** 화면 이름: 사용자 지정 명칭 → 대표 방영판 이름 → 원작 한국어 표기 */
+export const nameOf = (x, primaryDub) => x?.nameUser?.ko || x?.dubNames?.[primaryDub]?.ko || tKo(x?.name) || x?.id || '';
 
 /** 폼 문맥 */
 export async function editCtx(seriesId) {

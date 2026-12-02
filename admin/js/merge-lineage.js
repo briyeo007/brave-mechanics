@@ -107,3 +107,46 @@ export function mergeVideoStarts(draft, stat) {
   }
   return { filled };
 }
+
+/**
+ * 고급 설정 「사용자 지정 명칭·영상 합치기」: 저장소에 들어온 사용자 지정 명칭(nameUser·없는 방영판 이름)과
+ * 사용자 지정 영상(rights: user_designated)을 Supabase 임시 저장본에 더합니다. 다른 내용은 바꾸지 않습니다.
+ * 관리자가 이미 지운(removed 에 entry 가 있는) 지정 영상은 다시 넣지 않습니다.
+ */
+export function mergeUserNames(draft, stat) {
+  let n = 0;
+  const byId = new Map((draft.units || []).map((u, i) => [u.id, i]));
+  for (const su of stat.units || []) {
+    if (!su.nameUser) continue;
+    const i = byId.get(su.id);
+    if (i === undefined) continue;
+    let u = draft.units[i];
+    if (!same(u.nameUser, su.nameUser)) {
+      const out = {};
+      for (const [k, v] of Object.entries(u)) { if (k === 'nameUser') continue; out[k] = v; if (k === 'name') out.nameUser = clone(su.nameUser); }
+      if (!('nameUser' in out)) out.nameUser = clone(su.nameUser);
+      u = draft.units[i] = out;
+      n++;
+    }
+    for (const [ver, dn] of Object.entries(su.dubNames || {})) {
+      if (!u.dubNames?.[ver]) { u.dubNames = { ...(u.dubNames || {}), [ver]: clone(dn) }; n++; }
+    }
+  }
+  return n;
+}
+
+export function mergeUserVideos(draft, stat) {
+  const key = (v) => `${v.id}~${v.target?.unit || v.unit || ''}`;
+  draft.videos ||= [];
+  const has = new Set(draft.videos.map(key));
+  const deleted = new Set((draft.removed || []).filter((r) => r.entry?.rights === 'user_designated').map((r) => `${r.id}~${r.unit}`));
+  let added = 0;
+  for (const sv of stat.videos || []) {
+    if (sv.rights !== 'user_designated' || sv.target?.type !== 'unit' || has.has(key(sv)) || deleted.has(key(sv))) continue;
+    if (sv.primary) for (const x of draft.videos) if (x.target?.unit === sv.target.unit && x.kind === 'anime' && x.id !== sv.id && x.primary) delete x.primary;
+    draft.videos.push(clone(sv));
+    has.add(key(sv));
+    added++;
+  }
+  return added;
+}

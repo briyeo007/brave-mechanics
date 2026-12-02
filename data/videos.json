@@ -1,5 +1,5 @@
 {
-  "_comment": "YouTube 영상 등록부. 2026-12-01·02 watch 페이지의 재생 상태(available)와 제목·채널·설명을 확인했습니다. 한국어판 주제가는 화면의 한국어 제목 로고·가사 자막으로 실제 국내판인지 확인한 뒤 등록했습니다. 로봇 영상은 「변형·합체 및 필살기」(kind: anime) 하나로, 지정 채널(GD-GX @Great-Dagarn-GX)의 KBS·MBC판(국내 더빙) 장면 모음만 등록합니다(2026-12-02). rights: official / label_audio(레이블 공식 음원) / unofficial(개인 업로드, 권리 확인 안 됨) / user_designated(사용자 지정). 주제가와 로봇 영상은 클릭 시 YouTube 새 탭으로 엽니다. 영상·음원은 저장하지 않습니다.",
+  "_comment": "YouTube 영상 등록부. 2026-12-01·02 watch 페이지의 재생 상태(available)와 제목·채널·설명을 확인했습니다. 한국어판 주제가는 화면의 한국어 제목 로고·가사 자막으로 실제 국내판인지 확인한 뒤 등록했습니다. 로봇 영상은 「변형·합체 및 필살기」(kind: anime) 하나로, 원작 애니메이션 장면을 모은 영상만 등록합니다(완구·프라모델·피규어·게임·팬메이드 제외, 2026-12-02). rights: official / label_audio(레이블 공식 음원) / unofficial(개인 업로드, 권리 확인 안 됨) / user_designated(사용자 지정). 주제가와 로봇 영상은 클릭 시 YouTube 새 탭으로 엽니다. 영상·음원은 저장하지 않습니다.",
   "rightsLabels": {
     "official": "권리자 공식 업로드",
     "label_audio": "레이블 공식 음원 (YouTube Topic)",
@@ -1797,6 +1797,127 @@
       "startBasis": "storyboard",
       "note": {
         "ko": "지정 채널 KBS판(국내 더빙) 장면 모음. 2:10부터 두 번째 파이널 퓨전(스텔스 가오 II) → 스타 가오가이거. 일부 구간은 화면을 여러 칸으로 나눠 반복한 편집이 들어 있습니다."
+      }
+    },
+    {
+      "id": "sCFMXJMkifk",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "choryujin"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "title": "?룡신 [2K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=sCFMXJMkifk&t=282s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 514,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 0:05부터 첫 번째 심메트리컬 도킹(0:35 「썬더 바이킹 [초룡신]」 자막). 처음부터 재생."
+      }
+    },
+    {
+      "id": "sCFMXJMkifk",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "gekiryujin"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "title": "?룡신 [2K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=sCFMXJMkifk&t=282s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 514,
+      "start": 170,
+      "startBasis": "storyboard",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 2:50 구간 경계(도킹 화면)부터 두 번째 심메트리컬 도킹(3:25 「썬더 카이저 [격룡신]」 자막)."
+      }
+    },
+    {
+      "id": "sCFMXJMkifk",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "genryujin"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "title": "?룡신 [2K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=sCFMXJMkifk&t=282s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 514,
+      "start": 282,
+      "startBasis": "user",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 사용자 지정 시작 시각 4:42(282초) 유지. 4:15 구간 경계부터 세 번째 도킹(4:35 「썬더 마커스 [환룡신]」 자막)."
+      }
+    },
+    {
+      "id": "sCFMXJMkifk",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "kouryujin"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "title": "?룡신 [2K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=sCFMXJMkifk&t=282s",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 514,
+      "start": 330,
+      "startBasis": "storyboard",
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 5:30 「심메트리컬 도킹」 자막부터 네 번째 도킹(5:55 「썬더 자이언트 [강룡신]」 자막)."
+      }
+    },
+    {
+      "id": "Ql7ceJN6quo",
+      "series": "gaogaigar",
+      "target": {
+        "type": "unit",
+        "unit": "big-volfogg"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "title": "빅 볼포그 [4K 블루레이 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=Ql7ceJN6quo",
+      "designatedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 131,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). GD-GX 채널 업로드(설명란: KBS판 [1999] · AniBox판 [2006], 국내 더빙). 볼포그 변형·무장 장면 뒤 후반에 3단 합체 → 빅 볼포그."
       }
     }
   ],

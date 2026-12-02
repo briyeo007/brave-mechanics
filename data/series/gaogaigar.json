@@ -1616,6 +1616,9 @@
         "ko": "강룡신",
         "en": "Kouryujin"
       },
+      "nameUser": {
+        "ko": "썬더 자이언트"
+      },
       "role": "combination",
       "isCombination": true,
       "combineName": {
@@ -1682,7 +1685,12 @@
       ],
       "types": [
         "special_combo"
-      ]
+      ],
+      "dubNames": {
+        "kbs": {
+          "ko": "썬더 자이언트"
+        }
+      }
     },
     {
       "side": "ally",

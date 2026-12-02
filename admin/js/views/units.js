@@ -33,6 +33,7 @@ export function unitFields(ctx, isNew, doc = null, selfId = '') {
     { section: '기본 정보' },
     { k: 'name', label: '이름', type: 'i18n', required: true, placeholder: '예: 다간', hint: '한국어 칸에는 원작 이름의 한국어 표기를 적습니다. 방영판마다 다른 이름은 아래 「방영판별 이름」에 적습니다.' },
     { k: 'dubNames', label: '방영판별 이름 (나무위키 등에서 확인한 것만)', type: 'dub' },
+    { k: 'nameUser', label: '사용자 지정 대표 이름 (가장 먼저 보여 줌)', type: 'i18n', langs: ['ko'], placeholder: '예: 썬더 자이언트', hint: '적으면 홈페이지·도감·계보·검색에서 이 이름을 대표 이름으로 보여 주고, 위 「이름」의 한국어 표기는 원작 기준 보조 이름으로 함께 보여 줍니다. 비우면 방영판 이름을 씁니다.' },
     { k: 'side', label: '진영', type: 'select', options: SIDE, required: true },
     { k: 'role', label: '역할', type: 'select', options: UNIT_ROLE },
     { k: 'group', label: '소속', type: 'i18n', langs: ['ko'], placeholder: '예: 전설의 용자 · 리더' },

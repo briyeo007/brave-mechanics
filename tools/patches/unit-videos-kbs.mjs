@@ -65,7 +65,7 @@ export function replace(doc, add = newEntries(), keepIds = new Set()) {
   const isNew = (v) => v.channel === CHANNEL && / \[(KBS|MBC)판\]/.test(v.title || '') && v.lang === 'ko';
   const removed = [];
   doc.videos = (doc.videos || []).filter((v) => {
-    if (v.kind === 'anime' && v.target?.type === 'unit' && !isNew(v) && !keepIds.has(v.id)) { removed.push(v); return false; }
+    if (v.kind === 'anime' && v.target?.type === 'unit' && !isNew(v) && v.rights !== 'user_designated' && !keepIds.has(v.id)) { removed.push(v); return false; }
     return true;
   });
   doc.removed ||= [];

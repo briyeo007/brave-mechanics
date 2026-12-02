@@ -28,14 +28,14 @@ export async function getSeriesList() {
   return [...idx.series].sort((a, b) => a.order - b.order);
 }
 
-// 작품 상세를 읽은 뒤 대표 더빙판(overview.primaryDub)의 명칭을 기본 표시 이름으로 바꿉니다.
+// 작품 상세를 읽은 뒤 기본 표시 이름을 정합니다. 우선순위: 사용자 지정 명칭(nameUser) → 대표 더빙판(overview.primaryDub)의 명칭.
 // 원래 한국어 표기는 name.koOrig 에 남습니다. 한 번만 적용됩니다.
 function applyDub(detail) {
   if (!detail || detail.__dubApplied) return detail;
   const pd = detail.overview?.primaryDub;
-  if (pd) {
+  {
     for (const x of [...(detail.units || []), ...(detail.characters || [])]) {
-      const dub = x.dubNames?.[pd]?.ko;
+      const dub = x.nameUser?.ko || (pd && x.dubNames?.[pd]?.ko);
       if (dub && dub !== x.name?.ko) x.name = { ...x.name, koOrig: x.name.ko, ko: dub };
     }
   }

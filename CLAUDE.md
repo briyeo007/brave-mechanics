@@ -45,6 +45,8 @@
 ## 명칭
 - 국내 더빙판 명칭을 기본 표시하고 일본어 원작·영어 명칭을 함께 씁니다. 판(비디오/KBS/SBS/MBC 등)별 명칭은 `dubNames`에 출처와 함께 넣습니다.
 - 한국어 명칭은 나무위키(국내 방영·더빙명 우선)를 기준으로 합니다. 위키백과는 한국어 명칭의 기준으로 쓰지 않습니다(설정 교차 확인용). 일본어 이름은 출처에서 확인한 경우에만 적습니다.
+- **사용자 지정 명칭이 가장 우선합니다** (2026-12-02): 사용자가 정한 한국어 대표 명칭은 `nameUser: { ko }`에 넣습니다. 표시 순서는 `nameUser` → 대표 방영판 `dubNames[primaryDub]` → `name.ko`이고(`js/core/data.js`의 `applyDub`, 관리자 `nameOf`), 원래 `name.ko`는 원작(일본판) 기준 보조 명칭으로 상세 페이지·검색에 남습니다. 도감·상세·계보·검색·관리자에 모두 같은 이름이 보여야 합니다. 자료 조사 결과로 사용자 지정 명칭을 바꾸지 않습니다.
+  - 현재: 강룡신 → **썬더 자이언트**(가오가이거 `kouryujin`).
 
 ## 로봇 분류·합체 계보 (2026-12-02)
 - **유형 `types`(여러 개 가능)**: `individual` 개별 로봇 · `component_robot` 합체 구성 로봇 · `component_mecha` 합체 구성 메카 · `support_mecha` 지원 메카 · `basic_combo` 기본 합체 · `intermediate_combo` 중간 합체 · `armed_combo` 무장 합체 · `full_armor` 전신무장 · `additional_combo` 추가 합체 · `power_up_combo` 강화 합체 · `final_combo` 최종 합체 · `special_combo` 특수 합체 · `special_power_up` 특수 강화 형태. 정의·라벨은 `js/core/lineage.js`의 `UNIT_TYPES` 하나에서만 관리합니다.
@@ -90,6 +92,9 @@
   - 데이터: `data/videos.json`에 `target: { type: "unit", unit: 로봇ID }`, `kind: "anime"`.
   - 예전 분류(`transform`·`combine`·`finisher`·`final`)는 화면에서 같은 항목으로 읽고, 새로 등록할 때는 `anime`만 씁니다.
   - 완구 영상(`kind: toy`)은 로봇 페이지·작품 영상 탭·출처 표 어디에도 보여 주지 않습니다(`js/core/video.js`의 `normalizeVideos`).
+- **사용자가 직접 지정한 영상이 가장 우선합니다** (2026-12-02): `rights: user_designated` · `primary: true` · `designatedUrl`(받은 주소 그대로)로 등록하고, 자동 검색·채널 기준 교체 스크립트(`tools/patches/unit-videos-kbs.mjs` 등)·관리자 일괄 작업으로 다른 영상으로 바꾸거나 지우지 않습니다. 관리자에서 지울 때는 로봇 이름을 입력해야 합니다.
+  - 지정 주소에 시작 시각(`&t=`)이 있으면 그 시각을 유지합니다(`startBasis: user`). 한 영상을 여러 로봇에 연결할 때 다른 로봇의 시작 시각은 스토리보드로 확인한 경우에만 따로 적고, 확인하지 못하면 비워 둡니다.
+  - 현재: 썬더 바이킹 계열 4기(썬더 바이킹 처음부터 · 썬더 카이저 2:50 · 썬더 마커스 4:42 지정 · 썬더 자이언트 5:30) ← `sCFMXJMkifk`, 빅 볼포그 ← `Ql7ceJN6quo`. 적용 스크립트 `tools/patches/user-designated-gaogaigar.mjs`.
 - **영상 출처는 사용자가 지정한 채널 하나**: GD-GX(`https://www.youtube.com/@Great-Dagarn-GX`, 채널 ID `UCu1TIw4zfcp84inNMnZxzEg`).
   - 제목에 **KBS 또는 MBC**가 들어간 영상(국내 더빙판, `lang: ko`)만 씁니다. 변형·합체·무기·필살기 모음 영상이 대상입니다.
   - 오프닝·엔딩·AI 커버, 다른 작품(라이징오·캡틴 사우루스 등), 전체 에피소드, 완구·피규어·프라모델 영상은 쓰지 않습니다.
@@ -157,5 +162,5 @@
 - 홈페이지(`js/core/data.js` → `js/core/remote.js`)는 **게시본이 있으면 게시본을, 없거나 Supabase가 응답하지 않으면 `data/*.json`을** 읽습니다. `data/*.json`은 예비 데이터로 계속 저장소에 둡니다.
 - 이전을 마친 뒤 `tools/patches/` 스크립트 등으로 `data/*.json`을 고쳤다면, 관리자 「고급 설정 → 데이터 이전·검증 → 선택 문서 다시 가져오기」로 Supabase에 반영하고 게시해야 홈페이지에 보입니다. 반대로 관리자에서 고친 내용은 「백업 내려받기」 → `node tools/apply-backup.mjs <파일>`로 `data/`에 되돌려 씁니다.
 - `data/` 아래에 JSON 파일을 추가·삭제했으면 `node tools/build-manifest.mjs`로 `data/manifest.json`을 다시 만듭니다(데이터 이전 목록).
-- 데이터 구조를 바꿀 때는 Supabase에 이미 있는 문서를 덮어쓰지 않는 이전 방법을 함께 만듭니다. 2026-12-02 로봇 분류·합체 계보 개선은 「고급 설정 → 데이터 이전·검증 → 로봇 분류·합체 계보 합치기」(작품 상세·출처·영상 시작 시각, SQL 없음)로, 로봇 영상 KBS·MBC판 교체는 같은 화면의 「로봇 영상 KBS·MBC판 교체 합치기」, 로봇 영상 통합은 「영상 등록부 합치기」로 반영합니다. `supabase/migrations/2026-12-02-unit-anime-videos.sql`은 KBS·MBC판 교체 전 목록이라 더 이상 쓰지 않습니다(실행해도 removed 에 기록된 영상은 다시 넣지 않지만, 버튼을 쓰세요). 둘 다 바꾸기 전 내용을 변경 이력에 남기고, 관리자가 고친 내용·지운 영상·주제가 영상은 그대로 둡니다. 화면 코드는 이전 전 문서(완구·예전 분류가 남은 문서)도 새 기준으로 보여 줍니다.
+- 데이터 구조를 바꿀 때는 Supabase에 이미 있는 문서를 덮어쓰지 않는 이전 방법을 함께 만듭니다. 2026-12-02 로봇 분류·합체 계보 개선은 「고급 설정 → 데이터 이전·검증 → 로봇 분류·합체 계보 합치기」(작품 상세·출처·영상 시작 시각, SQL 없음)로, 로봇 영상 KBS·MBC판 교체는 같은 화면의 「로봇 영상 KBS·MBC판 교체 합치기」, 사용자 지정 명칭·영상은 「사용자 지정 명칭·영상 합치기」, 로봇 영상 통합은 「영상 등록부 합치기」로 반영합니다. `supabase/migrations/2026-12-02-unit-anime-videos.sql`은 KBS·MBC판 교체 전 목록이라 더 이상 쓰지 않습니다(실행해도 removed 에 기록된 영상은 다시 넣지 않지만, 버튼을 쓰세요). 둘 다 바꾸기 전 내용을 변경 이력에 남기고, 관리자가 고친 내용·지운 영상·주제가 영상은 그대로 둡니다. 화면 코드는 이전 전 문서(완구·예전 분류가 남은 문서)도 새 기준으로 보여 줍니다.
 - 관리자 CMS에서도 위 규칙(원작 애니메이션 이미지만, 출처·basis·verification, 미확인 정보 비워 두기, 사용자 지정 영상 유지)을 그대로 따릅니다. 이미지 등록은 원작 확인·권한 확인 체크 없이는 저장되지 않습니다.
