@@ -96,6 +96,13 @@ export async function getAllUnits() {
   );
 }
 
+/** 작품별 합체 계열 이름표: Map(작품ID → [{ id, name }]) (작품 상세 JSON 의 families, 없으면 빈 목록) */
+export async function getFamiliesMap() {
+  const list = (await getSeriesList()).filter((s) => s.dataFile);
+  const details = await Promise.all(list.map((s) => loadDetail(s)));
+  return new Map(list.map((s, i) => [s.id, details[i]?.families || []]));
+}
+
 export async function getAllCharacters() {
   const list = await getSeriesList();
   const withData = list.filter((s) => s.dataFile);

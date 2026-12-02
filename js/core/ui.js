@@ -139,9 +139,16 @@ export function emblem(unit, size = 'md') {
   </svg>`;
 }
 
-export function unitCard(unit, seriesTitle) {
+/**
+ * 로봇 카드
+ * @param {object} unit
+ * @param {string} seriesTitle
+ * @param {object} [info] { types: 유형 이름[], team, family, members: 구성원 수 }  (lineage.js 로 계산)
+ */
+export function unitCard(unit, seriesTitle, info = null) {
+  const types = info?.types || [];
   return `
-  <article class="card unit-card">
+  <article class="card unit-card${info?.combo ? ' is-combo' : ''}">
     <a href="unit.html?id=${encodeURIComponent(unit.id)}" class="card-link">
       <div class="card-visual">${
         isUsable(unit.images?.main)
@@ -149,11 +156,14 @@ export function unitCard(unit, seriesTitle) {
           : emblem(unit)
       }</div>
       <div class="card-body">
-        <div class="card-tags">${sideTag(unit.side)}${roleTag(unit.role)}${unit.isCombination && unit.role !== 'combination' ? '<span class="tag tag-combo">합체</span>' : ''}</div>
+        <div class="card-tags">${sideTag(unit.side)}${
+          info ? types.map((x) => `<span class="tag tag-type">${esc(x)}</span>`).join('') : `${roleTag(unit.role)}${unit.isCombination && unit.role !== 'combination' ? '<span class="tag tag-combo">합체</span>' : ''}`
+        }</div>
         <h3 class="card-title">${tx(unit.name)}</h3>
         <p class="card-sub">${esc(unit.name?.ja || '')}${unit.name?.en ? ` · ${esc(unit.name.en)}` : ''}</p>
+        ${info && (info.team || info.family) ? `<p class="card-team">${[info.team, info.family].filter(Boolean).map(esc).join(' · ')}</p>` : ''}
         ${seriesTitle ? `<p class="card-series">${esc(seriesTitle)}</p>` : ''}
-        <div class="card-foot">${badgeVerif(unit.verification)}</div>
+        <div class="card-foot">${info?.members ? `<span class="tag tag-count mono">구성원 ${info.members}</span>` : ''}${badgeVerif(unit.verification)}</div>
       </div>
     </a>
   </article>`;

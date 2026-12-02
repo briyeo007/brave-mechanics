@@ -532,6 +532,10 @@
           "id": "wp-ja-goldran",
           "locator": "ドラン"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -609,6 +613,9 @@
           "id": "wp-ja-goldran",
           "locator": "ゴルゴン"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -780,6 +787,9 @@
           "id": "wp-ja-goldran",
           "locator": "ゴルドラン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -954,6 +964,10 @@
           "id": "wp-ja-goldran",
           "locator": "空影"
         }
+      ],
+      "types": [
+        "individual",
+        "support_mecha"
       ]
     },
     {
@@ -1095,7 +1109,15 @@
         {
           "id": "wp-ja-goldran",
           "locator": "スカイゴルドラン"
+        },
+        {
+          "id": "namu-1t02rn9",
+          "locator": "각주(소라카게는 무장합체)"
         }
+      ],
+      "types": [
+        "armed_combo",
+        "full_armor"
       ]
     },
     {
@@ -1254,6 +1276,10 @@
           "id": "wp-ja-goldran",
           "locator": "レオン"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1330,6 +1356,9 @@
           "id": "wp-ja-goldran",
           "locator": "カイザー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1479,6 +1508,9 @@
           "id": "wp-ja-goldran",
           "locator": "レオンカイザー"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1516,21 +1548,12 @@
           "slot": {
             "ko": "본체"
           },
-          "color": "#f6b73c"
+          "color": "#f6b73c",
+          "role": "base"
         },
         {
-          "unit": "leon",
-          "slot": {
-            "ko": "스커트 (고간)"
-          },
-          "color": "#ff5d5d"
-        },
-        {
-          "unit": "kaiser-gr",
-          "slot": {
-            "ko": "가슴 사자 머리 · 확장된 발 · 활(상반신·꼬리)"
-          },
-          "color": "#4fd1ff"
+          "unit": "leon-kaiser",
+          "role": "base"
         }
       ],
       "forms": [
@@ -1595,7 +1618,7 @@
         }
       ],
       "combineNote": {
-        "ko": "레온 카이저가 레온과 카이저로 분리된 뒤, 레온은 스커트, 카이저의 머리는 가슴 장식, 하반신은 확장된 발이 되어 스카이 골드란에 붙습니다. 카이저의 머리를 뺀 상반신과 꼬리는 통째로 활 「그레이트 아처리」가 됩니다(나무위키)."
+        "ko": "레온 카이저가 레온과 카이저로 분리되어 스카이 골드란에 장착되는 황금수합체. 골드란·소라카게·레온 카이저 3대가 모두 있어야 하는 최종 합체입니다."
       },
       "weapons": [
         {
@@ -1663,6 +1686,32 @@
           "id": "wp-ja-goldran",
           "locator": "グレートゴルドラン"
         }
+      ],
+      "partMembers": [
+        {
+          "unit": "sky-goldran",
+          "slot": {
+            "ko": "본체"
+          },
+          "color": "#f6b73c"
+        },
+        {
+          "unit": "leon",
+          "slot": {
+            "ko": "스커트 (고간)"
+          },
+          "color": "#ff5d5d"
+        },
+        {
+          "unit": "kaiser-gr",
+          "slot": {
+            "ko": "가슴 사자 머리 · 확장된 발 · 활(상반신·꼬리)"
+          },
+          "color": "#4fd1ff"
+        }
+      ],
+      "types": [
+        "final_combo"
       ]
     },
     {
@@ -1828,6 +1877,9 @@
           "id": "wp-ja-goldran",
           "locator": "アドベンジャー"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2018,6 +2070,9 @@
           "id": "wp-ja-goldran",
           "locator": "キャプテンシャーク"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2164,6 +2219,10 @@
           "id": "wp-ja-goldran",
           "locator": "ジェットシルバー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2310,6 +2369,10 @@
           "id": "wp-ja-goldran",
           "locator": "スターシルバー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2456,6 +2519,10 @@
           "id": "wp-ja-goldran",
           "locator": "ドリルシルバー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2601,6 +2668,10 @@
           "id": "wp-ja-goldran",
           "locator": "ファイヤーシルバー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2764,6 +2835,9 @@
           "id": "wp-ja-goldran",
           "locator": "シルバリオン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2918,6 +2992,9 @@
           "id": "wp-ja-goldran",
           "locator": "ゴッドシルバリオン"
         }
+      ],
+      "types": [
+        "additional_combo"
       ]
     },
     {
@@ -3001,6 +3078,9 @@
           "id": "wp-ja-goldran",
           "locator": "デスギャリガン"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3047,6 +3127,9 @@
           "id": "wp-ja-goldran",
           "locator": "ウサリンMk-II"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3076,6 +3159,9 @@
           "id": "wp-ja-goldran",
           "locator": "ザゾリガン"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3105,6 +3191,9 @@
           "id": "wp-ja-goldran",
           "locator": "リバイバロン"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3134,6 +3223,58 @@
           "id": "wp-ja-goldran",
           "locator": "ワルドラン"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "dark-goldran",
+      "name": {
+        "ko": "다크 골드란",
+        "en": "Dark Goldran"
+      },
+      "role": "villain-mech",
+      "group": {
+        "ko": "왈자크 공화제국"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "월터 왈자크가 월트란으로 드란의 합체를 방해한 뒤, 드란 대신 코어가 되어 골곤과 합체한 악역 합체 형태. 27화에서 쓰러졌고 골곤은 드란에게 돌아왔습니다."
+      },
+      "members": [
+        {
+          "unit": "gr-waldran",
+          "role": "member",
+          "slot": {
+            "ko": "코어"
+          }
+        },
+        {
+          "unit": "golgon",
+          "role": "member"
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1lyrfwp",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-9b3ahx",
+          "locator": "작중 행적"
+        },
+        {
+          "id": "namu-1vaka2r",
+          "locator": "작중 묘사"
+        }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -3163,6 +3304,9 @@
           "id": "wp-ja-goldran",
           "locator": "シュヴァンシュタイン"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3192,6 +3336,9 @@
           "id": "wp-ja-goldran",
           "locator": "カスタムギア"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3216,6 +3363,9 @@
           "id": "wp-ja-goldran",
           "locator": "エクセルギア"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3240,6 +3390,9 @@
           "id": "wp-ja-goldran",
           "locator": "ミサイルギア"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3269,6 +3422,9 @@
           "id": "wp-ja-goldran",
           "locator": "恒星間弾道弾デスマルク"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3288,6 +3444,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3307,6 +3466,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3326,6 +3488,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3345,6 +3510,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3364,6 +3532,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3383,6 +3554,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3407,6 +3581,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3426,6 +3603,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3445,6 +3625,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3464,6 +3647,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3483,6 +3669,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3502,6 +3691,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3521,6 +3713,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3545,6 +3740,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3569,6 +3767,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3593,6 +3794,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3612,6 +3816,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3636,6 +3843,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3655,6 +3865,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3674,6 +3887,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3693,6 +3909,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3712,6 +3931,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3731,6 +3953,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3750,6 +3975,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3769,6 +3997,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3788,6 +4019,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3807,6 +4041,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3826,6 +4063,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3845,6 +4085,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3864,6 +4107,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3883,6 +4129,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3902,6 +4151,9 @@
           "id": "namu-yrit0x",
           "locator": "설정 › 왈자크 공화제국 기체 (회차별 로봇)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3936,6 +4188,197 @@
           "id": "wp-ja-goldran",
           "locator": "ゴルソドラン"
         }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "villain-mech",
+      "group": {
+        "ko": "소드라 시리즈"
+      },
+      "id": "gr-gol-sodran",
+      "name": {
+        "ko": "골소드란"
+      },
+      "isCombination": true,
+      "types": [
+        "basic_combo"
+      ],
+      "summary": {
+        "ko": "소드라 별의 왕이 TV 애니를 보고 만든 골드란의 짝퉁. 「소드라 합체! 골소드란!」 구호로 합체합니다(국내판 「날-샌드런」 계열). 합체 구성 메카는 확인 중입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1t9sv4b",
+          "locator": "본편에 나오는 소드라 시리즈"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "villain-mech",
+      "group": {
+        "ko": "소드라 시리즈"
+      },
+      "id": "gr-sodkage",
+      "name": {
+        "ko": "소드카게"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "샌드호크"
+        }
+      },
+      "summary": {
+        "ko": "소라카게의 짝퉁. 나오자마자 골소드란과 합체해 개별 모습은 거의 나오지 않았습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1t9sv4b",
+          "locator": "본편에 나오는 소드라 시리즈"
+        }
+      ],
+      "types": [
+        "support_mecha"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "villain-mech",
+      "group": {
+        "ko": "소드라 시리즈"
+      },
+      "id": "gr-sky-gol-sodran",
+      "name": {
+        "ko": "스카이 골소드란"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "나무나무로봇 날-샌드런"
+        }
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "골소드란이 소드카게와 합체한 형태(스카이 골드란의 짝퉁). 그레이트 골드란에게 파괴되었습니다."
+      },
+      "members": [
+        {
+          "unit": "gr-gol-sodran",
+          "role": "base"
+        },
+        {
+          "unit": "gr-sodkage",
+          "role": "support"
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1t9sv4b",
+          "locator": "본편에 나오는 소드라 시리즈"
+        }
+      ],
+      "types": [
+        "armed_combo"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "villain-mech",
+      "group": {
+        "ko": "소드라 시리즈"
+      },
+      "id": "gr-soden-kaiser",
+      "name": {
+        "ko": "소든 카이저"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "샌드카이저"
+        }
+      },
+      "summary": {
+        "ko": "스카이 골소드란과 합체해 「그레이트 골소드란」이 될 예정이던 짝퉁 메카. 합체 전에 캡틴 샤크에게 파괴되어 그레이트 골소드란은 등장하지 못했습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1t9sv4b",
+          "locator": "본편에 나오는 소드라 시리즈"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "villain-mech",
+      "group": {
+        "ko": "소드라 시리즈"
+      },
+      "id": "gr-god-sodrion",
+      "name": {
+        "ko": "갓 소드리온"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "슈퍼 샌드리온"
+        }
+      },
+      "isCombination": true,
+      "types": [
+        "additional_combo"
+      ],
+      "summary": {
+        "ko": "갓 실버리온의 짝퉁. 합체 구성 메카는 확인 중입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1t9sv4b",
+          "locator": "본편에 나오는 소드라 시리즈"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "villain-mech",
+      "group": {
+        "ko": "소드라 시리즈"
+      },
+      "id": "gr-sodvenger",
+      "name": {
+        "ko": "소드벤저"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "샌드벤저"
+        }
+      },
+      "summary": {
+        "ko": "어드벤저의 짝퉁. 소드라 왕이 타고 나온 것과 로봇 형태로 나온 것 2대가 있습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1t9sv4b",
+          "locator": "본편에 나오는 소드라 시리즈"
+        }
+      ],
+      "types": [
+        "individual"
       ]
     }
   ],

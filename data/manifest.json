@@ -280,56 +280,56 @@
   {
    "path": "data/series/dagarn.json",
    "kind": "series",
-   "bytes": 124442,
-   "sha1": "54f23be238ece1671b017067cacd660a7043f3f2"
+   "bytes": 126306,
+   "sha1": "1154edaa9004d0315eab4111fec578152c58e6b1"
   },
   {
    "path": "data/series/dagwon.json",
    "kind": "series",
-   "bytes": 87253,
-   "sha1": "12b3b9311556e973e0536b46d098fa50bbbc3da7"
+   "bytes": 97501,
+   "sha1": "322cfd77aeb34d2ce88a171a3fd8edf750741fb7"
   },
   {
    "path": "data/series/exkaiser.json",
    "kind": "series",
-   "bytes": 43734,
-   "sha1": "7e5a819be04a61d1e3a3c65254a3091a101be40b"
+   "bytes": 44993,
+   "sha1": "2a962976b4ee7b33cc8bb3e5e386900299459f29"
   },
   {
    "path": "data/series/fighbird.json",
    "kind": "series",
-   "bytes": 65656,
-   "sha1": "a78341eec6cb235746c69313f0164d3883d04b2b"
+   "bytes": 72832,
+   "sha1": "e2a5421cef87ad50dd153846dfb430c851e22468"
   },
   {
    "path": "data/series/gaogaigar-final.json",
    "kind": "series",
-   "bytes": 18608,
-   "sha1": "9edfc9ceb443c8efa902203ba165fa279fd2d419"
+   "bytes": 28271,
+   "sha1": "faaa072c16ff1822620ff401f039695e6df9551d"
   },
   {
    "path": "data/series/gaogaigar.json",
    "kind": "series",
-   "bytes": 71449,
-   "sha1": "f8cef72fc2c976f6c78a42ea81154562e663ee47"
+   "bytes": 75582,
+   "sha1": "128eacbdb64d8d4559f5585883fc05eb0c48c345"
   },
   {
    "path": "data/series/goldran.json",
    "kind": "series",
-   "bytes": 101847,
-   "sha1": "aee4904d2cdc1a319cc88426815ae34f069d85c9"
+   "bytes": 111057,
+   "sha1": "aecb7565e2936a033ce888e2bf83f6eb121fcaf9"
   },
   {
    "path": "data/series/j-decker.json",
    "kind": "series",
-   "bytes": 80066,
-   "sha1": "17b9a39889d0ab51b945870f209b7effdcc490df"
+   "bytes": 84089,
+   "sha1": "f0afb73356a76bf0cef570726a4c08dfe8a4ec6a"
   },
   {
    "path": "data/series/might-gaine.json",
    "kind": "series",
-   "bytes": 129635,
-   "sha1": "86076809fbb961e13282720e1b9023fbaa591559"
+   "bytes": 136092,
+   "sha1": "0a3495d8d1b6613314558158e7cb46d7454cefdd"
   },
   {
    "path": "data/series.json",
@@ -340,8 +340,8 @@
   {
    "path": "data/sources.json",
    "kind": "sources",
-   "bytes": 135601,
-   "sha1": "f78e5d53da178efe657ba9e8766a3fdc5d464843"
+   "bytes": 136173,
+   "sha1": "d365f556bf77b28a47d27ce444e866860d271c20"
   },
   {
    "path": "data/themes/dagarn.json",
@@ -400,8 +400,8 @@
   {
    "path": "data/videos.json",
    "kind": "videos",
-   "bytes": 170699,
-   "sha1": "177e7cb0d21c9c50bb06d35f4058d68e78eab23d"
+   "bytes": 178267,
+   "sha1": "86875be9d2584732dedaa864386edff02b74ac53"
   }
  ]
 }

@@ -262,6 +262,10 @@
           "id": "wp-ja-exkaiser",
           "locator": "エクスカイザー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -303,6 +307,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "キングローダー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -430,6 +437,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "キングエクスカイザー"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -474,6 +484,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ドラゴンジェット"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -550,6 +563,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ドラゴンカイザー"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -646,6 +662,9 @@
           "id": "namu-zs1nru",
           "locator": "개요 · 특징 · 무장"
         }
+      ],
+      "types": [
+        "final_combo"
       ]
     },
     {
@@ -750,6 +769,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ブルーレイカー"
         }
+      ],
+      "types": [
+        "component_robot"
       ]
     },
     {
@@ -854,6 +876,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "グリーンレイカー"
         }
+      ],
+      "types": [
+        "component_robot"
       ]
     },
     {
@@ -956,6 +981,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ウルトラレイカー"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1006,6 +1034,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "スカイマックス"
         }
+      ],
+      "types": [
+        "component_robot"
       ]
     },
     {
@@ -1056,6 +1087,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ダッシュマックス"
         }
+      ],
+      "types": [
+        "component_robot"
       ]
     },
     {
@@ -1106,6 +1140,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ドリルマックス"
         }
+      ],
+      "types": [
+        "component_robot"
       ]
     },
     {
@@ -1183,6 +1220,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ゴッドマックス"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1274,6 +1314,9 @@
           "id": "wp-ja-exkaiser",
           "locator": "ダイノガイスト"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -1317,6 +1360,10 @@
           "id": "wp-ja-exkaiser",
           "locator": "プテラガイスト"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1360,6 +1407,10 @@
           "id": "wp-ja-exkaiser",
           "locator": "サンダーガイスト"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1403,6 +1454,10 @@
           "id": "wp-ja-exkaiser",
           "locator": "ホーンガイスト"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1446,6 +1501,10 @@
           "id": "wp-ja-exkaiser",
           "locator": "アーマーガイスト"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1512,6 +1571,9 @@
           "id": "namu-ve730m",
           "locator": "합체 형태"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1551,6 +1613,9 @@
           "id": "namu-ve730m",
           "locator": "합체 형태"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1593,6 +1658,9 @@
           "id": "namu-ve730m",
           "locator": "합체 형태"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1615,6 +1683,9 @@
           "id": "namu-ve730m",
           "locator": "그 외"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -1637,6 +1708,9 @@
           "id": "namu-ve730m",
           "locator": "가이스터 로보"
         }
+      ],
+      "types": [
+        "individual"
       ]
     }
   ],

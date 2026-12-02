@@ -1020,6 +1020,10 @@
       },
       "guides": [
         "da-garn-transform"
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1134,6 +1138,9 @@
             }
           ]
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1218,7 +1225,10 @@
       ],
       "transformNote": {
         "ko": "가운데를 기준으로 접혀 선두 차량이 왼쪽 다리, 후미 차량이 오른쪽 다리가 됩니다(나무위키)."
-      }
+      },
+      "types": [
+        "component_mecha"
+      ]
     },
     {
       "id": "da-garn-jet",
@@ -1314,6 +1324,9 @@
           "id": "namu-1bph87p",
           "locator": "서포트 메카 › 다간 제트"
         }
+      ],
+      "types": [
+        "special_combo"
       ]
     },
     {
@@ -1629,7 +1642,10 @@
       ],
       "combineNote": {
         "ko": "합체 구호 「지구합체」는 22화에서 한 번만 외쳤습니다. 합체에는 세이지의 명령이 필요하지만 분리는 스스로 할 수 있습니다(24화). 공중·지상 두 가지 합체 완료 포즈가 있습니다."
-      }
+      },
+      "types": [
+        "basic_combo"
+      ]
     },
     {
       "id": "great-da-garn-gx",
@@ -1926,6 +1942,9 @@
             }
           ]
         }
+      ],
+      "types": [
+        "final_combo"
       ]
     },
     {
@@ -1965,6 +1984,19 @@
           "id": "wp-ja-dagarn",
           "locator": "最終決戦"
         }
+      ],
+      "members": [
+        {
+          "unit": "great-da-garn-gx",
+          "role": "base"
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "최종 결전에서 그레이트 다간 GX가 전설의 힘을 모두 받아들인 레전드 모드. 새로운 합체가 아니라 강화 상태입니다."
+      },
+      "types": [
+        "special_power_up"
       ]
     },
     {
@@ -2198,7 +2230,11 @@
       },
       "note": {
         "ko": "이름은 세이지가 포효 소리를 듣고 붙였습니다. 비디오판 초반에는 「커호옹」, KBS판은 「카온」에 가깝게, SBS판은 「카옹」으로 불립니다. 서포트 메카로 새 「G 버드」가 있습니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "hawk-saber",
@@ -2283,7 +2319,11 @@
       ],
       "transformNote": {
         "ko": "페가서스 세이버에서 말의 앞쪽 하반신(앞다리)·가슴의 매 머리·날개를 맡고 인격이 됩니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "jumbo-saber",
@@ -2381,7 +2421,11 @@
       },
       "transformNote": {
         "ko": "스카이 세이버에서 몸통을 맡고, 가슴 문양만 허벅지 쪽에 남아 보입니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "jet-saber",
@@ -2496,7 +2540,11 @@
       },
       "transformNote": {
         "ko": "스카이 세이버에서 머리·가슴·등·양팔을 맡습니다. 꼬리 날개 부분은 방패로 쓰이며 합체 시 스카이 세이버의 흉판, 페가서스 세이버의 말 허리 장식이 됩니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "shuttle-saber",
@@ -2603,7 +2651,11 @@
       },
       "transformNote": {
         "ko": "스카이 세이버에서 둘로 나뉘어 양다리가 되고, 페가서스 세이버에서는 뒷다리가 됩니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "sky-saber",
@@ -2849,6 +2901,9 @@
             }
           ]
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -3079,6 +3134,9 @@
             }
           ]
         }
+      ],
+      "types": [
+        "additional_combo"
       ]
     },
     {
@@ -3210,7 +3268,11 @@
       },
       "transformNote": {
         "ko": "랜드 바이슨에서 하체를 맡고 인격이 됩니다. 트레일러 문짝은 바이슨 실드가 됩니다. 구판 완구의 변형 과정은 G1 옵티머스와 거의 같습니다(나무위키, 완구 기준)."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "drill-lander",
@@ -3316,7 +3378,11 @@
       },
       "transformNote": {
         "ko": "랜드 바이슨에서 몸이 반으로 갈라져 양팔이 됩니다. 종아리 부분이 팔뚝이 되어 로켓 펀치로 발사됩니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "mach-lander",
@@ -3428,7 +3494,11 @@
       },
       "transformNote": {
         "ko": "랜드 바이슨에서 빅 랜더와 터보 랜더를 잇는 허리(고간 장식)를 맡습니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "turbo-lander",
@@ -3548,7 +3618,11 @@
       },
       "transformNote": {
         "ko": "보닛이 가슴에 오는 변형 방식입니다. 랜드 바이슨에서 팔을 제외한 상반신과 머리를 맡지만 인격은 빅 랜더가 맡습니다."
-      }
+      },
+      "types": [
+        "individual",
+        "component_robot"
+      ]
     },
     {
       "id": "land-bison",
@@ -3822,6 +3896,9 @@
             }
           ]
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -4127,6 +4204,9 @@
             }
           ]
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4349,6 +4429,9 @@
             }
           ]
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4391,6 +4474,9 @@
           "id": "wp-ko-dagarn",
           "locator": "오보스 군"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4412,6 +4498,9 @@
           "id": "wp-ko-dagarn",
           "locator": "오보스 군"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4458,7 +4547,10 @@
         "kbs": {
           "ko": "공격로봇"
         }
-      }
+      },
+      "types": [
+        "individual"
+      ]
     },
     {
       "id": "jewel-armor",
@@ -4492,6 +4584,9 @@
           "id": "namu-1lp9nqk",
           "locator": "설정 › 오보스 군 기체"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4526,6 +4621,9 @@
           "id": "namu-1lp9nqk",
           "locator": "설정 › 오보스 군 기체"
         }
+      ],
+      "types": [
+        "individual"
       ]
     }
   ],

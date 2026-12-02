@@ -891,7 +891,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 489
+      "seconds": 489,
+      "start": 220,
+      "startBasis": "description"
     },
     {
       "id": "pgdeyjTAjPg",
@@ -951,7 +953,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 209
+      "seconds": 209,
+      "start": 83,
+      "startBasis": "description"
     },
     {
       "id": "z_A25_6_5_k",
@@ -1011,7 +1015,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 1313
+      "seconds": 1313,
+      "start": 183,
+      "startBasis": "description"
     },
     {
       "id": "OKJI7xs3w1Y",
@@ -1031,7 +1037,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 1313
+      "seconds": 1313,
+      "start": 503,
+      "startBasis": "description"
     },
     {
       "id": "OKJI7xs3w1Y",
@@ -1051,7 +1059,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 1313
+      "seconds": 1313,
+      "start": 835,
+      "startBasis": "description"
     },
     {
       "id": "vfEFaPYuvrI",
@@ -1091,7 +1101,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 405
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
     },
     {
       "id": "wmm8klRP6Jg",
@@ -1111,7 +1123,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 405
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
     },
     {
       "id": "wmm8klRP6Jg",
@@ -1131,7 +1145,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 405
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
     },
     {
       "id": "wmm8klRP6Jg",
@@ -1151,7 +1167,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 405
+      "seconds": 405,
+      "start": 120,
+      "startBasis": "description"
     },
     {
       "id": "Jiy_d00egnk",
@@ -1211,7 +1229,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 301
+      "seconds": 301,
+      "start": 133,
+      "startBasis": "description"
     },
     {
       "id": "RJS9QbUdGD8",
@@ -1271,7 +1291,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 289
+      "seconds": 289,
+      "start": 183,
+      "startBasis": "description"
     },
     {
       "id": "Mj6J4TTLJhg",
@@ -1391,7 +1413,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 215
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
     },
     {
       "id": "NKppggGTpo0",
@@ -1411,7 +1435,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 215
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
     },
     {
       "id": "NKppggGTpo0",
@@ -1431,7 +1457,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 215
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
     },
     {
       "id": "NKppggGTpo0",
@@ -1451,7 +1479,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 215
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
     },
     {
       "id": "NKppggGTpo0",
@@ -1471,7 +1501,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 215
+      "seconds": 215,
+      "start": 129,
+      "startBasis": "description"
     },
     {
       "id": "RM2c6SbCi38",
@@ -1551,7 +1583,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 236
+      "seconds": 236,
+      "start": 114,
+      "startBasis": "description"
     },
     {
       "id": "FQMgyn1VKkQ",
@@ -1571,7 +1605,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 236
+      "seconds": 236,
+      "start": 114,
+      "startBasis": "description"
     },
     {
       "id": "uv8Br31nATc",
@@ -1691,7 +1727,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 385
+      "seconds": 385,
+      "start": 130,
+      "startBasis": "description"
     },
     {
       "id": "uTPwCbvsGwE",
@@ -1711,7 +1749,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 385
+      "seconds": 385,
+      "start": 130,
+      "startBasis": "description"
     },
     {
       "id": "uTPwCbvsGwE",
@@ -1731,7 +1771,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 385
+      "seconds": 385,
+      "start": 130,
+      "startBasis": "description"
     },
     {
       "id": "BGkn37pBhlQ",
@@ -1771,7 +1813,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 480
+      "seconds": 480,
+      "start": 77,
+      "startBasis": "description"
     },
     {
       "id": "BGkn37pBhlQ",
@@ -1791,7 +1835,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 480
+      "seconds": 480,
+      "start": 251,
+      "startBasis": "description"
     },
     {
       "id": "BGkn37pBhlQ",
@@ -1811,7 +1857,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 480
+      "seconds": 480,
+      "start": 327,
+      "startBasis": "description"
     },
     {
       "id": "mshl3udoNak",
@@ -1911,7 +1959,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 455
+      "seconds": 455,
+      "start": 157,
+      "startBasis": "description"
     },
     {
       "id": "uSzfKq2oTOE",
@@ -1971,7 +2021,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 311
+      "seconds": 311,
+      "start": 82,
+      "startBasis": "description"
     },
     {
       "id": "6pP3_Xb6jC8",
@@ -2071,7 +2123,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 407
+      "seconds": 407,
+      "start": 247,
+      "startBasis": "description"
     },
     {
       "id": "af9W-aFJXQw",
@@ -2131,7 +2185,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 486
+      "seconds": 486,
+      "start": 248,
+      "startBasis": "description"
     },
     {
       "id": "af9W-aFJXQw",
@@ -2151,7 +2207,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 486
+      "seconds": 486,
+      "start": 248,
+      "startBasis": "description"
     },
     {
       "id": "T3jH3xKloko",
@@ -2211,7 +2269,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 541
+      "seconds": 541,
+      "start": 192,
+      "startBasis": "description"
     },
     {
       "id": "wr5WdvHUBhs",
@@ -2231,7 +2291,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 541
+      "seconds": 541,
+      "start": 192,
+      "startBasis": "description"
     },
     {
       "id": "wr5WdvHUBhs",
@@ -2251,7 +2313,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 541
+      "seconds": 541,
+      "start": 192,
+      "startBasis": "description"
     },
     {
       "id": "bNhDsMICF5U",
@@ -2291,7 +2355,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 292
+      "seconds": 292,
+      "start": 127,
+      "startBasis": "description"
     },
     {
       "id": "NYRB4rIH3xw",
@@ -2391,7 +2457,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 320
+      "seconds": 320,
+      "start": 300,
+      "startBasis": "description"
     },
     {
       "id": "r_29uCMh7rs",
@@ -2471,7 +2539,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 510
+      "seconds": 510,
+      "start": 261,
+      "startBasis": "description"
     },
     {
       "id": "4ZUQchlVcfM",
@@ -2511,7 +2581,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 520
+      "seconds": 520,
+      "start": 155,
+      "startBasis": "description"
     },
     {
       "id": "4ZUQchlVcfM",
@@ -2531,7 +2603,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 520
+      "seconds": 520,
+      "start": 291,
+      "startBasis": "description"
     },
     {
       "id": "4ZUQchlVcfM",
@@ -2551,7 +2625,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 520
+      "seconds": 520,
+      "start": 399,
+      "startBasis": "description"
     },
     {
       "id": "qaFKZeOwxEc",
@@ -2611,7 +2687,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 368
+      "seconds": 368,
+      "start": 161,
+      "startBasis": "description"
     },
     {
       "id": "C7BQvviIXec",
@@ -2651,7 +2729,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 444
+      "seconds": 444,
+      "start": 125,
+      "startBasis": "description"
     },
     {
       "id": "rbkGUXb7zM4",
@@ -2691,7 +2771,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 529
+      "seconds": 529,
+      "start": 282,
+      "startBasis": "description"
     },
     {
       "id": "1hvFjGwtLUk",
@@ -2751,7 +2833,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 277
+      "seconds": 277,
+      "start": 131,
+      "startBasis": "description"
     },
     {
       "id": "epz6ZkuyaQg",
@@ -2771,7 +2855,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 277
+      "seconds": 277,
+      "start": 131,
+      "startBasis": "description"
     },
     {
       "id": "epz6ZkuyaQg",
@@ -2791,7 +2877,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 277
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
     },
     {
       "id": "epz6ZkuyaQg",
@@ -2811,7 +2899,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 277
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
     },
     {
       "id": "epz6ZkuyaQg",
@@ -2831,7 +2921,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 277
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
     },
     {
       "id": "epz6ZkuyaQg",
@@ -2851,7 +2943,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 277
+      "seconds": 277,
+      "start": 161,
+      "startBasis": "description"
     },
     {
       "id": "DB9KY_mmvjI",
@@ -2911,7 +3005,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 511
+      "seconds": 511,
+      "start": 234,
+      "startBasis": "description"
     },
     {
       "id": "dpxycSqO_wE",
@@ -3031,7 +3127,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 46,
+      "startBasis": "description"
     },
     {
       "id": "KNqiw1tQlU4",
@@ -3051,7 +3149,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 73,
+      "startBasis": "description"
     },
     {
       "id": "KNqiw1tQlU4",
@@ -3071,7 +3171,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 101,
+      "startBasis": "description"
     },
     {
       "id": "KNqiw1tQlU4",
@@ -3091,7 +3193,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 127,
+      "startBasis": "description"
     },
     {
       "id": "KNqiw1tQlU4",
@@ -3111,7 +3215,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 201,
+      "startBasis": "description"
     },
     {
       "id": "KNqiw1tQlU4",
@@ -3131,7 +3237,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 201,
+      "startBasis": "description"
     },
     {
       "id": "KNqiw1tQlU4",
@@ -3151,7 +3259,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 276,
+      "startBasis": "description"
     },
     {
       "id": "KNqiw1tQlU4",
@@ -3171,7 +3281,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 377
+      "seconds": 377,
+      "start": 292,
+      "startBasis": "description"
     },
     {
       "id": "DCMMBDN1O3w",
@@ -3251,7 +3363,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 350
+      "seconds": 350,
+      "start": 87,
+      "startBasis": "description"
     },
     {
       "id": "ywfogawrna0",
@@ -3271,7 +3385,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 350
+      "seconds": 350,
+      "start": 212,
+      "startBasis": "description"
     },
     {
       "id": "ywfogawrna0",
@@ -3291,7 +3407,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 350
+      "seconds": 350,
+      "start": 212,
+      "startBasis": "description"
     },
     {
       "id": "ywfogawrna0",
@@ -3311,7 +3429,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 350
+      "seconds": 350,
+      "start": 260,
+      "startBasis": "description"
     },
     {
       "id": "ywfogawrna0",
@@ -3331,7 +3451,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 350
+      "seconds": 350,
+      "start": 260,
+      "startBasis": "description"
     },
     {
       "id": "oTZ0_j3jhb4",
@@ -3431,7 +3553,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 294
+      "seconds": 294,
+      "start": 163,
+      "startBasis": "description"
     },
     {
       "id": "vOiIYK1X8Bc",
@@ -3451,7 +3575,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 294
+      "seconds": 294,
+      "start": 163,
+      "startBasis": "description"
     },
     {
       "id": "R87OCLZlU70",
@@ -3551,7 +3677,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 521
+      "seconds": 521,
+      "start": 170,
+      "startBasis": "description"
     },
     {
       "id": "yV-O8zQnGos",
@@ -3571,7 +3699,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 521
+      "seconds": 521,
+      "start": 254,
+      "startBasis": "description"
     },
     {
       "id": "yV-O8zQnGos",
@@ -3591,7 +3721,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 521
+      "seconds": 521,
+      "start": 328,
+      "startBasis": "description"
     },
     {
       "id": "PljJ0yyiLmk",
@@ -3771,7 +3903,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 521
+      "seconds": 521,
+      "start": 419,
+      "startBasis": "description"
     },
     {
       "id": "abVsSppHZ-w",
@@ -3831,7 +3965,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 385
+      "seconds": 385,
+      "start": 124,
+      "startBasis": "description"
     },
     {
       "id": "zJXd5hYJbLQ",
@@ -3851,7 +3987,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 385
+      "seconds": 385,
+      "start": 124,
+      "startBasis": "description"
     },
     {
       "id": "zJXd5hYJbLQ",
@@ -3871,7 +4009,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 385
+      "seconds": 385,
+      "start": 124,
+      "startBasis": "description"
     },
     {
       "id": "BH3YcXfhSUw",
@@ -3931,7 +4071,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 200
+      "seconds": 200,
+      "start": 50,
+      "startBasis": "description"
     },
     {
       "id": "_R7x0iXT8Rc",
@@ -3971,7 +4113,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 374
+      "seconds": 374,
+      "start": 111,
+      "startBasis": "description"
     },
     {
       "id": "GQboVB_SM-8",
@@ -4051,7 +4195,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 212
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
     },
     {
       "id": "GQboVB_SM-8",
@@ -4071,7 +4217,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 212
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
     },
     {
       "id": "GQboVB_SM-8",
@@ -4091,7 +4239,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 212
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
     },
     {
       "id": "GQboVB_SM-8",
@@ -4111,7 +4261,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 212
+      "seconds": 212,
+      "start": 114,
+      "startBasis": "description"
     },
     {
       "id": "RMWqhWo7xJw",
@@ -4231,7 +4383,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 323
+      "seconds": 323,
+      "start": 66,
+      "startBasis": "description"
     },
     {
       "id": "Qfz5bnpHvr8",
@@ -4251,7 +4405,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 323
+      "seconds": 323,
+      "start": 66,
+      "startBasis": "description"
     },
     {
       "id": "Qfz5bnpHvr8",
@@ -4271,7 +4427,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 323
+      "seconds": 323,
+      "start": 85,
+      "startBasis": "description"
     },
     {
       "id": "w8vcqCHEpvg",
@@ -4291,7 +4449,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 404
+      "seconds": 404,
+      "start": 120,
+      "startBasis": "description"
     },
     {
       "id": "w8vcqCHEpvg",
@@ -4311,7 +4471,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 404
+      "seconds": 404,
+      "start": 120,
+      "startBasis": "description"
     },
     {
       "id": "yUYrru1NHy0",
@@ -4391,7 +4553,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 484
+      "seconds": 484,
+      "start": 220,
+      "startBasis": "description"
     },
     {
       "id": "it2flnHM4qU",
@@ -4571,7 +4735,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 300
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
     },
     {
       "id": "ng4bdZVuFCI",
@@ -4591,7 +4757,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 300
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
     },
     {
       "id": "ng4bdZVuFCI",
@@ -4611,7 +4779,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 300
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
     },
     {
       "id": "ng4bdZVuFCI",
@@ -4631,7 +4801,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 300
+      "seconds": 300,
+      "start": 157,
+      "startBasis": "description"
     },
     {
       "id": "5r7AFCGiqPQ",
@@ -4751,7 +4923,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 269
+      "seconds": 269,
+      "start": 126,
+      "startBasis": "description"
     },
     {
       "id": "bj7n3GpLa2Y",
@@ -4771,7 +4945,9 @@
       },
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
-      "seconds": 269
+      "seconds": 269,
+      "start": 126,
+      "startBasis": "description"
     },
     {
       "id": "bYxebIf-Cjg",
@@ -4792,6 +4968,90 @@
       "available": "ok",
       "availableCheckedAt": "2026-12-02",
       "seconds": 356
+    },
+    {
+      "id": "T3jH3xKloko",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gunmax-armor"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "Gunmax Armor [4K Blu-Ray]",
+      "channel": "GD-GX",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 Blu-ray 장면을 기체별로 모은 영상(화질 개선 편집, 기술명 한국어 자막). 설명란에 원작과 국내 방영판(VHS·KBS·SBS·MBC 등)이 함께 적혀 있어 국내판 음성 구간이 섞여 있을 수 있습니다."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 32
+    },
+    {
+      "id": "af9W-aFJXQw",
+      "series": "j-decker",
+      "target": {
+        "type": "unit",
+        "unit": "gunmax-armor"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者警察(3)　スーパービルドタイガー & ガンマックス",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 4:08부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 486,
+      "start": 248,
+      "startBasis": "description"
+    },
+    {
+      "id": "DUxvF8eA9vM",
+      "series": "might-gaine",
+      "target": {
+        "type": "unit",
+        "unit": "great-might-gaine-perfect"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "勇者特急(5)　グレートマイトガイン & マイトガンナー",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 3:03부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 289,
+      "start": 183,
+      "startBasis": "description"
+    },
+    {
+      "id": "ng4bdZVuFCI",
+      "series": "fighbird",
+      "target": {
+        "type": "unit",
+        "unit": "thunder-jet"
+      },
+      "kind": "anime",
+      "lang": "ja",
+      "title": "太陽の勇者(2)　サンダーバロン & ガーディオン",
+      "channel": "Garrod9100",
+      "rights": "unofficial",
+      "verifiedAt": "2026-12-02",
+      "note": {
+        "ko": "원작 일본어판 본편에서 변형·합체·필살기 장면을 모은 영상. 설명란 기준 0:00부터 이 로봇 장면."
+      },
+      "available": "ok",
+      "availableCheckedAt": "2026-12-02",
+      "seconds": 300
     }
   ],
   "removed": [

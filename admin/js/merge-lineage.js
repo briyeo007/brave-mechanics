@@ -1,0 +1,78 @@
+// 고급 설정 「로봇 분류·합체 계보 합치기」 (2026-12-02)
+// Supabase 임시 저장본을 덮어쓰지 않고, 저장소(정적 JSON)의 새 로봇·분류·바로잡은 합체 관계만 더합니다.
+// - 새 로봇: 임시 저장본에 없는 로봇을 저장소와 같은 위치(앞 로봇 바로 뒤)에 넣습니다.
+// - 기존 로봇: 비어 있는 필드(types·directCombine 등)만 채웁니다.
+//   합체 구성원은 관리자가 고치지 않은 경우(예전 값 그대로)에만 새 구성원으로 바꾸고, 예전 값은 partMembers 에 남깁니다.
+// - 출처: 없는 출처 ID만 더하고, 기존 항목은 그대로 둡니다.
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const clone = (o) => JSON.parse(JSON.stringify(o));
+
+/** 작품 상세 문서 합치기 → { added, filled, relinked } */
+export function mergeSeriesDoc(draft, stat) {
+  const r = { added: 0, filled: 0, relinked: 0 };
+  draft.units ||= [];
+  const has = new Map(draft.units.map((u) => [u.id, u]));
+  // 1) 새 로봇
+  (stat.units || []).forEach((su, i) => {
+    if (has.has(su.id)) return;
+    const prevId = (stat.units || []).slice(0, i).reverse().find((x) => draft.units.some((d) => d.id === x.id))?.id;
+    const at = prevId ? draft.units.findIndex((d) => d.id === prevId) + 1 : 0;
+    const copy = clone(su);
+    draft.units.splice(at, 0, copy);
+    has.set(su.id, copy);
+    r.added++;
+  });
+  // 2) 기존 로봇
+  for (const su of stat.units || []) {
+    const du = has.get(su.id);
+    if (!du || du === su) continue;
+    // 합체 관계: 관리자가 고치지 않은 경우만 (예전 구성원 그대로이거나, 예전에 구성원이 없던 경우)
+    const untouched = su.partMembers ? same(du.members, su.partMembers) : !(du.members || []).length;
+    if (su.members?.length && untouched && !same(du.members, su.members)) {
+      if (du.members?.length && !du.partMembers) du.partMembers = du.members;
+      du.members = clone(su.members);
+      du.isCombination = true;
+      // 글은 비어 있거나 「확인 중」 안내뿐일 때만 바꿉니다(관리자가 쓴 글은 그대로).
+      for (const k of ['combineNote', 'summary']) {
+        const cur = du[k]?.ko || '';
+        if (su[k] && (!cur || /확인 중입니다\.?$/.test(cur))) du[k] = clone(su[k]);
+      }
+      if (su.role === 'combination' && du.role !== 'combination' && !/boss|leader/.test(du.role || '')) du.role = su.role;
+      if (su.dubNames && !du.dubNames) du.dubNames = clone(su.dubNames);
+      if (su.directCombine && du.directCombine === undefined) du.directCombine = true;
+      r.relinked++;
+    }
+    // 비어 있는 필드 채우기
+    for (const k of ['types', 'directCombine', 'family', 'stage', 'memberCount']) {
+      if (du[k] === undefined && su[k] !== undefined) { du[k] = clone(su[k]); r.filled++; }
+    }
+    // 구성원 역할(role·replaces): 같은 구성원인데 역할이 비어 있으면 채움
+    for (const sm of su.members || []) {
+      const dm = (du.members || []).find((m) => m.unit === sm.unit);
+      if (dm) for (const k of ['role', 'replaces']) if (dm[k] === undefined && sm[k] !== undefined) { dm[k] = sm[k]; r.filled++; }
+    }
+    // 출처
+    for (const s of su.sources || []) if (!(du.sources ||= []).some((x) => x.id === s.id)) { du.sources.push(clone(s)); r.filled++; }
+  }
+  if (stat.families && !draft.families) { draft.families = clone(stat.families); r.filled++; }
+  return r;
+}
+
+/** 출처 목록 합치기: 없는 출처만 추가 */
+export function mergeSources(draft, stat) {
+  let added = 0;
+  draft.sources ||= [];
+  for (const s of stat.sources || []) if (!draft.sources.some((x) => x.id === s.id)) { draft.sources.push(clone(s)); added++; }
+  return { added };
+}
+
+/** 영상 등록부: 시작 시각이 비어 있는 로봇 영상에 저장소의 시작 시각을 채움 */
+export function mergeVideoStarts(draft, stat) {
+  let filled = 0;
+  for (const sv of stat.videos || []) {
+    if (!Number.isFinite(sv.start) || sv.target?.type !== 'unit') continue;
+    const dv = (draft.videos || []).find((v) => v.id === sv.id && v.target?.type === 'unit' && v.target.unit === sv.target.unit);
+    if (dv && dv.start === undefined) { dv.start = sv.start; dv.startBasis = sv.startBasis; filled++; }
+  }
+  return { filled };
+}

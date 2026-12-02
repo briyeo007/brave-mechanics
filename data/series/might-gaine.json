@@ -866,6 +866,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -913,6 +917,9 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -953,6 +960,9 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1236,6 +1246,9 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1276,6 +1289,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1315,6 +1331,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1355,6 +1374,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1395,6 +1417,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1435,6 +1460,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1475,6 +1503,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1515,6 +1546,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1777,6 +1811,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Might Kaiser"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1849,6 +1886,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "support_mecha"
       ]
     },
     {
@@ -1894,56 +1935,12 @@
           "slotNote": {
             "ko": "팔(가인·마이트 윙)이 잠시 분리된 뒤 카이저 드릴이 흉곽을 감싸고 다시 팔이 결합"
           },
-          "color": "#4fd1ff"
+          "color": "#4fd1ff",
+          "role": "base"
         },
         {
-          "unit": "kaiser-drill",
-          "slot": {
-            "ko": "흉부"
-          },
-          "color": "#ff5d5d"
-        },
-        {
-          "unit": "kaiser-carrier",
-          "slot": {
-            "ko": "날개·머리 장식"
-          },
-          "color": "#8a9bb8"
-        },
-        {
-          "unit": "kaiser-1",
-          "slot": {
-            "ko": "앞 스커트"
-          },
-          "color": "#9be15d"
-        },
-        {
-          "unit": "kaiser-2",
-          "slot": {
-            "ko": "왼쪽 팔뚝"
-          },
-          "color": "#f6b73c"
-        },
-        {
-          "unit": "kaiser-3",
-          "slot": {
-            "ko": "오른쪽 팔뚝"
-          },
-          "color": "#ffd23f"
-        },
-        {
-          "unit": "kaiser-4",
-          "slot": {
-            "ko": "왼쪽 발목"
-          },
-          "color": "#a78bfa"
-        },
-        {
-          "unit": "kaiser-5",
-          "slot": {
-            "ko": "오른쪽 발목"
-          },
-          "color": "#ff9ad5"
+          "unit": "might-kaiser",
+          "role": "base"
         }
       ],
       "forms": [
@@ -2031,7 +2028,7 @@
         }
       ],
       "combineNote": {
-        "ko": "합체 테마곡 「그레이트 대시!!」가 흐릅니다. 감독이 처음 생각한 이름은 「고저스 마이트가인」이었습니다. 드릴 특급·카이저 캐리어 위에 마이트거너를 얹고 뒤에 로코모라이저를 이은 「갤럭시 익스프레스」 형태도 있습니다."
+        "ko": "마이트카이저가 분리된 뒤 마이트가인과 초특급합체(더빙판 「최강특급합체」)합니다. 열차 형태에서 바로 합체하는 「급속 합체」도 있습니다(37화)."
       },
       "weapons": [
         {
@@ -2131,6 +2128,125 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "partMembers": [
+        {
+          "unit": "might-gaine",
+          "slot": {
+            "ko": "본체"
+          },
+          "slotNote": {
+            "ko": "팔(가인·마이트 윙)이 잠시 분리된 뒤 카이저 드릴이 흉곽을 감싸고 다시 팔이 결합"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "kaiser-drill",
+          "slot": {
+            "ko": "흉부"
+          },
+          "color": "#ff5d5d"
+        },
+        {
+          "unit": "kaiser-carrier",
+          "slot": {
+            "ko": "날개·머리 장식"
+          },
+          "color": "#8a9bb8"
+        },
+        {
+          "unit": "kaiser-1",
+          "slot": {
+            "ko": "앞 스커트"
+          },
+          "color": "#9be15d"
+        },
+        {
+          "unit": "kaiser-2",
+          "slot": {
+            "ko": "왼쪽 팔뚝"
+          },
+          "color": "#f6b73c"
+        },
+        {
+          "unit": "kaiser-3",
+          "slot": {
+            "ko": "오른쪽 팔뚝"
+          },
+          "color": "#ffd23f"
+        },
+        {
+          "unit": "kaiser-4",
+          "slot": {
+            "ko": "왼쪽 발목"
+          },
+          "color": "#a78bfa"
+        },
+        {
+          "unit": "kaiser-5",
+          "slot": {
+            "ko": "오른쪽 발목"
+          },
+          "color": "#ff9ad5"
+        }
+      ],
+      "types": [
+        "final_combo"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "great-might-gaine-perfect",
+      "name": {
+        "ko": "그레이트 마이트가인 퍼펙트 모드",
+        "en": "Great Might Gaine Perfect Mode"
+      },
+      "role": "combination",
+      "group": {
+        "ko": "용자특급대"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "그레이트 마이트가인이 퍼펙트 캐논으로 변형(구호 「변형!」)한 마이트거너와 합체한 형태. 이 형태에서 최강 필살기 퍼펙트 캐논을 발사합니다."
+      },
+      "members": [
+        {
+          "unit": "great-might-gaine",
+          "role": "base"
+        },
+        {
+          "unit": "might-gunner",
+          "role": "support",
+          "slot": {
+            "ko": "퍼펙트 캐논"
+          }
+        }
+      ],
+      "weapons": [
+        {
+          "name": {
+            "ko": "퍼펙트 캐논"
+          },
+          "finisher": true,
+          "desc": {
+            "ko": "마이트거너와 합체한 퍼펙트 모드에서 발사하는 필살기. 최종화에서는 임페리얼에게 반사당해 마이트거너가 파괴되었습니다."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1ylfsjx",
+          "locator": "무장 · 퍼펙트 캐논"
+        },
+        {
+          "id": "namu-19n68nr",
+          "locator": "특징"
+        }
+      ],
+      "types": [
+        "armed_combo"
       ]
     },
     {
@@ -2200,6 +2316,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2269,6 +2389,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2346,6 +2470,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2415,6 +2543,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2554,6 +2686,9 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2611,6 +2746,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2668,6 +2807,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2725,6 +2868,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2775,6 +2922,10 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2895,6 +3046,9 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2975,6 +3129,9 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "additional_combo"
       ]
     },
     {
@@ -3022,6 +3179,9 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "types": [
+        "support_mecha"
       ]
     },
     {
@@ -3050,6 +3210,12 @@
           "id": "wp-ja-might-gaine",
           "locator": "登場人物 · 登場メカ"
         }
+      ],
+      "combineNote": {
+        "ko": "용자특급대 전원이 비클 형태로 연결해 쓰는 합체 필살기. 공중요새 라이고를 파괴할 때 한 번 사용했습니다."
+      },
+      "types": [
+        "special_combo"
       ]
     },
     {
@@ -3115,6 +3281,10 @@
           "id": "wp-en-might-gaine",
           "locator": "Black Gaine · Black Locomorizer · Black Might Wing"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -3184,6 +3354,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Black Might Gaine · Black Pilder"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -3323,6 +3496,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Hiryu"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3493,6 +3669,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Goryu"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3517,6 +3696,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Ether 5656"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3541,6 +3723,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Paozuu"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3565,6 +3750,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Kengo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3589,6 +3777,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Hamoloon"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3613,6 +3804,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Churenpai"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3637,6 +3831,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Probebot"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3661,6 +3858,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Trainingbot"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3685,6 +3885,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Panzer CR-17"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3709,6 +3912,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Yakko"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3733,6 +3939,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Fromage"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3757,6 +3966,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Train Bomb"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3781,6 +3993,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Ninja"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3805,6 +4020,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Mega Sonic 8823"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3829,6 +4047,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Mylenes"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3853,6 +4074,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Milenian"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3877,6 +4101,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Assassinbot"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3901,6 +4128,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Death Fire"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3925,6 +4155,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Chivalry Robot"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3949,6 +4182,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Gang Robot"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3973,6 +4209,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Karate"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3997,6 +4236,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Gunger"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4021,6 +4263,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Mars 1133"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4045,6 +4290,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Stark 4126"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4069,6 +4317,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Kruta"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4093,6 +4344,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Octopussy"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4117,6 +4371,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Ashura"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4141,6 +4398,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Cool Mint 3636"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4165,6 +4425,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Red Shaomai"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4189,6 +4452,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Blue Shaomai"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4213,6 +4479,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Krappe 4545"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4237,6 +4506,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Lenglen Issue"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4261,6 +4533,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Lingling Issue"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4285,6 +4560,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Dark Wind Robo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4309,6 +4587,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Magic Wind Robo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4333,6 +4614,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Mystic Wind Robo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4357,6 +4641,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Nio"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4381,6 +4668,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Sunobi"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4405,6 +4695,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Guyaton"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4429,6 +4722,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Telecaster"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4453,6 +4749,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Stratocaster"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4477,6 +4776,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Doraitsuen 1313"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4501,6 +4803,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Arson"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4525,6 +4830,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Rickenbacker"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4549,6 +4857,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Pumpkin"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4573,6 +4884,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Kochou"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4597,6 +4911,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Hannya"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4621,6 +4938,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Shogun"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4645,6 +4965,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Margarita"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4669,6 +4992,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Pression"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4693,6 +5019,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Atlas Mark II"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4717,6 +5046,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Raigo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4741,6 +5073,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Raijin"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4765,6 +5100,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Jinrai"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4789,6 +5127,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Blanca"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -4813,6 +5154,9 @@
           "id": "wp-en-might-gaine",
           "locator": "Imperial"
         }
+      ],
+      "types": [
+        "individual"
       ]
     }
   ],

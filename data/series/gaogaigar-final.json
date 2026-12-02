@@ -164,6 +164,457 @@
       "basis": "secondary",
       "verification": "checking",
       "group": {
+        "ko": "용신로보 (프랑스 샤쇠르)"
+      },
+      "id": "koryu",
+      "name": {
+        "ko": "광룡",
+        "en": "Koryu"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "프랑스제 여성형 용신로보(GBR-8). 샤쇠르 소속에서 GGG로 왔으며 메이서포 장갑차로 변형합니다. 천룡신의 언니 쪽으로, 머리(메이저 빔 조종석)를 맡습니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "메이서포 장갑차"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1pizcrr",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1q7of1m",
+          "locator": "개요"
+        }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보 (프랑스 샤쇠르)"
+      },
+      "id": "anryu",
+      "name": {
+        "ko": "암룡",
+        "en": "Anryu"
+      },
+      "role": "support",
+      "summary": {
+        "ko": "프랑스제 여성형 용신로보(GBR-9). MLRS(다연장 로켓)로 변형합니다. 천룡신의 동생 쪽으로, 가슴 파츠인 미러 실드를 가집니다. 오빠들을 존댓말로 부릅니다."
+      },
+      "forms": [
+        {
+          "id": "vehicle",
+          "kind": "vehicle",
+          "name": {
+            "ko": "MLRS"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-3rxgxy",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-1q7of1m",
+          "locator": "개요"
+        }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "용신로보 (프랑스 샤쇠르)"
+      },
+      "id": "tenryujin",
+      "name": {
+        "ko": "천룡신",
+        "en": "Tenryujin"
+      },
+      "role": "combination",
+      "isCombination": true,
+      "combineName": {
+        "ko": "심메트리컬 도킹"
+      },
+      "summary": {
+        "ko": "광룡과 암룡이 심메트리컬 도킹한 여성형 로봇. 초룡신·격룡신에게 여동생으로 인식되며, 두 기체 어느 쪽과도 다른 차갑고 냉혹한 인격이 나타납니다."
+      },
+      "members": [
+        {
+          "unit": "koryu",
+          "slot": {
+            "ko": "머리 (메이저 빔 조종석)"
+          },
+          "color": "#ffd23f"
+        },
+        {
+          "unit": "anryu",
+          "slot": {
+            "ko": "가슴 파츠 (미러 실드)"
+          },
+          "color": "#a78bfa"
+        }
+      ],
+      "forms": [
+        {
+          "id": "combined",
+          "kind": "combined",
+          "name": {
+            "ko": "합체 형태"
+          },
+          "specs": [
+            {
+              "key": "power",
+              "label": {
+                "ko": "최대 출력"
+              },
+              "value": 9720000,
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-1q7of1m",
+          "locator": "개요 · 정보상자"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "솔 11 유성주"
+      },
+      "id": "pisa-sol",
+      "name": {
+        "ko": "피사 솔",
+        "en": "Pisa Sol"
+      },
+      "role": "final_boss",
+      "dubNames": {
+        "anibox": {
+          "ko": "피사 소울"
+        }
+      },
+      "summary": {
+        "ko": "솔 11 유성주의 본체이자 최종 보스. 소녀 형상은 중추 프로그램 AI일 뿐이고, 실체는 태양만 한 크기로 빛을 내는 거대 구조물입니다. 국내판은 「피사 소-루」를 잘못 옮겨 「피사 소울」로 표기했습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-q5gaf5",
+          "locator": "개요"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "솔 11 유성주"
+      },
+      "id": "pia-decem",
+      "name": {
+        "ko": "피아데켐",
+        "en": "Pia Decem"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "솔 11 유성주의 일원으로 명왕성에 대응하며, 팔루스 아벨의 친위대입니다. 칠흑 갑옷에 거대한 낫 두 자루를 든 사신 같은 모습이고, 솔다토 J와 라이벌 관계입니다. 전용 메카 「피아데켐 피트」로 처음 등장했습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-djwpg5",
+          "locator": "개요"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "솔 11 유성주"
+      },
+      "id": "pas-q-machine",
+      "name": {
+        "ko": "파스Q머신",
+        "en": "Pas-Q Machine"
+      },
+      "role": "other",
+      "summary": {
+        "ko": "피사 솔 코어 유닛의 부품으로 창조·재생 능력의 기반이 되는 물질. 2006년 6월부터 세계 각지에 「Q파츠」로 나타났습니다. 우주를 팽창시키는 암흑 물질이 삼중련 태양계로 빠져나가는 「우주 축소 현상」의 원인입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1lnq28s",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-7svyln",
+          "locator": "설정"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "repli-gaofighgar",
+      "name": {
+        "ko": "레프리 가오파이가",
+        "en": "Repli GaoFighGar"
+      },
+      "role": "villain-mech",
+      "group": {
+        "ko": "솔 11유성주"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "파스Q머신이 복제한 가오파이가. 케미컬 볼트로 세뇌된 가이가 타고 적으로 등장했습니다. 합체 구성은 확인 중입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-18sf8uz",
+          "locator": "작중 묘사"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "repligin-star-gaogaigar",
+      "name": {
+        "ko": "레프리진 스타 가오가이가",
+        "en": "Repligin Star GaoGaiGar"
+      },
+      "role": "villain-mech",
+      "group": {
+        "ko": "솔 11유성주"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "레프리진 마모루가 중국 GGG 본부에서 빼앗은 초대 가오 머신과 레프리진 갈레온으로 파이널 퓨전한 형태. 가오파이가와 싸우다 파괴되었습니다. 합체 구성은 확인 중입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "초대 가오 머신"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "phantom-gao",
+      "name": {
+        "ko": "팬텀 가오",
+        "en": "Phantom Gao"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "갈레온의 대체기로 개발된 가오 머신. 단독 비행이 가능하고 팬텀 카모플라주로 모습을 숨깁니다. 가이와 퓨전하면 가오파가 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-18sf8uz",
+          "locator": "구성 · 팬텀 가오"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "gaofa",
+      "name": {
+        "ko": "가오파",
+        "en": "GaoFa"
+      },
+      "role": "combination",
+      "group": {
+        "ko": "GGG"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "에볼류더 가이와 팬텀 가오가 퓨전한 메카노이드. 가오파이가의 코어입니다."
+      },
+      "members": [
+        {
+          "unit": "phantom-gao",
+          "role": "member"
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-18sf8uz",
+          "locator": "구성 · 가오파"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "liner-gao-2",
+      "name": {
+        "ko": "라이너 가오 II",
+        "en": "Liner Gao II"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "가오파이가용 지구제 가오 머신."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "가오파이가"
+        },
+        {
+          "id": "namu-18sf8uz",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "drill-gao-2",
+      "name": {
+        "ko": "드릴 가오 II",
+        "en": "Drill Gao II"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "가오파이가용 지구제 가오 머신."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "가오파이가"
+        },
+        {
+          "id": "namu-18sf8uz",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "stealth-gao-3",
+      "name": {
+        "ko": "스텔스 가오 III",
+        "en": "Stealth Gao III"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "가오파이가용 지구제 가오 머신."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "가오파이가"
+        },
+        {
+          "id": "namu-18sf8uz",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
         "ko": "GGG"
       },
       "id": "gaofighgar",
@@ -171,7 +622,7 @@
         "ko": "가오파이가",
         "en": "GaoFighGar"
       },
-      "role": "main",
+      "role": "combination",
       "isCombination": true,
       "combineName": {
         "ko": "파이널 퓨전"
@@ -197,7 +648,7 @@
         }
       ],
       "combineNote": {
-        "ko": "팬텀 가오를 주축으로 새로 개발된 가오 머신 3대와 파이널 퓨전합니다. 각 머신의 담당 부위는 열람한 서술에서 확인 중입니다."
+        "ko": "가오파와 지구제 가오 머신(라이너 가오 II·드릴 가오 II·스텔스 가오 III)이 파이널 퓨전합니다."
       },
       "sources": [
         {
@@ -208,6 +659,180 @@
           "id": "namu-1qmdspo",
           "locator": "개요"
         }
+      ],
+      "members": [
+        {
+          "unit": "gaofa",
+          "role": "member"
+        },
+        {
+          "unit": "liner-gao-2"
+        },
+        {
+          "unit": "drill-gao-2"
+        },
+        {
+          "unit": "stealth-gao-3"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "genesic-galeon",
+      "name": {
+        "ko": "제네식 갈레온",
+        "en": "Genesic Galeon"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "가이와 퓨전해 제네식 가이가가 되는 코어 메카. 제네식 가오가이가로 파이널 퓨전합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-9dmnwg",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_robot"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "gadget-gao",
+      "name": {
+        "ko": "가제트 가오",
+        "en": "Gadget Gao"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "거대한 날개(가제트 페더)와 가제트 툴을 담당하는 흑조 모티브 제네식 머신. 제네식 가오가이가로 파이널 퓨전합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-9dmnwg",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "broken-gao",
+      "name": {
+        "ko": "브로큰 가오",
+        "en": "Broken Gao"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "어깨를 구성하는 상어 모티브 제네식 머신. 제네식 가오가이가로 파이널 퓨전합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-9dmnwg",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "protect-gao",
+      "name": {
+        "ko": "프로텍트 가오",
+        "en": "Protect Gao"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "어깨를 구성하는 돌고래 모티브 제네식 머신. 제네식 가오가이가로 파이널 퓨전합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-9dmnwg",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "spiral-gao",
+      "name": {
+        "ko": "스파이럴 가오",
+        "en": "Spiral Gao"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "다리를 구성하는 두더지 모티브 제네식 머신. 제네식 가오가이가로 파이널 퓨전합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-9dmnwg",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "straight-gao",
+      "name": {
+        "ko": "스트레이트 가오",
+        "en": "Straight Gao"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "다리를 구성하는 두더지 모티브 제네식 머신. 제네식 가오가이가로 파이널 퓨전합니다."
+      },
+      "sources": [
+        {
+          "id": "namu-9dmnwg",
+          "locator": "구성"
+        }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -398,7 +1023,7 @@
         }
       ],
       "combineNote": {
-        "ko": "제네식 가이가와 제네식 머신 5대가 합체합니다. 각 머신의 이름과 담당 부위는 확인 중입니다."
+        "ko": "제네식 갈레온과 가이가 퓨전한 제네식 가이가에 5대의 제네식 머신이 파이널 퓨전합니다."
       },
       "weapons": [
         {
@@ -424,234 +1049,35 @@
           "id": "namu-j7ch1z",
           "locator": "개요"
         }
-      ]
-    },
-    {
-      "side": "ally",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "용신로보 (프랑스 샤쇠르)"
-      },
-      "id": "koryu",
-      "name": {
-        "ko": "광룡",
-        "en": "Koryu"
-      },
-      "role": "support",
-      "summary": {
-        "ko": "프랑스제 여성형 용신로보(GBR-8). 샤쇠르 소속에서 GGG로 왔으며 메이서포 장갑차로 변형합니다. 천룡신의 언니 쪽으로, 머리(메이저 빔 조종석)를 맡습니다."
-      },
-      "forms": [
-        {
-          "id": "vehicle",
-          "kind": "vehicle",
-          "name": {
-            "ko": "메이서포 장갑차"
-          }
-        },
-        {
-          "id": "robot",
-          "kind": "robot",
-          "name": {
-            "ko": "로봇 형태"
-          }
-        }
       ],
-      "sources": [
-        {
-          "id": "namu-1pizcrr",
-          "locator": "개요"
-        },
-        {
-          "id": "namu-1q7of1m",
-          "locator": "개요"
-        }
-      ]
-    },
-    {
-      "side": "ally",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "용신로보 (프랑스 샤쇠르)"
-      },
-      "id": "anryu",
-      "name": {
-        "ko": "암룡",
-        "en": "Anryu"
-      },
-      "role": "support",
-      "summary": {
-        "ko": "프랑스제 여성형 용신로보(GBR-9). MLRS(다연장 로켓)로 변형합니다. 천룡신의 동생 쪽으로, 가슴 파츠인 미러 실드를 가집니다. 오빠들을 존댓말로 부릅니다."
-      },
-      "forms": [
-        {
-          "id": "vehicle",
-          "kind": "vehicle",
-          "name": {
-            "ko": "MLRS"
-          }
-        },
-        {
-          "id": "robot",
-          "kind": "robot",
-          "name": {
-            "ko": "로봇 형태"
-          }
-        }
-      ],
-      "sources": [
-        {
-          "id": "namu-3rxgxy",
-          "locator": "개요"
-        },
-        {
-          "id": "namu-1q7of1m",
-          "locator": "개요"
-        }
-      ]
-    },
-    {
-      "side": "ally",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "용신로보 (프랑스 샤쇠르)"
-      },
-      "id": "tenryujin",
-      "name": {
-        "ko": "천룡신",
-        "en": "Tenryujin"
-      },
-      "role": "combination",
-      "isCombination": true,
-      "combineName": {
-        "ko": "심메트리컬 도킹"
-      },
-      "summary": {
-        "ko": "광룡과 암룡이 심메트리컬 도킹한 여성형 로봇. 초룡신·격룡신에게 여동생으로 인식되며, 두 기체 어느 쪽과도 다른 차갑고 냉혹한 인격이 나타납니다."
-      },
       "members": [
         {
-          "unit": "koryu",
-          "slot": {
-            "ko": "머리 (메이저 빔 조종석)"
-          },
-          "color": "#ffd23f"
+          "unit": "genesic-galeon",
+          "role": "member"
         },
         {
-          "unit": "anryu",
-          "slot": {
-            "ko": "가슴 파츠 (미러 실드)"
-          },
-          "color": "#a78bfa"
-        }
-      ],
-      "forms": [
-        {
-          "id": "combined",
-          "kind": "combined",
-          "name": {
-            "ko": "합체 형태"
-          },
-          "specs": [
-            {
-              "key": "power",
-              "label": {
-                "ko": "최대 출력"
-              },
-              "value": 9720000,
-              "uom": "kW",
-              "basis": "secondary",
-              "verification": "checking"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "id": "namu-1q7of1m",
-          "locator": "개요 · 정보상자"
-        }
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "솔 11 유성주"
-      },
-      "id": "pisa-sol",
-      "name": {
-        "ko": "피사 솔",
-        "en": "Pisa Sol"
-      },
-      "role": "final_boss",
-      "dubNames": {
-        "anibox": {
-          "ko": "피사 소울"
-        }
-      },
-      "summary": {
-        "ko": "솔 11 유성주의 본체이자 최종 보스. 소녀 형상은 중추 프로그램 AI일 뿐이고, 실체는 태양만 한 크기로 빛을 내는 거대 구조물입니다. 국내판은 「피사 소-루」를 잘못 옮겨 「피사 소울」로 표기했습니다."
-      },
-      "sources": [
-        {
-          "id": "namu-q5gaf5",
-          "locator": "개요"
-        }
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "솔 11 유성주"
-      },
-      "id": "pia-decem",
-      "name": {
-        "ko": "피아데켐",
-        "en": "Pia Decem"
-      },
-      "role": "villain-mech",
-      "summary": {
-        "ko": "솔 11 유성주의 일원으로 명왕성에 대응하며, 팔루스 아벨의 친위대입니다. 칠흑 갑옷에 거대한 낫 두 자루를 든 사신 같은 모습이고, 솔다토 J와 라이벌 관계입니다. 전용 메카 「피아데켐 피트」로 처음 등장했습니다."
-      },
-      "sources": [
-        {
-          "id": "namu-djwpg5",
-          "locator": "개요"
-        }
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "솔 11 유성주"
-      },
-      "id": "pas-q-machine",
-      "name": {
-        "ko": "파스Q머신",
-        "en": "Pas-Q Machine"
-      },
-      "role": "other",
-      "summary": {
-        "ko": "피사 솔 코어 유닛의 부품으로 창조·재생 능력의 기반이 되는 물질. 2006년 6월부터 세계 각지에 「Q파츠」로 나타났습니다. 우주를 팽창시키는 암흑 물질이 삼중련 태양계로 빠져나가는 「우주 축소 현상」의 원인입니다."
-      },
-      "sources": [
-        {
-          "id": "namu-1lnq28s",
-          "locator": "개요"
+          "unit": "gadget-gao",
+          "role": "member"
         },
         {
-          "id": "namu-7svyln",
-          "locator": "설정"
+          "unit": "broken-gao",
+          "role": "member"
+        },
+        {
+          "unit": "protect-gao",
+          "role": "member"
+        },
+        {
+          "unit": "spiral-gao",
+          "role": "member"
+        },
+        {
+          "unit": "straight-gao",
+          "role": "member"
         }
+      ],
+      "types": [
+        "final_combo"
       ]
     }
   ],

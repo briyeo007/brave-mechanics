@@ -3310,6 +3310,20 @@
       "note": {
         "ko": "영어 2차 자료. 문서 원문(위키 텍스트) 전체를 받아 적 메카 목록과 영어 명칭을 확인했습니다. 국내 표기가 없는 적 메카의 이름은 이 자료의 영문명을 음역했습니다."
       }
+    },
+    {
+      "id": "namu-d2rt2z",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ko",
+      "title": "파이널 다그온",
+      "publisher": "나무위키",
+      "url": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%84%90%20%EB%8B%A4%EA%B7%B8%EC%98%A8",
+      "accessed": "2026-12-01",
+      "license": "CC BY-NC-SA 2.0 KR",
+      "note": {
+        "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
+      }
     }
   ]
 }

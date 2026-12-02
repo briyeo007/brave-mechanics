@@ -493,6 +493,10 @@
           "id": "wp-ja-j-decker",
           "locator": "デッカード"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -533,6 +537,9 @@
           "id": "wp-ja-j-decker",
           "locator": "ジェイローダー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -687,6 +694,9 @@
           "id": "wp-ja-j-decker",
           "locator": "ジェイデッカー"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -766,6 +776,10 @@
           "id": "wp-ja-j-decker",
           "locator": "デューク"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -806,6 +820,9 @@
           "id": "wp-ja-j-decker",
           "locator": "ファイヤーローダー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -935,6 +952,9 @@
           "id": "wp-ja-j-decker",
           "locator": "デュークファイヤー"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -971,21 +991,12 @@
           "slot": {
             "ko": "본체"
           },
-          "color": "#4fd1ff"
+          "color": "#4fd1ff",
+          "role": "base"
         },
         {
-          "unit": "duke",
-          "slot": {
-            "ko": "양팔 강화 (팔 파츠)"
-          },
-          "color": "#9be15d"
-        },
-        {
-          "unit": "fire-loader",
-          "slot": {
-            "ko": "양다리·머리·가슴 (다리 파츠·흉부 파츠·동체 파츠)"
-          },
-          "color": "#ff5d5d"
+          "unit": "duke-fire",
+          "role": "base"
         }
       ],
       "forms": [
@@ -1043,7 +1054,7 @@
         }
       ],
       "combineNote": {
-        "ko": "듀크 파이어가 분리되어 다리 파츠는 제이데커의 양다리에, 팔 파츠(듀크)는 양팔에, 흉부·동체 파츠는 머리·가슴에 붙습니다(위키백과 일본어판). 합체 전보다 약 3배의 파워를 냅니다."
+        "ko": "제이데커와 듀크 파이어가 합체(그레이트 합체)합니다. 듀크 파이어의 다리는 제이데커의 발에, 양팔(듀크)은 제이데커의 양팔에, 몸체는 흉부에 붙습니다."
       },
       "weapons": [
         {
@@ -1110,6 +1121,32 @@
           "id": "wp-ja-j-decker",
           "locator": "ファイヤージェイデッカー"
         }
+      ],
+      "partMembers": [
+        {
+          "unit": "j-decker",
+          "slot": {
+            "ko": "본체"
+          },
+          "color": "#4fd1ff"
+        },
+        {
+          "unit": "duke",
+          "slot": {
+            "ko": "양팔 강화 (팔 파츠)"
+          },
+          "color": "#9be15d"
+        },
+        {
+          "unit": "fire-loader",
+          "slot": {
+            "ko": "양다리·머리·가슴 (다리 파츠·흉부 파츠·동체 파츠)"
+          },
+          "color": "#ff5d5d"
+        }
+      ],
+      "types": [
+        "final_combo"
       ]
     },
     {
@@ -1184,6 +1221,10 @@
           "id": "wp-ja-j-decker",
           "locator": "マクレーン"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1266,6 +1307,10 @@
           "id": "wp-ja-j-decker",
           "locator": "パワージョー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1340,6 +1385,10 @@
           "id": "wp-ja-j-decker",
           "locator": "ダンプソン"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1422,6 +1471,10 @@
           "id": "wp-ja-j-decker",
           "locator": "ドリルボーイ"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1547,6 +1600,9 @@
           "id": "wp-ja-j-decker",
           "locator": "ビルドタイガー"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1718,6 +1774,9 @@
           "id": "wp-ja-j-decker",
           "locator": "スーパービルドタイガー"
         }
+      ],
+      "types": [
+        "additional_combo"
       ]
     },
     {
@@ -1827,6 +1886,9 @@
           "id": "wp-ja-j-decker",
           "locator": "シャドウ丸"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -1884,6 +1946,9 @@
           "id": "namu-1nea13v",
           "locator": "활동"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -1947,6 +2012,10 @@
           "id": "wp-ja-j-decker",
           "locator": "ガンマックス"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1984,6 +2053,54 @@
           "id": "wp-ja-j-decker",
           "locator": "ガンバイク"
         }
+      ],
+      "types": [
+        "support_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "gunmax-armor",
+      "name": {
+        "ko": "건맥스 아머",
+        "en": "Gunmax Armor"
+      },
+      "dubNames": {
+        "mbc": {
+          "ko": "건맥스 무장"
+        }
+      },
+      "role": "combination",
+      "group": {
+        "ko": "브레이브 폴리스"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "건맥스가 타는 오토바이 건바이크가 갑옷으로 변형해 건맥스에 장착된 무장 형태(국내판 「건맥스 무장」)."
+      },
+      "members": [
+        {
+          "unit": "gunmax",
+          "role": "base"
+        },
+        {
+          "unit": "gun-bike",
+          "role": "support",
+          "slot": {
+            "ko": "갑옷"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-mfyn1e",
+          "locator": "건맥스 아머(건맥스 무장)"
+        }
+      ],
+      "types": [
+        "armed_combo"
       ]
     },
     {
@@ -2049,6 +2166,9 @@
           "id": "wp-en-j-decker",
           "locator": "Chieftain Twins · Hyper Chieftain · Black Chieftains"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2074,6 +2194,9 @@
           "id": "wp-en-j-decker",
           "locator": "Death Magnet"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2099,6 +2222,9 @@
           "id": "wp-en-j-decker",
           "locator": "Barbarossa"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2124,6 +2250,9 @@
           "id": "wp-en-j-decker",
           "locator": "Gaizonite"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2149,6 +2278,9 @@
           "id": "wp-en-j-decker",
           "locator": "Dastogon"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2174,6 +2306,9 @@
           "id": "wp-en-j-decker",
           "locator": "Screwdriver"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2199,6 +2334,9 @@
           "id": "wp-en-j-decker",
           "locator": "Black Russian"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2224,6 +2362,9 @@
           "id": "wp-en-j-decker",
           "locator": "Gawan"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2249,6 +2390,9 @@
           "id": "wp-en-j-decker",
           "locator": "Pierorobo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2274,6 +2418,9 @@
           "id": "wp-en-j-decker",
           "locator": "Bronze Kong"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2299,6 +2446,9 @@
           "id": "wp-en-j-decker",
           "locator": "Abyss Guards"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2324,6 +2474,9 @@
           "id": "wp-en-j-decker",
           "locator": "Cabalientro Brelicatodomes"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2349,6 +2502,9 @@
           "id": "wp-en-j-decker",
           "locator": "Death Metal"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2374,6 +2530,9 @@
           "id": "wp-en-j-decker",
           "locator": "Robotic Cockroach · Beetle · Mantis"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2399,6 +2558,9 @@
           "id": "wp-en-j-decker",
           "locator": "Gigazector"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2424,6 +2586,9 @@
           "id": "wp-en-j-decker",
           "locator": "Big Steel Soldier Demars"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2449,6 +2614,9 @@
           "id": "wp-en-j-decker",
           "locator": "Inti"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2474,6 +2642,9 @@
           "id": "wp-en-j-decker",
           "locator": "Doublebots"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2499,6 +2670,9 @@
           "id": "wp-en-j-decker",
           "locator": "Bycross"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2524,6 +2698,9 @@
           "id": "wp-en-j-decker",
           "locator": "Bullfighter Robo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2549,6 +2726,9 @@
           "id": "wp-en-j-decker",
           "locator": "Gyrobot"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2574,6 +2754,9 @@
           "id": "wp-en-j-decker",
           "locator": "Tank Combined Robo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2599,6 +2782,9 @@
           "id": "wp-en-j-decker",
           "locator": "Satan J-Decker"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2624,6 +2810,9 @@
           "id": "wp-en-j-decker",
           "locator": "Mechasaura"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2649,6 +2838,9 @@
           "id": "wp-en-j-decker",
           "locator": "Psycho Gunner"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2674,6 +2866,9 @@
           "id": "wp-en-j-decker",
           "locator": "Wetherd"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2699,6 +2894,9 @@
           "id": "wp-en-j-decker",
           "locator": "Janus"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2724,6 +2922,9 @@
           "id": "wp-en-j-decker",
           "locator": "Armgun"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2749,6 +2950,9 @@
           "id": "wp-en-j-decker",
           "locator": "Biomecha · Super Biomecha"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2774,6 +2978,9 @@
           "id": "wp-en-j-decker",
           "locator": "God Whale"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2799,6 +3006,9 @@
           "id": "wp-en-j-decker",
           "locator": "Nue"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2824,6 +3034,9 @@
           "id": "wp-en-j-decker",
           "locator": "Trailer Robo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2849,6 +3062,9 @@
           "id": "wp-en-j-decker",
           "locator": "Minotaur Robo"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2874,6 +3090,9 @@
           "id": "wp-en-j-decker",
           "locator": "Baracron"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2899,6 +3118,9 @@
           "id": "wp-en-j-decker",
           "locator": "Mecha Victim"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2924,6 +3146,9 @@
           "id": "wp-en-j-decker",
           "locator": "Big Mother"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2949,6 +3174,9 @@
           "id": "wp-en-j-decker",
           "locator": "Mad Mother"
         }
+      ],
+      "types": [
+        "individual"
       ]
     }
   ],

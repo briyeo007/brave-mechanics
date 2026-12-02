@@ -9,7 +9,7 @@ HTML5 · CSS3 · Vanilla JavaScript(ES Modules) · JSON · SVG만 사용합니�
 
 | 항목 | 수 |
 |---|---|
-| 로봇 | 400 |
+| 로봇 | 432 (합체 형태 80 · 합체 계열 33) |
 | 등장인물·악당 | 87 |
 | 변형·합체 가이드 | 37 (애니메이션 설정 기준, 자체 제작 SVG) |
 | 출처 | 238 |
@@ -279,6 +279,28 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 | unit | `nameBasis: "estimate"` | 국내 표기가 없어 영문명을 음역한 경우 |
 | themes `korean.status` | `none` | 한국어판이 없다는 근거가 있을 때(예: 엑스카이저 국내 미수입) |
 
+## 로봇 분류·합체 계보 (v6, 2026-12-02)
+공통 모듈 `js/core/lineage.js`가 유형·계열·합체 단계·구성원 수·구성원 역할을 계산하고, 도감(`js/pages/units.js`)·상세(`js/pages/unit.js`)·관리자(`admin/js/lineage-admin.js`)가 함께 씁니다.
+
+```json
+{ "id": "armed-fighbird", "types": ["armed_combo", "full_armor"],
+  "members": [ { "unit": "fighbird", "role": "base" }, { "unit": "flame-brester", "role": "support" } ],
+  "family": "선택: 작품 상세 families[]의 ID (비우면 자동)", "stage": 2, "memberCount": 2,
+  "directCombine": false, "showVideos": true, "partMembers": [ "바로잡기 전 구성원(보존)" ] }
+```
+| 필드 | 뜻 |
+|---|---|
+| `types[]` | individual · component_robot · component_mecha · support_mecha · basic_combo · intermediate_combo · armed_combo · full_armor · additional_combo · power_up_combo · final_combo · special_combo · special_power_up (여러 개 가능, 비우면 구조로 추정) |
+| `members[].role` | base 이전 합체 형태 · added 추가 구성원 · support 무장 합체 지원 메카 · replace 교체 구성원(`replaces`) · member (비우면 자동) |
+| `stage` · `memberCount` | 합체 단계 · 구성원 수. 비우면 자동 계산(단계 = 구성원 최고 단계 + 1, 구성원 수 = 더 나눌 수 없는 구성원 수) |
+| `family` + 작품 상세 `families[]` | 합체 계열. 비우면 같은 작품·같은 진영에서 합체로 이어진 로봇끼리 자동으로 묶고 대표 형태 이름 + 「계열」 |
+| `showVideos` | 「변형·합체 및 필살기 영상」 영역. 비우면 합체 형태만 표시 |
+| 영상 `start` · `startBasis` · `hidden` | 시작 시각(초, description=설명란·manual=직접 확인), 홈페이지 숨김 |
+
+- 도감: 작품 → 합체 계열 → (구성 → 기본 → 무장·추가·강화 → 최종) 순. 필터: 전체·아군·적군·개별 로봇·합체 로봇·무장 합체·강화 및 최종 합체·지원 메카 + 작품·팀·계열 선택 + 검색.
+- 상세: 이전 합체 형태·추가 구성원·다음 합체 형태·전체 합체 계보(이미지 + 「+」「→」, 누르면 이동). 해당 없는 항목은 숨김.
+- 데이터 이전: `node tools/patches/lineage-build.mjs`(새 로봇 34기·관계 수정·유형·영상 시작 시각, 여러 번 실행해도 같음). Supabase에는 관리자 「고급 설정 → 로봇 분류·합체 계보 합치기」(덮어쓰지 않음, SQL 불필요).
+
 ## 영상·이미지 (v5)
 
 ### 영상 등록부 `data/videos.json`
@@ -305,7 +327,7 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 - 사진은 클릭하면 확대되고, 같은 그룹(`data-gallery`) 안에서 이전/다음 버튼·좌우 방향키·스와이프로 넘깁니다. 불러오지 못한 이미지는 임시 이미지로 바뀝니다.
 - 이미지 출처·라이선스와 영상 권리 상태 전체 목록은 출처 페이지(`sources.html#image-credits`, `#video-credits`)에 있습니다.
 
-현재 등록: 영상 120편(모두 재생 가능 확인). 주제가·홍보 37편(한국어판 16), 로봇 「변형·합체 및 필살기」 83편이 로봇 154기에 연결(200건). 이미지 0장(원작 애니메이션 기준, 권한 확인된 이미지 없음).
+현재 등록: 영상 120편(2026-12-02 전부 재생 가능 재확인). 주제가·홍보 37편(한국어판 16), 로봇 「변형·합체 및 필살기」 83편이 로봇 154기에 연결(200건). 이미지 0장(원작 애니메이션 기준, 권한 확인된 이미지 없음).
 
 ### 로봇 영상 기준 변경을 Supabase에 반영하기 (2026-12-02)
 테이블·RLS 구조는 바뀌지 않습니다. `data/videos.json` 문서 내용만 바뀝니다. 아래 중 하나를 하면 됩니다.

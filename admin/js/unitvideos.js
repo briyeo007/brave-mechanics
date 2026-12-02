@@ -3,7 +3,8 @@
 // - 원작 애니메이션 장면(변형·합체·무기·필살기)만 등록합니다. 완구·프라모델·피규어·게임·팬메이드 영상은 넣지 않습니다.
 // - 고치거나 지울 때 그 항목의 다른 필드는 그대로 둡니다(데이터 보존). 지운 영상은 등록부의 removed 에 기록합니다.
 import { h, put, toast, ask, busy, userError, tKo, today } from './kit.js';
-import { getDoc, saveDoc } from './store.js';
+import { getDoc, saveDoc, seriesPath } from './store.js';
+import { buildLineage } from '../../js/core/lineage.js';
 import { parseYouTube, oembed, watchUrl, thumbUrl } from './youtube.js';
 
 export const VIDEOS_PATH = 'data/videos.json';
@@ -20,6 +21,16 @@ const RIGHTS = {
 };
 
 const isUnitOf = (v, unitId) => v?.target?.type === 'unit' && v.target.unit === unitId;
+/** 초 → 「분:초」 */
+export const fmtStart = (sec) => (Number.isFinite(sec) && sec > 0 ? `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, '0')}` : '');
+/** 「2:37」·「1:02:03」·「157」 → 초. 빈칸은 null, 잘못된 값은 NaN */
+export function parseStart(str) {
+  const t = String(str || '').trim();
+  if (!t) return null;
+  if (/^\d+$/.test(t)) return +t;
+  const m = /^(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(t);
+  return m ? (+(m[1] || 0)) * 3600 + +m[2] * 60 + +m[3] : NaN;
+}
 
 /** 영상 정보 입력 창. 새로 추가할 때는 두 가지 확인 체크가 있어야 저장됩니다. */
 function videoDialog(v, { title, name, isNew }) {
@@ -34,6 +45,8 @@ function videoDialog(v, { title, name, isNew }) {
     const noteIn = h('textarea', { class: 'input', rows: 3, placeholder: '예: 2:37부터 합체 장면 (설명란 기준)' });
     noteIn.value = tKo(v.note);
     const primaryIn = h('input', { type: 'checkbox', checked: !!v.primary });
+    const startIn = h('input', { type: 'text', class: 'input', inputmode: 'numeric', value: fmtStart(v.start), placeholder: '예: 2:37 (비우면 처음부터)' });
+    const hiddenIn = h('input', { type: 'checkbox', checked: v.hidden === true });
     const chkAnime = h('input', { type: 'checkbox', checked: !isNew });
     const chkMatch = h('input', { type: 'checkbox', checked: !isNew });
     const row = (label, el, hint) => h('label', { class: 'fld' }, h('span', { class: 'fld-label' }, label), el, hint ? h('span', { class: 'fld-hint' }, hint) : null);
@@ -56,8 +69,10 @@ function videoDialog(v, { title, name, isNew }) {
             row('올린 채널', cIn),
             row('음성', langIn),
             row('권리 상태', rightsIn, '개인 업로드 영상은 홈페이지에 「권리 확인 안 됨」으로 표시됩니다.'),
+            row('시작 시각 (분:초)', startIn, '이 로봇 장면이 시작되는 위치. 영상 설명란이나 직접 보고 확인한 경우에만 적습니다. 홈페이지에서 누르면 이 위치부터 재생됩니다.'),
             row('메모 (장면 위치 등)', noteIn, '영상 설명란이나 직접 본 내용으로 확인한 것만 적습니다.'),
-            h('label', { class: 'check' }, primaryIn, h('span', {}, '이 로봇의 대표 영상으로 맨 앞에 보여 주기')))),
+            h('label', { class: 'check' }, primaryIn, h('span', {}, '이 로봇의 대표 영상으로 맨 앞에 보여 주기')),
+            h('label', { class: 'check' }, hiddenIn, h('span', {}, '홈페이지에 표시하지 않기 (기록은 남겨 둠)')))),
         h('div', { class: 'dlg-actions' }, h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => dlg.close('cancel') }, '취소'), okBtn)));
     okBtn.addEventListener('click', (e) => {
       if (isNew && (!chkAnime.checked || !chkMatch.checked)) {
@@ -66,13 +81,16 @@ function videoDialog(v, { title, name, isNew }) {
       } else if (!tIn.value.trim()) {
         e.preventDefault();
         toast('영상 제목을 적어 주세요.', 'error');
+      } else if (Number.isNaN(parseStart(startIn.value))) {
+        e.preventDefault();
+        toast('시작 시각은 「2:37」처럼 분:초로 적어 주세요.', 'error');
       }
     });
     dlg.addEventListener('close', () => {
       const ok = dlg.returnValue === 'ok';
       const out = ok ? {
         title: tIn.value.trim(), channel: cIn.value.trim() || undefined, lang: langIn.value, rights: rightsIn.value,
-        note: noteIn.value.trim(), primary: primaryIn.checked
+        note: noteIn.value.trim(), primary: primaryIn.checked, start: parseStart(startIn.value), hidden: hiddenIn.checked
       } : null;
       dlg.remove();
       resolve(out);
@@ -93,6 +111,10 @@ function applyForm(v, f) {
     else delete v.note;
   }
   if (f.primary !== !!v.primary) { if (f.primary) v.primary = true; else delete v.primary; }
+  if ('start' in f && (f.start ?? null) !== (Number.isFinite(v.start) ? v.start : null)) {
+    if (f.start) { v.start = f.start; v.startBasis = 'manual'; } else { delete v.start; delete v.startBasis; }
+  }
+  if ('hidden' in f && f.hidden !== (v.hidden === true)) { if (f.hidden) v.hidden = true; else delete v.hidden; }
   return v;
 }
 
@@ -105,6 +127,14 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
   async function render() {
     const doc = await getDoc(VIDEOS_PATH);
     const all = (doc.videos || []).filter((v) => isUnitOf(v, unitId));
+    // 이 로봇의 영상 영역이 홈페이지에 보이는지 (개별·구성·지원 메카는 자동으로 숨김)
+    let shown = true;
+    try {
+      const sd = await getDoc(seriesPath(seriesId));
+      const L = buildLineage((sd.units || []).map((x) => ({ ...x, series: seriesId })));
+      const me = L.byId.get(unitId);
+      if (me) shown = L.showVideos(me);
+    } catch { /* 문서를 못 읽으면 안내만 생략 */ }
     const mine = all.filter((v) => SCENE.has(v.kind));
     const toys = all.filter((v) => v.kind === 'toy');
 
@@ -125,7 +155,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
           h('img', { src: thumbUrl(v.id), alt: '', loading: 'lazy' }), h('span', { class: 'yt-play', 'aria-hidden': 'true' }, '▶')),
         h('div', { class: 'vid-info' },
           h('strong', {}, v.title || v.id),
-          h('span', { class: 'small muted' }, [v.channel, LANG[v.lang], v.rights === 'unofficial' || v.rights === 'user_designated' ? '권리 확인 안 됨' : RIGHTS[v.rights], v.primary ? '대표' : '', v.available === 'gone' ? '재생 불가' : ''].filter(Boolean).join(' · ')),
+          h('span', { class: 'small muted' }, [v.channel, LANG[v.lang], v.rights === 'unofficial' || v.rights === 'user_designated' ? '권리 확인 안 됨' : RIGHTS[v.rights], fmtStart(v.start) ? `${fmtStart(v.start)}부터` : '', v.primary ? '대표' : '', v.hidden ? '홈페이지에 숨김' : '', v.available === 'gone' ? '재생 불가' : ''].filter(Boolean).join(' · ')),
           tKo(v.note) ? h('span', { class: 'small muted' }, tKo(v.note)) : null,
           h('div', { class: 'btn-row' }, up, down, edit, del)));
     };
@@ -134,6 +164,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
       h('div', { class: 'vid-head' },
         h('h3', {}, '변형·합체 및 필살기 영상'),
         h('p', { class: 'small muted' }, '원작 애니메이션의 변형·합체·무기·필살기 장면을 모은 YouTube 영상입니다. 홈페이지에서 누르면 YouTube 새 탭으로 열립니다. 추가·수정은 바로 저장되며 「홈페이지에 게시」를 눌러야 방문자에게 보입니다.'),
+        shown ? null : h('div', { class: 'warn-box' }, h('strong', {}, '지금은 홈페이지에 영상 영역이 보이지 않습니다'), h('p', {}, '개별 로봇·합체 구성 메카·지원 메카는 영상 영역을 자동으로 숨깁니다. 보여 주려면 위쪽 「분류·합체 계열」의 「영상 영역」을 「항상 보이기」로 바꾸고 저장하세요.')),
         h('div', { class: 'row' }, urlIn, addBtn)),
       mine.length ? h('ol', { class: 'vid-list' }, mine.map(item)) : h('p', { class: 'muted' }, '등록된 영상이 없습니다. 홈페이지에는 「영상 미등록」으로 표시됩니다.'),
       toys.length ? h('div', { class: 'warn-box' },

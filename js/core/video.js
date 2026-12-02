@@ -31,13 +31,14 @@ export const isSceneKind = (k) => k === UNIT_SCENE_KIND || LEGACY_SCENE_KINDS.ha
 /** 등록부 항목 정리: 완구 영상은 빼고, 예전 로봇 영상 분류는 「변형·합체 및 필살기」로 맞춥니다. 원본은 바꾸지 않습니다. */
 export function normalizeVideos(list) {
   return (list || [])
-    .filter((v) => v && !HIDDEN_KINDS.has(v.kind))
+    .filter((v) => v && !HIDDEN_KINDS.has(v.kind) && v.hidden !== true)
     .map((v) => (LEGACY_SCENE_KINDS.has(v.kind) ? { ...v, kind: UNIT_SCENE_KIND, legacyKind: v.kind } : v));
 }
 export const VIDEO_LANG = { ko: '한국어판', ja: '일본어판' };
 
 export const isPlayable = (v) => !!(v && YT_ID.test(v.id || '') && PLAYABLE.includes(v.rights) && v.available !== 'gone');
-export const watchUrl = (id) => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
+/** YouTube 영상 페이지 주소(검색 결과 주소가 아님). start(초)가 있으면 그 위치부터 */
+export const watchUrl = (id, start) => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}${Number.isFinite(start) && start > 0 ? `&t=${Math.floor(start)}s` : ''}`;
 
 // 등록부 읽기 + 대상별 색인
 let indexP;
@@ -134,7 +135,7 @@ export function videoCard(v, { label = '', empty = '영상 미등록', showTitle
 export function videoLinkCard(v, { label = '', empty = '영상 미등록' } = {}) {
   if (!isPlayable(v)) return videoCard(null, { label, empty });
   const r = RIGHTS[v.rights];
-  const url = watchUrl(v.id);
+  const url = watchUrl(v.id, v.kind === 'anime' ? v.start : undefined);
   const title = label ? `${label} — ${v.title}` : v.title;
   const audio = v.rights === 'label_audio' || v.kind === 'song';
   return `

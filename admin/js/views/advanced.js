@@ -6,6 +6,7 @@
 import { h, toast, busy, ask, fmtTime, add } from '../kit.js';
 import { staticManifest, staticJSON, statusMap, getDoc, saveDoc, publish, listDrafts } from '../store.js';
 import { mergeVideoRegistry, VIDEOS_PATH } from '../unitvideos.js';
+import { mergeSeriesDoc, mergeSources, mergeVideoStarts } from '../merge-lineage.js';
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
@@ -137,12 +138,46 @@ async function migrateSection(view) {
   btnVerify.addEventListener('click', () => busy(btnVerify, async () => { log.replaceChildren(); await verify(); }));
   btnBackup.addEventListener('click', () => busy(btnBackup, backup));
 
+  // 로봇 분류·합체 계보 합치기 (2026-12-02): 작품 상세·출처·영상 등록부를 덮어쓰지 않고 새 내용만 더합니다.
+  const btnMergeLineage = h('button', { type: 'button', class: 'btn' }, '로봇 분류·합체 계보 합치기 (덮어쓰지 않음)');
+  btnMergeLineage.addEventListener('click', () => busy(btnMergeLineage, async () => {
+    log.replaceChildren();
+    const ok = await ask('저장소에 새로 들어온 로봇·합체 형태, 로봇 유형, 바로잡은 합체 관계, 새 출처, 영상 시작 시각을 Supabase 임시 저장본에 더합니다. 관리자가 고친 내용은 바꾸지 않고, 바꾸기 전 내용은 변경 이력에 남습니다. 계속할까요?', { ok: '합치기' });
+    if (!ok) return;
+    const changed = [];
+    for (const f of manifest.filter((x) => /^data\/series\/[a-z0-9-]+\.json$/.test(x.path))) {
+      if (!status.get(f.path)?.draft) { say(`건너뜀 ${f.path} (Supabase에 아직 없음 → 「아직 없는 문서 모두 가져오기」만 하면 됩니다)`); continue; }
+      const d = await getDoc(f.path, { fresh: true });
+      const r = mergeSeriesDoc(d, await staticJSON(f.path));
+      if (!r.added && !r.filled && !r.relinked) { say(`변경 없음 ${f.path}`); continue; }
+      await saveDoc(f.path, d, { action: 'migrate', note: `로봇 분류·계보 합치기: 새 로봇 ${r.added} · 채움 ${r.filled} · 관계 수정 ${r.relinked}` });
+      changed.push(f.path);
+      say(`${f.path}: 새 로봇 ${r.added} · 비어 있던 값 채움 ${r.filled} · 합체 관계 바로잡음 ${r.relinked}`, 'ok');
+    }
+    for (const [path, fn, label] of [['data/sources.json', mergeSources, '출처'], [VIDEOS_PATH, (d, st) => { const a = mergeVideoRegistry(d, st); const b = mergeVideoStarts(d, st); return { added: a.added + a.toys + a.legacy, filled: b.filled }; }, '영상']]) {
+      if (!status.get(path)?.draft) continue;
+      const d = await getDoc(path, { fresh: true });
+      const r = fn(d, await staticJSON(path));
+      if (!r.added && !r.filled) continue;
+      await saveDoc(path, d, { action: 'migrate', note: `로봇 분류·계보 합치기(${label}): 추가 ${r.added || 0} · 채움 ${r.filled || 0}` });
+      changed.push(path);
+      say(`${label}: 추가 ${r.added || 0} · 채움 ${r.filled || 0}`, 'ok');
+    }
+    if (publishAfter.checked && changed.length) { await publish(changed); say(`게시 ${changed.length}개`); }
+    else if (changed.length) say('「홈페이지에 게시」를 누르면 방문자에게 보입니다.');
+    status = await statusMap();
+    renderTable();
+  }));
+
   add(view, 
     h('section', { class: 'panel stack' },
       h('p', {}, `저장소의 정적 JSON ${manifest.length}개(작품 목록·작품 상세·가이드·주제가·이미지 등록부·영상 등록부·출처)를 Supabase로 옮깁니다. 기존 파일은 지우지 않으며, Supabase가 응답하지 않을 때 홈페이지가 대신 읽는 예비 데이터로 남습니다.`),
       h('label', { class: 'check' }, publishAfter, ' 가져온 뒤 바로 게시 (게시하지 않으면 홈페이지는 계속 정적 JSON을 보여 줍니다 — 내용이 같으므로 어느 쪽이든 화면은 같습니다)'),
       h('div', { class: 'edit-actions' }, btnNew, btnSel, btnVerify, btnBackup),
       h('div', { class: 'warn-box' },
+        h('strong', {}, '로봇 분류·합체 계보 개선 (2026-12-02)'),
+        h('p', {}, '로봇 유형(개별·합체·무장 합체·전신무장·최종 합체 등), 새로 찾은 로봇·합체 형태 34기, 바로잡은 합체 관계, 영상 시작 시각이 저장소에 들어왔습니다. Supabase에 문서가 이미 있으면 아래 버튼으로 합치세요.'),
+        btnMergeLineage,
         h('strong', {}, '로봇 영상 기준 변경 (2026-12-02)'),
         h('p', {}, '로봇 페이지의 영상이 「변형·합체 및 필살기 영상」 하나로 바뀌었습니다. Supabase에 영상 등록부가 이미 있으면 아래 버튼으로 새 기준에 맞추세요. 덮어쓰지 않으므로 관리자 페이지에서 고친 내용이 보존됩니다. 바꾸기 전 내용은 변경 이력에 남습니다.'),
         btnMergeVideos),

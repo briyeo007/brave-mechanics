@@ -525,6 +525,10 @@
           "id": "namu-94qgyn",
           "locator": "개요 · 정보상자"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -593,6 +597,19 @@
           "id": "namu-94qgyn",
           "locator": "정보상자 (가이가)"
         }
+      ],
+      "members": [
+        {
+          "unit": "galeon",
+          "role": "member"
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "시시오 가이가 갈레온과 퓨전한 메카노이드."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -629,6 +646,9 @@
           "id": "namu-1ph6hmr",
           "locator": "구성"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -665,6 +685,9 @@
           "id": "namu-1ph6hmr",
           "locator": "구성"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -701,6 +724,9 @@
           "id": "namu-1ph6hmr",
           "locator": "구성"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -894,6 +920,9 @@
           "id": "namu-1mzx8kj",
           "locator": "해외 공개 › 대한민국"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -927,6 +956,9 @@
           "id": "namu-1ph6hmr",
           "locator": "스텔스 가오 II"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -979,7 +1011,9 @@
           "slot": {
             "ko": "등 날개·하완부·추진 탱크"
           },
-          "color": "#9be15d"
+          "color": "#9be15d",
+          "role": "replace",
+          "replaces": "stealth-gao"
         }
       ],
       "forms": [
@@ -1027,6 +1061,9 @@
           "id": "namu-1ph6hmr",
           "locator": "스텔스 가오 II"
         }
+      ],
+      "types": [
+        "power_up_combo"
       ]
     },
     {
@@ -1083,6 +1120,10 @@
           "id": "namu-i9g5fi",
           "locator": "개요 · 정보상자"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1139,6 +1180,10 @@
           "id": "namu-1vs9r69",
           "locator": "개요 · 정보상자"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1195,6 +1240,10 @@
           "id": "namu-5j19vf",
           "locator": "개요 · 정보상자"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1251,6 +1300,10 @@
           "id": "namu-1cpigam",
           "locator": "개요 · 정보상자"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1366,6 +1419,9 @@
           "id": "namu-v26lra",
           "locator": "개요 · 특징 · 무장"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1457,6 +1513,9 @@
           "id": "namu-1j36jwt",
           "locator": "개요 · 무장"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1540,6 +1599,9 @@
           "id": "namu-udepzq",
           "locator": "개요"
         }
+      ],
+      "types": [
+        "special_combo"
       ]
     },
     {
@@ -1617,6 +1679,9 @@
           "id": "namu-1vj84nt",
           "locator": "개요"
         }
+      ],
+      "types": [
+        "special_combo"
       ]
     },
     {
@@ -1679,6 +1744,10 @@
           "id": "namu-dtogvr",
           "locator": "개요 · 정보상자"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1721,6 +1790,9 @@
           "id": "namu-neqwon",
           "locator": "개요"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1763,6 +1835,9 @@
           "id": "namu-3xwcrd",
           "locator": "개요"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1863,6 +1938,9 @@
           "id": "namu-1olpprk",
           "locator": "개요 · 특징 · 무장"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1919,6 +1997,10 @@
           "id": "namu-xi3mgd",
           "locator": "개요"
         }
+      ],
+      "types": [
+        "individual",
+        "support_mecha"
       ]
     },
     {
@@ -1971,6 +2053,9 @@
           "id": "namu-1n4tl05",
           "locator": "개요 · 특징 · 붐 로봇 모드"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2020,6 +2105,35 @@
           "id": "namu-6gz8vs",
           "locator": "제원"
         }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "neutral",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "jeider",
+      "name": {
+        "ko": "제이더",
+        "en": "J-Der"
+      },
+      "role": "support",
+      "group": {
+        "ko": "제이 아크"
+      },
+      "summary": {
+        "ko": "솔다토 J가 타는 메카노이드. 제이 아크와 메가 퓨전하면 킹 제이더가 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-6gz8vs",
+          "locator": "개요"
+        }
+      ],
+      "types": [
+        "component_robot"
       ]
     },
     {
@@ -2049,7 +2163,12 @@
           "slot": {
             "ko": "주체"
           },
-          "color": "#ff5d5d"
+          "color": "#ff5d5d",
+          "role": "member"
+        },
+        {
+          "unit": "jeider",
+          "role": "member"
         }
       ],
       "forms": [
@@ -2153,6 +2272,21 @@
           "id": "namu-6gz8vs",
           "locator": "개요 · 특징 · 제원 · 장비"
         }
+      ],
+      "partMembers": [
+        {
+          "unit": "j-ark",
+          "slot": {
+            "ko": "주체"
+          },
+          "color": "#ff5d5d"
+        }
+      ],
+      "combineNote": {
+        "ko": "제이 아크와 제이더가 메가 퓨전해 완성되는 초드레드노트급 메카노이드."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2186,6 +2320,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-01"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2212,6 +2349,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-26 (정체는 솔다토 J)"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2238,6 +2378,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-27"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2264,6 +2407,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-28"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2290,6 +2436,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-29"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2318,6 +2467,9 @@
           "id": "namu-1mzx8kj",
           "locator": "줄거리"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2341,6 +2493,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-02"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2364,6 +2519,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-03"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2387,6 +2545,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-04&05"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2410,6 +2571,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-06"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2433,6 +2597,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-07"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2456,6 +2623,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-08"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2479,6 +2649,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-09"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2502,6 +2675,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-10"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2525,6 +2701,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-11"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2548,6 +2727,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-12"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2571,6 +2753,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-13"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2594,6 +2779,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-14"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2617,6 +2805,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-15"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2640,6 +2831,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-16"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2663,6 +2857,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-17"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2686,6 +2883,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-18"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2709,6 +2909,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-19"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2732,6 +2935,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-20"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2755,6 +2961,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-21"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2778,6 +2987,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-22"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2801,6 +3013,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-23"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2824,6 +3039,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-24"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2847,6 +3065,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-25"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2870,6 +3091,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-30~71"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2893,6 +3117,9 @@
           "id": "namu-126zkfc",
           "locator": "EI-74"
         }
+      ],
+      "types": [
+        "individual"
       ]
     }
   ],

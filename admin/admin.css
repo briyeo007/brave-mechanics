@@ -369,3 +369,7 @@ body.nav-open .adm-nav { transform: none; box-shadow: var(--shadow); }
   .adm-header .brand strong { font-size: .78rem; white-space: nowrap; }
   .pending-btn { padding: .3rem .65rem; font-size: .8rem; }
 }
+/* 로봇 편집: 합체 계보 미리보기 */
+.lin-preview { margin: 0 0 .8rem; padding-left: 1.2rem; display: grid; gap: .35rem; font-size: .92rem; overflow-wrap: anywhere; }
+.lin-preview li.is-current { color: var(--amber); }
+.lin-preview .lin-arrow { color: var(--amber); font-weight: 700; }

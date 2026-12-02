@@ -336,6 +336,32 @@
       "side": "ally",
       "basis": "secondary",
       "verification": "checking",
+      "id": "fire-jet",
+      "name": {
+        "ko": "파이어 제트",
+        "en": "Fire Jet"
+      },
+      "role": "support",
+      "group": {
+        "ko": "우주경비대"
+      },
+      "summary": {
+        "ko": "아마노 히로시 박사가 구조용으로 개발한 전투기. 카토리 유우타로가 힘을 불어넣어 합체하면 파이버드(선가드)가 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-iix9cl",
+          "locator": "특징 · 구성 메카"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
       "group": {
         "ko": "우주경비대"
       },
@@ -450,6 +476,48 @@
           "id": "wp-ja-fighbird",
           "locator": "ファイバード"
         }
+      ],
+      "members": [
+        {
+          "unit": "fire-jet",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "카토리 유우타로가 파이어 제트와 합체한 형태(카토리의 1차 합체 형태)."
+      },
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "flame-brester",
+      "name": {
+        "ko": "플레임 브레스터",
+        "en": "Flame Brester"
+      },
+      "role": "support",
+      "group": {
+        "ko": "우주경비대"
+      },
+      "summary": {
+        "ko": "파이버드의 보조 전투기. 파이버드와 합체(「폼 업」)하면 무장합체 파이버드(KBS판 「선가드 전신무장」)가 됩니다. 파이버드는 이 메카를 장착해야 비행할 수 있습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-iix9cl",
+          "locator": "무장합체 파이버드 · 구성 메카"
+        }
+      ],
+      "types": [
+        "support_mecha"
       ]
     },
     {
@@ -476,7 +544,7 @@
         }
       },
       "summary": {
-        "ko": "파이버드의 합체 강화 형태. 합체 구성은 확인 중입니다."
+        "ko": "파이버드가 보조 전투기 플레임 브레스터와 합체한 무장합체 형태(KBS판 「선가드 전신무장」). 사용할 수 있는 무장이 크게 늘고, 플레임 소드를 씁니다."
       },
       "members": [
         {
@@ -484,7 +552,12 @@
           "slot": {
             "ko": "본체"
           },
-          "color": "#ff5d5d"
+          "color": "#ff5d5d",
+          "role": "base"
+        },
+        {
+          "unit": "flame-brester",
+          "role": "support"
         }
       ],
       "forms": [
@@ -547,6 +620,48 @@
           "id": "wp-ja-fighbird",
           "locator": "武装合体ファイバード"
         }
+      ],
+      "partMembers": [
+        {
+          "unit": "fighbird",
+          "slot": {
+            "ko": "본체"
+          },
+          "color": "#ff5d5d"
+        }
+      ],
+      "combineNote": {
+        "ko": "파이버드가 보조 전투기 플레임 브레스터와 무장합체한 형태. 구호는 「폼 업」(KBS판 「전신 무장」)."
+      },
+      "types": [
+        "armed_combo",
+        "full_armor"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "fire-shuttle",
+      "name": {
+        "ko": "파이어 셔틀",
+        "en": "Fire Shuttle"
+      },
+      "role": "support",
+      "group": {
+        "ko": "우주경비대"
+      },
+      "summary": {
+        "ko": "아마노 박사가 새로 만든 우주왕복선. 29화에서 카토리가 파이어 제트의 에너지 일부를 주입해 그랑버드(슈퍼 선가드)로 합체했습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1vfveru",
+          "locator": "특징 · 구성 메카"
+        }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -664,6 +779,48 @@
           "id": "wp-ja-fighbird",
           "locator": "グランバード"
         }
+      ],
+      "members": [
+        {
+          "unit": "fire-shuttle",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "카토리 유우타로가 파이어 셔틀과 합체한 형태. 로봇 형태로도 자유롭게 비행할 수 있습니다."
+      },
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "brester-jet",
+      "name": {
+        "ko": "브레스터 제트",
+        "en": "Brester Jet"
+      },
+      "role": "support",
+      "group": {
+        "ko": "우주경비대"
+      },
+      "summary": {
+        "ko": "그랑버드의 보조 전투기. 그랑버드와 제트합체하면 제트합체 그랑버드(전신무장 슈퍼 선가드)가 됩니다. 그랑 로케터·윙 슬라이서가 이 메카에 달려 있습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1vfveru",
+          "locator": "제트합체 그랑버드 · 구성 메카"
+        }
+      ],
+      "types": [
+        "support_mecha"
       ]
     },
     {
@@ -685,7 +842,7 @@
         "ko": "제트합체"
       },
       "summary": {
-        "ko": "그랑버드의 합체 강화 형태."
+        "ko": "그랑버드가 보조 전투기 브레스터 제트와 합체한 제트합체 형태(국내명 「전신무장 슈퍼 선가드」). 그랑 캐논·그랑 로케터를 씁니다."
       },
       "members": [
         {
@@ -693,7 +850,12 @@
           "slot": {
             "ko": "본체"
           },
-          "color": "#4fd1ff"
+          "color": "#4fd1ff",
+          "role": "base"
+        },
+        {
+          "unit": "brester-jet",
+          "role": "support"
         }
       ],
       "forms": [
@@ -752,6 +914,27 @@
           "id": "wp-ja-fighbird",
           "locator": "ジェット合体グランバード"
         }
+      ],
+      "partMembers": [
+        {
+          "unit": "granbird",
+          "slot": {
+            "ko": "본체"
+          },
+          "color": "#4fd1ff"
+        }
+      ],
+      "combineNote": {
+        "ko": "그랑버드가 보조 전투기 브레스터 제트와 제트합체한 형태(전신무장 슈퍼 선가드)."
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "전신무장 슈퍼 선가드"
+        }
+      },
+      "types": [
+        "armed_combo",
+        "full_armor"
       ]
     },
     {
@@ -861,6 +1044,10 @@
           "id": "wp-ja-fighbird",
           "locator": "グレートファイバード"
         }
+      ],
+      "directCombine": true,
+      "types": [
+        "final_combo"
       ]
     },
     {
@@ -979,6 +1166,10 @@
           "id": "wp-ja-fighbird",
           "locator": "ガードスター"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1097,6 +1288,10 @@
           "id": "wp-ja-fighbird",
           "locator": "ガードファイアー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1215,6 +1410,10 @@
           "id": "wp-ja-fighbird",
           "locator": "ガードレスキュー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1333,6 +1532,10 @@
           "id": "wp-ja-fighbird",
           "locator": "ガードウィング"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1453,6 +1656,9 @@
           "id": "wp-ja-fighbird",
           "locator": "ガーディオン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1549,6 +1755,9 @@
           "id": "wp-ja-fighbird",
           "locator": "スーパーガーディオン"
         }
+      ],
+      "types": [
+        "additional_combo"
       ]
     },
     {
@@ -1660,6 +1869,10 @@
           "id": "wp-ja-fighbird",
           "locator": "エースバロン"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -1771,6 +1984,9 @@
           "id": "wp-ja-fighbird",
           "locator": "ドリルバロン"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1882,6 +2098,9 @@
           "id": "wp-ja-fighbird",
           "locator": "ロードバロン"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1993,6 +2212,9 @@
           "id": "wp-ja-fighbird",
           "locator": "アクアバロン"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -2104,6 +2326,53 @@
           "id": "wp-ja-fighbird",
           "locator": "スカイバロン"
         }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "neutral",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "thunder-jet",
+      "name": {
+        "ko": "썬더 제트",
+        "en": "Thunder Jet"
+      },
+      "role": "combination",
+      "group": {
+        "ko": "바론팀"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "바론팀 5대가 합체한 대형 비행정. 아마노 박사가 의도해 설계한 합체로, 썬더 바론으로 합체하기 전 이동 형태로 쓰입니다."
+      },
+      "members": [
+        {
+          "unit": "ace-baron"
+        },
+        {
+          "unit": "drill-baron"
+        },
+        {
+          "unit": "road-baron"
+        },
+        {
+          "unit": "aqua-baron"
+        },
+        {
+          "unit": "sky-baron"
+        }
+      ],
+      "sources": [
+        {
+          "id": "namu-vrm9p7",
+          "locator": "특징 · 합체 형태"
+        }
+      ],
+      "types": [
+        "special_combo"
       ]
     },
     {
@@ -2250,6 +2519,9 @@
           "id": "wp-ja-fighbird",
           "locator": "サンダーバロン · ドリルバロン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2380,6 +2652,9 @@
           "id": "wp-ja-fighbird",
           "locator": "ドライアス"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2425,6 +2700,10 @@
           "id": "wp-ja-fighbird",
           "locator": "デス・イーグル"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2500,6 +2779,10 @@
           "id": "wp-ja-fighbird",
           "locator": "デス・タイガー"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     },
     {
@@ -2575,6 +2858,10 @@
           "id": "wp-ja-fighbird",
           "locator": "デス・ドラゴン"
         }
+      ],
+      "types": [
+        "individual",
+        "component_robot"
       ]
     }
   ],

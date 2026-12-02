@@ -539,6 +539,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ファイヤーストラトス"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -594,7 +597,27 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグファイヤー"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "다그온 팀(융합합체)"
         }
+      ],
+      "members": [
+        {
+          "unit": "fire-stratos",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "다그온 멤버가 다그 텍터를 입고 자신의 비클과 융합합체한 형태."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -637,6 +660,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ファイヤージャンボ"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -679,6 +705,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ファイヤーラダー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -721,6 +750,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ファイヤーレスキュー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -763,6 +795,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ファイヤーショベル"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -847,6 +882,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ファイヤーダグオン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -913,6 +951,9 @@
           "id": "wp-ja-dagwon",
           "locator": "パワーダグオン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -994,6 +1035,9 @@
           "id": "wp-ja-dagwon",
           "locator": "スーパーファイヤーダグオン"
         }
+      ],
+      "types": [
+        "final_combo"
       ]
     },
     {
@@ -1034,6 +1078,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ターボライナー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1137,7 +1184,27 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグターボ"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "다그온 팀(융합합체)"
         }
+      ],
+      "members": [
+        {
+          "unit": "turbo-liner",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "다그온 멤버가 다그 텍터를 입고 자신의 비클과 융합합체한 형태."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1178,6 +1245,9 @@
           "id": "wp-ja-dagwon",
           "locator": "アーマーライナー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1281,7 +1351,27 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグアーマー"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "다그온 팀(융합합체)"
         }
+      ],
+      "members": [
+        {
+          "unit": "armor-liner",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "다그온 멤버가 다그 텍터를 입고 자신의 비클과 융합합체한 형태."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1322,6 +1412,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ウイングライナー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1425,7 +1518,27 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグウイング"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "다그온 팀(융합합체)"
         }
+      ],
+      "members": [
+        {
+          "unit": "wing-liner",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "다그온 멤버가 다그 텍터를 입고 자신의 비클과 융합합체한 형태."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1466,6 +1579,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ドリルライナー"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1569,7 +1685,27 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグドリル"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "다그온 팀(융합합체)"
         }
+      ],
+      "members": [
+        {
+          "unit": "drill-liner",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "다그온 멤버가 다그 텍터를 입고 자신의 비클과 융합합체한 형태."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1694,6 +1830,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ライナーダグオン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -1822,6 +1961,9 @@
           "id": "wp-ja-dagwon",
           "locator": "スーパーライナーダグオン"
         }
+      ],
+      "types": [
+        "additional_combo"
       ]
     },
     {
@@ -1859,6 +2001,9 @@
           "id": "wp-ja-dagwon",
           "locator": "シャドージェット"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -1978,7 +2123,27 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグシャドー"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "다그온 팀(융합합체)"
         }
+      ],
+      "members": [
+        {
+          "unit": "shadow-jet",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "다그온 멤버가 다그 텍터를 입고 자신의 비클과 융합합체한 형태."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2026,6 +2191,105 @@
           "id": "wp-ja-dagwon",
           "locator": "シャドーガード"
         }
+      ],
+      "note": {
+        "ko": "가드 타이거·가드 울프·가드 호크 3대를 함께 부르는 이름입니다."
+      },
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "guard-tiger",
+      "name": {
+        "ko": "가드 타이거",
+        "en": "Guard Tiger"
+      },
+      "dubNames": {
+        "sbs": {
+          "ko": "수호 타이거"
+        }
+      },
+      "role": "support",
+      "group": {
+        "ko": "섀도우 가드"
+      },
+      "summary": {
+        "ko": "류를 돕는 동물형 메카 섀도우 가드 중 하나. 섀도우 다그온으로 합체할 때 왼팔가 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1li7hz3",
+          "locator": "구성 · 섀도우 가드"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "guard-wolf",
+      "name": {
+        "ko": "가드 울프",
+        "en": "Guard Wolf"
+      },
+      "dubNames": {
+        "sbs": {
+          "ko": "수호 울프"
+        }
+      },
+      "role": "support",
+      "group": {
+        "ko": "섀도우 가드"
+      },
+      "summary": {
+        "ko": "류를 돕는 동물형 메카 섀도우 가드 중 하나. 섀도우 다그온으로 합체할 때 오른팔가 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1li7hz3",
+          "locator": "구성 · 섀도우 가드"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "guard-hawk",
+      "name": {
+        "ko": "가드 호크",
+        "en": "Guard Hawk"
+      },
+      "dubNames": {
+        "sbs": {
+          "ko": "수호 호크"
+        }
+      },
+      "role": "support",
+      "group": {
+        "ko": "섀도우 가드"
+      },
+      "summary": {
+        "ko": "류를 돕는 동물형 메카 섀도우 가드 중 하나. 섀도우 다그온으로 합체할 때 날개·머리가 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1li7hz3",
+          "locator": "구성 · 섀도우 가드"
+        }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -2055,16 +2319,28 @@
         {
           "unit": "dag-shadow",
           "slot": {
-            "ko": "몸통·다리"
+            "ko": "몸통"
           },
-          "color": "#a78bfa"
+          "color": "#a78bfa",
+          "role": "member"
         },
         {
-          "unit": "shadow-guard",
+          "unit": "guard-tiger",
           "slot": {
-            "ko": "가드 타이거: 왼팔·왼발 / 가드 울프: 오른팔·오른발 / 가드 호크: 날개"
-          },
-          "color": "#f6b73c"
+            "ko": "왼팔"
+          }
+        },
+        {
+          "unit": "guard-wolf",
+          "slot": {
+            "ko": "오른팔"
+          }
+        },
+        {
+          "unit": "guard-hawk",
+          "slot": {
+            "ko": "날개·머리"
+          }
         }
       ],
       "forms": [
@@ -2143,6 +2419,28 @@
           "id": "wp-ja-dagwon",
           "locator": "シャドーダグオン"
         }
+      ],
+      "partMembers": [
+        {
+          "unit": "dag-shadow",
+          "slot": {
+            "ko": "몸통·다리"
+          },
+          "color": "#a78bfa"
+        },
+        {
+          "unit": "shadow-guard",
+          "slot": {
+            "ko": "가드 타이거: 왼팔·왼발 / 가드 울프: 오른팔·오른발 / 가드 호크: 날개"
+          },
+          "color": "#f6b73c"
+        }
+      ],
+      "combineNote": {
+        "ko": "다그 섀도우가 몸통, 가드 타이거가 왼팔, 가드 울프가 오른팔, 가드 호크가 날개·머리가 되는 기수합체(국내판 「수호합체」)."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2176,6 +2474,9 @@
           "id": "wp-ja-dagwon",
           "locator": "サンダーバイク"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -2268,7 +2569,27 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグサンダー"
+        },
+        {
+          "id": "namu-1whknxn",
+          "locator": "다그온 팀(융합합체)"
         }
+      ],
+      "members": [
+        {
+          "unit": "thunder-bike",
+          "role": "member",
+          "slot": {
+            "ko": "본체"
+          }
+        }
+      ],
+      "isCombination": true,
+      "combineNote": {
+        "ko": "다그온 멤버가 다그 텍터를 입고 자신의 비클과 융합합체한 형태."
+      },
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2311,6 +2632,9 @@
           "id": "wp-ja-dagwon",
           "locator": "サンダーシャトル"
         }
+      ],
+      "types": [
+        "component_mecha"
       ]
     },
     {
@@ -2438,6 +2762,9 @@
           "id": "wp-ja-dagwon",
           "locator": "サンダーダグオン"
         }
+      ],
+      "types": [
+        "basic_combo"
       ]
     },
     {
@@ -2556,6 +2883,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ライアン"
         }
+      ],
+      "types": [
+        "support_mecha"
       ]
     },
     {
@@ -2683,6 +3013,9 @@
           "id": "wp-ja-dagwon",
           "locator": "ガンキッド"
         }
+      ],
+      "types": [
+        "support_mecha"
       ]
     },
     {
@@ -2727,6 +3060,39 @@
           "id": "wp-ja-dagwon",
           "locator": "ダグベース"
         }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "final-dagwon",
+      "name": {
+        "ko": "파이널 다그온",
+        "en": "Final Dagwon"
+      },
+      "role": "combination",
+      "group": {
+        "ko": "다그온"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "OVA 「용자지령 다그온 수정 눈동자의 소년」에 등장하는, 다그온 전원이 합체한 형태. 합체 구성 방식은 확인 중입니다."
+      },
+      "note": {
+        "ko": "TV 시리즈가 아닌 OVA 등장 형태입니다. 나무위키에서도 최종형으로 볼지 애매하다고 적고 있습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-d2rt2z",
+          "locator": "개요"
+        }
+      ],
+      "types": [
+        "special_combo"
       ]
     },
     {
@@ -2746,6 +3112,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2765,6 +3134,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2784,6 +3156,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2803,6 +3178,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2822,6 +3200,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2841,6 +3222,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2860,6 +3244,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2879,6 +3266,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2898,6 +3288,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2917,6 +3310,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2936,6 +3332,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2955,6 +3354,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2974,6 +3376,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -2993,6 +3398,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3012,6 +3420,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3031,6 +3442,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3050,6 +3464,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3069,6 +3486,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3088,6 +3508,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3107,6 +3530,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3126,6 +3552,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3145,6 +3574,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3164,6 +3596,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3183,6 +3618,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3202,6 +3640,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3221,6 +3662,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3240,6 +3684,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3259,6 +3706,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3278,6 +3728,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3297,6 +3750,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3316,6 +3772,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3335,6 +3794,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3354,6 +3816,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3373,6 +3838,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3392,6 +3860,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3411,6 +3882,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     },
     {
@@ -3430,6 +3904,9 @@
           "id": "namu-wb0tpc",
           "locator": "말단 범죄자"
         }
+      ],
+      "types": [
+        "individual"
       ]
     }
   ],
