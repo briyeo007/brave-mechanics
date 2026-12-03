@@ -19,19 +19,22 @@ export const LICENSE_LABEL = {
   'cc-by-nc': 'CC BY-NC',
   'cc-by-nc-sa': 'CC BY-NC-SA',
   pending: '권한 확인 중',
-  not_cleared: '권한 미확보'
+  not_cleared: '권리 미확인'
 };
 
 // 원작 애니메이션 기준: 작중 장면·공식 애니메이션 설정화·공식 아트만 허용합니다.
 // 완구(DX·SMP·프라모델)·피규어 사진, 팬아트, AI 생성, 게임 화면은 등록하지 않습니다.
 export const ANIME_SUBJECTS = ['anime_scene', 'anime_settei', 'official_art'];
 export const SUBJECT_LABEL = { anime_scene: '애니메이션 장면', anime_settei: '공식 설정화', official_art: '공식 애니메이션 아트' };
-export const isUsable = (img) => !!(img && img.src && ALLOWED_LICENSES.includes(img.license) && ANIME_SUBJECTS.includes(img.subject));
+// 사용자 지정 게시(2026-12-03): 권리 미확인이지만 사이트 운영자(사용자)가 직접 게시하기로 정한 원작 이미지.
+// license 는 사실대로(not_cleared 등) 두고 rights: 'user_designated' 로 구분하며, 화면에 「권리 미확인 · 사용자 지정 게시」를 표시합니다.
+export const isUserDesignated = (img) => img?.rights === 'user_designated';
+export const isUsable = (img) => !!(img && img.src && ANIME_SUBJECTS.includes(img.subject) && (ALLOWED_LICENSES.includes(img.license) || isUserDesignated(img)));
 
 export function licenseText(img) {
   if (!img) return '';
   const lic = `${LICENSE_LABEL[img.license] || img.license}${img.licenseVersion ? ` ${img.licenseVersion}` : ''}`;
-  return [img.author ? `© ${img.author}` : '', lic, img.sourceName].filter(Boolean).join(' · ');
+  return [img.author ? `© ${img.author}` : '', lic, isUserDesignated(img) ? '사용자 지정 게시' : '', img.sourceName].filter(Boolean).join(' · ');
 }
 
 function placeholderSvg(label, status) {

@@ -1,7 +1,249 @@
 {
   "series": "dagarn",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "dagarn-da-garn-x-main",
+      "src": "assets/images/dagarn/da-garn-x-main.webp",
+      "width": 849,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "다간 X 컬러 설정화(정면 전신)"
+      },
+      "alt": {
+        "ko": "다간 X — 다간 X 컬러 설정화(정면 전신)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "da-garn-x",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "da-garn-x",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "da-garn-x-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 나무위키 파일 문서(라이선스·이미지 출처)는 접근 차단(403)으로 확인하지 못함. 권리자 이용 허락 미확인 → 게시 대기."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 「다간 X」 문서 게재 이미지(사용자 제공 주소)",
+      "sourceUrl": "https://i.namu.wiki/i/MIvjdnDmswF_9JEpqG7ussFsaLK6iHh98gLqrOvs5KSjmcYbxa34lCmaGHT50cBbcDRUDm2fRCLHN1HwA4Rpa3VV-dVXezq3RTKH42SavctKqdDcajIzbtPSBHO-b4Y_dqjzEx0hqw5JiGh_WfaPqw.webp",
+      "import": {
+        "sha256": "a4ec1f5a71b1648928cd333321cee5938af334a4544ab2745226ff71c426dc32",
+        "dhash": "a4f4e0a8d0dcd8b8",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-da-garn-vehicle",
+      "src": "assets/images/dagarn/da-garn-vehicle.webp",
+      "width": 743,
+      "height": 461,
+      "subject": "official_art",
+      "caption": {
+        "ko": "다간 비클 형태(순찰차) 컬러 설정화"
+      },
+      "alt": {
+        "ko": "다간 — 다간 비클 형태(순찰차) 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "da-garn",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "da-garn-transform",
+          "step": 1,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인 → 게시 대기."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03)",
+      "sourceUrl": "https://i.namu.wiki/i/dlYYCo3g2hBFJEYBhf2NFu4RD56bx0SV5cGp1-N4wRoJuQoZp4zPurNtZCuoTGy7NZ46b-7OKNod5rGSq5zPmjGmAPnDyPrxwNQCnaM5g_ziiHugr7H7h9vLR89ApA4ZzBKIE9EpyI0vDGjuR0wzew.webp",
+      "import": {
+        "sha256": "40b1d00ccdacf9ec8719473dd04dcb9398e57e58b71113068b4e74765019c53e",
+        "dhash": "346ce4e8cc9992e4",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-da-garn-robot",
+      "src": "assets/images/dagarn/da-garn-robot.webp",
+      "width": 441,
+      "height": 732,
+      "subject": "official_art",
+      "caption": {
+        "ko": "다간 로봇 형태 컬러 설정화(정면 전신)"
+      },
+      "alt": {
+        "ko": "다간 — 다간 로봇 형태 컬러 설정화(정면 전신)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "da-garn",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "da-garn",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "da-garn-transform",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인 → 게시 대기."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03)",
+      "sourceUrl": "https://i.namu.wiki/i/DWQ4_fZrj34X_uMgo62oLF44NSCH_VI305di7kfnRUtLYMfvsJ5hvE6NqveGLdAbMvWjrNw6xqvpgR-txycp_omJ6WC-u1PaGw4FuTF7UKvuqJb323cT9uS1D9HL9GG7jGQCGgE1Y7ARmes_zQRqPg.webp",
+      "import": {
+        "sha256": "a593911b46698ea78120de5d0defd38e50757c5a2e91a364ddf4c2d00b3bed3b",
+        "dhash": "d4aaf6ac68dcd48c",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-earth-fighter-vehicle",
+      "src": "assets/images/dagarn/earth-fighter-vehicle.webp",
+      "width": 690,
+      "height": 403,
+      "subject": "official_art",
+      "caption": {
+        "ko": "어스 파이터 전투기 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "어스 파이터 — 어스 파이터 전투기 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "earth-fighter",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "earth-fighter",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인 → 게시 대기."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03)",
+      "sourceUrl": "https://i.namu.wiki/i/kk6dN7V9tjCbwOIZxt4OoxUj9isFfN6DAA-iWWjEOUNhRJGlbDqAvOH_7kYJrFpyZpF-qvpEjNjVHt5BTPCuFI1ELtKakk1POC8lp1hzGLK3TyN7Ago-EddqtvqgGRwllYDSgPiWFBpAONgbzsTeHw.webp",
+      "import": {
+        "sha256": "37e3466339050be3ee15e425f3473a9d3fd56e9e67bc6d3e0c5ed0b4f77b07bd",
+        "dhash": "505664b158e29420",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-earth-liner-vehicle",
+      "src": "assets/images/dagarn/earth-liner-vehicle.webp",
+      "width": 700,
+      "height": 352,
+      "subject": "official_art",
+      "caption": {
+        "ko": "어스 라이너 신칸센 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "어스 라이너 — 어스 라이너 신칸센 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "earth-liner",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "earth-liner",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인 → 게시 대기."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03)",
+      "sourceUrl": "https://i.namu.wiki/i/D9G1jYnyvEUZoGz7VWipXCfapdLyKWIbeZfdkVganwzfai4wtscdzPy2FyI5ewC-Qm7XpgpgMNKCaBwjZwSNNUBQfC-AaHUe2FG0IwQGvJ9yKmy3xwBhKnteso6rcFgxBrUGb66XGnYlj4cQs9I76A.webp",
+      "import": {
+        "sha256": "9c4368756b20588a581b7be4a5eaf1a3c7c7a973d309973f423b6be14ad22696",
+        "dhash": "0209b8c8b064c800",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-da-garn-jet",
+      "src": "assets/images/dagarn/da-garn-jet.webp",
+      "width": 400,
+      "height": 217,
+      "subject": "official_art",
+      "caption": {
+        "ko": "다간 제트 컬러 설정화(어스 라이너 + 어스 파이터)"
+      },
+      "alt": {
+        "ko": "다간 제트 — 다간 제트 컬러 설정화(어스 라이너 + 어스 파이터)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "da-garn-jet",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "da-garn-jet",
+          "slot": "form:jet"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인 → 게시 대기."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03)",
+      "sourceUrl": "https://i.namu.wiki/i/IxiTXU-fXG1qJ1aGivF1mPXdSkKOkvPWdMq2PwfQN8ebIdBrJyygnwXdJikTB7wtdAN_Rc-M2dQeVBKzqSbDd1qaGLhWEDmUcDGITuleSH9rfx2G5D5pVTCoxafq9FQOGUX0Xgn-rppCpptFysk7WA.webp",
+      "import": {
+        "sha256": "5262bbbc03add2f141c2593045dd67e8960d93d5987041d25e04641ee2a141bb",
+        "dhash": "081238b868c4c080",
+        "at": "2026-12-03"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {

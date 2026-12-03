@@ -319,10 +319,13 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 - 주제가(`target.type: theme`)는 썸네일·재생 버튼·제목을 누르면 YouTube 영상 페이지가 새 탭으로 열립니다. 한 곡에 여러 영상이 있으면 `primary` → 방영 영상 → 공식 음원 순입니다.
 - 홍보 영상(`promo`) 등 그 밖의 영상은 클릭할 때만 YouTube IFrame API(youtube-nocookie)로 만듭니다. 재생 오류(101·150 외부 재생 제한, 100 삭제 등)는 안내 문구와 「YouTube에서 보기」 버튼으로 바뀝니다. `embed: blocked`는 처음부터 링크만 보여 줍니다.
 
+### 이미지 수집 폴더 `image-import/`
+모은 이미지를 `image-import/`에 넣으면 `tools/image-import/import.mjs`(scan → Claude 판별 → apply → publish)로 원본 보존·중복 검사·작품별 분류·이름 정리·도감 연결을 합니다. 사용 권한이 확인된 원작 애니메이션 이미지만 `publish`로 `assets/images/`·이미지 등록부에 반영됩니다. 자세한 순서는 `CLAUDE.md`, 폴더 안내는 `image-import/README.md`.
+
 ### 이미지 등록부 `data/images/<작품ID>.json`
 ```json
 { "images": [ { "id": "…", "src": "assets/images/<작품ID>/….webp", "width": 0, "height": 0, "subject": "anime_scene|anime_settei|official_art",
-    "caption": { "ko": "…" }, "alt": { "ko": "…" }, "targets": [ { "type": "unit|character|series", "id": "…", "slot": "main|form:<형태ID>|toy|gallery|keyVisual" } ],
+    "caption": { "ko": "…" }, "alt": { "ko": "…" }, "targets": [ { "type": "unit|character|series|guide", "id": "…", "slot": "main|form:<형태ID>|toy|gallery|keyVisual", "step": "guide일 때 단계 번호" } ],
     "license": "permission_granted", "episode": "화수(장면일 때)", "licenseUrl": "…", "author": "…", "authorUrl": "…", "sourceName": "Flickr", "sourceUrl": "…" } ],
   "refs": [ { "title": { "ko": "…" }, "url": "…", "note": { "ko": "권한 미확인 · 링크만" } } ] }
 ```

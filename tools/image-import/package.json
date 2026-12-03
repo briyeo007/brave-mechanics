@@ -1,0 +1,9 @@
+{
+  "name": "bm-image-import",
+  "private": true,
+  "description": "image-import 분류 도구 전용 의존성(사이트 빌드와 무관). 설치: npm install --prefix tools/image-import",
+  "type": "module",
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

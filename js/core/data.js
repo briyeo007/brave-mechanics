@@ -120,9 +120,28 @@ export async function getSourcesMap() {
 const SAFE_ID = /^[a-z0-9-]+$/;
 export const isSafeId = (id) => typeof id === 'string' && SAFE_ID.test(id);
 
-export function getGuide(id) {
-  if (!isSafeId(id)) return Promise.reject(new Error('invalid guide id'));
-  return loadJSON(`data/guides/${id}.json`);
+export async function getGuide(id) {
+  if (!isSafeId(id)) throw new Error('invalid guide id');
+  const g = await loadJSON(`data/guides/${id}.json`);
+  // 작품 이미지 등록부의 가이드 대상 이미지: targets { type: 'guide', id: 가이드ID, step: 단계 번호(1부터), slot: 'before'|'after' }
+  // 가이드 파일에 직접 적힌 단계 이미지가 있으면 그것을 그대로 둡니다.
+  try {
+    const meta = g?.series ? (await getSeriesList()).find((s) => s.id === g.series) : null;
+    const reg = meta?.imagesFile ? await loadJSON(meta.imagesFile) : null;
+    for (const img of reg?.images || []) {
+      for (const tg of img.targets || []) {
+        if (tg.type !== 'guide' || tg.id !== id) continue;
+        const step = g.steps?.[(tg.step | 0) - 1];
+        const slot = tg.slot === 'after' ? 'after' : 'before';
+        if (!step) continue;
+        step.images ||= {};
+        if (!step.images[slot]) step.images[slot] = img;
+      }
+    }
+  } catch {
+    /* 이미지 등록부를 읽지 못해도 가이드는 보여 줍니다 */
+  }
+  return g;
 }
 
 export const qs = (k) => new URLSearchParams(location.search).get(k);

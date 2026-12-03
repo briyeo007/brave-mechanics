@@ -23,3 +23,13 @@ package-lock.json
 *.tmp
 tmp/
 scratch/
+
+# 이미지 수집 폴더: 수집한 이미지·원본·분류 기록은 저장소에 올리지 않습니다(권리 미확인 이미지 공개 방지).
+# 폴더 구조(.gitkeep)와 안내 문서만 올립니다. 게시 조건을 갖춘 이미지만 assets/images/ 로 옮겨집니다.
+/image-import/**
+!/image-import/**/
+!/image-import/**/.gitkeep
+!/image-import/README.md
+!/image-import/작품폴더.md
+!/image-import/수집목록.md
+!/image-import/차단목록.md

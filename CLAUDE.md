@@ -74,9 +74,25 @@
 - `subject` 값은 `anime_scene`(작중 장면) · `anime_settei`(공식 설정화) · `official_art`(공식 애니메이션 아트)만 허용합니다. 다른 값은 화면에 표시되지 않습니다(`js/core/media.js`의 `isUsable`).
 - 나무위키를 우선 참고하되 원작 애니메이션 이미지인지 반드시 확인합니다. 나무위키 문서에는 완구·프라모델 사진도 섞여 있습니다.
 - 사용 권한이 확인된 경우에만 등록합니다(`license`: self_made, licensed, permission_granted, public_domain, cc0, cc-by, cc-by-sa, cc-by-nc, cc-by-nc-sa). 원작 이미지의 권리는 저작권자(선라이즈 등)에게 있으므로, 보통은 저작권자의 이용 허락(`licensed`/`permission_granted`)이 필요합니다.
+- **사용자 지정 게시** (2026-12-03, 사용자 결정): 권리자 허락을 확인하지 못한 원작 이미지라도 사용자가 홈페이지에 보이게 하라고 명시한 이미지는 `rights: "user_designated"`로 게시합니다. `license`는 사실대로 `not_cleared`로 두고(허용 라이선스로 바꾸지 않음), 화면 출처 줄에 「권리 미확인 · 사용자 지정 게시」가 표시됩니다(`js/core/media.js` `isUserDesignated`). 원작 애니메이션 기준(subject)은 그대로 적용합니다. 지정은 `node tools/image-import/import.mjs designate <key…|--series 작품ID>` → `publish`. 사용자가 지정하지 않은 이미지에는 쓰지 않습니다. 게시 내용(출처 문구 등)에 내 컴퓨터 경로·사용자 이름을 넣지 않습니다(`publish`가 막음).
 - 적절한 이미지를 확보하지 못하면 관련 없는 이미지로 대체하지 않고 '미등록'으로 둡니다. 출처 링크(나무위키 문서 등)만 붙일 수 있습니다.
 - 이미지 파일은 `assets/images/<작품ID>/*.webp`(최대 1200px) 또는 관리자 페이지로 올린 Supabase Storage `bm-images/<작품ID>/*.webp`(업로드 때 WebP·긴 변 1200px로 자동 변환)에 둡니다. 메타데이터(저작권자·라이선스·원본 주소·화수·대상 기체)는 `data/images/<작품ID>.json`(이전 후에는 같은 경로의 Supabase 문서)에 기록합니다.
 - 기체·장면을 특정할 근거가 없으면 기체에 붙이지 않습니다. 기존 등록 이미지는 기준이 바뀔 때마다 전수 검사합니다.
+
+### 이미지 수집 폴더 `image-import/` 처리 (2026-12-03)
+사용자가 「image-import 분류해 줘」처럼 요청하면 아래 순서로 Claude Code가 직접 처리합니다. 도구: `tools/image-import/import.mjs`(의존성 sharp: `npm install --prefix tools/image-import`, 사이트 빌드와 무관).
+1. **검사** `node tools/image-import/import.mjs scan`: `image-import/` 바로 아래(또는 `_inbox/`)의 새 이미지를 찾아 원본을 `_originals/<날짜>/`에 바이트 그대로 복사(해시 확인)하고, 바이트가 같은 파일은 `_duplicates/`로, 크기·화질만 다른 유사 이미지(dHash 거리 6 이하, 게시된 `assets/images` 포함)는 표시만 합니다. 결과는 `_work/pending.json`.
+2. **판별**: 대기 이미지를 **Read로 한 장씩 직접 보고** `_work/도감목록.md`(`index`로 다시 만듦, 로봇·인물 ID·형태 ID·표시 이름)와 대조해 작품·로봇·합체 형태·인물·부위를 정합니다. 파일 이름만 보고 정하지 않습니다.
+   - `subject`: `anime_scene`·`anime_settei`·`official_art`만 분류 대상입니다. 완구·피규어·프라모델·팬아트·AI·게임·원작과 다른 디자인·관련 없음(`toy`·`figure`·`plamo`·`fanart`·`ai`·`game`·`other_design`·`unrelated`)은 `_rejected/<사유>/`로 보냅니다.
+   - 부위: 로봇 `main`·`front`·`side`·`back`·`form:<형태ID>`·`gallery`, 인물 `main`·`gallery`, 작품 `keyVisual`·`gallery`. 변형·합체 가이드 단계 이미지는 `{ type: "guide", id: 가이드ID, step: 단계 번호(1부터), slot: "before"|"after" }`(첫 단계 형태는 before, 마지막 완성 형태는 after). 한 이미지를 로봇 부위와 가이드 단계에 함께 연결할 수 있고, 가이드 파일에 직접 적힌 단계 이미지가 있으면 그것이 우선합니다(`js/core/data.js` getGuide). 비슷하게 생긴 기체(색만 다른 형제기, 합체 전후, 같은 로봇의 강화형)는 근거(색·부품·합체 구성)를 `note`에 적습니다.
+   - 작품·대상을 확실히 특정하지 못하면(`confidence: low`, 도감에 없는 ID, 유사 이미지와 같은 장면인지 불분명 등) 추측해서 배정하지 않고 `decision: review` + `question`으로 둡니다. 화수(`episode`)는 확인한 경우에만 적습니다.
+   - 판별 결과는 scratchpad 등에 decisions 파일(형식은 `import.mjs`의 apply 주석)로 적습니다. `label`은 영문 소문자·하이픈(홈페이지 주소가 됨), 한국어 설명은 `caption`.
+3. **적용** `node tools/image-import/import.mjs apply <decisions 파일>`: 도감 ID·형태 ID를 검증하고 `<작품ID>/<대상>_<부위>[_<설명>]_<번호>.<확장자>`로 이름을 바꿔 옮깁니다. 검증에 실패하면 자동으로 `_review/`로 갑니다. `catalog.json`에 원본 해시·원래 이름·새 경로·대상이 남습니다.
+4. **확인 요청**: `_review/확인요청.md`의 질문을 사용자에게 보여 주고 답을 받아 다시 `apply`합니다(같은 key로 다시 적으면 이름·위치가 고쳐집니다).
+5. **게시** `node tools/image-import/import.mjs publish --dry`로 먼저 확인한 뒤 `publish`: **원작 애니메이션 + 사용 권한(`license`, 위 허용 목록)이 사용자에게서 확인된 이미지만** WebP(긴 변 1200px)로 `assets/images/<작품ID>/`에 만들고 `data/images/<작품ID>.json`에 `targets`와 함께 등록합니다. 권한을 확인하지 못한 이미지는 분류·도감 연결만 하고 「게시 대기」로 둡니다 — 권한 값을 임의로 채우지 않습니다.
+6. **Supabase 반영**: 관리자에서 이미지를 올린 적이 있으면 먼저 「백업 내려받기」 → `node tools/apply-backup.mjs`로 `data/`를 맞춘 뒤 게시합니다(덮어쓰기 방지). 그다음 관리자 「고급 설정 → 데이터 이전·검증 → 선택 문서 다시 가져오기」로 `data/images/<작품ID>.json`을 반영하고 「홈페이지에 게시」, `assets/images/`는 커밋·배포합니다. 결과(분류·확인 요청·게시 건수)는 PROGRESS.md에 적습니다.
+- **자동 수집은 하지 않습니다** (2026-12-03): 나무위키는 자동 접근을 막고 있어(HTTP 403) 우회(브라우저 자동화·미러·캐시·User-Agent 위장 등)하지 않습니다. 나무위키 이미지 파일은 대개 권리자 소유의 「제한적 이용」이라 그 자체로는 게시 조건(허용 라이선스)에 해당하지 않습니다. 이미지는 사용자가 직접 모아 넣고, 아직 없는 로봇·부위 목록은 `node tools/image-import/import.mjs todo` → `image-import/수집목록.md`(로봇별 대표 + 형태별, 나무위키 개별 문서 링크)로 만들어 드립니다. 이미지를 분류할 때마다 다시 만듭니다.
+- `image-import/`의 이미지·원본·`catalog.json`·`_work/`는 저장소에 올리지 않습니다(.gitignore). 원본(`_originals/`)은 지우거나 고치지 않습니다.
 
 ### 변형·합체 가이드 기준
 - 완구의 변형 방식이 아니라 실제 애니메이션의 변형·합체 장면(작중 서술·공식 설정)을 기준으로 부위와 순서를 구성합니다. 가이드 JSON에는 `reference: "anime"`을 적습니다.
@@ -141,6 +157,7 @@
 - `data/series.json` 작품 목록 · `data/series/<id>.json` 작품 상세 · `data/guides/<id>.json` 가이드 · `data/themes/<id>.json` 주제가 · `data/sources.json` 출처
 - `data/videos.json` 영상 등록부 · `data/images/<id>.json` 이미지 등록부 · `assets/images/<id>/` 이미지 파일(WebP)
 - 가이드 생성: `tools/build-guides.mjs`
+- 이미지 수집·분류: `image-import/`(작품별 폴더, 저장소에는 구조만) · `tools/image-import/import.mjs`
 - 자세한 스키마는 README.md 참고. 진행 상황은 PROGRESS.md에 기록합니다.
 
 ## 관리자 페이지 UI 원칙 (2026-12-01)
