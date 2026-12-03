@@ -563,26 +563,6 @@
       ]
     },
     {
-      "id": "bishonen-captain",
-      "name": {
-        "ko": "미소년대 대장",
-        "ja": "美少年隊隊長",
-        "en": "Bishonen-tai Captain"
-      },
-      "side": "enemy",
-      "role": "villain",
-      "desc": {
-        "ko": "안드로이드 부대를 이끄는 간부."
-      },
-      "verification": "checking",
-      "sources": [
-        {
-          "id": "wp-ja-dagarn",
-          "locator": "オーボス軍"
-        }
-      ]
-    },
-    {
       "id": "hikaru-kosaka",
       "verification": "checking",
       "sources": [

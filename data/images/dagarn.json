@@ -1018,6 +1018,454 @@
         "dhash": "ec8a898ce7c8c999",
         "at": "2026-12-03"
       }
+    },
+    {
+      "id": "dagarn-char-de-buccho",
+      "src": "assets/images/dagarn/char-de-buccho.webp",
+      "width": 467,
+      "height": 306,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "데붓쵸 — 어두운 화면 속 크게 웃는 녹색 본체"
+      },
+      "alt": {
+        "ko": "데붓쵸 — 데붓쵸 — 어두운 화면 속 크게 웃는 녹색 본체"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "de-buccho",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/악당」 분류)",
+      "import": {
+        "sha256": "02eb1a4055c255a04fee828adcf5b3509b7815923e75ac9aa09635f2dec95bf4",
+        "dhash": "14cc18b29a0f1e0e",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-redlon",
+      "src": "assets/images/dagarn/char-redlon.webp",
+      "width": 378,
+      "height": 305,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "레드론 — 붉은 제복·금발, 주먹을 쥔 장면"
+      },
+      "alt": {
+        "ko": "레드론 — 레드론 — 붉은 제복·금발, 주먹을 쥔 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "redlon",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/악당」 분류)",
+      "import": {
+        "sha256": "996c77e3602c3dff18962fca961b1b0d9fb1da61d22e85ac6460c53e7097963f",
+        "dhash": "6e370b2c0e0e4f6f",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-lady-pinky",
+      "src": "assets/images/dagarn/char-lady-pinky.webp",
+      "width": 478,
+      "height": 286,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "레이디 핑키 — 분홍 머리, 미소 짓는 장면"
+      },
+      "alt": {
+        "ko": "레이디 핑키 — 레이디 핑키 — 분홍 머리, 미소 짓는 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "lady-pinky",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/악당」 분류)",
+      "import": {
+        "sha256": "b9b15342411b9af6bd56ac9fd06c7d17e7d7b5055ab1e8c3e3b1b411c8700d58",
+        "dhash": "81f1cdcdcf2717a7",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-cyan",
+      "src": "assets/images/dagarn/char-cyan.webp",
+      "width": 465,
+      "height": 305,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "블랙 드래곤 — 군청색 용 모습(로봇을 붙잡은 장면)"
+      },
+      "alt": {
+        "ko": "블랙 드래곤 — 블랙 드래곤 — 군청색 용 모습(로봇을 붙잡은 장면)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "cyan",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/악당」 분류)",
+      "import": {
+        "sha256": "70097125beb961689ea3a9436a043f71f5c158ec81d7729e349c7b33583c0abb",
+        "dhash": "d0f2b263e1c5a4cc",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-orbos",
+      "src": "assets/images/dagarn/char-orbos.webp",
+      "width": 472,
+      "height": 332,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "검은 마왕 — 보라색 불꽃 속의 금빛 형상"
+      },
+      "alt": {
+        "ko": "검은 마왕 — 검은 마왕 — 보라색 불꽃 속의 금빛 형상"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "orbos",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/악당」 분류)",
+      "import": {
+        "sha256": "a216528f6779f53d54bdcc482a1d47b957ed4c278babea09fbd5e062d5a43f14",
+        "dhash": "cde9c3c183c364e6",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-violetze",
+      "src": "assets/images/dagarn/char-violetze.webp",
+      "width": 478,
+      "height": 334,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "피올레체 — 보라색 옷, 붉은 배경의 장면"
+      },
+      "alt": {
+        "ko": "피올레체 — 피올레체 — 보라색 옷, 붉은 배경의 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "violetze",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/악당」 분류)",
+      "import": {
+        "sha256": "01e4931150ae2dc2485f8a311bc7c20fe7ae28962127180cd8adb42064d359ac",
+        "dhash": "808080880c28acf4",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-scholar-robo",
+      "src": "assets/images/dagarn/char-scholar-robo.webp",
+      "width": 204,
+      "height": 250,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "학자 로보 — 흰 바탕 설정화(거미 다리형 로봇)"
+      },
+      "alt": {
+        "ko": "학자 로보 — 학자 로보 — 흰 바탕 설정화(거미 다리형 로봇)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "scholar-robo",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/악당」 분류)",
+      "import": {
+        "sha256": "29901b810c36c18ce4c7ba5f6f9bf1c23c422dbd1fddce886e5742d869d35281",
+        "dhash": "0130b2d170d89293",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-hikaru-kosaka",
+      "src": "assets/images/dagarn/char-hikaru-kosaka.webp",
+      "width": 469,
+      "height": 314,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "김가영 — 하늘 배경의 얼굴 장면"
+      },
+      "alt": {
+        "ko": "김가영 — 김가영 — 하늘 배경의 얼굴 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "hikaru-kosaka",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/주인공 아군측」 분류)",
+      "import": {
+        "sha256": "e0f8a86c0c4d43e5616200171f4b8197b80640e10f58d736202d3b83b3f959e5",
+        "dhash": "a8cccec7c6c486e6",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-koichiro-takasugi",
+      "src": "assets/images/dagarn/char-koichiro-takasugi.webp",
+      "width": 454,
+      "height": 300,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "김광호 — 지구방위기구 연단에서 발표하는 장면"
+      },
+      "alt": {
+        "ko": "김광호 — 김광호 — 지구방위기구 연단에서 발표하는 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "koichiro-takasugi",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/주인공 아군측」 분류)",
+      "import": {
+        "sha256": "1fc66bea863b7cb9d946a33e55f8e7d6f3b4096cc308906df997ddda52b768d4",
+        "dhash": "6969494dccc0c4c8",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-misuzu-takasugi",
+      "src": "assets/images/dagarn/char-misuzu-takasugi.webp",
+      "width": 357,
+      "height": 264,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "김민주 — 뉴스를 진행하는 아나운서 장면"
+      },
+      "alt": {
+        "ko": "김민주 — 김민주 — 뉴스를 진행하는 아나운서 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "misuzu-takasugi",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/주인공 아군측」 분류)",
+      "import": {
+        "sha256": "3ed911839ac6303651394c37d3af758a5e3df90bd435da24554df45a93107f72",
+        "dhash": "ccd0c868e8cd29a1",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-seiji-takasugi",
+      "src": "assets/images/dagarn/char-seiji-takasugi.webp",
+      "width": 369,
+      "height": 316,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "김준영 — 조종석에서 웃는 장면"
+      },
+      "alt": {
+        "ko": "김준영 — 김준영 — 조종석에서 웃는 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "seiji-takasugi",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/주인공 아군측」 분류)",
+      "import": {
+        "sha256": "ce410c47e31e9755e057653a198ee9188cd0cf511639dd92ba0ad9740ab79a88",
+        "dhash": "f066c64eca9bd3d3",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-tadashi-nemoto",
+      "src": "assets/images/dagarn/char-tadashi-nemoto.webp",
+      "width": 177,
+      "height": 400,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "네모토 타다시 — 흰 바탕 전신 설정화(경찰 제복)"
+      },
+      "alt": {
+        "ko": "네모토 타다시 — 네모토 타다시 — 흰 바탕 전신 설정화(경찰 제복)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "tadashi-nemoto",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/주인공 아군측」 분류)",
+      "import": {
+        "sha256": "a90a5b578d214128e526b973515e62f9f472bda9a06e4ea8428de7f5bbd4b6f2",
+        "dhash": "61d0d282d8d8c8c8",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-hotaru-sakurakoji",
+      "src": "assets/images/dagarn/char-hotaru-sakurakoji.webp",
+      "width": 340,
+      "height": 300,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "송수민 — 하늘 배경의 얼굴 장면"
+      },
+      "alt": {
+        "ko": "송수민 — 송수민 — 하늘 배경의 얼굴 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "hotaru-sakurakoji",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/주인공 아군측」 분류)",
+      "import": {
+        "sha256": "0a8cfec4f51479973ded05f789fc38ab36439b1cdd7347214e0e37b4fd30bdb3",
+        "dhash": "70f0e9684e161696",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-char-yancha",
+      "src": "assets/images/dagarn/char-yancha.webp",
+      "width": 472,
+      "height": 282,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "오리온 — 뾰족한 귀·청록 머리의 얼굴 장면"
+      },
+      "alt": {
+        "ko": "오리온 — 오리온 — 뾰족한 귀·청록 머리의 얼굴 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "yancha",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈·나고야TV(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름이 바뀌어 있어 확인할 수 없음. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki)로 추정 · 사용자 수집(2026-12-03, 「등장인물/주인공 아군측」 분류)",
+      "import": {
+        "sha256": "4b01c0909e5bc6992d99ec7a1ab50d6eaf74272b3e95274fafb9ebb3ca5c708d",
+        "dhash": "e44c9c8e8e8c99d8",
+        "at": "2026-12-03"
+      }
     }
   ],
   "refs": [
