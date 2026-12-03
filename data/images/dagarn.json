@@ -101,6 +101,11 @@
         {
           "type": "unit",
           "id": "da-garn",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "da-garn",
           "slot": "form:robot"
         },
         {
@@ -949,22 +954,22 @@
       }
     },
     {
-      "id": "dagarn-da-garn-main-poster",
-      "src": "assets/images/dagarn/da-garn-main-poster.webp",
+      "id": "dagarn-series-key-visual",
+      "src": "assets/images/dagarn/series-key-visual.webp",
       "width": 845,
       "height": 1200,
       "subject": "official_art",
       "caption": {
-        "ko": "『전설의 용자 다간』 TV 방영 포스터(일본, 테레비 아사히 계열)"
+        "ko": "『전설의 용자 다간』 커버 이미지(일본 TV 방영 포스터)"
       },
       "alt": {
-        "ko": "다간 — 『전설의 용자 다간』 TV 방영 포스터(일본, 테레비 아사히 계열)"
+        "ko": "전설의 용자 다간 — 『전설의 용자 다간』 커버 이미지(일본 TV 방영 포스터)"
       },
       "targets": [
         {
-          "type": "unit",
-          "id": "da-garn",
-          "slot": "main"
+          "type": "series",
+          "id": "dagarn",
+          "slot": "keyVisual"
         }
       ],
       "license": "not_cleared",

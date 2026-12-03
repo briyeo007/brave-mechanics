@@ -293,6 +293,6 @@
 - Supabase: `bm_published`에 게시된 문서가 0건이라 공개 홈페이지는 저장소의 `data/*.json`을 읽음. 관리자 미리보기(`?preview=1`)는 임시 저장본(`bm_drafts`)을 읽으므로, 관리자에서 `data/images/dagarn.json`을 다시 가져와야 미리보기에도 이미지가 보임.
 
 ### 다간·세븐체인저 대표 이미지 (2026-12-03, 세 번째)
-- 다간 대표 이미지를 사용자 지정 이미지(『전설의 용자 다간』 일본 TV 방영 포스터, `da-garn-main-poster.webp`)로 교체. 기존 로봇 설정화(`da-garn-robot.webp`)는 대표에서만 빠지고 로봇 형태·「다간 변형 구조」 5단계 연결은 유지.
+- 『전설의 용자 다간』 일본 TV 방영 포스터를 **작품 대표(커버) 이미지**로 등록(`series-key-visual.webp`, `series:dagarn/keyVisual`). 처음에 다간 로봇 대표로 잘못 연결했다가 사용자 지정에 따라 바로잡음 — 다간 로봇 대표는 기존 로봇 설정화(`da-garn-robot.webp`) 그대로.
 - 세븐체인저 대표 이미지 새로 등록(「Mechanics Files」 설정 시트, 7형태가 모두 그려져 있음 — 형태별 연결은 아직 안 함).
 - 등록부 합계 27장(모두 사용자 지정 게시). Supabase `bm_published` 여전히 0건.
