@@ -919,6 +919,39 @@
         "dhash": "aea2f3e0ead8e068",
         "at": "2026-12-03"
       }
+    },
+    {
+      "id": "dagarn-da-garn-gx-main",
+      "src": "assets/images/dagarn/da-garn-gx-main.webp",
+      "width": 811,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "다간 GX 일러스트(전설의 힘을 받은 금빛 모습)"
+      },
+      "alt": {
+        "ko": "다간 GX — 다간 GX 일러스트(전설의 힘을 받은 금빛 모습)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "da-garn-gx",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「그레이트다간」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/wIEzA2RnHXvjqU7oskjoBjovTdEwszweqMk7JgRBIudHpztPWBSsw9lOErPVgSXjoGMHEcEBVmkqPK4GRT4gybQCNyEHtkLHpMpskGONXMF0n8-ofso14hgeu8n-X40JH_TtFxFm5ftF1uMz754uGg.webp",
+      "import": {
+        "sha256": "f5a177d33a43a3cda6a41ec63fa125b25633365289958ad8eed0da83800f5dcb",
+        "dhash": "559209c5b6234a51",
+        "at": "2026-12-03"
+      }
     }
   ],
   "refs": [
