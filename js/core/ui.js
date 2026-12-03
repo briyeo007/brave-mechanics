@@ -1,6 +1,6 @@
 // 공용 UI 조각: 헤더/푸터, 배지, 카드, 출처 목록 등
 import { t, label, LABELS } from './i18n.js';
-import { isUsable } from './media.js';
+import { isUsable, isUserDesignated, LICENSE_LABEL } from './media.js';
 
 export function esc(s) {
   return String(s ?? '')
@@ -152,7 +152,7 @@ export function unitCard(unit, seriesTitle, info = null) {
     <a href="unit.html?id=${encodeURIComponent(unit.id)}" class="card-link">
       <div class="card-visual">${
         isUsable(unit.images?.main)
-          ? `<img class="card-photo" src="${esc(unit.images.main.src)}" alt="${esc(t(unit.name))}" loading="lazy" decoding="async"><span class="card-photo-credit">${esc(unit.images.main.license?.toUpperCase().replace('CC-', 'CC '))}</span>`
+          ? `<img class="card-photo" src="${esc(unit.images.main.src)}" alt="${esc(t(unit.name))}" loading="lazy" decoding="async"><span class="card-photo-credit">${esc(isUserDesignated(unit.images.main) ? '권리 미확인' : LICENSE_LABEL[unit.images.main.license] || unit.images.main.license || '')}</span>`
           : emblem(unit)
       }</div>
       <div class="card-body">

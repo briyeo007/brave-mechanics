@@ -242,6 +242,683 @@
         "dhash": "081238b868c4c080",
         "at": "2026-12-03"
       }
+    },
+    {
+      "id": "dagarn-great-da-garn-gx-main",
+      "src": "assets/images/dagarn/great-da-garn-gx-main.webp",
+      "width": 905,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "그레이트 다간 GX 컬러 설정화(정면 전신)"
+      },
+      "alt": {
+        "ko": "그레이트 다간 GX — 그레이트 다간 GX 컬러 설정화(정면 전신)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "great-da-garn-gx",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "great-da-garn-gx",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "great-da-garn-gx-structure",
+          "step": 7,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「그레이트다간」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/ScN4N-XMPSpmDatMM1wzQw6fBTDon3xv9k1ryyeT3iUXlZG_HdCy5G4_1Pf4EJKSbExpYce5b4dAWFDeFr-WS-tZfnlsZTp1I_gPCYUsKCSHPu5r2k1K2WXmV9x9TbMMR917IHG9XGe5oLW7MrERdQ.webp",
+      "import": {
+        "sha256": "047c10df099b316f78868c2928f6efbd6e305e42321903b2f99c3928fabc3ce0",
+        "dhash": "c8dce0a8d250c0d8",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-big-lander-robot",
+      "src": "assets/images/dagarn/big-lander-robot.webp",
+      "width": 236,
+      "height": 346,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "빅 랜더 로봇 형태 설정화(아래 트레일러 비클)"
+      },
+      "alt": {
+        "ko": "빅 랜더 — 빅 랜더 로봇 형태 설정화(아래 트레일러 비클)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "big-lander",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "big-lander",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「랜드바이슨」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/7bTBpI_f2V0LOPEV_-Kd7j7PGO5GQMtPT0eDXQNbL0IKAIOfAcey3xvLHYZ9eWuwZ38cijUEsj772KAGz8BbItWrOL3s97vfGBZ_V7-tkwP6XXP_Wqmge-a5WA958s6wJ-ShI3TxA3-CjSw5fuzc3Q.webp",
+      "import": {
+        "sha256": "6403c379bfbe1e73408275181aa53d54f5324e4d72c96e599f6dcb4b80437181",
+        "dhash": "ebfaf2e8ec6cdc8d",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-turbo-lander-robot",
+      "src": "assets/images/dagarn/turbo-lander-robot.webp",
+      "width": 236,
+      "height": 347,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "터보 랜더 로봇 형태 설정화(아래 스포츠카 비클)"
+      },
+      "alt": {
+        "ko": "터보 랜더 — 터보 랜더 로봇 형태 설정화(아래 스포츠카 비클)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "turbo-lander",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "turbo-lander",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「랜드바이슨」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/GI0iJpT-UNctA0b-rwRWNzgMNt813dhWCNroQOD6JUopvdw-KSVsDOJ34jFzeoSrkluh-P2IwVajCmIcTIA1jAAYeWgdo4ELaPdMOx-XBi5JasNdAEz1vlPH8bNOepEIgRYvoFvrB5bOMwtrQ1pFMg.webp",
+      "import": {
+        "sha256": "d0c482a8a14227e4bce21f74a4a68f493d62387c2e78a02d9e20c369517facd7",
+        "dhash": "baf4f0f0b264c4c1",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-mach-lander-robot",
+      "src": "assets/images/dagarn/mach-lander-robot.webp",
+      "width": 235,
+      "height": 346,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "마하 랜더 로봇 형태 설정화(아래 F1 비클)"
+      },
+      "alt": {
+        "ko": "마하 랜더 — 마하 랜더 로봇 형태 설정화(아래 F1 비클)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "mach-lander",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "mach-lander",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「랜드바이슨」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/yTrSKrtCZhHdylsKnKkapXhY41nT85EDY85GvhcdG-oopcvcpPuWQn2yZKJWRNAKWM5gQ6Bly2Ib0JOUK",
+      "import": {
+        "sha256": "9f7cf9fff3f43a2e8c52216259bcf60d5b41ad2cf8930fd28aa1f91cef3c7765",
+        "dhash": "e9a9fae6ee68eccc",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-drill-lander-robot",
+      "src": "assets/images/dagarn/drill-lander-robot.webp",
+      "width": 233,
+      "height": 345,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 랜더 로봇 형태 설정화(아래 드릴 굴착차 비클)"
+      },
+      "alt": {
+        "ko": "드릴 랜더 — 드릴 랜더 로봇 형태 설정화(아래 드릴 굴착차 비클)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drill-lander",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-lander",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「랜드바이슨」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/b9-GOUA4rVvXpZoZkf0JRRaW4kzg6ac8FpBd4tuNE9mOtThUAf0l6-v8JlYWq5koLiEFGHkLtnH9RIHOa_GsHamUnajL3mQ_CGEdDJOl6eQgmkuW2tDtBcZ79J4Tsv6Wlwqx6MpGtvy0LTl8jXEPlg.webp",
+      "import": {
+        "sha256": "bf194541647beb8ac6a5fd352e4f7f3418bf163630f9d24ad7c3e9f0ce7cd4e1",
+        "dhash": "bdbcb8b69672faea",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-land-bison-main",
+      "src": "assets/images/dagarn/land-bison-main.webp",
+      "width": 443,
+      "height": 750,
+      "subject": "official_art",
+      "caption": {
+        "ko": "랜드 바이슨 컬러 설정화(정면 전신)"
+      },
+      "alt": {
+        "ko": "랜드 바이슨 — 랜드 바이슨 컬러 설정화(정면 전신)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "land-bison",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "land-bison",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "land-bison-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「랜드바이슨」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/zi43zMMZqDP9FPe1EHttDxDywbtMiQF8lfuu5Qs7pwK_JbhXDV-BUK0ij7TD9yjn3qp_C0vNMfxTEv_KD88h09CCxBWHT-lX6o9N5nbCk6vVo1vfOpVZzLCCzJJ9XPlkHHBCxiUxCUv4Q_dov54iuQ.webp",
+      "import": {
+        "sha256": "d6d9a8afa2c68c9f78edbeda750a18cf84041d40dee087c13631fbdb35095e52",
+        "dhash": "12c49a8af474e48c",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-ga-orn-lion",
+      "src": "assets/images/dagarn/ga-orn-lion.webp",
+      "width": 715,
+      "height": 523,
+      "subject": "official_art",
+      "caption": {
+        "ko": "카옹 애니멀 모드(사자형) 컬러 설정화"
+      },
+      "alt": {
+        "ko": "카옹 — 카옹 애니멀 모드(사자형) 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "ga-orn",
+          "slot": "form:lion"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「카옹」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/mICwP8VMONjcSdE1mRf5MIzMu4i4hv1GZogfJRDBb0L0nzylJjnIlqVl9xccmxLyrZJGJP4DaIa9k13Agn7qcxn_cvhVkNf_zyrm_lj6ykp5_rjQ7FA2BOwg0xc61LDKLom2K9kHOb7yxKE_WwXdTg.webp",
+      "import": {
+        "sha256": "028d0d000bd6a552f1cbbe04aac9afd010e25dd3587f2379fa81da9e8795bbfc",
+        "dhash": "d9d8ea92923434a0",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-ga-orn-humanoid",
+      "src": "assets/images/dagarn/ga-orn-humanoid.webp",
+      "width": 664,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "카옹 인간형 컬러 설정화(정면 전신)"
+      },
+      "alt": {
+        "ko": "카옹 — 카옹 인간형 컬러 설정화(정면 전신)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "ga-orn",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "ga-orn",
+          "slot": "form:humanoid"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「카옹」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/Njjhp330PPSFVqXHSVcU-W9sXwOMM5OpaQ028gw0kADH5TR78E1XG4NuQAmR_cP7RWjK7hzuxCX54DLlo1rqS5C3wNFQCAKeGuWIJPbTEQEZ24oV3-27db2oOKhxF4Sb7gV9co8t9YRNPvtBJQpKWA.webp",
+      "import": {
+        "sha256": "0b41b032d5b393872c667d3babf29cfad1bfaea8019d575d07ca10b4bf3f848c",
+        "dhash": "36b89296e8e8e28c",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-pegasus-saber-main",
+      "src": "assets/images/dagarn/pegasus-saber-main.webp",
+      "width": 700,
+      "height": 569,
+      "subject": "official_art",
+      "caption": {
+        "ko": "페가서스 세이버 컬러 설정화(켄타우로스형)"
+      },
+      "alt": {
+        "ko": "페가서스 세이버 — 페가서스 세이버 컬러 설정화(켄타우로스형)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "pegasus-saber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "pegasus-saber",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/0RDt654ErWt0ESlRFWpT0xBCR7ib-w2q8hXd9DZSoZ0slr_tPkc8ASUSRe4zGdgfw2ysw8y-D6Mx-1YZXUtZJ-htCOJbI1isj_DIgjBQuirL7PoTzNCw2nZnJPTa4bbjm_82el6GErklNDJv0GybXg.webp",
+      "import": {
+        "sha256": "a5996df7d54807d757ebbe6a1ef229020619cd7933e670483ef82b618fffd537",
+        "dhash": "7096d0f9787868f0",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-sky-saber-main",
+      "src": "assets/images/dagarn/sky-saber-main.webp",
+      "width": 387,
+      "height": 600,
+      "subject": "official_art",
+      "caption": {
+        "ko": "스카이 세이버 컬러 설정화(정면 전신)"
+      },
+      "alt": {
+        "ko": "스카이 세이버 — 스카이 세이버 컬러 설정화(정면 전신)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "sky-saber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "sky-saber",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "sky-saber-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/6JlPMz34B17d-q6TXA6YhnxolrZdMULjQIhkHC7jR8X_pJ33GN8soVMDc5_a6Kq25GA4AWgB-yyEfYOuy_N4BdH6UHpOFG2OUz3u0ehqowK--Hgp6948D9qrUn3-QbW-DRjmm6YxBQ8kiZUYaYAWxw.webp",
+      "import": {
+        "sha256": "e4a3d095330b62e2e477973afd78e6c1520d9705bc2bb07023e87a350c355b58",
+        "dhash": "34f0e49469e4e498",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-jet-saber-robot",
+      "src": "assets/images/dagarn/jet-saber-robot.webp",
+      "width": 755,
+      "height": 1198,
+      "subject": "official_art",
+      "caption": {
+        "ko": "제트 세이버 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "제트 세이버 — 제트 세이버 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jet-saber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "jet-saber",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/OySTX5_It9O5vdzQM5P57QGBmQU5cf8QbuyQcyaORvTXKWFM6WPLaa47xGZXbOZvKCEE5rgQtkOX9aQUpXXrGkaDjZhtggBM4yWbiOvouM_kVyDVkiuq2XNYH_1uFIEXYK6zZMThojIw4FxvWsz7QA.webp",
+      "import": {
+        "sha256": "a904118cdd8feb8c6556f4b153464d6639b603dca265d1e6de110fa88115b5c9",
+        "dhash": "06a4d0a8f0f0c050",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-jet-saber-vehicle",
+      "src": "assets/images/dagarn/jet-saber-vehicle.webp",
+      "width": 457,
+      "height": 294,
+      "subject": "official_art",
+      "caption": {
+        "ko": "제트 세이버 전투기 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "제트 세이버 — 제트 세이버 전투기 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jet-saber",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/SGncCT6-11Y3qbK0Wlr8ZEQDVr1jwkO_zZEoDqRdVvVNo2eXqntiW59eR45fm8oUIIV_GL_BLWNoCBEm6nlIi7rpikqVLV_EFXIRVwLKVZVzwPvIDpiyODa1mMfe-xC69H8VXfOQslGDHyELKR1CoA.webp",
+      "import": {
+        "sha256": "c30184527ecd65db42edec73837ce7676f2afc5c7b49aaeac7751fa40efbcbfe",
+        "dhash": "08697c7870c08020",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-jumbo-saber-robot",
+      "src": "assets/images/dagarn/jumbo-saber-robot.webp",
+      "width": 635,
+      "height": 946,
+      "subject": "official_art",
+      "caption": {
+        "ko": "점보 세이버 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "점보 세이버 — 점보 세이버 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jumbo-saber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "jumbo-saber",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/4e9XoQHccEG3KRYTnFveEJ90hTawc73MAJZISKSnFqoZpJsOlbbZuwA0TybjuaPADwGqsxS8zH-WJxxcGi28Fg2GEWWlvXppTWOiwopdD3hrjCU7go3-uT8oiN4Ti37QF5KdVv3oMVOy-jjVdX4uOA.webp",
+      "import": {
+        "sha256": "8c6a14c208bd5ab233b246aadb110be2e48d9b3fb60026822f24c499d2dba2af",
+        "dhash": "74f0a4e022d8c888",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-jumbo-saber-vehicle",
+      "src": "assets/images/dagarn/jumbo-saber-vehicle.webp",
+      "width": 472,
+      "height": 284,
+      "subject": "official_art",
+      "caption": {
+        "ko": "점보 세이버 점보제트기 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "점보 세이버 — 점보 세이버 점보제트기 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jumbo-saber",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/WfvipI_2MZ48_cAsK2E5-vLsSdeMholhum5DSAQUuRkNlvw-430jYKS-hhH4RnKGo_-cQu4pUsBXTcDjQunH03N_8H6jrM5cpumLAIB8jkUeGz2CHrHPjXgYWcV_-GGpUVnWsuKkPy9-WQA50JkX6g.webp",
+      "import": {
+        "sha256": "2782256832b580a548ffffbedec59bb9164bee5ebaf9cf835cce66d3d6d30ac3",
+        "dhash": "068c8e9892e0a83a",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-shuttle-saber-robot",
+      "src": "assets/images/dagarn/shuttle-saber-robot.webp",
+      "width": 562,
+      "height": 913,
+      "subject": "official_art",
+      "caption": {
+        "ko": "셔틀 세이버 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "셔틀 세이버 — 셔틀 세이버 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "shuttle-saber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "shuttle-saber",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/xtxHAwOsIHXGgazsCW6o9bVo8T4GWnB2KzOkXoDjEecAfy7nJFnPbczvmCM5aHqpnuVdKrzGWGkHhA2KihPuLdf5-rWeNe9ye6w4DxIWaaZCMLBC1WO8gbsr-h-NuHDjgSyjudea6FwfvOaEbWeD6Q.webp",
+      "import": {
+        "sha256": "4de1a93ceff89a8bac79fd490fd2a22ef9de4e4632ad10889b730525ab0a37ce",
+        "dhash": "26d4a49ca4a4e818",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-shuttle-saber-vehicle",
+      "src": "assets/images/dagarn/shuttle-saber-vehicle.webp",
+      "width": 479,
+      "height": 338,
+      "subject": "official_art",
+      "caption": {
+        "ko": "셔틀 세이버 우주왕복선 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "셔틀 세이버 — 셔틀 세이버 우주왕복선 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "shuttle-saber",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/2uGlpob67WGGx4usbxly0fWoLAAfMOQ9B_z9zYM0pQJ_HJSdd9FfmfQ987bYzz2yA5smtH9mLLlvaXGn-F323RL5if6lPB90eLSMQmW_OcybJLbZLNYuZx32Op0DCvu5h1WNdoNLFo9qdTdKlcSTxA.webp",
+      "import": {
+        "sha256": "1b690e34a3d61cac41f85a77892615249cf942335ddff37a723eceec0006decb",
+        "dhash": "140c34a4ecbe3c10",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-hawk-saber-bird",
+      "src": "assets/images/dagarn/hawk-saber-bird.webp",
+      "width": 566,
+      "height": 270,
+      "subject": "official_art",
+      "caption": {
+        "ko": "호크 세이버 애니멀 모드(새형) 컬러 설정화"
+      },
+      "alt": {
+        "ko": "호크 세이버 — 호크 세이버 애니멀 모드(새형) 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "hawk-saber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "hawk-saber",
+          "slot": "form:bird"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/CWBkaqDAQLbxZac9usbzlFqN32tDTvvilVFnzRnSRO_bzDy8omByFZTw0GeAEQ6WZDDTsUg_2tTvRPmdp-fFN4lYGdrymlsQOhn5TElEGiit55zY7hk8FN3FhbZQlBK1dWy_ljJflsn0JDD4T-zi3Q.webp",
+      "import": {
+        "sha256": "52cd9d57ac361269f7bc8ad69ef034d90b03cb38059795d18bdf18e7a234158a",
+        "dhash": "0cccb27264b4b262",
+        "at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dagarn-hawk-saber-robot",
+      "src": "assets/images/dagarn/hawk-saber-robot.webp",
+      "width": 711,
+      "height": 997,
+      "subject": "official_art",
+      "caption": {
+        "ko": "호크 세이버 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "호크 세이버 — 호크 세이버 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "hawk-saber",
+          "slot": "gallery"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-03",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소는 파일 이름(나무위키 이미지 서버 ID)으로 만든 것이며 접속 확인은 하지 않음. 나무위키 파일 문서(라이선스)는 접근 차단으로 미확인. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "나무위키 이미지 서버(i.namu.wiki) · 사용자 수집(2026-12-03, 「페가서스+스카이세이버」 분류)",
+      "sourceUrl": "https://i.namu.wiki/i/13rPF9rRLLq3gHBNGDla0avdLn5NfQ2qhVs9C2uHTZunZatLm-0kS9URMXGOrsz13pSAQ26PLjZlOtu0Azu9xPpNPJun8YFZ8G6-e5dHWtiO26TeKSGID09YOldE2B4vqnzMxwWoWH3BqVN366RZ1Q.webp",
+      "import": {
+        "sha256": "dfe58ba564fae9b727d8fa7dc863c90a10cfe15408e573139911d10f0c7de977",
+        "dhash": "aea2f3e0ead8e068",
+        "at": "2026-12-03"
+      }
     }
   ],
   "refs": [

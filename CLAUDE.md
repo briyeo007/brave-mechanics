@@ -82,6 +82,8 @@
 ### 이미지 수집 폴더 `image-import/` 처리 (2026-12-03)
 사용자가 「image-import 분류해 줘」처럼 요청하면 아래 순서로 Claude Code가 직접 처리합니다. 도구: `tools/image-import/import.mjs`(의존성 sharp: `npm install --prefix tools/image-import`, 사이트 빌드와 무관).
 1. **검사** `node tools/image-import/import.mjs scan`: `image-import/` 바로 아래(또는 `_inbox/`)의 새 이미지를 찾아 원본을 `_originals/<날짜>/`에 바이트 그대로 복사(해시 확인)하고, 바이트가 같은 파일은 `_duplicates/`로, 크기·화질만 다른 유사 이미지(dHash 거리 6 이하, 게시된 `assets/images` 포함)는 표시만 합니다. 결과는 `_work/pending.json`.
+   - **사용자가 로봇별 폴더로 나눠 준 경우**(예: 「용자/다간/<로봇·계열 이름>/」): 원래 폴더는 건드리지 않고 `<폴더명>__<원래 파일명>`으로 `image-import/`에 복사해 폴더 분류를 기록에 남깁니다. 폴더명은 판별 근거 중 하나로 쓰되(`note`에 적음), 한 폴더에 구성 로봇·비클·합체 형태가 섞여 있으므로 이미지마다 직접 보고 정합니다. 이미 가져온 이미지는 바이트 비교로 `_duplicates/`에 모이고 기존 연결은 그대로 둡니다.
+   - 여러 장은 폴더별 대조표(번호·key 라벨이 붙은 축소 이미지 한 장)로 만들어 보고, 애매한 것만 원본 크기로 다시 봅니다.
 2. **판별**: 대기 이미지를 **Read로 한 장씩 직접 보고** `_work/도감목록.md`(`index`로 다시 만듦, 로봇·인물 ID·형태 ID·표시 이름)와 대조해 작품·로봇·합체 형태·인물·부위를 정합니다. 파일 이름만 보고 정하지 않습니다.
    - `subject`: `anime_scene`·`anime_settei`·`official_art`만 분류 대상입니다. 완구·피규어·프라모델·팬아트·AI·게임·원작과 다른 디자인·관련 없음(`toy`·`figure`·`plamo`·`fanart`·`ai`·`game`·`other_design`·`unrelated`)은 `_rejected/<사유>/`로 보냅니다.
    - 부위: 로봇 `main`·`front`·`side`·`back`·`form:<형태ID>`·`gallery`, 인물 `main`·`gallery`, 작품 `keyVisual`·`gallery`. 변형·합체 가이드 단계 이미지는 `{ type: "guide", id: 가이드ID, step: 단계 번호(1부터), slot: "before"|"after" }`(첫 단계 형태는 before, 마지막 완성 형태는 after). 한 이미지를 로봇 부위와 가이드 단계에 함께 연결할 수 있고, 가이드 파일에 직접 적힌 단계 이미지가 있으면 그것이 우선합니다(`js/core/data.js` getGuide). 비슷하게 생긴 기체(색만 다른 형제기, 합체 전후, 같은 로봇의 강화형)는 근거(색·부품·합체 구성)를 `note`에 적습니다.
