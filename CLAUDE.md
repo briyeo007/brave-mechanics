@@ -117,7 +117,7 @@
   - 지정 주소에 시작 시각(`&t=`)이 있으면 그 시각을 유지합니다(`startBasis: user`). 한 영상을 여러 로봇에 연결할 때 다른 로봇의 시작 시각은 스토리보드로 확인한 경우에만 따로 적고, 확인하지 못하면 비워 둡니다.
   - 사용자 지정 영상이 있는 로봇은 개별 로봇·구성원이어도 영상 영역을 보여 줍니다(예: 마이크 사운더스 13세 「변신 및 기술」, 카옹 「첫 등장 및 변형 영상」, 캡틴 샤크, 어드벤저, 세븐체인저, 레드 가이스트). 영상 영역을 아예 없애려면 `showVideos: false`(예: 골디맥 — 무장 합체·사용 장면은 가오가이거 영상에 포함).
   - 데이터 이전·합치기(`admin/js/merge-lineage.js`의 모든 합치기, `tools/patches/*`)는 지정 영상을 지우거나 덮어쓰지 않고, 관리자가 지운 지정 영상은 다시 넣지 않습니다.
-  - 목록: `tools/patches/user-designated-gaogaigar.mjs`(썬더 바이킹 계열·빅 볼포그), `tools/patches/user-videos-2026-12-02b.mjs`(나머지 전부·정리 목록). 결과는 PROGRESS.md.
+  - 목록: `tools/patches/user-designated-gaogaigar.mjs`(썬더 바이킹 계열·빅 볼포그), `tools/patches/user-videos-2026-12-02b.mjs`(나머지 전부·정리 목록), `tools/patches/user-videos-2026-12-04.mjs`(세븐체인저·레드 가이스트 「최후의 결투」 한국어 더빙, 사용자가 정한 표시 제목 `title` + 실제 YouTube 제목 `youtubeTitle`). 결과는 PROGRESS.md.
 - **사용자 지정이 없을 때의 기본 출처는 지정 채널 하나**: GD-GX(`https://www.youtube.com/@Great-Dagarn-GX`, 채널 ID `UCu1TIw4zfcp84inNMnZxzEg`).
   - 제목에 **KBS 또는 MBC**가 들어간 영상(국내 더빙판, `lang: ko`)만 씁니다. 변형·합체·무기·필살기 모음 영상이 대상입니다.
   - 오프닝·엔딩·AI 커버, 다른 작품(라이징오·캡틴 사우루스 등), 전체 에피소드, 완구·피규어·프라모델 영상은 쓰지 않습니다.
