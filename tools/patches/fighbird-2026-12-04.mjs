@@ -2,7 +2,7 @@
 // 1) 바론팀(에이스·드릴·로드·아쿠아·스카이 바론)과 합체 형태(썬더 제트·썬더 바론)를 아군으로(사용자 결정: 처음부터 아군).
 //    위키백과 일본어판 「宇宙警備隊 › バロンチーム」: 「天野博士の建造した特殊作業メカから成るチーム」.
 // 2) 드라이어스에 「드라이어스 제트」 형태 추가(위키백과 한국어판 「드라이어스 일당」: 드라이어스가 변형하는 거대 전투기).
-// 3) 등장인물 2명 추가(사용자 지정: 유미사·허탕만, KBS 더빙판 이름 기준).
+// 3) 등장인물 3명 추가(사용자 지정: 유미사·허탕만·김미라 기자, KBS 더빙판 이름 기준).
 // 다른 작품·기존 인물은 바꾸지 않습니다. 여러 번 실행해도 결과가 같습니다.
 // 실행: node tools/patches/fighbird-2026-12-04.mjs
 import fs from 'node:fs';
@@ -74,6 +74,21 @@ const NEW_CHARS = [
     sources: [
       { id: 'wp-ja-fighbird', locator: '登場人物 › 佐津田' },
       { id: 'wp-ko-fighbird', locator: '등장인물 · 가드스타 · 한국어판 › 더빙판 성우진' }
+    ]
+  },
+  {
+    id: 'momoko-yamazaki',
+    name: { ko: '야마자키 모모코', ja: '山咲モモコ', en: 'Momoko Yamazaki' },
+    side: 'ally',
+    role: 'other',
+    dubNames: { kbs: ko('김미라') },
+    voice: '神代知衣',
+    voiceKo: { kbs: '배정미' },
+    desc: ko('동서TV의 스물네 살 리포터로, 사건 현장을 쫓아다니며 극의 웃음을 담당합니다. 국내판에서는 「김미라 기자」로 불립니다.'),
+    verification: 'checking',
+    sources: [
+      { id: 'wp-ja-fighbird', locator: '登場人物 › 山咲モモコ' },
+      { id: 'wp-ko-fighbird', locator: '등장인물 · 한국어판 › 더빙판 성우진' }
     ]
   }
 ];

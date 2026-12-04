@@ -1415,6 +1415,38 @@
         "dhash": "9d358d5b99366463",
         "at": "2026-12-04"
       }
+    },
+    {
+      "id": "fighbird-char-momoko-yamazaki",
+      "src": "assets/images/fighbird/char-momoko-yamazaki.webp",
+      "width": 435,
+      "height": 327,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "김미라 기자(야마자키 모모코)"
+      },
+      "alt": {
+        "ko": "김미라 — 김미라 기자(야마자키 모모코)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "momoko-yamazaki",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/주인공측」 폴더)",
+      "import": {
+        "sha256": "998157cf965283831e65fe6da504df8339342bbf10576eeed93a84142a0daf8a",
+        "dhash": "06616ccc6c0e6a09",
+        "at": "2026-12-04"
+      }
     }
   ],
   "refs": [

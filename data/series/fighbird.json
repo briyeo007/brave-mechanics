@@ -308,6 +308,39 @@
       ]
     },
     {
+      "id": "momoko-yamazaki",
+      "name": {
+        "ko": "야마자키 모모코",
+        "ja": "山咲モモコ",
+        "en": "Momoko Yamazaki"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "김미라"
+        }
+      },
+      "voice": "神代知衣",
+      "voiceKo": {
+        "kbs": "배정미"
+      },
+      "desc": {
+        "ko": "동서TV의 스물네 살 리포터로, 사건 현장을 쫓아다니며 극의 웃음을 담당합니다. 국내판에서는 「김미라 기자」로 불립니다."
+      },
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場人物 › 山咲モモコ"
+        },
+        {
+          "id": "wp-ko-fighbird",
+          "locator": "등장인물 · 한국어판 › 더빙판 성우진"
+        }
+      ]
+    },
+    {
       "id": "drias-char",
       "name": {
         "ko": "드라이어스 (인간형)",
