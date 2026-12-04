@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-04",
  "files": [
   {
    "path": "data/guides/battle-bomber-structure.json",
@@ -226,8 +226,8 @@
   {
    "path": "data/images/dagarn.json",
    "kind": "images",
-   "bytes": 1700,
-   "sha1": "c504741571db280a5a53bc9c086add5e80461370"
+   "bytes": 64961,
+   "sha1": "ecb9020997fea650262e946d3ffff2112a41a714"
   },
   {
    "path": "data/images/dagwon.json",
@@ -280,8 +280,8 @@
   {
    "path": "data/series/dagarn.json",
    "kind": "series",
-   "bytes": 126306,
-   "sha1": "1154edaa9004d0315eab4111fec578152c58e6b1"
+   "bytes": 122335,
+   "sha1": "1e8a5abb02abbde637f65f423216aa42a6060df5"
   },
   {
    "path": "data/series/dagwon.json",
@@ -304,14 +304,14 @@
   {
    "path": "data/series/gaogaigar-final.json",
    "kind": "series",
-   "bytes": 28271,
-   "sha1": "faaa072c16ff1822620ff401f039695e6df9551d"
+   "bytes": 28268,
+   "sha1": "0f8db012bf2b787f6cf92c21f57f147044761236"
   },
   {
    "path": "data/series/gaogaigar.json",
    "kind": "series",
-   "bytes": 75582,
-   "sha1": "128eacbdb64d8d4559f5585883fc05eb0c48c345"
+   "bytes": 75820,
+   "sha1": "ac51eda7df90f6f82cce97fb7bf910a1f65af7cc"
   },
   {
    "path": "data/series/goldran.json",
@@ -400,8 +400,8 @@
   {
    "path": "data/videos.json",
    "kind": "videos",
-   "bytes": 148809,
-   "sha1": "de0fb5501ee48d0ea3884dc4fbcebb24d994b998"
+   "bytes": 182528,
+   "sha1": "ed0057fce8e70bf7d6c407f6842105f221d62f92"
   }
  ]
 }

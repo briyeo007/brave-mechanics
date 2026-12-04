@@ -1466,6 +1466,107 @@
         "dhash": "e44c9c8e8e8c99d8",
         "at": "2026-12-03"
       }
+    },
+    {
+      "id": "dagarn-red-geist-robot",
+      "src": "assets/images/dagarn/red-geist-robot.webp",
+      "width": 543,
+      "height": 697,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "레드 가이스트 로봇 형태 컬러 설정화(정면 전신)"
+      },
+      "alt": {
+        "ko": "레드 가이스트 — 레드 가이스트 로봇 형태 컬러 설정화(정면 전신)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "red-geist",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "red-geist",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "f954a85f159402c5cd4f663f4323e3c0b37adbe5f5ba4b8f9689d23da751a32e",
+        "dhash": "acacaa2a63c9c988",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "dagarn-red-geist-dragon",
+      "src": "assets/images/dagarn/red-geist-dragon.webp",
+      "width": 785,
+      "height": 665,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "레드 가이스트 드래곤 모드 컬러 설정화"
+      },
+      "alt": {
+        "ko": "레드 가이스트 — 레드 가이스트 드래곤 모드 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "red-geist",
+          "slot": "form:dragon"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "321c1c205d58c8163f1c32aeae6309d2e28c6ea4160825b6aad007bc933e147e",
+        "dhash": "9098ecc6e2c2d1b1",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "dagarn-eben-broi",
+      "src": "assets/images/dagarn/eben-broi.webp",
+      "width": 522,
+      "height": 392,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "에벤브로이 작중 장면 — 망토를 두르고 검과 방패를 든 붉은 기체"
+      },
+      "alt": {
+        "ko": "에벤브로이 작중 장면 — 망토를 두르고 검과 방패를 든 붉은 기체"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "eben-broi",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『전설의 용자 다간』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "6f77f415b15cb01a4aa9b4d126ced39420e6aba3a8c600d021b47cc92cc09f7b",
+        "dhash": "30684b968dcadb93",
+        "at": "2026-12-04"
+      }
     }
   ],
   "refs": [

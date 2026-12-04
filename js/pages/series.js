@@ -277,6 +277,11 @@ function dubLine(x) {
   return `<p class="dub-line small">${cells}</p>`;
 }
 
+// 관련 기체: 도감에 있는 로봇만 링크(도감에서 뺀 로봇 ID가 인물 데이터에 남아 있어도 깨진 링크를 만들지 않음)
+function relatedUnits(c) {
+  return (c.related || []).filter((r) => unitNames[r]);
+}
+
 function charCard(c, boss = false) {
   return `
   <article class="card char-card ${boss ? 'is-boss' : ''}" id="char-${esc(c.id)}">
@@ -288,7 +293,7 @@ function charCard(c, boss = false) {
     <p>${tx(c.desc) || unregistered('설명 미등록')}</p>
     ${c.voice ? `<p class="small muted">성우 · <span lang="ja">${esc(c.voice)}</span></p>` : ''}
     ${c.voiceKo ? `<p class="small muted">국내 성우 · ${releaseList.filter((r) => c.voiceKo[r.version]).map((r) => `${tx(r.label)} ${esc(c.voiceKo[r.version])}`).join(' / ')}</p>` : ''}
-    ${c.related?.length ? `<p class="small">관련 기체 · ${c.related.map((r) => `<a href="unit.html?id=${encodeURIComponent(r)}">${esc(unitNames[r] || r)}</a>`).join(', ')}</p>` : ''}
+    ${relatedUnits(c).length ? `<p class="small">관련 기체 · ${relatedUnits(c).map((r) => `<a href="unit.html?id=${encodeURIComponent(r)}">${esc(unitNames[r])}</a>`).join(', ')}</p>` : ''}
     ${c.note ? `<p class="note small">${tx(c.note)}</p>` : ''}
     <div class="card-foot">${badgeVerif(c.verification)}</div>
   </article>`;

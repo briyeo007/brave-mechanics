@@ -179,7 +179,8 @@ upChar('lady-pinky', {
 
 // ---- 로봇 ----
 const U = (id) => byId.get(id);
-function up(id, patch, ...refs) { const u = U(id); Object.assign(u, patch); addSrc(u, ...refs); return u; }
+// 2026-12-04 도감에서 뺀 적군 로봇(tools/patches/dagarn-enemy-cleanup.mjs)은 건너뜁니다.
+function up(id, patch, ...refs) { const u = U(id); if (!u) return null; Object.assign(u, patch); addSrc(u, ...refs); return u; }
 
 up('da-garn', {
   summary: ko('네모토 순경의 순찰차(람보르기니 디아블로형)에 깃든 지구 용자대의 리더. 어스 파이터·어스 라이너와 합체해 다간 X가 됩니다.'),

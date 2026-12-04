@@ -26,7 +26,7 @@ const LIST = [
   ["IB5focwjm14", "dagarn", "Sky + Pegasus Saber [4K Blu-Ray]", "GD-GX", 209, "sky-saber@0:00 pegasus-saber@1:23"],
   ["z_A25_6_5_k", "dagarn", "Land Bison [4K Blu-Ray]", "GD-GX", 107, "land-bison"],
   ["7-sGrmfDcNQ", "dagarn", "陸の四体合体シーン　ランドバイソン", "近藤ヒヨコ", 26, "land-bison"],
-  ["OKJI7xs3w1Y", "dagarn", "Da-Garn Enemy Unit [4K Blu-Ray]", "GD-GX", 1313, "killer-doll@3:03 armored-beast@8:23 jewel-armor@13:55"],
+  // OKJI7xs3w1Y(Da-Garn Enemy Unit): 연결 대상 로봇(킬러 돌·장갑수·쥬엘아머)을 2026-12-04 도감에서 뺌 → 목록에서 제외
   ["vfEFaPYuvrI", "might-gaine", "Might Gaine [4K Blu-Ray]", "GD-GX", 339, "might-gaine"],
   ["wmm8klRP6Jg", "might-gaine", "勇者特急(1)　アバン & OP & マイトガイン", "Garrod9100", 405, "might-gaine@2:00 gaine@2:00 might-wing@2:00 locomolizer@2:00"],
   ["Jiy_d00egnk", "might-gaine", "Might Kaiser [4K Blu-Ray]", "GD-GX", 169, "might-kaiser"],
