@@ -183,6 +183,7 @@ code { font-family: var(--mono); font-size: .9em; background: var(--panel-2); pa
 .badge-b-secondary { color: #7dd3fc; border-style: dotted; }
 .badge-v-verified { color: var(--green); }
 .badge-v-checking { color: var(--cyan); }
+.badge-v-pending { color: var(--amber); }
 .badge-v-disputed { color: var(--enemy); }
 
 .unreg {
@@ -725,10 +726,11 @@ svg.no-anim .part { transition: none; }
 .spec-table td.mono { white-space: nowrap; }
 .spec-table .spec-ev .evidence { display: inline-flex; flex-wrap: nowrap; gap: .25rem; }
 .spec-table .spec-ev .badge { font-size: .66rem; padding: .05rem .4rem; }
-.spec-table th { word-break: keep-all; }
+.spec-table th { word-break: keep-all; overflow-wrap: normal; }
 @media (max-width: 480px) {
   /* 좁은 화면: 근거·상태 배지를 세로로 쌓아 항목 이름이 글자마다 줄바꿈되지 않게 */
   .spec-table .spec-ev .evidence { flex-direction: column; align-items: flex-end; }
+  .spec-table td.mono { white-space: normal; }
 }
 .form-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); }
 

@@ -8,7 +8,7 @@
 - 2026-12-04 정리: 데이터의 완구 항목(`toyDiff`·`toyNote`·`overview.toyNotes`·`toyOnly` 무기)·완구 영상 기록·완구 문구를 모두 뺐습니다. 규칙은 `admin/js/anime-only.js`(`cleanDoc`) 한 곳에 있고, 저장소는 `node tools/patches/anime-only-2026-12-04.mjs`, Supabase 임시 저장본은 관리자 「고급 설정 → 데이터 이전·검증 → 원작 애니메이션 전용 정리」로 적용합니다(여러 번 해도 같음). 생성 스크립트(`tools/patches/build-lib.mjs` `writeJSON`, `dagarn-namu.mjs`)도 저장 전에 같은 규칙을 거칩니다.
 - 사이트에서 쓰는 영상 종류는 `js/core/videotypes.js`의 `SITE_VIDEO_KINDS`뿐입니다(그 밖의 종류는 화면에 나오지 않음).
 - 이미지 분류 도구의 제외 분류(`toy`·`figure`·`plamo` 등 → `_rejected/`)는 원작이 아닌 이미지를 막는 장치라 그대로 둡니다.
-- **상태 표시**: 확인 상태 `verification: checking`은 화면에 **「수록 완료」**로 보입니다(홈페이지 `js/core/i18n.js`, 관리자 `admin/js/kit.js` `VERIF`). 데이터 값(`checking`/`verified`/`disputed`)과 게시 상태는 그대로 두고, 누락·오류 검증 기능도 그대로 씁니다. 값이 없거나 사실이 확인되지 않은 곳(빈 칸, 「좌우 배치 미확인」 등)은 「수록 완료」가 아니라 「미등록」/「미확인」으로 적습니다 — 모르는 사실을 수록 완료로 적지 않습니다.
+- **상태 표시 — 작품별 이미지 등록 상태** (2026-12-04, 사용자 결정): 확인 상태 `verification: checking`은 그 작품의 이미지 등록 상태에 따라 화면에 **「수록 완료」**(이미지 등록·검증이 끝난 작품) 또는 **「확인중」**(아직 등록 중인 작품)으로 보입니다. 작품 상태는 `data/series.json` 작품 항목의 `imageStatus: "complete"`(값이 없으면 확인중)이고, 관리자 「작품 → 기본 정보 → 이미지 등록 상태」에서 고릅니다. 표시 규칙은 `js/core/status.js` + `js/core/ui.js` `badgeVerif`/`verifLabel` 한 곳에 있습니다. 현재 「수록 완료」: 다간(`dagarn`)·선가드(`fighbird`). **이미지 등록·검증을 실제로 마친 작품만 `complete`로 바꾸고, 임의로 바꾸지 않습니다.** 데이터 값(`checking`/`verified`/`disputed`)과 게시 상태는 그대로 두고, 누락·오류 검증 기능도 그대로 씁니다. 값이 없거나 사실이 확인되지 않은 곳(빈 칸, 「좌우 배치 미확인」 등)은 「미등록」/「미확인」으로 적습니다 — 모르는 사실을 수록 완료로 적지 않습니다.
 
 ## 기술
 - HTML5 · CSS3 · Vanilla JavaScript(ES Modules) · JSON · SVG만 사용합니다.

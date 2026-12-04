@@ -2,6 +2,7 @@
 import { getGuide, getAllUnits, getSourcesMap, getSeriesList, qs, isSafeId } from '../core/data.js';
 import { t, label, LABELS } from '../core/i18n.js';
 import { renderShell, setMeta, esc, tx, evidence, sourceRefs, unregistered, loading, errorState, fetchErrorHint } from '../core/ui.js';
+import { setPageSeries } from '../core/status.js';
 import { buildScene, applyState, drawOverlay, clear } from '../core/scene.js';
 import { imageSlot, setupLightbox } from '../core/media.js';
 
@@ -27,6 +28,7 @@ try {
 }
 
 function render(g, units, sources, series) {
+  setPageSeries(g.series);
   const byId = new Map(units.map((u) => [u.id, u]));
   const subject = g.subject ? byId.get(g.subject) : null;
   const seriesMeta = series.find((s) => s.id === g.series);

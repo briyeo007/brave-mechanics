@@ -2,6 +2,7 @@
 // 관리자 페이지에서 게시한 문서가 Supabase에 있으면 그 내용을, 없으면 /data 폴더의 정적 JSON 파일을 읽습니다.
 // (경로는 모두 상대 경로라 GitHub Pages 하위 경로·Vercel 루트 어디서든 동작합니다.)
 import { remoteDoc } from './remote.js';
+import { setSeriesStatus } from './status.js';
 
 const cache = new Map();
 
@@ -25,6 +26,7 @@ export const getIndex = () => loadJSON('data/series.json');
 
 export async function getSeriesList() {
   const idx = await getIndex();
+  setSeriesStatus(idx.series);
   return [...idx.series].sort((a, b) => a.order - b.order);
 }
 

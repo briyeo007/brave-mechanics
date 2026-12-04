@@ -1,6 +1,6 @@
 import { loadJSON, getAllUnits, getSeriesList } from '../core/data.js';
 import { t, label, LABELS } from '../core/i18n.js';
-import { renderShell, setMeta, esc, tx, badgeBasis, badgeVerif, loading, fetchErrorHint } from '../core/ui.js';
+import { renderShell, setMeta, esc, tx, badgeBasis, badgeVerif, verifLegend, loading, fetchErrorHint } from '../core/ui.js';
 import { LICENSE_LABEL } from '../core/media.js';
 import { RIGHTS, VIDEO_KIND, watchUrl, normalizeVideos } from '../core/video.js';
 
@@ -67,7 +67,7 @@ try {
   <section class="container section">
     <header class="section-head"><p class="kicker mono">03 · VERIFICATION</p><h2>검증 상태</h2></header>
     <div class="legend-grid">
-      ${Object.keys(LABELS.verification).map((v) => `<div class="legend-item">${badgeVerif(v)}<p>${esc(LABELS.verificationDesc[v])}</p></div>`).join('')}
+      ${verifLegend()}
       <div class="legend-item"><span class="unreg">미등록</span><p>자료가 없어 비워 둔 항목. 임의로 채우지 않습니다.</p></div>
     </div>
   </section>
@@ -83,7 +83,7 @@ try {
         <li>이미지는 원작 애니메이션의 작중 장면과 공식 애니메이션 설정화만 게재합니다. 그 밖의 이미지는 쓰지 않습니다. 사용 권한이 확인되지 않으면 다른 이미지로 대체하지 않고 <span class="unreg">미등록</span>으로 둡니다.</li>
         <li>변형·합체 가이드는 애니메이션 설정(작중 서술)을 기준으로 부위를 배정합니다.</li>
         <li>영상과 음원은 내려받거나 저장하지 않고 YouTube 임베드로만 재생합니다. 권리자·제조사·레이블 공식 채널 영상을 우선하며, 사용자가 지정한 영상은 '권리 확인 안 됨'으로 표시합니다. 외부 재생이 막힌 영상은 YouTube로 연결만 합니다.</li>
-        <li>출처를 바탕으로 도감에 수록한 정보는 <span class="badge badge-v-checking">수록 완료</span>, 여러 자료로 대조가 끝난 정보는 <span class="badge badge-v-verified">확인됨</span>, 자료끼리 다른 정보는 <span class="badge badge-v-disputed">이견 있음</span>으로 표시합니다.</li>
+        <li>출처를 바탕으로 도감에 수록한 정보는 그 작품의 이미지 등록·검증이 끝났으면 <span class="badge badge-v-checking">수록 완료</span>, 아직 진행 중이면 <span class="badge badge-v-pending">확인중</span>, 여러 자료로 대조가 끝난 정보는 <span class="badge badge-v-verified">확인됨</span>, 자료끼리 다른 정보는 <span class="badge badge-v-disputed">이견 있음</span>으로 표시합니다.</li>
       </ul>
       <p class="muted small">수록 작품 ${series.length}개 · 등록 기체 ${units.length}기 · 등록 출처 ${sources.length}건 · 이미지 ${images.length}장 · 영상 ${new Set(videoRows.map((v) => v.id)).size}편</p>
     </div>

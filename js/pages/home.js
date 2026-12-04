@@ -1,6 +1,6 @@
 import { getSeriesList, getAllUnits, loadJSON } from '../core/data.js';
 import { t, LABELS } from '../core/i18n.js';
-import { renderShell, setMeta, esc, tx, unitCard, badgeBasis, badgeVerif, loading, fetchErrorHint } from '../core/ui.js';
+import { renderShell, setMeta, esc, tx, unitCard, badgeBasis, badgeVerif, verifLegend, loading, fetchErrorHint } from '../core/ui.js';
 
 renderShell('home');
 setMeta(null);
@@ -61,7 +61,7 @@ try {
           <span class="series-year mono">${esc(s.year)}</span>
           <strong class="series-title">${tx(s.title)}</strong>
           <span class="series-ja">${esc(s.title.ja)}</span>
-          <span class="series-state">${s.dataFile ? '<span class="tag tag-live">도감 공개</span>' : '<span class="tag tag-muted">준비 중</span>'}</span>
+          <span class="series-state">${s.dataFile ? '<span class="tag tag-live">도감 공개</span>' + badgeVerif('checking', s.id) : '<span class="tag tag-muted">준비 중</span>'}</span>
         </a>`
         )
         .join('')}
@@ -107,9 +107,7 @@ try {
       ${Object.keys(LABELS.basis)
         .map((b) => `<div class="legend-item">${badgeBasis(b)}<p>${esc(LABELS.basisDesc[b])}</p></div>`)
         .join('')}
-      ${Object.keys(LABELS.verification)
-        .map((v) => `<div class="legend-item">${badgeVerif(v)}<p>${esc(LABELS.verificationDesc[v])}</p></div>`)
-        .join('')}
+      ${verifLegend()}
     </div>
   </section>`;
 } catch (e) {

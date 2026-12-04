@@ -41,9 +41,11 @@ export const LABELS = {
   verification: { verified: '확인됨', checking: '수록 완료', disputed: '이견 있음' },
   verificationDesc: {
     verified: '복수 자료 또는 1차 자료로 대조가 끝난 정보',
-    checking: '출처를 바탕으로 도감에 수록한 정보',
+    checking: '이미지 등록·검증이 끝난 작품에서, 출처를 바탕으로 도감에 수록한 정보',
     disputed: '자료 간에 서로 다른 기술이 있는 정보'
   },
+  verificationPending: '확인중',
+  verificationPendingDesc: '이미지 등록·검증이 아직 진행 중인 작품의 정보. 출처를 바탕으로 수록했으며 계속 확인하고 있습니다',
   formKind: { vehicle: '비클', robot: '로봇', beast: '비스트', combined: '합체', jet: '제트', weapon: '무기', other: '기타' },
   guideKind: { transform: '변형', combine: '합체', separate: '분리' },
   movement: {

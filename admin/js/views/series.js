@@ -2,7 +2,7 @@
 // - 목록: 작품 카드, 순서 바꾸기(홈페이지 작품 순서)
 // - 편집: [기본 정보] [작품 소개·방영] [국내 방영판] [주제가] 탭. 저장·게시는 탭과 상관없이 한 번에 처리합니다.
 //   (data/series.json 의 작품 항목 + data/series/<작품>.json 의 overview + data/themes/<작품>.json)
-import { h, put, tKo, toast, ask, buildForm, evidenceFields, sourcesField, checkId, makeId, VERIF, DUB_LABEL, userError, add } from '../kit.js';
+import { h, put, tKo, toast, ask, buildForm, evidenceFields, sourcesField, checkId, makeId, VERIF, IMAGE_STATUS, DUB_LABEL, userError, add } from '../kit.js';
 import { getDoc, saveDoc, publish, seriesPath, themesPath, imagesPath } from '../store.js';
 import { collectionPage, actionBar, statusBadge, openPreview } from '../page.js';
 import { loadImages } from '../media.js';
@@ -77,7 +77,7 @@ export default async function (view, params, { go }) {
     },
     arrayOf: (d) => (d.series ||= []),
     onReorder: (items) => items.forEach((x, i) => (x.order = i + 1)),
-    cardOf: (s) => ({ title: tKo(s.title), sub: [s.title?.ja, s.year].filter(Boolean).join(' · '), tags: [`${s.order}번째`, STATUS[s.status]?.replace(/ \(.*\)/, '')], img: thumbs.get(s.id), placeholder: String(s.order ?? '') }),
+    cardOf: (s) => ({ title: tKo(s.title), sub: [s.title?.ja, s.year].filter(Boolean).join(' · '), tags: [`${s.order}번째`, STATUS[s.status]?.replace(/ \(.*\)/, ''), s.imageStatus === 'complete' ? '수록 완료' : '확인중'], img: thumbs.get(s.id), placeholder: String(s.order ?? '') }),
     searchText: (s) => `${s.id} ${s.title?.ko} ${s.title?.ja} ${s.title?.en}`,
     listNote: '「순서 바꾸기」로 홈페이지 작품 목록 순서를 바꿉니다. 작품을 누르면 소개·방영 정보·국내 방영판·주제가를 고칠 수 있습니다.',
     fields: () => [],
@@ -105,6 +105,7 @@ async function seriesEditor(view, params, go) {
     { k: 'period', label: '방영 기간', type: 'text', placeholder: '예: 1992-02-08 ~ 1993-01-23' },
     { k: 'franchise', label: '시리즈', type: 'select', options: franchises },
     { k: 'status', label: '공개 상태', type: 'select', options: STATUS },
+    { k: 'imageStatus', label: '이미지 등록 상태', type: 'select', options: IMAGE_STATUS, empty: '확인중 — 이미지 등록·검증 진행 중 (기본)', hint: '이 작품의 로봇·인물 이미지 등록과 검증을 모두 마쳤을 때만 「수록 완료」로 바꾸세요. 홈페이지에서 이 작품 정보의 상태 표시가 「확인중」에서 「수록 완료」로 바뀝니다.' },
     { k: 'verification', label: '확인 상태', type: 'select', options: VERIF },
     sourcesField()
   ], item, ctx);

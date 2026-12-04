@@ -1,6 +1,7 @@
 // 공용 UI 조각: 헤더/푸터, 배지, 카드, 출처 목록 등
 import { t, label, LABELS } from './i18n.js';
 import { isUsable, isUserDesignated, LICENSE_LABEL } from './media.js';
+import { isSeriesComplete } from './status.js';
 
 export function esc(s) {
   return String(s ?? '')
@@ -95,10 +96,31 @@ export function badgeBasis(b) {
   return `<span class="badge badge-b-${esc(b)}" title="${esc(LABELS.basisDesc[b] || '')}">${esc(label('basis', b))}</span>`;
 }
 
-export function badgeVerif(v) {
-  if (!v) return '';
-  return `<span class="badge badge-v-${esc(v)}" title="${esc(LABELS.verificationDesc[v] || '')}">${esc(label('verification', v))}</span>`;
+// checking 은 작품의 이미지 등록 상태에 따라 「수록 완료」/「확인중」(js/core/status.js).
+// series: 작품 ID(생략하면 지금 페이지의 작품). 'complete' / 'pending' 을 직접 줄 수도 있습니다(안내 범례).
+const checkingDone = (series) => (series === 'complete' ? true : series === 'pending' ? false : isSeriesComplete(series || undefined));
+export function verifLabel(v, series) {
+  if (v === 'checking' && !checkingDone(series)) return LABELS.verificationPending;
+  return label('verification', v);
 }
+export function badgeVerif(v, series) {
+  if (!v) return '';
+  const pending = v === 'checking' && !checkingDone(series);
+  const cls = pending ? 'pending' : v;
+  const desc = pending ? LABELS.verificationPendingDesc : LABELS.verificationDesc[v] || '';
+  return `<span class="badge badge-v-${esc(cls)}" title="${esc(desc)}">${esc(verifLabel(v, series))}</span>`;
+}
+
+// 안내 범례: 수록 완료 · 확인중 · 확인됨 · 이견 있음
+export const verifLegend = () =>
+  [
+    [badgeVerif('checking', 'complete'), LABELS.verificationDesc.checking],
+    [badgeVerif('checking', 'pending'), LABELS.verificationPendingDesc],
+    [badgeVerif('verified'), LABELS.verificationDesc.verified],
+    [badgeVerif('disputed'), LABELS.verificationDesc.disputed]
+  ]
+    .map(([b, d]) => `<div class="legend-item">${b}<p>${esc(d)}</p></div>`)
+    .join('');
 
 export const evidence = (o) =>
   o ? `<span class="evidence">${badgeBasis(o.basis)}${badgeVerif(o.verification)}</span>` : '';
@@ -163,7 +185,7 @@ export function unitCard(unit, seriesTitle, info = null) {
         <p class="card-sub">${esc(unit.name?.ja || '')}${unit.name?.en ? ` · ${esc(unit.name.en)}` : ''}</p>
         ${info && (info.team || info.family) ? `<p class="card-team">${[info.team, info.family].filter(Boolean).map(esc).join(' · ')}</p>` : ''}
         ${seriesTitle ? `<p class="card-series">${esc(seriesTitle)}</p>` : ''}
-        <div class="card-foot">${info?.members ? `<span class="tag tag-count mono">구성원 ${info.members}</span>` : ''}${badgeVerif(unit.verification)}</div>
+        <div class="card-foot">${info?.members ? `<span class="tag tag-count mono">구성원 ${info.members}</span>` : ''}${badgeVerif(unit.verification, unit.series)}</div>
       </div>
     </a>
   </article>`;

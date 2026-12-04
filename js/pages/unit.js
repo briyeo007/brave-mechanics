@@ -4,7 +4,8 @@
 // 그 로봇에 해당하지 않는 항목은 비워 두지 않고 숨깁니다(예: 개별 로봇의 합체 구성원, 지원 메카의 영상).
 import { getSeriesList, getSeries, getAllUnits, getAllCharacters, getSourcesMap, loadJSON, qs, isSafeId, getFamiliesMap } from '../core/data.js';
 import { t, label, LABELS } from '../core/i18n.js';
-import { renderShell, setMeta, esc, tx, emblem, evidence, sideTag, specTable, sourceRefs, unregistered, loading, errorState, fetchErrorHint } from '../core/ui.js';
+import { renderShell, setMeta, esc, tx, emblem, evidence, sideTag, specTable, sourceRefs, unregistered, loading, errorState, fetchErrorHint, verifLabel } from '../core/ui.js';
+import { setPageSeries } from '../core/status.js';
 import { imageSlot, isUsable, setupLightbox, galleryGrid } from '../core/media.js';
 import { getVideoIndex, videoLinkCard, setupVideos } from '../core/video.js';
 import { videoTypeLabel, dubLabel, isDesignated } from '../core/videotypes.js';
@@ -27,6 +28,7 @@ try {
   const L = buildLineage(units, famMap);
   const byId = L.byId;
   const charById = new Map(chars.map((c) => [c.id, c]));
+  setPageSeries(unit.series);
   const seriesMeta = series.find((s) => s.id === unit.series);
   const seriesDetail = (await getSeries(unit.series))?.detail;
   const releases = seriesDetail?.overview?.koreanReleases || [];
@@ -213,7 +215,7 @@ try {
       : `<p class="video-none">${unregistered('영상 미등록')}</p>`, '원작 애니메이션의 변형·합체·무기·필살기 장면을 모은 YouTube 영상입니다. 누르면 YouTube 새 탭에서 열립니다(시작 시각이 있으면 그 위치부터).') : ''}
 
   ${sec('sources', 'I · REFERENCES', '이미지 및 정보 출처', `${sourceRefs(unit.sources, sources)}
-    <p class="muted small">별도 배지가 없는 항목은 이 기체 전체의 근거(${esc(label('basis', unit.basis))}) · 검증 상태(${esc(label('verification', unit.verification))})를 따릅니다. 이미지는 원작 애니메이션 중 사용 권한이 확인된 것만 싣습니다.</p>`)}`;
+    <p class="muted small">별도 배지가 없는 항목은 이 기체 전체의 근거(${esc(label('basis', unit.basis))}) · 검증 상태(${esc(verifLabel(unit.verification, unit.series))})를 따릅니다. 이미지는 원작 애니메이션 중 사용 권한이 확인된 것만 싣습니다.</p>`)}`;
 
   if (structureGuide) {
     const svg = root.querySelector('#combo-svg');

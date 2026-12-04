@@ -62,7 +62,8 @@
       ],
       "dataFile": "data/series/fighbird.json",
       "themesFile": "data/themes/fighbird.json",
-      "imagesFile": "data/images/fighbird.json"
+      "imagesFile": "data/images/fighbird.json",
+      "imageStatus": "complete"
     },
     {
       "id": "dagarn",
@@ -85,7 +86,8 @@
       ],
       "dataFile": "data/series/dagarn.json",
       "themesFile": "data/themes/dagarn.json",
-      "imagesFile": "data/images/dagarn.json"
+      "imagesFile": "data/images/dagarn.json",
+      "imageStatus": "complete"
     },
     {
       "id": "might-gaine",

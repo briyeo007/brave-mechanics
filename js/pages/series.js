@@ -1,4 +1,5 @@
 import { getSeriesList, getSeries, getSourcesMap, loadJSON, qs } from '../core/data.js';
+import { setPageSeries } from '../core/status.js';
 import { t, label, LABELS } from '../core/i18n.js';
 import {
   renderShell, setMeta, esc, tx, unitCard, evidence, sideTag, roleTag, badgeVerif,
@@ -62,6 +63,7 @@ async function renderList() {
 }
 
 async function renderDetail(seriesId) {
+  setPageSeries(seriesId);
   const res = await getSeries(seriesId);
   if (!res) return errorState(root, '작품을 찾을 수 없습니다.', { href: 'series.html', label: '작품 목록으로' });
   const { meta, detail } = res;
