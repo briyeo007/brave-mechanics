@@ -74,7 +74,7 @@ const V = {
   lgx: { id: 'l1x-TbE_sVY', title: 'Legendary Da-Garn GX [4K Blu-Ray]', channel: GDGX, seconds: 141, lang: 'ja', dub: 'ja', url: 'https://www.youtube.com/watch?v=l1x-TbE_sVY&list=PLsfaeAwWWZ4DIsQyzXyQeKyidgZDddpDS&index=5', desc: GD_DAGARN },
   lb: { id: 'z_A25_6_5_k', title: 'Land Bison [4K Blu-Ray]', channel: GDGX, seconds: 107, lang: 'ja', dub: 'ja', url: 'https://www.youtube.com/watch?v=z_A25_6_5_k', desc: GD_DAGARN },
   sp: { id: 'IB5focwjm14', title: 'Sky + Pegasus Saber [4K Blu-Ray]', channel: GDGX, seconds: 209, lang: 'ja', dub: 'ja', url: 'https://www.youtube.com/watch?v=IB5focwjm14&t=5s', desc: GD_DAGARN + '. 설명란 시각표: 00:00 Sky Saber · 01:23 Pegasus Saber' },
-  psk: { id: 'LxbnTY_H1as', title: '🐴🪽🤖4️⃣#페가수스세이버 #페가서스세이버 #페가수스 #세이버 #Pegasussaber #Pegasus #Saber 😍😍😍😍😍', channel: '조타Toy', seconds: 46, lang: 'ko', dub: 'video', url: 'https://www.youtube.com/watch?v=LxbnTY_H1as', desc: '한국어 비디오판 페가서스 세이버 합체 장면(채널 이름과 달리 완구가 아닌 애니메이션 화면임을 스토리보드로 확인)' },
+  psk: { id: 'LxbnTY_H1as', title: '🐴🪽🤖4️⃣#페가수스세이버 #페가서스세이버 #페가수스 #세이버 #Pegasussaber #Pegasus #Saber 😍😍😍😍😍', channel: '조타Toy', seconds: 46, lang: 'ko', dub: 'video', url: 'https://www.youtube.com/watch?v=LxbnTY_H1as', desc: '한국어 비디오판 페가서스 세이버 합체 장면(원작 애니메이션 화면임을 스토리보드로 확인)' },
   sc: { id: 'PqJsswKLC60', title: 'Seven Changer + Red Geist [4K Blu-Ray]', channel: GDGX, seconds: 489, lang: 'ja', dub: 'ja', url: 'https://www.youtube.com/watch?v=PqJsswKLC60', desc: GD_DAGARN + '. 설명란 시각표: 00:00 7 Changer · 03:40 Red Geist' }
 };
 

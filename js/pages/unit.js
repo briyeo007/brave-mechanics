@@ -78,7 +78,6 @@ try {
     ['weapons', '무기·필살기', weapons.length],
     ['guides', '단계별 가이드', guides.length],
     ['visual', '이미지', photos.length],
-    ['toy', '애니 vs 완구', unit.toyDiff?.length],
     ['videos', `영상 <span class="count">${unitVideos.length}</span>`, showVideos],
     ['sources', '출처', true]
   ].filter((x) => x[2]);
@@ -101,7 +100,7 @@ try {
     });
     const meta = [L.typeLabels(c).join(' · '), c.combineName ? `${t(c.combineName)}` : '', `합체 단계 ${L.stageOf(c)}`, `구성원 ${L.memberCountOf(c)}`, c.directCombine ? '중간 형태를 거치지 않는 직접 합체도 있음' : ''].filter(Boolean).join(' · ');
     return `<div class="lineage-row${c.id === unit.id ? ' is-current' : ''}">
-      ${parts.length ? parts.join('<span class="lin-op" aria-label="더하기">+</span>') : `<span class="muted small">구성 메카 ${unregistered('확인 중')}</span>`}
+      ${parts.length ? parts.join('<span class="lin-op" aria-label="더하기">+</span>') : `<span class="muted small">구성 메카 ${unregistered('미등록')}</span>`}
       <span class="lin-op arrow" aria-label="합체하면">→</span>${node(c, { cls: 'is-result' })}
       <p class="lin-meta">${esc(meta)}</p>
     </div>`;
@@ -179,7 +178,7 @@ try {
     ${unit.transformNote ? `<p class="note"><strong>변형 구조</strong> · ${tx(unit.transformNote)}</p>` : ''}`) : ''}
 
   ${showMembers ? sec('members', 'C · MEMBERS', '합체 구성원', `
-    ${members.length ? chips(members.map((m) => ({ u: byId.get(m.unit), m })), ({ m }) => `${MEMBER_ROLES[roleOf(m)]}${m.slot ? ` · ${t(m.slot)}` : ''}`) : `<p>구성 메카 ${unregistered('확인 중')}</p>`}
+    ${members.length ? chips(members.map((m) => ({ u: byId.get(m.unit), m })), ({ m }) => `${MEMBER_ROLES[roleOf(m)]}${m.slot ? ` · ${t(m.slot)}` : ''}`) : `<p>구성 메카 ${unregistered('미등록')}</p>`}
     ${structureGuide ? `<div class="panel combo-map">
         <h3 class="h-sub">담당 부위 색상 도면</h3>
         <div class="blueprint-frame combo-frame"><svg id="combo-svg" role="img" aria-label="${tx(unit.name)} 담당 부위 색상 도면"></svg></div>
@@ -209,20 +208,11 @@ try {
 
   ${photos.length ? sec('visual', 'G · IMAGES', '이미지', galleryGrid(photos, { group: 'unit' }), '원작 애니메이션의 작중 장면·공식 설정화 중 사용 권한이 확인된 것만 게시합니다.') : ''}
 
-  ${unit.toyDiff?.length ? sec('toy', 'H · ANIME vs TOY', '애니메이션과 완구의 구조 비교', unit.toyDiff.map((d) => `
-      <article class="panel toy-row">
-        <header class="toy-head"><h3>${tx(d.aspect)}</h3>${evidence({ basis: d.basis, verification: d.verification || unit.verification })}</header>
-        <div class="toy-grid">
-          <div class="toy-col anime"><p class="kicker mono">ANIME · 애니메이션</p><p>${tx(d.anime) || unregistered()}</p></div>
-          <div class="toy-col toy"><p class="kicker mono">TOY · 완구</p><p>${tx(d.toy) || unregistered()}</p></div>
-        </div>
-      </article>`).join('') + (unit.toyNote ? `<p class="note"><strong>완구 메모</strong> · ${tx(unit.toyNote)}</p>` : ''), '애니메이션 설정을 우선하며, 완구 구조는 별도로 구분해 표시합니다.') : ''}
-
-  ${showVideos ? sec('videos', 'I · ANIME SCENES', '변형·합체 및 필살기 영상', unitVideos.length
+  ${showVideos ? sec('videos', 'H · ANIME SCENES', '변형·합체 및 필살기 영상', unitVideos.length
       ? `<div class="video-grid">${unitVideos.map((v) => `<div class="video-item"><div class="card-tags"><span class="tag">${esc(videoTypeLabel(v))}</span>${dubLabel(v) ? `<span class="tag tag-muted">${esc(dubLabel(v))}</span>` : ''}${isDesignated(v) ? '<span class="tag tag-muted">사용자 지정</span>' : ''}${v.start ? `<span class="tag tag-muted mono">${Math.floor(v.start / 60)}:${String(v.start % 60).padStart(2, '0')}부터</span>` : ''}</div>${videoLinkCard(v)}</div>`).join('')}</div>`
       : `<p class="video-none">${unregistered('영상 미등록')}</p>`, '원작 애니메이션의 변형·합체·무기·필살기 장면을 모은 YouTube 영상입니다. 누르면 YouTube 새 탭에서 열립니다(시작 시각이 있으면 그 위치부터).') : ''}
 
-  ${sec('sources', 'J · REFERENCES', '이미지 및 정보 출처', `${sourceRefs(unit.sources, sources)}
+  ${sec('sources', 'I · REFERENCES', '이미지 및 정보 출처', `${sourceRefs(unit.sources, sources)}
     <p class="muted small">별도 배지가 없는 항목은 이 기체 전체의 근거(${esc(label('basis', unit.basis))}) · 검증 상태(${esc(label('verification', unit.verification))})를 따릅니다. 이미지는 원작 애니메이션 중 사용 권한이 확인된 것만 싣습니다.</p>`)}`;
 
   if (structureGuide) {
@@ -239,7 +229,7 @@ try {
         (w) => `<li class="${w.finisher ? 'is-finisher' : ''}">
         ${isUsable(w.image) ? imageSlot(w.image, { label: t(w.name), ratio: '1 / 1', size: 'thumb' }) : ''}
         <div>
-          <div class="weapon-name"><strong>${tx(w.name)}</strong>${w.name.ja ? `<span lang="ja" class="muted">${esc(w.name.ja)}</span>` : ''}${w.toyOnly ? '<span class="tag tag-muted">완구 오리지널</span>' : ''}</div>
+          <div class="weapon-name"><strong>${tx(w.name)}</strong>${w.name.ja ? `<span lang="ja" class="muted">${esc(w.name.ja)}</span>` : ''}</div>
           ${w.dubNames ? `<p class="small dub-line">${Object.entries(w.dubNames).map(([k, v]) => `<span class="dub"><small>${esc(t(releases.find((r) => r.version === k)?.label) || k)}</small> ${tx(v)}</span>`).join('')}</p>` : ''}
           ${w.desc ? `<p>${tx(w.desc)}</p>` : ''}
           ${w.related?.length ? `<p class="small">연계 · ${w.related.map((r) => (byId.has(r) ? `<a href="unit.html?id=${encodeURIComponent(r)}">${tx(byId.get(r).name)}</a>` : esc(r))).join(', ')}</p>` : ''}

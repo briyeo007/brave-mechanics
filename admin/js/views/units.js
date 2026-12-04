@@ -85,7 +85,6 @@ export function unitFields(ctx, isNew, doc = null, selfId = '') {
         { k: 'dubNames', label: '방영판별 이름', type: 'dub' },
         { k: 'desc', label: '설명', type: 'i18nText', langs: ['ko'], rows: 3 },
         { k: 'finisher', label: '필살기입니다', type: 'bool' },
-        { k: 'toyOnly', label: '완구에만 있는 무기입니다', type: 'bool' },
         { k: 'related', label: '함께 쓰는 로봇', type: 'refs', options: units, addLabel: '+ 로봇 고르기' },
         { k: 'note', label: '메모', type: 'i18n', langs: ['ko'] }
       ]
@@ -107,19 +106,6 @@ export function unitFields(ctx, isNew, doc = null, selfId = '') {
     },
     { k: 'combineNote', label: '합체 설명', type: 'i18nText', langs: ['ko'] },
     { k: 'separationNote', label: '분리 설명', type: 'i18nText', langs: ['ko'] },
-    { section: '애니메이션 vs 완구 비교', collapsed: true },
-    {
-      k: 'toyDiff', label: '비교 항목 (완구 구조는 여기에만 적습니다)', type: 'objlist', addLabel: '+ 비교 항목 추가', newTitle: '새 비교 항목',
-      summary: (d) => tKo(d.aspect),
-      fields: [
-        { k: 'aspect', label: '비교할 점', type: 'i18n', langs: ['ko'] },
-        { k: 'anime', label: '애니메이션에서는', type: 'i18nText', langs: ['ko'], rows: 2 },
-        { k: 'toy', label: '완구에서는', type: 'i18nText', langs: ['ko'], rows: 2 },
-        ...evidenceFields(),
-        sourcesField()
-      ]
-    },
-    { k: 'toyNote', label: '완구 메모', type: 'i18nText', langs: ['ko'] },
     { section: '연결', collapsed: true },
     { k: 'guides', label: '변형·합체 가이드', type: 'refs', options: ctx.guideOptions || [], addLabel: '+ 가이드 고르기' },
     { k: 'related', label: '관련 로봇', type: 'refs', options: units, addLabel: '+ 로봇 고르기' },

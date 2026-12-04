@@ -1,17 +1,17 @@
 // 로봇 편집 화면의 「변형·합체 및 필살기 영상」 칸 (data/videos.json 등록부)
 // - YouTube 주소만 붙여 넣으면 제목·채널을 읽어 채웁니다. 미리보기·정보 고치기·순서·삭제를 이 자리에서 합니다.
-// - 원작 애니메이션 장면(변형·합체·무기·필살기)만 등록합니다. 완구·프라모델·피규어·게임·팬메이드 영상은 넣지 않습니다.
+// - 원작 애니메이션 장면(변형·합체·무기·필살기·전투)만 등록합니다.
 // - 고치거나 지울 때 그 항목의 다른 필드는 그대로 둡니다(데이터 보존). 지운 영상은 등록부의 removed 에 기록합니다.
 import { h, put, toast, ask, busy, userError, tKo, today } from './kit.js';
 import { getDoc, saveDoc, seriesPath } from './store.js';
 import { buildLineage } from '../../js/core/lineage.js';
-import { VIDEO_TYPES, VIDEO_DUBS, videoTypeLabel, dubLabel } from '../../js/core/videotypes.js';
+import { VIDEO_TYPES, VIDEO_DUBS, SITE_VIDEO_KINDS, videoTypeLabel, dubLabel } from '../../js/core/videotypes.js';
 import { parseYouTube, oembed, watchUrl, thumbUrl } from './youtube.js';
 
 export const VIDEOS_PATH = 'data/videos.json';
 export const UNIT_KIND = 'anime';
-/** 예전 로봇 영상 분류. 화면에는 「변형·합체 및 필살기」로 묶어 보여 주고, 완구(toy)는 홈페이지에 나오지 않습니다. */
-export const LEGACY_KIND = { transform: '변형 장면', combine: '합체 장면', finisher: '필살기 장면', final: '최종 합체', toy: '완구 변형·합체' };
+/** 예전 로봇 영상 분류. 화면에는 「변형·합체 및 필살기」로 묶어 보여 줍니다. */
+export const LEGACY_KIND = { transform: '변형 장면', combine: '합체 장면', finisher: '필살기 장면', final: '최종 합체' };
 const SCENE = new Set([UNIT_KIND, 'transform', 'combine', 'finisher', 'final']);
 const LANG = { ko: '한국어', ja: '일본어', und: '언어 미확인' };
 const DUBS = { '': '판 미확인 / 해당 없음', ...VIDEO_DUBS };
@@ -70,7 +70,7 @@ function videoDialog(v, { title, name, isNew }) {
           h('div', { class: 'img-meta' },
             isNew ? h('div', { class: 'warn-box' },
               h('strong', {}, '원작 애니메이션 장면만 등록해 주세요'),
-              h('p', {}, '변형·합체·무기·필살기 장면을 모은 영상이면 개인 채널 영상도 됩니다. 완구·프라모델·피규어·게임·팬메이드(3D·AI 포함) 영상, 화면에 무늬를 덧씌운 영상은 넣지 않습니다.'),
+              h('p', {}, '변형·합체·무기·필살기·전투 장면을 모은 원작 애니메이션 영상이면 개인 채널 영상도 됩니다. 원작 화면이 아닌 영상(3D·AI 포함), 화면에 무늬를 덧씌운 영상은 넣지 않습니다.'),
               h('label', { class: 'check' }, chkAnime, h('span', {}, '실제 원작 애니메이션 장면입니다.')),
               h('label', { class: 'check' }, chkMatch, h('span', {}, `「${name}」이(가) 실제로 나오는 영상입니다.`))) : null,
             row('영상 제목', tIn),
@@ -158,7 +158,7 @@ export async function bulkLinkDialog({ seriesId, video, linked = [], preselect =
         h('a', { class: 'yt-preview', href: watchUrl(video.id), target: '_blank', rel: 'noopener noreferrer' }, h('img', { src: thumbUrl(video.id), alt: '' }), h('span', { class: 'yt-play', 'aria-hidden': 'true' }, '▶'), h('span', { class: 'yt-cap' }, (video.title || video.id) + ' ↗')),
         h('p', { class: 'fld-hint' }, '영상에 실제로 나오는 합체 형태를 모두 고르세요. 시작 시각은 영상을 보고 확인한 경우에만 적습니다(비우면 처음부터).'),
         needChecks ? h('div', { class: 'warn-box' },
-          h('label', { class: 'check' }, chkAnime, h('span', {}, '실제 원작 애니메이션 장면입니다(완구·게임·팬메이드 아님).')),
+          h('label', { class: 'check' }, chkAnime, h('span', {}, '실제 원작 애니메이션 장면입니다.')),
           h('label', { class: 'check' }, chkMatch, h('span', {}, '고른 로봇들이 이 영상에 실제로 나옵니다.'))) : null,
         needChecks ? h('div', { class: 'bulk-opts' }, fld('영상 유형', vtypeIn), fld('영상 언어', langIn), fld('더빙 구분', dubIn),
           h('label', { class: 'check' }, protectIn, h('span', {}, '사용자가 직접 지정한 영상으로 보호'))) : null,
@@ -187,7 +187,7 @@ export async function bulkLinkDialog({ seriesId, video, linked = [], preselect =
 export function addToUnits(d, seriesId, base, picks) {
   let n = 0;
   for (const { unit, start } of picks) {
-    if (d.videos.some((x) => x.id === base.id && isUnitOf(x, unit) && x.kind !== 'toy')) continue;
+    if (d.videos.some((x) => x.id === base.id && isUnitOf(x, unit) && SCENE.has(x.kind))) continue;
     const v = { id: base.id, series: seriesId, target: { type: 'unit', unit }, kind: UNIT_KIND, lang: base.lang || 'ko', title: base.title, channel: base.channel, rights: base.rights || 'unofficial', verifiedAt: today() };
     if (base.available) { v.available = base.available; v.availableCheckedAt = today(); }
     if (base.seconds) v.seconds = base.seconds;
@@ -241,7 +241,6 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
       if (me) shown = me.showVideos === false ? false : L.showVideos(me) || all.some((v) => v.rights === 'user_designated');
     } catch { /* 문서를 못 읽으면 안내만 생략 */ }
     const mine = all.filter((v) => SCENE.has(v.kind));
-    const toys = all.filter((v) => v.kind === 'toy');
 
     const urlIn = h('input', { type: 'url', inputmode: 'url', class: 'input', placeholder: 'YouTube 주소를 붙여 넣으세요', 'aria-label': `${name} 영상 YouTube 주소` });
     const addBtn = h('button', { type: 'button', class: 'btn btn-primary' }, '▶ 영상 추가');
@@ -275,11 +274,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
         shown ? null : h('div', { class: 'warn-box' }, h('strong', {}, '지금은 홈페이지에 영상 영역이 보이지 않습니다'), h('p', {}, '개별 로봇·합체 구성 메카·지원 메카는 영상 영역을 자동으로 숨깁니다. 보여 주려면 위쪽 「분류·합체 계열」의 「영상 영역」을 「항상 보이기」로 바꾸고 저장하세요.')),
         h('div', { class: 'row' }, urlIn, addBtn, bulkBtn),
         h('p', { class: 'fld-hint' }, '한 영상에 여러 합체 형태가 나오면 「여러 로봇에 한 번에 등록」으로 로봇을 모두 고르고 로봇마다 시작 시각을 적을 수 있습니다.')),
-      mine.length ? h('ol', { class: 'vid-list' }, mine.map(item)) : h('p', { class: 'muted' }, '등록된 영상이 없습니다. 홈페이지에는 「영상 미등록」으로 표시됩니다.'),
-      toys.length ? h('div', { class: 'warn-box' },
-        h('strong', {}, `완구 영상 ${toys.length}편이 연결돼 있습니다`),
-        h('p', {}, '새 기준에서는 완구 영상을 홈페이지에 보여 주지 않습니다. 아래 버튼을 누르면 영상 기록(삭제 기록)으로 옮겨 내용은 보존합니다.'),
-        (() => { const b = h('button', { type: 'button', class: 'btn btn-sm' }, '완구 영상을 기록으로 옮기기'); b.addEventListener('click', () => busy(b, archiveToys)); return b; })()) : null);
+      mine.length ? h('ol', { class: 'vid-list' }, mine.map(item)) : h('p', { class: 'muted' }, '등록된 영상이 없습니다. 홈페이지에는 「영상 미등록」으로 표시됩니다.'));
 
     const run = () => busy(addBtn, () => addVideo(urlIn.value));
     addBtn.addEventListener('click', run);
@@ -300,7 +295,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
     const p = parseYouTube(input);
     if (!p) throw userError('YouTube 주소를 확인해 주세요. 영상 주소에서 영상 번호를 찾지 못했습니다.');
     const cur = await getDoc(VIDEOS_PATH);
-    if ((cur.videos || []).some((x) => x.id === p.id && isUnitOf(x, unitId) && x.kind !== 'toy')) throw userError('이 로봇에 이미 등록된 영상입니다.');
+    if ((cur.videos || []).some((x) => x.id === p.id && isUnitOf(x, unitId) && SCENE.has(x.kind))) throw userError('이 로봇에 이미 등록된 영상입니다.');
     const info = await oembed(p.id);
     if (info.ok === false) throw userError('YouTube에서 이 영상을 찾지 못했습니다. 삭제·비공개되었거나 재생할 수 없는 영상은 등록하지 않습니다.');
     const base = { id: p.id, title: info.title || '', channel: info.channel, lang: 'ko', rights: 'unofficial' };
@@ -322,7 +317,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
     const info = await oembed(p.id);
     if (info.ok === false) throw userError('YouTube에서 이 영상을 찾지 못했습니다. 삭제·비공개되었거나 재생할 수 없는 영상은 등록하지 않습니다.');
     const cur = await getDoc(VIDEOS_PATH);
-    const linked = (cur.videos || []).filter((x) => x.id === p.id && x.target?.type === 'unit' && x.kind !== 'toy').map((x) => x.target.unit);
+    const linked = (cur.videos || []).filter((x) => x.id === p.id && x.target?.type === 'unit' && SCENE.has(x.kind)).map((x) => x.target.unit);
     const picks = await bulkLinkDialog({ seriesId, video: { id: p.id, title: info.title }, linked, preselect: [unitId] });
     if (!picks) return;
     let n = 0;
@@ -334,7 +329,7 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
   /** 이미 등록된 영상을 다른 로봇에도 연결 */
   async function linkMore(v) {
     const cur = await getDoc(VIDEOS_PATH);
-    const linked = (cur.videos || []).filter((x) => x.id === v.id && x.target?.type === 'unit' && x.kind !== 'toy').map((x) => x.target.unit);
+    const linked = (cur.videos || []).filter((x) => x.id === v.id && x.target?.type === 'unit' && SCENE.has(x.kind)).map((x) => x.target.unit);
     const picks = await bulkLinkDialog({ seriesId, video: v, linked, needChecks: false });
     if (!picks) return;
     let n = 0;
@@ -380,44 +375,29 @@ export function unitVideoPanel({ seriesId, unitId, name }) {
     await render();
   }
 
-  async function archiveToys() {
-    await update((d) => {
-      const toys = d.videos.filter((x) => isUnitOf(x, unitId) && x.kind === 'toy');
-      if (!toys.length) return false;
-      d.videos = d.videos.filter((x) => !toys.includes(x));
-      for (const x of toys) (d.removed ||= []).push({ id: x.id, date: today(), series: x.series, title: x.title, unit: unitId, reason: { ko: '로봇 영상 기준 변경(원작 애니메이션 장면만): 완구 영상 제외' }, entry: x });
-    }, `완구 영상 기록으로 옮김: ${name}`);
-    toast('완구 영상을 기록으로 옮겼습니다.');
-    await render();
-  }
-
   render().catch((e) => put(box, h('p', { class: 'notice' }, `영상 정보를 읽지 못했습니다: ${e.message}`)));
   return box;
 }
 
 /**
  * 영상 등록부 합치기 (고급 설정): Supabase 임시 저장본을 덮어쓰지 않고 새 기준에 맞춥니다.
- * - 로봇에 연결된 완구 영상 → removed(원래 항목은 entry 에 보존) · 예전 로봇 영상 분류 → anime
+ * - 사이트에서 쓰지 않는 영상 종류(SITE_VIDEO_KINDS 밖)는 뺌 · 예전 로봇 영상 분류 → anime
  * - 저장소(정적 JSON)에만 있는 로봇 영상(anime)을 추가. 관리자가 지운 영상은 다시 넣지 않습니다.
  * - 다른 영상·주제가 영상과 각 항목의 키 순서는 그대로 둡니다.
- * @returns {{ toys: number, legacy: number, added: number }}
+ * @returns {{ dropped: number, legacy: number, added: number }}
  */
 export function mergeVideoRegistry(draft, stat) {
   const removed = (draft.removed ||= []);
   const out = [];
-  let toys = 0, legacy = 0, added = 0;
+  let dropped = 0, legacy = 0, added = 0;
   for (const v of draft.videos || []) {
-    if (v?.target?.type === 'unit' && v.kind === 'toy') {
-      removed.push({ id: v.id, date: today(), series: v.series, title: v.title, unit: v.target.unit, reason: { ko: '로봇 영상 기준 변경(원작 애니메이션 장면만 등록): 완구 영상 제외. 원래 항목은 entry 에 그대로 보존' }, entry: v });
-      toys++;
-      continue;
-    }
+    if (v?.kind && !SITE_VIDEO_KINDS.includes(v.kind)) { dropped++; continue; }
     if (v?.target?.type === 'unit' && LEGACY_KIND[v.kind]) { v.kind = UNIT_KIND; legacy++; }
     out.push(v);
   }
   const key = (v) => `${v.id}~${v.target?.unit || ''}`;
   const has = new Set(out.filter((v) => v?.target?.type === 'unit').map(key));
-  const gone = new Set(removed.filter((r) => r.unit && r.entry?.kind !== 'toy').map((r) => `${r.id}~${r.unit}`));
+  const gone = new Set(removed.filter((r) => r.unit).map((r) => `${r.id}~${r.unit}`));
   for (const v of stat.videos || []) {
     if (v?.target?.type !== 'unit' || v.kind !== UNIT_KIND || has.has(key(v)) || gone.has(key(v))) continue;
     out.push(JSON.parse(JSON.stringify(v)));
@@ -425,5 +405,5 @@ export function mergeVideoRegistry(draft, stat) {
     added++;
   }
   draft.videos = out;
-  return { toys, legacy, added };
+  return { dropped, legacy, added };
 }

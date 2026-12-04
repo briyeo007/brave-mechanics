@@ -57,7 +57,7 @@ async function renderList() {
         )
         .join('')}
     </ol>
-    <p class="muted small">방영 연도 중 출처가 연결되지 않은 값은 확인 중입니다.</p>
+    <p class="muted small">방영 연도 중 출처가 연결되지 않은 값은 미확인입니다.</p>
   </section>`;
 }
 
@@ -161,7 +161,6 @@ async function renderDetail(seriesId) {
           ${ov.facts?.length ? `<ul class="fact-list">${ov.facts.map((f) => `<li>${tx(f)}</li>`).join('')}</ul>` : ''}
           ${releaseTable(ov.koreanReleases)}
           ${detail.nameNote ? `<p class="note">${tx(detail.nameNote)}</p>` : ''}
-          ${ov.toyNotes?.length ? `<h2 class="h-sub">완구 관련 메모</h2><ul class="fact-list">${ov.toyNotes.map((f) => `<li>${tx(f)}</li>`).join('')}</ul>` : ''}
         </div>
         <aside class="panel">
           <h2 class="h-sub mono">DATA SHEET</h2>
@@ -272,7 +271,7 @@ function releaseTable(list) {
 function dubLine(x) {
   if (!x.dubNames || !releaseList.length) return '';
   const cells = releaseList
-    .map((r) => `<span class="dub"><small>${tx(r.label)}</small> ${x.dubNames[r.version] ? tx(x.dubNames[r.version]) : '<span class="unreg">확인 중</span>'}</span>`)
+    .map((r) => `<span class="dub"><small>${tx(r.label)}</small> ${x.dubNames[r.version] ? tx(x.dubNames[r.version]) : '<span class="unreg">미확인</span>'}</span>`)
     .join('');
   return `<p class="dub-line small">${cells}</p>`;
 }

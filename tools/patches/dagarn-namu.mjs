@@ -2,6 +2,7 @@
 // 실행: node tools/patches/dagarn-namu.mjs
 // 나무위키 본문은 복제하지 않고 사실만 정리했습니다. 여러 번 실행해도 결과가 같도록 작성했습니다.
 import fs from 'node:fs';
+import { cleanDoc } from '../../admin/js/anime-only.js';
 import { namuSource, upsertSources } from './namu-lib.mjs';
 
 const FILE = 'data/series/dagarn.json';
@@ -42,7 +43,6 @@ function addWeapons(u, list) {
       if (clean.desc) hit.desc = clean.desc;
       if (clean.dubNames) hit.dubNames = clean.dubNames;
       if (clean.finisher) hit.finisher = true;
-      if (clean.toyOnly) hit.toyOnly = true;
     } else u.weapons.push(clean);
   }
 }
@@ -87,12 +87,6 @@ ov.facts = [
   ko('행성마다 플래닛 에너지를 분출하는 「해방점」이 5곳 있으며, 작중에는 아프리카·티베트(빛의 동굴)·남미·호주(에어즈 록)·미도리가하마가 등장합니다.'),
   ko('「전설의 힘」은 생명들이 별을 사랑하는 마음에서 나오는 힘으로, 그레이트 다간 GX의 첫 합체 등에서 발동합니다.'),
   ko('오보스 군 간부마다 메카 스타일이 다릅니다: 레드론(군대풍 로봇), 데 붓쵸(생체 병기 장갑수), 레이디 핑키(여성형 킬러 돌), 비올레체(보석형 쥬얼 아머).')
-];
-ov.toyNotes = [
-  ko('국내에서는 손오공이 다간 X·가온·스카이 세이버·호크 세이버·랜드 바이슨·세븐 체인저 DX를 생산했습니다. 레드 가이스트와 GX 버스터 실물 크기 모형은 타카라판에 한글 스티커를 붙여 소량 판매되었습니다.'),
-  ko('1994~1996년 초판은 타카라 금형을 그대로 받아 생산해 어스 파이터에 「MADE IN JAPAN」 각인이 남아 스티커로 가렸습니다. 2004~2005년에 재판되었습니다.'),
-  ko('손오공 박스는 처음 KBS판 제목·로고를 썼고 SBS 방영 때 「SBS TV 방영」으로 바꾸었으며, 2000년대 재판에서는 SBS판 제목을 썼습니다.'),
-  ko('굿스마일 컴퍼니 THE합체 라인으로 다간 X(2020)·가온·세븐 체인저·페가서스 세이버·랜드 바이슨·레드 가이스트가 차례로 제품화되었습니다.')
 ];
 addSrc(ov, N('main', '개요 · 줄거리 · 특징 · 설정 · 해외 공개 · 모형화'));
 
@@ -199,7 +193,7 @@ addWeapons(U('da-garn'), [
 
 up('earth-fighter', {
   summary: ko('레드론 메카와의 전투로 추락한 지구방위군 신형 전투기에 오린의 빛이 깃든 다간의 서포트 메카. 실제 모델이 없는 가상 디자인입니다. 다간 X의 상반신이 됩니다.'),
-  transformNote: ko('전투기의 발칸포가 다간 X의 양팔(어스 발칸)이 됩니다. 완구에서는 기수를 뒤로 접고 수직 날개를 내린 뒤 뒤집으면 몸통 앞쪽이 됩니다(나무위키, 완구 기준).')
+  transformNote: ko('전투기의 발칸포가 다간 X의 양팔(어스 발칸)이 됩니다.')
 }, N('dagarn', '서포트 메카 › 어스 파이터'));
 setForm(U('earth-fighter'), 'vehicle', { specs: [sp('length', '전장', 25.0, 'm'), sp('weight', '중량', 19.2, 't'), sp('speed', '최대 비행 속도', 'M3.5', '')] });
 addWeapons(U('earth-fighter'), [{ name: { ko: '발칸포' }, desc: ko('4문 장비. 합체 후 어스 발칸이 됩니다.') }]);
@@ -233,7 +227,7 @@ addWeapons(U('da-garn-x'), [
   { name: { ko: '브레스트 프리징 어택' }, desc: ko('가슴 지구의에 모은 냉기를 던져 적을 얼립니다(15화 1회).') },
   { name: { ko: '트랙션 빔' }, desc: ko('모든 지구 용자가 쓰는 에너지 밧줄. 25화에서 갈라진 아프리카 대륙을 붙였습니다.'), dubNames: { video: ko('트랙션 광선') } },
   { name: { ko: '트리플 포메이션 어택' }, alias: ['포메이션 어택'], desc: ko('다간 X·스카이 세이버·랜드 바이슨이 고속 회전하며 적을 관통하는 합체 기술.'), finisher: true },
-  { name: { ko: '어스 플레어' }, desc: ko('어스 파이터 안에 넣은 양손에서 화염구를 쏘는 기술. 애니메이션에서는 쓰지 않았고 PS 게임 「브레이브 사가」에서 사용합니다.'), toyOnly: false, note: ko('게임 한정') }
+  { name: { ko: '어스 플레어' }, desc: ko('어스 파이터 안에 넣은 양손에서 화염구를 쏘는 기술. 애니메이션에서는 쓰지 않았고 PS 게임 「브레이브 사가」에서 사용합니다.'), note: ko('게임 한정') }
 ]);
 
 up('great-da-garn-gx', {
@@ -265,7 +259,7 @@ for (const f of U('ga-orn').forms) {
   if (f.kind === 'beast' || f.id === 'lion') f.specs = [...(f.specs || []).filter((s) => s.key === 'length'), sp('height', '전고', 14.5, 'm'), sp('speed', '주행 속도', 380.0, 'km/h')];
 }
 addWeapons(U('ga-orn'), [
-  { name: { ko: '가온 토마호크' }, desc: ko('양 어깨에 한 자루씩 수납한 손도끼. 베거나 부메랑처럼 던집니다. 구판 DX 완구에는 들어 있지 않았습니다.') },
+  { name: { ko: '가온 토마호크' }, desc: ko('양 어깨에 한 자루씩 수납한 손도끼. 베거나 부메랑처럼 던집니다.') },
   { name: { ko: 'G 발칸' }, desc: ko('오른쪽 다리에 장비한 연사형 총.'), dubNames: { video: ko('K 발칸'), kbs: ko('카온 발칸') } },
   { name: { ko: 'G 캐논' }, desc: ko('왼쪽 다리에 장비한, 가온 무장 중 가장 강한 에너지 병기.'), dubNames: { video: ko('K 캐논'), kbs: ko('카온 캐논') } },
   { name: { ko: 'G 버드' }, desc: ko('가슴의 G 버드 날개를 떼어 부메랑처럼 던집니다.') },
@@ -335,7 +329,6 @@ addWeapons(U('sky-saber'), [
   { name: { ko: '세이버 브레이커' }, desc: ko('이마의 프로펠러로 에너지를 확산시켜 다수를 공격.') },
   { name: { ko: '세이버 블래스터' }, desc: ko('팔의 제트 세이버 엔진에서 화염을 방사.') },
   { name: { ko: '세이버 로케터' }, alias: ['세이버 미사일'], desc: ko('다리에서 쏘는 미사일(15화).') },
-  { name: { ko: '세이버 랜스' }, toyOnly: true, desc: ko('제트 블레이드·점보 애로우·셔틀 랜서를 합친 창. 완구 오리지널로 작중에는 나오지 않습니다.') }
 ]);
 up('pegasus-saber', {
   summary: ko('스카이 세이버와 호크 세이버가 합체한 켄타우로스형 용자. 용자 시리즈에서 유일한 4족 보행 합체로, 인격은 호크 세이버가 맡습니다(KBS판은 점보 세이버). 19화 첫 등장, 본격 합체 장면은 23화.'),
@@ -357,7 +350,7 @@ const landersNote = ko('랜더즈(국내명 랜더 부대)는 육상 차량에 �
 up('big-lander', {
   summary: ko('호주 지하 동굴의 공룡 화석 밑에 잠들어 있던 용자의 돌이 대형 캐리어카(켄워스 W900)에 깃들었습니다. 랜더즈의 리더로, 카캐리어에 나머지 셋을 싣고 이동합니다.'),
   group: ko('랜더즈 (랜더 부대)'), note: landersNote,
-  transformNote: ko('랜드 바이슨에서 하체를 맡고 인격이 됩니다. 트레일러 문짝은 바이슨 실드가 됩니다. 구판 완구의 변형 과정은 G1 옵티머스와 거의 같습니다(나무위키, 완구 기준).')
+  transformNote: ko('랜드 바이슨에서 하체를 맡고 인격이 됩니다. 트레일러 문짝은 바이슨 실드가 됩니다.')
 }, N('big', '개요 · 특징 · 무장'), N('landers', '특징'));
 addWeapons(U('big-lander'), [
   { name: { ko: '스파이크 슛' }, alias: ['스파이크 슈트'], desc: ko('옆구리 바퀴에 가시를 펼쳐 던집니다.') },
@@ -374,7 +367,6 @@ up('turbo-lander', {
 addWeapons(U('turbo-lander'), [
   { name: { ko: '터보 디스차지' }, desc: ko('팔의 배기 파이프에서 내뿜는 연막.') },
   { name: { ko: '터보 런처' }, desc: ko('양 어깨 배기구를 앞으로 펼쳐 쏘는 기관총.') },
-  { name: { ko: '터보 라이플' }, toyOnly: true, desc: ko('전용 총. 완구에만 있고 작중 미사용.') }
 ]);
 up('mach-lander', {
   summary: ko('헨리 가문 문장의 용자의 돌에서 깨어나 노란 F1 경주차에 깃들었습니다. 최대 속도 610km/h. 험지 주행이 어려워 평소에는 대기합니다.'),
@@ -384,7 +376,6 @@ up('mach-lander', {
 addWeapons(U('mach-lander'), [
   { name: { ko: '윙 커터' }, desc: ko('허리 장갑을 부메랑처럼 던집니다.') },
   { name: { ko: '마하 스톰' }, desc: ko('흉부 아머의 포문에서 발사.') },
-  { name: { ko: '마하 샷' }, alias: ['마하 라이플'], toyOnly: true, desc: ko('전용 총. 완구에만 있고 작중 미사용.') }
 ]);
 up('drill-lander', {
   summary: ko('빅 랜더와 함께 호주 지하 동굴에 잠들어 있다가 드릴 채굴기에 깃들었습니다. 랜더즈 중 입이 가장 험하고, 땅을 파고 다니는 것이 취미입니다. 무한궤도라 바퀴 던지기 기술이 없습니다.'),
@@ -394,7 +385,6 @@ up('drill-lander', {
 addWeapons(U('drill-lander'), [
   { name: { ko: '드릴 캐논' }, desc: ko('어깨 장갑을 앞으로 펼쳐 쏘는 기관총.') },
   { name: { ko: '숄더 어택' }, desc: ko('양 어깨 드릴을 회전시키며 돌진.') },
-  { name: { ko: '드릴 라이저' }, toyOnly: true, desc: ko('전용 총. 완구에만 있고 작중 미사용.') }
 ]);
 up('land-bison', {
   summary: ko('빅 랜더(하체)·마하 랜더(허리)·터보 랜더(상체)·드릴 랜더(양팔)가 아래에서부터 차례로 합체한 대지의 용자. 지구 용자 중 가장 힘이 셉니다. 인격은 머리가 있는 터보 랜더가 아니라 빅 랜더입니다.'),
@@ -411,7 +401,6 @@ addWeapons(U('land-bison'), [
   { name: { ko: '로켓 펀치' }, desc: ko('드릴 랜더의 종아리인 팔뚝 전체를 발사(23·25화).') },
   { name: { ko: '트랙션 빔' }, desc: ko('드릴과 연결된 빔으로 발사.') },
   { name: { ko: '트리플 포메이션 어택' }, finisher: true, desc: ko('다간 X(GX)·스카이(페가서스) 세이버와의 합체 기술.') },
-  { name: { ko: '바이슨 엘리미네이터' }, toyOnly: true, desc: ko('터보 라이플·마하 샷·드릴 라이저를 합친 완구 오리지널 무장.') }
 ]);
 
 up('seven-changer', {
@@ -444,13 +433,12 @@ addWeapons(U('seven-changer'), [
 
 up('red-geist', {
   summary: ko('레드론의 두 번째 전용기(32화 첫 등장). 붉은 드래곤과 로봇으로 변형하며, 방패 레드 실드의 방어력이 특히 강합니다. 최종화에서 세븐 체인저와 함께 쓰러집니다.'),
-  toyNote: ko('구판 완구는 트랜스포머 데스자라스 금형을 색만 바꿔 출시했습니다. 다간 완구 중 유일하게 손오공 생산판이 없고, 타카라판에 한글 스티커를 붙여 소량 판매되었습니다.')
-}, N('redgeist', '개요 · 무장 · 모형화 · 정보상자'));
+}, N('redgeist', '개요 · 무장 · 정보상자'));
 setForm(U('red-geist'), 'robot', { kind: 'robot', name: ko('로봇 형태'), specs: [sp('height', '신장', 27.5, 'm'), sp('weight', '체중', 98.5, 't'), sp('flight', '최고 비행 속도', 'M7.9', ''), sp('speed', '주행 속도', 280.6, 'km/h'), sp('jump', '점프력', 650.5, 'm')] });
 setForm(U('red-geist'), 'dragon', { kind: 'beast', name: ko('드래곤 형태'), specs: [sp('height', '전고', 22.0, 'm'), sp('length', '전장', 35.8, 'm'), sp('speed', '최고 속도', 'M20', '')] });
 addWeapons(U('red-geist'), [
   { name: { ko: '레드 소드' }, desc: ko('실드에 수납한 검. 최종화에서 한 번 사용.') },
-  { name: { ko: '레드 라이플' }, desc: ko('연사력이 뛰어난 주력 화기. 완구 무기(데스자라스의 데스테러)에서 따왔습니다.') },
+  { name: { ko: '레드 라이플' }, desc: ko('연사력이 뛰어난 주력 화기.') },
   { name: { ko: '레드 실드' }, desc: ko('드래곤 꼬리가 변형한 방패. 끝의 포구 2개에서 빔을 쏩니다.') },
   { name: { ko: '레드 해머' }, desc: ko('머리 양옆의 발칸.') },
   { name: { ko: '레드 미사일' }, desc: ko('드래곤 모드에서는 입, 로봇 모드에서는 등에서 발사.') },
@@ -462,5 +450,6 @@ up('killer-doll', { dubNames: dub('암살인형', '공격로봇', null), summary
 up('jewel-armor', { summary: ko('비올레체가 쓰는 보석형 로봇의 총칭(머스탱 VX, 조인더 MF 등).') }, N('main', '설정 › 오보스 군 기체'));
 up('armored-beast', { summary: ko('데 붓쵸가 만드는, 기계와 생물의 중간 병기. 여자 이름을 붙여 「~짱」으로 부릅니다(조안나, 미저리, 마리 앙투아네트, 플로라 등).') }, N('main', '설정 › 오보스 군 기체'));
 
+cleanDoc('data/series/dagarn.json', d); // 원작 애니메이션 전용(2026-12-04)
 fs.writeFileSync(FILE, JSON.stringify(d, null, 2) + '\n');
 console.log('units', d.units.length, 'characters', d.characters.length);

@@ -101,7 +101,7 @@ try {
     <header class="section-head">
       <p class="kicker mono">04 · DATA POLICY</p>
       <h2>정보 표기 기준</h2>
-      <p class="muted">공식 설정·애니메이션 분석·완구 구조·자체 추정을 구분해 표시합니다.</p>
+      <p class="muted">공식 설정·애니메이션 분석·2차 자료·자체 추정을 구분해 표시합니다.</p>
     </header>
     <div class="legend-grid">
       ${Object.keys(LABELS.basis)

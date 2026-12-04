@@ -4,6 +4,7 @@
 //   onError로 받아 안내 문구와 「YouTube에서 보기」 버튼으로 바꿉니다.
 import { loadJSON } from './data.js';
 import { esc, tx } from './ui.js';
+import { SITE_VIDEO_KINDS } from './videotypes.js';
 
 const YT_ID = /^[A-Za-z0-9_-]{11}$/;
 
@@ -22,16 +23,16 @@ export const VIDEO_KIND = {
 
 // 로봇 영상은 「변형·합체 및 필살기」 한 가지로 통합했습니다(2026-12-02).
 // - 예전 분류(transform·combine·finisher·final)는 같은 항목으로 읽습니다.
-// - 완구 영상(toy)은 더 이상 보여 주지 않습니다(등록부의 removed 로 옮김). Supabase 문서를 아직 이전하지 않았어도 화면에서 빠집니다.
+// - 원작 애니메이션 전용(2026-12-04): 사이트에서 쓰는 영상 종류(SITE_VIDEO_KINDS)만 보여 줍니다. Supabase 문서에 다른 종류가 남아 있어도 화면에서 빠집니다.
 export const UNIT_SCENE_KIND = 'anime';
 const LEGACY_SCENE_KINDS = new Set(['transform', 'combine', 'finisher', 'final']);
-const HIDDEN_KINDS = new Set(['toy']);
+const SHOWN_KINDS = new Set(SITE_VIDEO_KINDS);
 export const isSceneKind = (k) => k === UNIT_SCENE_KIND || LEGACY_SCENE_KINDS.has(k);
 
-/** 등록부 항목 정리: 완구 영상은 빼고, 예전 로봇 영상 분류는 「변형·합체 및 필살기」로 맞춥니다. 원본은 바꾸지 않습니다. */
+/** 등록부 항목 정리: 사이트에서 쓰지 않는 영상 종류는 빼고, 예전 로봇 영상 분류는 「변형·합체 및 필살기」로 맞춥니다. 원본은 바꾸지 않습니다. */
 export function normalizeVideos(list) {
   return (list || [])
-    .filter((v) => v && !HIDDEN_KINDS.has(v.kind) && v.hidden !== true)
+    .filter((v) => v && (!v.kind || SHOWN_KINDS.has(v.kind)) && v.hidden !== true)
     .map((v) => (LEGACY_SCENE_KINDS.has(v.kind) ? { ...v, kind: UNIT_SCENE_KIND, legacyKind: v.kind } : v));
 }
 export const VIDEO_LANG = { ko: '한국어판', ja: '일본어판', und: '언어 미확인' };
@@ -90,7 +91,7 @@ export function attachThemeVideos(themes, seriesId, idx) {
  */
 export function videoCard(v, { label = '', empty = '영상 미등록', showTitle = true } = {}) {
   if (!isPlayable(v)) {
-    const status = v && v.id ? '권리 확인 중 · 재생 안 함' : empty;
+    const status = v && v.id ? '권리 미확인 · 재생 안 함' : empty;
     return `
     <div class="video-slot is-empty" role="note">
       <div class="video-frame ph-video">

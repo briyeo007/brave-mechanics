@@ -58,7 +58,7 @@ JSON을 `fetch`로 읽기 때문에 HTML 파일을 더블클릭(file://)하면 �
 |---|---|
 | 홈 | 게시 안 한 변경과 「모두 게시」, 바로 가기, 작품별 현황, 최근 작업 |
 | 작품 정보 | 작품 카드·순서, [기본 정보]·[작품 소개·방영]·[국내 방영판]·[주제가] 탭 |
-| 로봇 / 등장인물·악당 | 작품 칩 → 사진 카드 목록(검색·진영·역할 필터) → 편집(대표 사진 올리기·바꾸기·삭제, 로봇의 「변형·합체 및 필살기 영상」 추가·미리보기·수정·삭제, 형태·제원·무기·합체 참여 로봇·애니 vs 완구) |
+| 로봇 / 등장인물·악당 | 작품 칩 → 사진 카드 목록(검색·진영·역할 필터) → 편집(대표 사진 올리기·바꾸기·삭제, 로봇의 「변형·합체 및 필살기 영상」 추가·미리보기·수정·삭제, 형태·제원·무기·합체 참여 로봇) |
 | 변형·합체 가이드 | 도면 미리보기 카드 → [기본 정보]·[부위](몸 부위 체크·색)·[단계](「+ 단계 추가」, 강조 부위·위치 슬라이더·화살표·말풍선·회전·움직임)·[분리] |
 | 이미지 | 작품별 갤러리, 사진 올리기(보여 줄 곳 선택), 순서, 참고 링크 |
 | 주제가·영상 | YouTube 주소 붙여 넣기 → 「판 · 곡」 또는 「로봇」 고르기 |
@@ -167,10 +167,9 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 | `specs[]` | `{ key, label, value, uom, basis?, verification? }` — 값이 없으면 넣지 않거나 `value: null` |
 | `weapons[]` | `{ name, desc, finisher?: true, related?: [unitId] }` |
 | `isCombination`, `combineName`, `members[]` | 합체 형태. `members: [{ unit, slot, slotNote }]` — 합체체를 멤버로 넣으면 다단 합체 계보가 자동으로 그려집니다 |
-| `toyDiff[]` | `{ aspect, anime, toy, basis }` 애니메이션 vs 완구 비교 |
 | `guides[]` | 연결할 가이드 ID |
-| `basis` | `official` 공식 설정 / `anime` 애니 분석 / `toy` 완구 구조 / `estimate` 자체 추정 / `secondary` 2차 자료 |
-| `verification` | `verified` / `checking` / `disputed` |
+| `basis` | `official` 공식 설정 / `anime` 애니 분석 / `estimate` 자체 추정 / `secondary` 2차 자료 |
+| `verification` | `verified` 확인됨 / `checking` 수록 완료(화면 표시) / `disputed` 이견 있음 |
 | `sources[]` | `[{ id: sources.json의 ID, locator: "쪽수·회차·타임코드" }]` |
 
 ### 가이드(단계) 데이터
@@ -191,7 +190,7 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 - 확인되지 않은 설정·제원·합체 구조는 만들지 않습니다. 비워 두면 화면에 **미등록** 으로 표시됩니다.
 - 근거 유형(`basis`)과 검증 상태(`verification`)를 항상 함께 기록합니다.
 - 이미지는 원작 애니메이션(작중 장면·공식 설정화) 중 사용 권한이 확인된 것만 씁니다. 현재는 자체 제작 SVG 엠블럼·개념도만 표시됩니다.
-- 나무위키를 기본 출처로, 위키백과 일·한·영으로 교차 확인했습니다(모두 2차 자료, 2026-12-01 열람). 전 항목이 '확인 중' 상태이며, 출처끼리 다른 값은 '이견 있음'으로 표시합니다.
+- 나무위키를 기본 출처로, 위키백과 일·한·영으로 교차 확인했습니다(모두 2차 자료, 2026-12-01 열람). 전 항목이 `checking`(화면 표시 「수록 완료」) 상태이며, 출처끼리 다른 값은 '이견 있음'으로 표시합니다.
 - 작업 규칙 전문은 `CLAUDE.md`, 작품별 진행 상황은 `PROGRESS.md`에 있습니다.
 
 ## 다국어
@@ -216,7 +215,6 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 | 형태별 이미지 | unit의 `images["form:<형태 id>"]` (예: `form:vehicle`, `form:robot`) |
 | 무기·필살기 | weapon의 `image` |
 | 등장인물·악당 | character의 `image` |
-| 애니 vs 완구 비교 | toyDiff 항목의 `images.anime` / `images.toy` |
 | 가이드 단계 | step의 `images.before` / `images.after` |
 
 ## 국내 더빙 명칭 (v2)
@@ -227,7 +225,7 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 "dubNames": { "kbs": { "ko": "..." }, "sbs": { "ko": "..." } }
 ```
 
-값이 없으면 '확인 중'으로 표시되고, 통용 표기와 다르면 '원작명과 다름' 표시가 붙습니다.
+값이 없으면 '미확인'으로 표시되고, 통용 표기와 다르면 '원작명과 다름' 표시가 붙습니다.
 
 ## 합체 구조 가이드 생성
 
@@ -263,7 +261,8 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 | 스크립트 | 내용 |
 |---|---|
 | `build-lib.mjs` · `namu-lib.mjs` | 공용 도우미. 나무위키 문서를 `sources.json`의 `namu-*` 출처로 등록 |
-| `dagarn-namu.mjs` · `dagarn-toydiff.mjs` · `dagarn-transform-guide.mjs` | 다간 보강(기존 데이터에 병합) |
+| `dagarn-namu.mjs` · `dagarn-transform-guide.mjs` | 다간 보강(기존 데이터에 병합) |
+| `anime-only-2026-12-04.mjs` | 원작 애니메이션 전용 정리(규칙: `admin/js/anime-only.js`, 생성 스크립트 저장 때도 같은 규칙 적용) |
 | `<작품ID>-build.mjs` | 마이트가인·제이데커·골드란·다그온·가오가이가·가오가이가 FINAL·엑스카이저·파이버드 생성 |
 
 합체 구조 가이드는 `tools/guide-specs/<작품ID>.mjs`에 부위 배정을 적고 `node tools/build-guides.mjs [작품ID]`로 생성합니다. 확인되지 않은 부위는 `dashed: true` 회색 파트로 둡니다. 인체 템플릿에는 `crest`·`wingL/R`·`forearmL/R`·`skirt`·`footL/R` 세부 부위가 추가되었습니다.
@@ -274,8 +273,8 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 | `overview.primaryDub` | `video` / `kbs` / `sbs` / `mbc` / `anibox` | 기본 표시 이름으로 쓸 더빙판. 해당 판의 `dubNames`가 있으면 화면 이름이 바뀌고 원래 표기는 `name.koOrig`(원작 음역)로 남습니다 |
 | unit·character | `dubNames` | `{ 판: { ko } }` 판별 국내 명칭 |
 | unit·character | `voiceKo` | 국내 성우. 인물은 `{ 판: 이름 }` |
-| weapon | `dubNames` · `toyOnly` | 기술명의 더빙판 번역, 완구 오리지널 무장 표시 |
-| unit | `combineNote` · `toyNote` · `modes` | 합체 메모, 완구 메모, 다단 변형 형태 목록 |
+| weapon | `dubNames` | 기술명의 더빙판 번역 |
+| unit | `combineNote` · `modes` | 합체 메모, 다단 변형 형태 목록 |
 | unit | `nameBasis: "estimate"` | 국내 표기가 없어 영문명을 음역한 경우 |
 | unit·character | `nameUser` | 사용자 지정 한국어 대표 명칭 `{ ko }`. 방영판 이름(`primaryDub`)보다 먼저 쓰고, 원래 `name.ko`는 `name.koOrig`(원작 기준 보조 명칭)로 함께 표시 |
 | video | `designatedUrl` · `designatedAt` | 사용자가 지정한 영상의 받은 주소·날짜(`rights: user_designated`와 함께). `startBasis: user`는 사용자가 지정한 시작 시각 |
@@ -313,9 +312,8 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
   "rights": "official|label_audio|unofficial|rights_holder_permitted|user_designated", "primary": true, "available": "ok", "embed": "ok|blocked", "verifiedAt": "YYYY-MM-DD", "note": { "ko": "…" } }
 ```
 - 주제가 카드(`target.type: theme`)·기체 페이지(`unit`)·작품 「영상·이미지」 탭에 자동으로 연결됩니다(`js/core/video.js`).
-- 로봇 영상(`target.type: unit`)은 `kind: anime` = 「변형·합체 및 필살기 영상」 하나입니다(2026-12-02). 원작 애니메이션의 변형·합체·무기·필살기 장면을 모은 영상만 등록하고, 완구·프라모델·피규어·게임·팬메이드 영상은 넣지 않습니다. 같은 영상을 여러 로봇에 붙일 때는 로봇마다 항목을 둡니다. 썸네일·제목·재생 버튼 어디를 눌러도 YouTube 새 탭으로 열리고, 없으면 「영상 미등록」만 표시합니다.
-  - 예전 분류(`transform`·`combine`·`finisher`·`final`)는 화면에서 `anime`로 읽고, `toy`는 표시하지 않습니다(`normalizeVideos`). 기존 완구 영상 13편은 `removed`에 원래 항목(`entry`)째 보존했습니다.
-  - 등록 스크립트 `node tools/patches/unit-anime-videos.mjs`: 재생 상태와 장면 캡처(25·50·75% 지점)로 원작 장면인지 확인한 영상 목록, 로봇 대응(제목 또는 설명란 시각 기준)을 담고 있으며 Supabase용 SQL(`supabase/migrations/2026-12-02-unit-anime-videos.sql`)도 함께 만듭니다.
+- 로봇 영상(`target.type: unit`)은 `kind: anime` = 「변형·합체 및 필살기 영상」 하나입니다(2026-12-02). 원작 애니메이션의 변형·합체·무기·필살기·전투 장면을 모은 영상만 등록합니다. 같은 영상을 여러 로봇에 붙일 때는 로봇마다 항목을 둡니다. 썸네일·제목·재생 버튼 어디를 눌러도 YouTube 새 탭으로 열리고, 없으면 「영상 미등록」만 표시합니다.
+  - 예전 분류(`transform`·`combine`·`finisher`·`final`)는 화면에서 `anime`로 읽습니다. 사이트에서 쓰는 영상 종류는 `js/core/videotypes.js`의 `SITE_VIDEO_KINDS`뿐이고 그 밖의 종류는 표시하지 않습니다(`normalizeVideos`).
 - 주제가(`target.type: theme`)는 썸네일·재생 버튼·제목을 누르면 YouTube 영상 페이지가 새 탭으로 열립니다. 한 곡에 여러 영상이 있으면 `primary` → 방영 영상 → 공식 음원 순입니다.
 - 홍보 영상(`promo`) 등 그 밖의 영상은 클릭할 때만 YouTube IFrame API(youtube-nocookie)로 만듭니다. 재생 오류(101·150 외부 재생 제한, 100 삭제 등)는 안내 문구와 「YouTube에서 보기」 버튼으로 바뀝니다. `embed: blocked`는 처음부터 링크만 보여 줍니다.
 
@@ -325,7 +323,7 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 ### 이미지 등록부 `data/images/<작품ID>.json`
 ```json
 { "images": [ { "id": "…", "src": "assets/images/<작품ID>/….webp", "width": 0, "height": 0, "subject": "anime_scene|anime_settei|official_art",
-    "caption": { "ko": "…" }, "alt": { "ko": "…" }, "targets": [ { "type": "unit|character|series|guide", "id": "…", "slot": "main|form:<형태ID>|toy|gallery|keyVisual", "step": "guide일 때 단계 번호" } ],
+    "caption": { "ko": "…" }, "alt": { "ko": "…" }, "targets": [ { "type": "unit|character|series|guide", "id": "…", "slot": "main|form:<형태ID>|gallery|keyVisual", "step": "guide일 때 단계 번호" } ],
     "license": "permission_granted", "episode": "화수(장면일 때)", "licenseUrl": "…", "author": "…", "authorUrl": "…", "sourceName": "Flickr", "sourceUrl": "…" } ],
   "refs": [ { "title": { "ko": "…" }, "url": "…", "note": { "ko": "권한 미확인 · 링크만" } } ] }
 ```
@@ -337,7 +335,6 @@ CLAUDE.md · PROGRESS.md 작업 규칙 · 진행 상황
 
 ### 로봇 영상 기준 변경을 Supabase에 반영하기 (2026-12-02)
 테이블·RLS 구조는 바뀌지 않습니다. `data/videos.json` 문서 내용만 바뀝니다. 아래 중 하나를 하면 됩니다.
-1. **권장 — SQL 없음**: 관리자 「고급 설정 → 데이터 이전·검증 → 영상 등록부 합치기」. Supabase 임시 저장본을 덮어쓰지 않고, 로봇의 완구 영상은 삭제 기록으로 옮기고, 저장소에만 있는 로봇 영상을 추가합니다. 관리자가 고친 내용·지운 영상·주제가 영상과 키 순서가 그대로 남습니다. 끝나면 「홈페이지에 게시」.
-2. **SQL**: Supabase 대시보드 → SQL Editor에 `supabase/migrations/2026-12-02-unit-anime-videos.sql`을 붙여 넣고 Run → 관리자에서 「홈페이지에 게시」. 실행 전 내용을 `bm_revisions`에 백업하며 여러 번 실행해도 안전합니다(jsonb 처리로 항목 안 키 순서만 바뀔 수 있음).
+1. 관리자 「고급 설정 → 데이터 이전·검증 → 영상 등록부 합치기」. Supabase 임시 저장본을 덮어쓰지 않고, 사이트에서 쓰지 않는 영상 종류는 빼고, 저장소에만 있는 로봇 영상을 추가합니다. 관리자가 고친 내용·지운 영상·주제가 영상과 키 순서가 그대로 남습니다. 끝나면 「홈페이지에 게시」.
 - Supabase에 영상 등록부가 아직 없으면 「아직 없는 문서 모두 가져오기」만 하면 됩니다.
-- 어느 쪽도 하지 않아도 홈페이지는 완구 영상을 숨기고 예전 분류를 새 항목으로 보여 줍니다. 다만 새로 찾은 로봇 영상은 반영해야 게시본에 나타납니다(게시본이 없으면 홈페이지는 저장소의 `data/videos.json`을 읽으므로 바로 보입니다).
+- 하지 않아도 홈페이지는 예전 분류를 새 항목으로 보여 줍니다. 다만 새로 찾은 로봇 영상은 반영해야 게시본에 나타납니다(게시본이 없으면 홈페이지는 저장소의 `data/videos.json`을 읽으므로 바로 보입니다).

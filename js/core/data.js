@@ -44,7 +44,7 @@ function applyDub(detail) {
 }
 
 // 작품별 이미지 등록부(data/images/<작품ID>.json)를 기체·인물·작품에 연결합니다.
-// target.slot: main(대표) · form:<형태ID> · toy(완구) · gallery(추가) · keyVisual(작품 대표)
+// target.slot: main(대표) · form:<형태ID> · gallery(추가) · keyVisual(작품 대표)
 function applyImages(detail, reg, meta) {
   if (!detail || !reg || detail.__imgApplied) return detail;
   const units = new Map((detail.units || []).map((u) => [u.id, u]));

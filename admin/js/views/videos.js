@@ -77,7 +77,7 @@ export const videoFields = (targets, isNew, v) => [
   { k: 'title', label: '영상 제목', type: 'text', placeholder: 'YouTube 주소를 넣으면 자동으로 채워집니다' },
   { k: 'channel', label: '올린 채널', type: 'text' },
   targetField(targets),
-  { k: 'kind', label: '영상 종류', type: 'select', options: kindOptions(v), required: true, hint: '로봇을 고르면 「변형·합체 및 필살기」로 자동 저장됩니다. 원작 애니메이션 장면만 등록하고 완구·프라모델·게임·팬메이드 영상은 넣지 않습니다.' },
+  { k: 'kind', label: '영상 종류', type: 'select', options: kindOptions(v), required: true, hint: '로봇을 고르면 「변형·합체 및 필살기」로 자동 저장됩니다. 원작 애니메이션 장면만 등록합니다.' },
   { k: 'lang', label: '언어', type: 'select', options: LANG, required: true, hint: '한국어판은 화면의 한국어 제목 로고·가사 자막·크레디트와 설명란(방송사·가수)으로 확인한 경우에만 고릅니다.' },
   { k: 'rights', label: '권리 상태', type: 'select', options: RIGHTS, required: true },
   { k: 'primary', label: '이 곡의 대표 영상으로 맨 앞에 보여 주기', type: 'bool', wide: true },
@@ -134,7 +134,7 @@ export default async function (view, params, { go }) {
     scope: (v) => v.series === s.id || v.series === '*',
     filters: [
       { label: '언어', options: LANG, test: (v, x) => v.lang === x },
-      { label: '종류', options: KIND, test: (v, x) => v.kind === x || (x === UNIT_KIND && !!LEGACY_KIND[v.kind] && v.kind !== 'toy') }
+      { label: '종류', options: KIND, test: (v, x) => v.kind === x || (x === UNIT_KIND && !!LEGACY_KIND[v.kind]) }
     ],
     listNote: '한 곡에 영상이 여러 개면 「대표」 → 방영 영상 → 공식 음원 순으로 보여 줍니다.',
     fields: (v, { isNew }) => videoFields(targets, isNew, v),

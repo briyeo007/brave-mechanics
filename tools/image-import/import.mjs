@@ -37,7 +37,7 @@ const IMAGE_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.bmp', '.a
 // js/core/media.js 와 같은 기준
 const ALLOWED_LICENSES = ['self_made', 'licensed', 'permission_granted', 'public_domain', 'cc0', 'cc-by', 'cc-by-sa', 'cc-by-nc', 'cc-by-nc-sa'];
 const ANIME_SUBJECTS = ['anime_scene', 'anime_settei', 'official_art'];
-// 원작 애니메이션이 아닌 것(제외 폴더로): 완구·피규어·프라모델·팬아트·AI·게임·관련 없음
+// 원작 애니메이션이 아닌 것은 분류하지 않고 제외 폴더(_rejected)로 보냅니다(원작 애니메이션 전용 도감을 지키는 장치)
 const REJECT_SUBJECTS = { toy: '완구', figure: '피규어', plamo: '프라모델', fanart: '팬아트', ai: 'AI 생성', game: '게임 화면', unrelated: '관련 없음', other_design: '원작과 다른 디자인' };
 const SUBJECT_KO = { anime_scene: '애니메이션 장면', anime_settei: '공식 설정화', official_art: '공식 애니메이션 아트', ...REJECT_SUBJECTS, unknown: '판별 불가' };
 
@@ -465,7 +465,7 @@ function cmdTodo() {
     `남은 로봇 ${robots}기 · 이미지 ${total}장. 로봇마다 **대표 이미지 1장 + 형태별(비클·로봇·합체 등) 1장씩**이 목표입니다.`,
     '',
     '수집 기준:',
-    '- 원작 애니메이션 작중 장면·공식 설정화만. 나무위키 문서에도 완구(DX)·프라모델·피규어 사진이 섞여 있으니 제외해 주세요.',
+    '- 원작 애니메이션 작중 장면·공식 설정화만 모아 주세요. 나무위키 문서에는 원작이 아닌 사진도 섞여 있으니 제외해 주세요.',
     '- 합체 형태는 합체 형태 로봇 칸에, 구성 로봇은 구성 로봇 칸에 따로 모읍니다(예: 다간 ≠ 다간 X).',
     '- 이미지마다 **가져온 페이지 주소**와 **사용 권한**(권리자 허락 여부)을 알려 주시면 출처·권한을 함께 기록합니다. 나무위키 이미지 파일은 대개 저작권자(선라이즈 등) 소유의 「제한적 이용」이라 그것만으로는 홈페이지 게시 조건(허용 라이선스)에 해당하지 않습니다.',
     '- 파일 이름은 아무렇게나 두셔도 됩니다. image-import/ 에 넣으면 이미지를 직접 보고 분류·이름 정리합니다.',

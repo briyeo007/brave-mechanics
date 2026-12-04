@@ -18,12 +18,12 @@ export const LICENSE_LABEL = {
   'cc-by-sa': 'CC BY-SA',
   'cc-by-nc': 'CC BY-NC',
   'cc-by-nc-sa': 'CC BY-NC-SA',
-  pending: '권한 확인 중',
+  pending: '권한 미확인',
   not_cleared: '권리 미확인'
 };
 
 // 원작 애니메이션 기준: 작중 장면·공식 애니메이션 설정화·공식 아트만 허용합니다.
-// 완구(DX·SMP·프라모델)·피규어 사진, 팬아트, AI 생성, 게임 화면은 등록하지 않습니다.
+// 이 밖의 이미지는 등록하지 않습니다(원작 애니메이션 전용 도감).
 export const ANIME_SUBJECTS = ['anime_scene', 'anime_settei', 'official_art'];
 export const SUBJECT_LABEL = { anime_scene: '애니메이션 장면', anime_settei: '공식 설정화', official_art: '공식 애니메이션 아트' };
 // 사용자 지정 게시(2026-12-03): 권리 미확인이지만 사이트 운영자(사용자)가 직접 게시하기로 정한 원작 이미지.
@@ -70,7 +70,7 @@ export function imageSlot(img, { label = '', ratio = '4 / 3', size = '', gallery
       <figcaption><span>${esc(label || cap)}</span>${credit ? `<small>${img.sourceUrl ? `<a href="${esc(img.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(credit)}</a>` : esc(credit)}</small>` : ''}</figcaption>
     </figure>`;
   }
-  const status = img && img.src ? '사용 권한 확인 중' : '미등록';
+  const status = img && img.src ? '사용 권한 미확인' : '미등록';
   const refUrl = ref?.url || img?.sourceUrl;
   return `
   <figure class="img-slot is-pending ${size}" style="--ratio:${ratio}">

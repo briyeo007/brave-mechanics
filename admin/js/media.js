@@ -97,7 +97,7 @@ export function imageDialog(img = {}, { title = '사진 올리기', targetEditor
           h('div', { class: 'img-meta' },
             h('div', { class: 'warn-box' },
               h('strong', {}, '실제 애니메이션 이미지만 올려 주세요'),
-              h('p', {}, '완구(DX·SMP·프라모델)·피규어 사진, 팬아트, AI 생성 이미지, 게임 화면, 원작과 디자인이 다른 이미지는 올리지 않습니다.'),
+              h('p', {}, '원작 애니메이션의 작중 장면·공식 설정화·공식 애니메이션 아트만 올립니다. 그 밖의 이미지는 올리지 않습니다.'),
               h('label', { class: 'check' }, chkAnime, h('span', {}, '실제 애니메이션의 장면·공식 설정화·공식 아트입니다.')),
               h('label', { class: 'check' }, chkRights, h('span', {}, '저작권자의 허락 또는 사용 가능한 라이선스를 확인했습니다.'))),
             row('이미지 종류', subject),

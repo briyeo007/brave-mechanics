@@ -32,10 +32,10 @@ export function mergeSeriesDoc(draft, stat) {
       if (du.members?.length && !du.partMembers) du.partMembers = du.members;
       du.members = clone(su.members);
       du.isCombination = true;
-      // 글은 비어 있거나 「확인 중」 안내뿐일 때만 바꿉니다(관리자가 쓴 글은 그대로).
+      // 글은 비어 있거나 「아직 확인되지 않았습니다」(예전 「확인 중」) 안내뿐일 때만 바꿉니다(관리자가 쓴 글은 그대로).
       for (const k of ['combineNote', 'summary']) {
         const cur = du[k]?.ko || '';
-        if (su[k] && (!cur || /확인 중입니다\.?$/.test(cur))) du[k] = clone(su[k]);
+        if (su[k] && (!cur || /(확인 중입니다|아직 확인되지 않았습니다)\.?$/.test(cur))) du[k] = clone(su[k]);
       }
       if (su.role === 'combination' && du.role !== 'combination' && !/boss|leader/.test(du.role || '')) du.role = su.role;
       if (su.dubNames && !du.dubNames) du.dubNames = clone(su.dubNames);

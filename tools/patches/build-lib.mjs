@@ -1,6 +1,7 @@
 // 작품 데이터 작성 도우미 (나무위키 기반 작성용)
 import fs from 'node:fs';
 import { namuSource, upsertSources } from './namu-lib.mjs';
+import { cleanDoc } from '../../admin/js/anime-only.js';
 
 export const ko = (s) => (s == null ? null : { ko: s });
 export const sp = (key, label, value, uom, extra = {}) => ({ key, label: ko(label), value, uom, basis: 'secondary', verification: 'checking', ...extra });
@@ -15,13 +16,12 @@ export function namuRefs(docs) {
   };
 }
 
-/** 무기 목록 축약: [이름, 설명, {finisher, dub:{video|kbs|...}, ja, toyOnly}] */
+/** 무기 목록 축약: [이름, 설명, {finisher, dub:{video|kbs|...}, ja}] */
 export const W = (list) =>
   list.map(([name, desc, o = {}]) => ({
     name: { ko: name, ...(o.ja ? { ja: o.ja } : {}) },
     desc: ko(desc),
     ...(o.finisher ? { finisher: true } : {}),
-    ...(o.toyOnly ? { toyOnly: true } : {}),
     ...(o.dub ? { dubNames: Object.fromEntries(Object.entries(o.dub).map(([k, v]) => [k, ko(v)])) } : {})
   }));
 
@@ -29,6 +29,9 @@ export const W = (list) =>
 export const dub = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v).map(([k, v]) => [k, ko(v)]));
 
 export function writeJSON(file, data) {
+  // 원작 애니메이션 전용(2026-12-04): data/ 문서는 저장 전에 같은 정리 규칙을 거칩니다.
+  const rel = String(file).split('\\').join('/').replace(/^.*?(data\/)/, '$1');
+  if (rel.startsWith('data/')) cleanDoc(rel, data);
   fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
 }
 

@@ -72,7 +72,7 @@ export default async function (view, params, { go }) {
     load: async () => (pageDoc = await loadImages(s.id)),
     top: h('div', {}, seriesTop(s), params.id ? null : h('div', { class: 'warn-box' },
       h('strong', {}, '원작 애니메이션 이미지만 올립니다'),
-      h('p', {}, '나무위키 문서에는 완구·프라모델 사진도 섞여 있으니 꼭 확인하세요. 사용 권한을 확인하지 못한 이미지는 올리지 말고, 아래 「참고 링크」에 주소만 남겨 주세요.'),
+      h('p', {}, '나무위키 문서에는 원작 애니메이션이 아닌 사진도 섞여 있으니 꼭 확인하세요. 사용 권한을 확인하지 못한 이미지는 올리지 말고, 아래 「참고 링크」에 주소만 남겨 주세요.'),
       addBtn)),
     arrayOf: (d) => (d.images ||= []),
     cardOf: (im) => ({ title: tKo(im.caption) || '(설명 없음)', sub: (im.targets || []).map(labelOf).join(', ') || '연결 안 됨', tags: [SUBJECT[im.subject], LICENSE[im.license] || '권한 미확인'], img: im.src }),

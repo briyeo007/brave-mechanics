@@ -70,7 +70,7 @@ export function renderShell(active) {
           <p>개인 취미로 운영하는 비공식 팬 백과입니다. 작품과 캐릭터의 권리는 각 권리자에게 있습니다.</p>
         </div>
         <div class="footer-meta">
-          <p>확인되지 않은 정보는 <span class="tag tag-muted">미등록</span> 또는 <span class="badge badge-v-checking">확인 중</span>으로 표시합니다.</p>
+          <p>확인되지 않은 정보는 <span class="tag tag-muted">미등록</span> 또는 <span class="tag tag-muted">미확인</span>으로 표시합니다.</p>
           <p><a href="sources.html">출처 및 자료 기준 보기 →</a></p>
         </div>
       </div>`;

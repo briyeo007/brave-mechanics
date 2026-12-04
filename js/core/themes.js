@@ -11,7 +11,7 @@ export { isPlayable as isEmbeddable };
 
 export const KIND = { op: '오프닝', ed: '엔딩', theme: '주제곡' };
 export const KIND_EN = { op: 'OPENING', ed: 'ENDING', theme: 'THEME' };
-const KIND_NOTE = { theme: '오프닝·엔딩 구분 확인 중' };
+const KIND_NOTE = { theme: '오프닝·엔딩 구분 미확인' };
 export const PHASE = { all: '전 기간', main: '정규', early: '전기', late: '후기', final: '최종화', special: '특별 사용' };
 const ROLE = {
   lyrics: '작사', music: '작곡', arrangement: '편곡', music_arr: '작곡·편곡',
@@ -42,7 +42,7 @@ function credits(list) {
 
 function titleBlock(th) {
   if (!th.title) {
-    return `<h4 class="theme-title">${unregistered('곡 제목 확인 중')}</h4>`;
+    return `<h4 class="theme-title">${unregistered('곡 제목 미확인')}</h4>`;
   }
   const { orig, lang, ko, koBasis } = th.title;
   const koLine =
@@ -201,7 +201,7 @@ function summaryTable(data) {
         return `<tr><th scope="row">${esc(ver)}</th>
           <td>${esc(KIND[th.kind])}</td>
           <td>${esc(PHASE[th.phase] || '')}${th.episodes ? ` <span class="mono small">${esc(th.episodes)}</span>` : ''}</td>
-          <td>${th.title ? `<a href="#theme-${esc(th.id)}" data-theme-jump="${esc(th.id)}" lang="${esc(th.title.lang || 'ja')}">${esc(th.title.orig)}</a>` : unregistered('확인 중')}</td>
+          <td>${th.title ? `<a href="#theme-${esc(th.id)}" data-theme-jump="${esc(th.id)}" lang="${esc(th.title.lang || 'ja')}">${esc(th.title.orig)}</a>` : unregistered('미확인')}</td>
           <td lang="${esc(vocals?.lang || 'ja')}">${vocals ? esc(vocals.name) : unregistered()}</td>
           <td>${isPlayable(th.video) ? `<a href="${watchUrl(th.video.id)}" target="_blank" rel="noopener noreferrer" class="tag tag-ok">▶ ${th.video.rights === 'label_audio' ? '음원' : '영상'} ↗</a>` : '<span class="muted small">미등록</span>'}</td></tr>`;
       })

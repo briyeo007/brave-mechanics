@@ -179,11 +179,10 @@ code { font-family: var(--mono); font-size: .9em; background: var(--panel-2); pa
 .badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .badge-b-official { color: #60a5fa; }
 .badge-b-anime { color: var(--violet); }
-.badge-b-toy { color: var(--green); }
 .badge-b-estimate { color: #9ca3af; border-style: dashed; }
 .badge-b-secondary { color: #7dd3fc; border-style: dotted; }
 .badge-v-verified { color: var(--green); }
-.badge-v-checking { color: var(--amber); }
+.badge-v-checking { color: var(--cyan); }
 .badge-v-disputed { color: var(--enemy); }
 
 .unreg {
@@ -619,13 +618,6 @@ svg.no-anim .part { transition: none; }
 .tree-note { margin: .25rem 0 0 .2rem; }
 .sep-panel { margin-bottom: 1.1rem; }
 
-.toy-row { margin-bottom: 1rem; }
-.toy-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .8rem; }
-.toy-head h3 { margin: 0; }
-.toy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
-.toy-col p { font-size: .92rem; margin: .6rem 0 0; }
-.toy-col.anime .kicker { color: var(--violet); }
-.toy-col.toy .kicker { color: var(--green); }
 
 .step-images { margin-top: .4rem; }
 .img-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
@@ -642,7 +634,7 @@ svg.no-anim .part { transition: none; }
   .gallery-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
   .gallery-3 .ph-label { font-size: .75rem; }
   .gallery-3 .ph-status { display: none; }
-  .toy-grid, .img-pair { grid-template-columns: 1fr; }
+  .img-pair { grid-template-columns: 1fr; }
 }
 
 /* ===== v3 · 오프닝·엔딩 주제가 ===== */
@@ -733,6 +725,11 @@ svg.no-anim .part { transition: none; }
 .spec-table td.mono { white-space: nowrap; }
 .spec-table .spec-ev .evidence { display: inline-flex; flex-wrap: nowrap; gap: .25rem; }
 .spec-table .spec-ev .badge { font-size: .66rem; padding: .05rem .4rem; }
+.spec-table th { word-break: keep-all; }
+@media (max-width: 480px) {
+  /* 좁은 화면: 근거·상태 배지를 세로로 쌓아 항목 이름이 글자마다 줄바꿈되지 않게 */
+  .spec-table .spec-ev .evidence { flex-direction: column; align-items: flex-end; }
+}
 .form-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); }
 
 /* ── v5 영상·이미지 ───────────────────────────────────── */

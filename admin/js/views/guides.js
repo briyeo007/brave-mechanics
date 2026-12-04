@@ -344,7 +344,7 @@ export function guideTabs(ctx, getG) {
       { k: 'summary', label: '한 줄 소개', type: 'i18nText', langs: ['ko'], rows: 2 },
       { k: 'orderVerified', label: '단계 순서가 자료(애니메이션 장면·공식 설정)로 확인되었습니다', type: 'bool', wide: true, hint: '확인되지 않았으면 체크하지 마세요. 홈페이지에 「순서 미확인」 표시가 붙습니다.' },
       { k: 'notice', label: '주의 문구', type: 'i18nText', langs: ['ko'], rows: 3 },
-      { k: 'referenceNote', label: '근거 설명 (애니메이션 기준)', type: 'i18nText', langs: ['ko'], rows: 3, hint: '완구의 변형 방식이 아니라 실제 애니메이션 장면·공식 설정을 기준으로 만듭니다.' },
+      { k: 'referenceNote', label: '근거 설명 (애니메이션 기준)', type: 'i18nText', langs: ['ko'], rows: 3, hint: '실제 애니메이션 장면·공식 설정을 기준으로 만듭니다.' },
       ...evidenceFields(),
       sourcesField()
     ]],

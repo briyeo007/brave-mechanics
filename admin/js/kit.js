@@ -40,8 +40,8 @@ export const ago = (s) => {
   return `${Math.round(m / 1440)}일 전`;
 };
 
-export const BASIS = { official: '공식 설정', anime: '애니메이션 분석', toy: '완구 구조', estimate: '자체 추정', secondary: '2차 자료 (위키 등)' };
-export const VERIF = { verified: '확인됨', checking: '확인 중', disputed: '출처끼리 다름 (이견)' };
+export const BASIS = { official: '공식 설정', anime: '애니메이션 분석', estimate: '자체 추정', secondary: '2차 자료 (위키 등)' };
+export const VERIF = { verified: '확인됨', checking: '수록 완료', disputed: '출처끼리 다름 (이견)' };
 export const DUB_LABEL = { video: '비디오판', kbs: 'KBS판', sbs: 'SBS판', mbc: 'MBC판', anibox: '애니박스판', jp: '일본 원작' };
 
 // ---------- 알림·확인 ----------
@@ -435,7 +435,7 @@ export function buildForm(fields, value = {}, ctx = {}) {
 /** 공통 필드 묶음 */
 export const evidenceFields = () => [
   { k: 'basis', label: '근거 종류', type: 'select', options: BASIS, hint: '어디서 확인한 정보인가요?' },
-  { k: 'verification', label: '확인 상태', type: 'select', options: VERIF, hint: '위키 등 2차 자료만 있으면 「확인 중」, 자료끼리 다르면 「이견」으로 두고 양쪽을 적습니다.' }
+  { k: 'verification', label: '확인 상태', type: 'select', options: VERIF, hint: '출처를 바탕으로 수록했으면 「수록 완료」, 여러 자료로 대조가 끝났으면 「확인됨」, 자료끼리 다르면 「이견」으로 두고 양쪽을 적습니다.' }
 ];
 export const sourcesField = () => ({ k: 'sources', label: '출처', type: 'sources' });
 

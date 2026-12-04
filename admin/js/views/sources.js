@@ -5,7 +5,7 @@ import { getDoc, staticManifest, listDrafts } from '../store.js';
 import { collectionPage } from '../page.js';
 
 const TIER = { secondary: '2차 자료 (위키 등)', official: '공식 자료' };
-const KIND = { web: '웹 문서', book: '책·무크', toy: '완구 설명서', video: '영상', other: '기타' };
+const KIND = { web: '웹 문서', book: '책·무크', video: '영상', other: '기타' };
 const LANG = { ko: '한국어', ja: '일본어', en: '영어' };
 const PUBLISHERS = { 나무위키: '나무위키', 'Wikipedia 日本語版': '위키백과 일본어판', '위키백과 한국어판': '위키백과 한국어판', 'Wikipedia (English)': '위키백과 영어판' };
 
@@ -56,7 +56,7 @@ export default async function (view, params, { go }) {
       { label: '발행처', options: PUBLISHERS, test: (s, v) => s.publisher === v },
       { label: '언어', options: LANG, test: (s, v) => s.lang === v }
     ],
-    listNote: '나무위키를 기본 출처로, 없는 정보는 공식 자료·완구 설명서, 그다음 위키백과(일·한·영)로 확인합니다. 본문을 그대로 옮기지 않고 사실만 정리합니다.',
+    listNote: '나무위키를 기본 출처로, 없는 정보는 공식 자료, 그다음 위키백과(일·한·영)로 확인합니다. 본문을 그대로 옮기지 않고 사실만 정리합니다.',
     fields: (s, { isNew }) => sourceFields(isNew),
     newItem: () => ({ id: '', kind: 'web', tier: 'secondary', lang: 'ko', publisher: '나무위키', title: '', accessed: today(), license: 'CC BY-NC-SA 2.0 KR' }),
     assignId: (s, doc) => {

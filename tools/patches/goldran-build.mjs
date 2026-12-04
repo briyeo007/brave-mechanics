@@ -61,7 +61,7 @@ U({ id: 'kaiser-gr', name: { ko: '카이저', ja: 'カイザー', en: 'Kaiser' }
   transformNote: ko('그레이트 골드란 합체 때 머리는 가슴의 사자 머리, 하반신은 확장된 발이 되고, 상반신과 꼬리는 활 「그레이트 아처리」가 됩니다.'),
   sources: [N('lk', '개요 · 특징'), N('great', '특징'), JA('カイザー')] });
 U({ id: 'leon-kaiser', name: { ko: '레온 카이저', ja: 'レオンカイザー', en: 'Leon Kaiser' }, role: 'combination', group: ko('황금용자 (빨간 파워스톤)'), isCombination: true, combineName: { ko: '수왕합체', ja: '獣王合体' }, voiceKo: '이재용',
-  summary: ko('「황금대장군」 레온 카이저. 레온이 카이저와 수왕합체한 세컨드 주역 메카(28화). 시리어스의 로봇에게 모든 용자가 패한 위기에 드라마틱하게 등장했습니다. 소라카게와 합체하는 설정은 완구에만 있습니다.'),
+  summary: ko('「황금대장군」 레온 카이저. 레온이 카이저와 수왕합체한 세컨드 주역 메카(28화). 시리어스의 로봇에게 모든 용자가 패한 위기에 드라마틱하게 등장했습니다.'),
   members: [{ unit: 'leon', slot: ko('확인 중'), color: '#f6b73c' }, { unit: 'kaiser-gr', slot: ko('확인 중'), color: '#ff5d5d' }],
   forms: [{ id: 'combined', kind: 'combined', name: ko('합체 형태'), specs: spec([['height', '전고', 20.5, 'm'], ['weight', '중량', 39.3, 't'], ['speed', '주행 속도', 185.5, 'km/h'], ['jump', '점프력', 248.2, 'm']]) }],
   combineNote: ko('레온과 카이저가 각각 어느 부위를 맡는지는 열람한 자료에서 확인하지 못했습니다.'),
@@ -113,7 +113,7 @@ U({ id: 'silverion', name: { ko: '실버리온', ja: 'シルバリオン', en: '
   guides: ['silverion-structure'],
   sources: [N('silverion', '개요'), N('god', '각주 (분할 구조)'), N('silver', '멤버'), JA('シルバリオン')] });
 U({ id: 'god-silverion', name: { ko: '갓 실버리온', ja: 'ゴッドシルバリオン', en: 'God Silverion' }, role: 'combination', group: ko('실버 나이츠 (실버사총사)'), isCombination: true, voiceKo: '성완경', dubNames: K('슈퍼 실버리온'),
-  summary: ko('실버리온에 파이어 실버가 합체한 최종 형태. 국내 방영명은 슈퍼 실버리온, 국내 완구 정발명은 가드 실버리온입니다.'),
+  summary: ko('실버리온에 파이어 실버가 합체한 최종 형태. 국내 방영명은 슈퍼 실버리온입니다.'),
   members: [{ unit: 'silverion', slot: ko('본체'), color: '#4fd1ff' }, { unit: 'fire-silver', slot: ko('흉판·백팩·깔창 2개'), color: '#ff5d5d' }],
   forms: [{ id: 'combined', kind: 'combined', name: ko('합체 형태'), specs: spec([['height', '전고', 23.5, 'm'], ['weight', '중량', 55.5, 't'], ['speed', '주행 속도', 264.2, 'km/h'], ['flight', '비행 속도', '마하 8.9', ''], ['jump', '점프력', 1210.5, 'm']]) }],
   weapons: W([['트라이 랜서', '창.'], ['버닝 트라이 랜서', '불꽃 창.'], ['트윈 빔', '기술.'], ['갓 피니시', '필살기.', { finisher: true }]]),
@@ -195,7 +195,6 @@ const d = {
       ko('중반부터 무대가 지구에서 우주로 바뀌는 첫 용자 작품입니다. 증기 기관차로 우주를 여행하는 설정은 「은하철도 999」, 캡틴 샤크는 「캡틴 하록」 오마주입니다.'),
       ko('적 왈자크 공화제국은 작품 끝까지 궤멸되지 않은 유일한 악의 조직입니다.')
     ],
-    toyNotes: [ko('국내 구판 완구는 손오공이 타카라 라이선스로 생산했고, 적 메카 데스개리건까지 모두 정식 발매되었습니다. 드란 RC카도 나왔습니다.')],
     basis: 'secondary', verification: 'checking',
     sources: [N('main', '개요 · 특징 · 설정 · 해외 공개'), JA('정보상자')]
   },

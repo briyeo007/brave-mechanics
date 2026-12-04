@@ -11,7 +11,7 @@ loading(root);
 
 try {
   const [{ sources }, units, series, vids] = await Promise.all([loadJSON('data/sources.json'), getAllUnits(), getSeriesList(), loadJSON('data/videos.json').catch(() => ({ videos: [] }))]);
-  // 같은 영상이 여러 로봇에 연결돼 있으면 한 줄로 묶습니다. 완구 영상은 목록에서 빠집니다.
+  // 같은 영상이 여러 로봇에 연결돼 있으면 한 줄로 묶습니다.
   const unitName = (id) => t(units.find((u) => u.id === id)?.name) || id;
   const videoRows = [];
   for (const v of normalizeVideos(vids.videos)) {
@@ -76,13 +76,14 @@ try {
     <header class="section-head"><p class="kicker mono">04 · EDITORIAL POLICY</p><h2>편집 원칙</h2></header>
     <div class="panel">
       <ul class="policy-list">
-        <li>확인되지 않은 로봇 설정, 제원, 합체 구조는 임의로 만들지 않고 <span class="unreg">미등록</span> 또는 <span class="badge badge-v-checking">확인 중</span>으로 표시합니다.</li>
-        <li>공식 설정, 애니메이션 분석, 완구 구조, 자체 추정을 구분하고, 자체 추정은 공식 정보처럼 표기하지 않습니다.</li>
+        <li>확인되지 않은 로봇 설정, 제원, 합체 구조는 임의로 만들지 않고 <span class="unreg">미등록</span> 또는 <span class="unreg">미확인</span>으로 표시합니다.</li>
+        <li>BRAVE MECHANICS는 원작 애니메이션 전문 로봇도감입니다. 작품·로봇·등장인물·변형·합체·무기·필살기·주제가 등 원작 애니메이션 콘텐츠만 다룹니다.</li>
+        <li>공식 설정, 애니메이션 분석, 2차 자료, 자체 추정을 구분하고, 자체 추정은 공식 정보처럼 표기하지 않습니다.</li>
         <li>변형·합체 가이드의 도식은 실제 기체 형상이 아닌 자체 제작 개념도입니다. 단계 순서가 확인되지 않은 가이드에는 <span class="tag tag-warn">순서 미확인</span>을 표시합니다.</li>
-        <li>이미지는 원작 애니메이션의 작중 장면과 공식 애니메이션 설정화만 게재합니다. 완구(DX·SMP·프라모델)·피규어 사진, 팬아트, AI 생성 이미지, 게임 화면, 원작과 디자인이 다른 이미지는 쓰지 않습니다. 사용 권한이 확인되지 않으면 다른 이미지로 대체하지 않고 <span class="unreg">미등록</span>으로 둡니다.</li>
-        <li>변형·합체 가이드는 완구가 아닌 애니메이션 설정(작중 서술)을 기준으로 부위를 배정합니다.</li>
+        <li>이미지는 원작 애니메이션의 작중 장면과 공식 애니메이션 설정화만 게재합니다. 그 밖의 이미지는 쓰지 않습니다. 사용 권한이 확인되지 않으면 다른 이미지로 대체하지 않고 <span class="unreg">미등록</span>으로 둡니다.</li>
+        <li>변형·합체 가이드는 애니메이션 설정(작중 서술)을 기준으로 부위를 배정합니다.</li>
         <li>영상과 음원은 내려받거나 저장하지 않고 YouTube 임베드로만 재생합니다. 권리자·제조사·레이블 공식 채널 영상을 우선하며, 사용자가 지정한 영상은 '권리 확인 안 됨'으로 표시합니다. 외부 재생이 막힌 영상은 YouTube로 연결만 합니다.</li>
-        <li>2차 자료(위키 등)만으로 등록된 정보는 1차 자료와의 대조가 끝날 때까지 '확인 중' 상태를 유지합니다.</li>
+        <li>출처를 바탕으로 도감에 수록한 정보는 <span class="badge badge-v-checking">수록 완료</span>, 여러 자료로 대조가 끝난 정보는 <span class="badge badge-v-verified">확인됨</span>, 자료끼리 다른 정보는 <span class="badge badge-v-disputed">이견 있음</span>으로 표시합니다.</li>
       </ul>
       <p class="muted small">수록 작품 ${series.length}개 · 등록 기체 ${units.length}기 · 등록 출처 ${sources.length}건 · 이미지 ${images.length}장 · 영상 ${new Set(videoRows.map((v) => v.id)).size}편</p>
     </div>
@@ -91,7 +92,7 @@ try {
   <section class="container section" id="image-credits">
     <header class="section-head"><p class="kicker mono">05 · IMAGE CREDITS</p><h2>이미지 출처·라이선스</h2>
       <p class="muted">원작 애니메이션 이미지 중 이용 허락이 확인된 것만 이곳에 출처와 함께 기록합니다.</p></header>
-    ${images.length ? '' : '<p><span class="unreg">미등록</span> 현재 게재 중인 이미지는 없습니다. (2026-12-01 기준 변경으로 이전에 올린 완구·피규어 사진 30장은 모두 삭제했습니다.)</p>'}
+    ${images.length ? '' : '<p><span class="unreg">미등록</span> 현재 게재 중인 이미지는 없습니다.</p>'}
     ${images.length ? `<div class="table-wrap"><table class="compare-table">
       <thead><tr><th scope="col">작품</th><th scope="col">내용</th><th scope="col">저작권자·제공</th><th scope="col">라이선스</th><th scope="col">원본</th></tr></thead>
       <tbody>${images
@@ -104,13 +105,13 @@ try {
 
   <section class="container section" id="video-credits">
     <header class="section-head"><p class="kicker mono">06 · VIDEO SOURCES</p><h2>영상 출처·권리 상태</h2>
-      <p class="muted">2026-12-01·02 YouTube에서 존재·채널·재생 가능 여부를 확인했습니다. 로봇의 「변형·합체 및 필살기」 영상은 영상 장면 캡처로 원작 애니메이션 장면인지 확인했고, 장면 시작 시각은 영상 설명란에 적힌 것만 메모에 옮겼습니다. 완구 영상은 2026-12-02부터 싣지 않습니다.</p></header>
+      <p class="muted">2026-12-01·02 YouTube에서 존재·채널·재생 가능 여부를 확인했습니다. 로봇의 「변형·합체 및 필살기」 영상은 영상 장면 캡처로 원작 애니메이션 장면인지 확인했고, 장면 시작 시각은 영상 설명란에 적힌 것만 메모에 옮겼습니다.</p></header>
     <div class="table-wrap"><table class="compare-table">
       <thead><tr><th scope="col">작품</th><th scope="col">종류</th><th scope="col">제목</th><th scope="col">연결 로봇</th><th scope="col">채널</th><th scope="col">권리 상태</th><th scope="col">외부 재생</th></tr></thead>
       <tbody>${videoRows
         .map((v) => `<tr><td>${esc(sTitle(v.series))}</td><td>${esc(VIDEO_KIND[v.kind] || v.kind)}</td>
           <td><a href="${watchUrl(v.id)}" target="_blank" rel="noopener noreferrer">${esc(v.title)} ↗</a></td><td>${v.units.length ? esc(v.units.map(unitName).join(', ')) : '—'}</td><td>${esc(v.channel)}</td>
-          <td>${esc(RIGHTS[v.rights]?.label || v.rights)}</td><td>${v.kind === 'anime' ? '새 탭 링크' : v.embed === 'ok' ? '가능' : v.embed === 'blocked' ? '<span class="unreg">제한</span>' : '확인 중'}</td></tr>`)
+          <td>${esc(RIGHTS[v.rights]?.label || v.rights)}</td><td>${v.kind === 'anime' ? '새 탭 링크' : v.embed === 'ok' ? '가능' : v.embed === 'blocked' ? '<span class="unreg">제한</span>' : '미확인'}</td></tr>`)
         .join('')}</tbody>
     </table></div>
   </section>`;

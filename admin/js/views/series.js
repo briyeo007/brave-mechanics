@@ -126,10 +126,9 @@ async function seriesEditor(view, params, go) {
         { k: 'slot', label: '방송 시간', type: 'i18n', langs: ['ko'] }
       ]
     },
-    { section: '제작진·사실·완구' },
+    { section: '제작진·사실' },
     { k: 'staff', label: '제작진', type: 'objlist', compact: true, addLabel: '+ 제작진 추가', fields: [{ k: 'role', label: '역할', type: 'i18n', langs: ['ko'] }, { k: 'name', label: '이름', type: 'text' }] },
     { k: 'facts', label: '알아 두면 좋은 사실', type: 'objlist', compact: true, addLabel: '+ 사실 추가', fields: [{ k: 'ko', label: '내용', type: 'textarea', rows: 2 }] },
-    { k: 'toyNotes', label: '완구 메모', type: 'objlist', compact: true, addLabel: '+ 메모 추가', fields: [{ k: 'ko', label: '내용', type: 'textarea', rows: 2 }] },
     { section: '출처·확인' },
     ...evidenceFields(),
     sourcesField()

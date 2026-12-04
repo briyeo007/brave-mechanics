@@ -7,6 +7,7 @@ import { h, toast, busy, ask, fmtTime, add } from '../kit.js';
 import { staticManifest, staticJSON, statusMap, getDoc, saveDoc, publish, listDrafts } from '../store.js';
 import { mergeVideoRegistry, VIDEOS_PATH } from '../unitvideos.js';
 import { mergeSeriesDoc, mergeSources, mergeVideoStarts, mergeKbsVideos, mergeUserNames, mergeUserVideos, userNamePairs } from '../merge-lineage.js';
+import { cleanDoc } from '../anime-only.js';
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
@@ -117,13 +118,13 @@ async function migrateSection(view) {
   btnMergeVideos.addEventListener('click', () => busy(btnMergeVideos, async () => {
     log.replaceChildren();
     if (!status.get(VIDEOS_PATH)?.draft) return say('Supabase에 영상 등록부가 아직 없습니다. 「아직 없는 문서 모두 가져오기」를 먼저 눌러 주세요(그것만으로 새 기준이 적용됩니다).', 'warn');
-    const ok = await ask('Supabase의 영상 등록부를 새 기준(로봇 영상 = 변형·합체 및 필살기)에 맞춥니다. 로봇의 완구 영상은 삭제 기록으로 옮기고, 저장소에만 있는 로봇 영상을 추가합니다. 주제가 영상과 관리자가 고친 내용은 그대로 둡니다. 계속할까요?', { ok: '합치기' });
+    const ok = await ask('Supabase의 영상 등록부를 새 기준(로봇 영상 = 변형·합체 및 필살기)에 맞춥니다. 사이트에서 쓰지 않는 영상 종류는 빼고, 저장소에만 있는 로봇 영상을 추가합니다. 주제가 영상과 관리자가 고친 내용은 그대로 둡니다. 계속할까요?', { ok: '합치기' });
     if (!ok) return;
     const draft = await getDoc(VIDEOS_PATH, { fresh: true });
     const r = mergeVideoRegistry(draft, await staticJSON(VIDEOS_PATH));
-    if (!r.toys && !r.legacy && !r.added) return say('바꿀 것이 없습니다. 이미 새 기준입니다.', 'ok');
-    await saveDoc(VIDEOS_PATH, draft, { action: 'migrate', note: `로봇 영상 기준 변경: 완구 → 기록 ${r.toys} · 분류 통합 ${r.legacy} · 추가 ${r.added}` });
-    say(`완구 영상 기록으로 이동 ${r.toys} · 예전 분류 통합 ${r.legacy} · 로봇 영상 추가 ${r.added}`, 'ok');
+    if (!r.dropped && !r.legacy && !r.added) return say('바꿀 것이 없습니다. 이미 새 기준입니다.', 'ok');
+    await saveDoc(VIDEOS_PATH, draft, { action: 'migrate', note: `로봇 영상 기준 변경: 뺌 ${r.dropped} · 분류 통합 ${r.legacy} · 추가 ${r.added}` });
+    say(`쓰지 않는 영상 종류 뺌 ${r.dropped} · 예전 분류 통합 ${r.legacy} · 로봇 영상 추가 ${r.added}`, 'ok');
     if (publishAfter.checked) { await publish([VIDEOS_PATH]); say('게시했습니다.'); } else say('「홈페이지에 게시」를 누르면 방문자에게 보입니다.');
     status = await statusMap();
     renderTable();
@@ -171,7 +172,7 @@ async function migrateSection(view) {
       changed.push(f.path);
       say(`${f.path}: 새 로봇 ${r.added} · 비어 있던 값 채움 ${r.filled} · 합체 관계 바로잡음 ${r.relinked}`, 'ok');
     }
-    for (const [path, fn, label] of [['data/sources.json', mergeSources, '출처'], [VIDEOS_PATH, (d, st) => { const a = mergeVideoRegistry(d, st); const b = mergeVideoStarts(d, st); return { added: a.added + a.toys + a.legacy, filled: b.filled }; }, '영상']]) {
+    for (const [path, fn, label] of [['data/sources.json', mergeSources, '출처'], [VIDEOS_PATH, (d, st) => { const a = mergeVideoRegistry(d, st); const b = mergeVideoStarts(d, st); return { added: a.added + a.dropped + a.legacy, filled: b.filled }; }, '영상']]) {
       if (!status.get(path)?.draft) continue;
       const d = await getDoc(path, { fresh: true });
       const r = fn(d, await staticJSON(path));
@@ -219,12 +220,37 @@ async function migrateSection(view) {
     renderTable();
   }));
 
-  add(view, 
+  // 원작 애니메이션 전용 정리 (2026-12-04): Supabase 임시 저장본의 원작 외 항목·문구를 저장소와 같은 규칙으로 정리
+  const btnAnime = h('button', { type: 'button', class: 'btn btn-primary' }, '원작 애니메이션 전용 정리');
+  btnAnime.addEventListener('click', () => busy(btnAnime, async () => {
+    log.replaceChildren();
+    const ok = await ask('Supabase 임시 저장본 전체에서 원작 애니메이션이 아닌 항목(비교 항목·메모·작중에 없는 무기·쓰지 않는 영상 종류)과 그런 문구를 저장소와 같은 규칙으로 정리합니다. 확인 상태·게시 상태와 원작 애니메이션 이미지·영상은 바꾸지 않고, 바꾸기 전 내용은 변경 이력에 남습니다. 계속할까요?', { ok: '정리' });
+    if (!ok) return;
+    const changed = [];
+    for (const f of manifest) {
+      if (f.path === 'data/manifest.json' || !status.get(f.path)?.draft) continue;
+      const d = await getDoc(f.path, { fresh: true });
+      const r = cleanDoc(f.path, d);
+      if (!r.removed && !r.text && !r.checking) continue;
+      await saveDoc(f.path, d, { action: 'migrate', note: `원작 애니메이션 전용 정리: 삭제 ${r.removed} · 문구 ${r.text} · 「확인 중」 표현 ${r.checking}` });
+      changed.push(f.path);
+      say(`${f.path}: 삭제 ${r.removed} · 문구 ${r.text} · 「확인 중」 표현 ${r.checking}`, 'ok');
+    }
+    if (!changed.length) return say('바꿀 것이 없습니다. 이미 정리되어 있습니다.', 'ok');
+    if (publishAfter.checked) { await publish(changed); say(`게시 ${changed.length}개`); } else say('「홈페이지에 게시」를 누르면 방문자에게 보입니다.');
+    status = await statusMap();
+    renderTable();
+  }));
+
+  add(view,
     h('section', { class: 'panel stack' },
       h('p', {}, `저장소의 정적 JSON ${manifest.length}개(작품 목록·작품 상세·가이드·주제가·이미지 등록부·영상 등록부·출처)를 Supabase로 옮깁니다. 기존 파일은 지우지 않으며, Supabase가 응답하지 않을 때 홈페이지가 대신 읽는 예비 데이터로 남습니다.`),
       h('label', { class: 'check' }, publishAfter, ' 가져온 뒤 바로 게시 (게시하지 않으면 홈페이지는 계속 정적 JSON을 보여 줍니다 — 내용이 같으므로 어느 쪽이든 화면은 같습니다)'),
       h('div', { class: 'edit-actions' }, btnNew, btnSel, btnVerify, btnBackup),
       h('div', { class: 'warn-box' },
+        h('strong', {}, '원작 애니메이션 전용 정리 (2026-12-04)'),
+        h('p', {}, '이 도감은 원작 애니메이션 콘텐츠만 다룹니다. Supabase에 문서가 이미 있으면 이 버튼으로 임시 저장본을 저장소와 같게 정리하세요. 여러 번 눌러도 결과가 같습니다.'),
+        btnAnime,
         h('strong', {}, '사용자 지정 명칭·영상 (2026-12-02)'),
         h('p', {}, '사용자가 지정한 이름(썬더 자이언트·골디맥)과 지정 영상(가오가이거·FINAL·K캅스·골드런·다그온·다간 31건), 잘못 연결된 영상 정리 14건이 저장소에 들어왔습니다. Supabase에 문서가 이미 있으면 이 버튼을 누르세요. 여러 번 눌러도 결과가 같습니다.'),
         btnUser,

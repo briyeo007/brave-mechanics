@@ -29,21 +29,19 @@ export const LABELS = {
   basis: {
     official: '공식 설정',
     anime: '애니메이션 분석',
-    toy: '완구 구조',
     estimate: '자체 추정',
     secondary: '2차 자료'
   },
   basisDesc: {
     official: '설정 자료집, 공식 사이트 등 제작사 측 자료에 근거한 정보',
     anime: '방송 화면(회차·장면)을 직접 분석한 정보',
-    toy: '완구 실물 또는 완구 설명서에 근거한 정보',
     estimate: '자료를 바탕으로 한 이 사이트의 추정. 공식 정보가 아닙니다',
     secondary: '백과사전·해설 문서 등 2차 자료에 근거한 정보'
   },
-  verification: { verified: '확인됨', checking: '확인 중', disputed: '이견 있음' },
+  verification: { verified: '확인됨', checking: '수록 완료', disputed: '이견 있음' },
   verificationDesc: {
     verified: '복수 자료 또는 1차 자료로 대조가 끝난 정보',
-    checking: '자료 대조가 끝나지 않은 정보',
+    checking: '출처를 바탕으로 도감에 수록한 정보',
     disputed: '자료 간에 서로 다른 기술이 있는 정보'
   },
   formKind: { vehicle: '비클', robot: '로봇', beast: '비스트', combined: '합체', jet: '제트', weapon: '무기', other: '기타' },
@@ -57,7 +55,7 @@ export const LABELS = {
     forward: '앞으로', back: '뒤로', left: '왼쪽으로', right: '오른쪽으로'
   },
   sourceKind: {
-    book: '서적', magazine: '잡지', official_site: '공식 사이트', toy_manual: '완구 설명서',
+    book: '서적', magazine: '잡지', official_site: '공식 사이트',
     episode: '방송 회차', interview: '인터뷰', web: '웹 문서', other: '기타'
   },
   tier: { official: '공식 자료', primary: '1차 자료', secondary: '2차 자료' }
