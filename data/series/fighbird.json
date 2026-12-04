@@ -236,6 +236,78 @@
       ]
     },
     {
+      "id": "yoshiko-kunieda",
+      "name": {
+        "ko": "쿠니에다 요시코",
+        "ja": "国枝美子",
+        "en": "Yoshiko Kunieda"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "유미사"
+        }
+      },
+      "voice": "勝生真沙子",
+      "voiceKo": {
+        "kbs": "이연희"
+      },
+      "related": [
+        "fighbird"
+      ],
+      "desc": {
+        "ko": "병원에서 일하는 스물세 살의 젊은 여의사로, 의대를 월반으로 졸업한 수재입니다. 다친 한불새의 피를 검사하다 그의 정체를 의심하게 되고, 이후 나천재 박사의 집에서 함께 지내게 되는 이 작품의 히로인입니다."
+      },
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場人物 › 国枝美子"
+        },
+        {
+          "id": "wp-ko-fighbird",
+          "locator": "등장인물 · 한국어판 › 더빙판 성우진"
+        }
+      ]
+    },
+    {
+      "id": "satsuda",
+      "name": {
+        "ko": "사츠다 형사",
+        "ja": "佐津田",
+        "en": "Detective Satsuda"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "허탕만"
+        }
+      },
+      "voice": "笹岡繁蔵",
+      "voiceKo": {
+        "kbs": "강구한"
+      },
+      "related": [
+        "guard-star"
+      ],
+      "desc": {
+        "ko": "서른다섯 살의 독신 형사로 유도 3단입니다. 엉뚱한 수사와 착각으로 헛다리를 짚는 허술한 면이 있어 나천재 박사를 사건 범인으로 의심하기도 합니다. 국내판에서는 「허형사」로도 불리며, 가드 스타의 비클이 그의 경찰차입니다."
+      },
+      "verification": "checking",
+      "sources": [
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場人物 › 佐津田"
+        },
+        {
+          "id": "wp-ko-fighbird",
+          "locator": "등장인물 · 가드스타 · 한국어판 › 더빙판 성우진"
+        }
+      ]
+    },
+    {
       "id": "drias-char",
       "name": {
         "ko": "드라이어스 (인간형)",
@@ -1756,7 +1828,7 @@
       ]
     },
     {
-      "side": "neutral",
+      "side": "ally",
       "basis": "secondary",
       "verification": "checking",
       "group": {
@@ -1863,6 +1935,10 @@
         {
           "id": "wp-ja-fighbird",
           "locator": "エースバロン"
+        },
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場メカ › 宇宙警備隊 › バロンチーム"
         }
       ],
       "types": [
@@ -1871,7 +1947,7 @@
       ]
     },
     {
-      "side": "neutral",
+      "side": "ally",
       "basis": "secondary",
       "verification": "checking",
       "group": {
@@ -1978,6 +2054,10 @@
         {
           "id": "wp-ja-fighbird",
           "locator": "ドリルバロン"
+        },
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場メカ › 宇宙警備隊 › バロンチーム"
         }
       ],
       "types": [
@@ -1985,7 +2065,7 @@
       ]
     },
     {
-      "side": "neutral",
+      "side": "ally",
       "basis": "secondary",
       "verification": "checking",
       "group": {
@@ -2092,6 +2172,10 @@
         {
           "id": "wp-ja-fighbird",
           "locator": "ロードバロン"
+        },
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場メカ › 宇宙警備隊 › バロンチーム"
         }
       ],
       "types": [
@@ -2099,7 +2183,7 @@
       ]
     },
     {
-      "side": "neutral",
+      "side": "ally",
       "basis": "secondary",
       "verification": "checking",
       "group": {
@@ -2206,6 +2290,10 @@
         {
           "id": "wp-ja-fighbird",
           "locator": "アクアバロン"
+        },
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場メカ › 宇宙警備隊 › バロンチーム"
         }
       ],
       "types": [
@@ -2213,7 +2301,7 @@
       ]
     },
     {
-      "side": "neutral",
+      "side": "ally",
       "basis": "secondary",
       "verification": "checking",
       "group": {
@@ -2320,6 +2408,10 @@
         {
           "id": "wp-ja-fighbird",
           "locator": "スカイバロン"
+        },
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場メカ › 宇宙警備隊 › バロンチーム"
         }
       ],
       "types": [
@@ -2327,7 +2419,7 @@
       ]
     },
     {
-      "side": "neutral",
+      "side": "ally",
       "basis": "secondary",
       "verification": "checking",
       "id": "thunder-jet",
@@ -2364,6 +2456,10 @@
         {
           "id": "namu-vrm9p7",
           "locator": "특징 · 합체 형태"
+        },
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場メカ › 宇宙警備隊 › バロンチーム"
         }
       ],
       "types": [
@@ -2371,7 +2467,7 @@
       ]
     },
     {
-      "side": "neutral",
+      "side": "ally",
       "basis": "secondary",
       "verification": "checking",
       "group": {
@@ -2513,6 +2609,10 @@
         {
           "id": "wp-ja-fighbird",
           "locator": "サンダーバロン · ドリルバロン"
+        },
+        {
+          "id": "wp-ja-fighbird",
+          "locator": "登場メカ › 宇宙警備隊 › バロンチーム"
         }
       ],
       "types": [
@@ -2612,6 +2712,46 @@
               "uom": "m",
               "basis": "secondary",
               "verification": "checking"
+            }
+          ]
+        },
+        {
+          "id": "jet",
+          "kind": "jet",
+          "name": {
+            "ko": "드라이어스 제트"
+          },
+          "desc": {
+            "ko": "드라이어스가 변형하는 거대 전투기 형태입니다."
+          },
+          "specs": [
+            {
+              "key": "length",
+              "label": {
+                "ko": "전장"
+              },
+              "value": 36.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "flight",
+              "label": {
+                "ko": "비행 속도"
+              },
+              "value": "M12",
+              "uom": "",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ],
+          "basis": "secondary",
+          "verification": "checking",
+          "sources": [
+            {
+              "id": "wp-ko-fighbird",
+              "locator": "드라이어스 일당 › 드라이어스 제트"
             }
           ]
         }

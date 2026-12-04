@@ -1,7 +1,1422 @@
 {
   "series": "fighbird",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "fighbird-guard-star-robot",
+      "src": "assets/images/fighbird/guard-star-robot.webp",
+      "width": 596,
+      "height": 1039,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 스타 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 스타 — 가드 스타 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-star",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-star",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "guardion-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "a64184d2559a310027e96d6ee11f27dd45abcbcde302b83eae9bb5d8ea1a5ad6",
+        "dhash": "37f2d4acc8c89898",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guard-star-vehicle",
+      "src": "assets/images/fighbird/guard-star-vehicle.webp",
+      "width": 469,
+      "height": 307,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 스타 순찰차 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 스타 — 가드 스타 순찰차 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-star",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "28b85c444edcbf41f6464d8fb5b790d7817616be75e6c64c0c483a764af748d2",
+        "dhash": "5034f2e64e9880c4",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guard-fire-robot",
+      "src": "assets/images/fighbird/guard-fire-robot.webp",
+      "width": 588,
+      "height": 1085,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 파이어 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 파이어 — 가드 파이어 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-fire",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-fire",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "guardion-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "1bcb4294a9b771f5665a6ecb68a0a126c162251894e6c4c2e30e40371504c712",
+        "dhash": "b6fac8e0e8ec8c8c",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guard-fire-vehicle",
+      "src": "assets/images/fighbird/guard-fire-vehicle.webp",
+      "width": 420,
+      "height": 301,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 파이어 소방차 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 파이어 — 가드 파이어 소방차 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-fire",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "804480e039a10772c58cad1393a99dff8cc79cdd8edf108a766e375e32747777",
+        "dhash": "185cceb6c6ecb1c0",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guard-rescue-robot",
+      "src": "assets/images/fighbird/guard-rescue-robot.webp",
+      "width": 679,
+      "height": 981,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 레스큐 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 레스큐 — 가드 레스큐 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-rescue",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-rescue",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "guardion-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "0e1c254b470c9d50bf92f2a81db075414bdc3873f91a7a66333d302431420471",
+        "dhash": "f4dc76f550949898",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guard-rescue-vehicle",
+      "src": "assets/images/fighbird/guard-rescue-vehicle.webp",
+      "width": 495,
+      "height": 428,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 레스큐 구급차 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 레스큐 — 가드 레스큐 구급차 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-rescue",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "f4ce255bf09075fabd25cd1562ac9f17d2e3d0e86994ef64b915a18deba805cf",
+        "dhash": "18dcd6cacec4b0c0",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guard-wing-robot",
+      "src": "assets/images/fighbird/guard-wing-robot.webp",
+      "width": 761,
+      "height": 985,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 윙 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 윙 — 가드 윙 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-wing",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-wing",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "9509437cb5abedfccc49347b44764a8682789b0dcb83bd76db736bac94f04d7d",
+        "dhash": "3716f4ece868e8a4",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guard-wing-vehicle",
+      "src": "assets/images/fighbird/guard-wing-vehicle.webp",
+      "width": 595,
+      "height": 440,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 윙 제트 헬기 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가드 윙 — 가드 윙 제트 헬기 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-wing",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "c5449f6fbf9e59ec862413095b1990247f436c993b84b0d93f98dae7d00d4dc8",
+        "dhash": "06aeb4d0c49ce264",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-guardion-combined",
+      "src": "assets/images/fighbird/guardion-combined.webp",
+      "width": 460,
+      "height": 284,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "가디언 — 합체 완료 장면(작중 장면)"
+      },
+      "alt": {
+        "ko": "가디언 — 가디언 — 합체 완료 장면(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guardion",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guardion",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "guardion-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "9af1852c32701f72b04d150bb5e28c249db0a0c6bafc559e77edc0f932ba3300",
+        "dhash": "3f0b73756733278f",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-super-guardion-combined",
+      "src": "assets/images/fighbird/super-guardion-combined.webp",
+      "width": 640,
+      "height": 480,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "슈퍼 가디언 — 합체 완료 장면(작중 장면)"
+      },
+      "alt": {
+        "ko": "슈퍼 가디언 — 슈퍼 가디언 — 합체 완료 장면(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "super-guardion",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "super-guardion",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「가드팀」 폴더)",
+      "import": {
+        "sha256": "241a2b605850957ec79c451e00c212769ba8741bf5c3f1ec54bcb0f18a5340ae",
+        "dhash": "3f47032f33173727",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-fighbird-and-armed",
+      "src": "assets/images/fighbird/fighbird-and-armed.webp",
+      "width": 575,
+      "height": 466,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "선가드(왼쪽)와 선가드 전신무장(오른쪽) 컬러 설정화"
+      },
+      "alt": {
+        "ko": "선가드 — 선가드(왼쪽)와 선가드 전신무장(오른쪽) 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fighbird",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fighbird",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "armed-fighbird",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "armed-fighbird",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「선가드」 폴더)",
+      "import": {
+        "sha256": "42a107d69bf0cd081ee2fec9fdfc87adcec9b1265f40d0665a19b3ee366aa51d",
+        "dhash": "6fcacc888c8c8cce",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-fire-jet",
+      "src": "assets/images/fighbird/fire-jet.webp",
+      "width": 837,
+      "height": 456,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 제트 컬러 설정화"
+      },
+      "alt": {
+        "ko": "파이어 제트 — 파이어 제트 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-jet",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fighbird",
+          "slot": "form:jet"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「선가드」 폴더)",
+      "import": {
+        "sha256": "7db385f1baa446ad11c6bd04eeca2970d60b50a474082f1eefcbabc78b38bffe",
+        "dhash": "0c3c5c362c79a080",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-flame-brester",
+      "src": "assets/images/fighbird/flame-brester.webp",
+      "width": 688,
+      "height": 378,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "플레임 브레스터 컬러 설정화"
+      },
+      "alt": {
+        "ko": "플레임 브레스터 — 플레임 브레스터 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "flame-brester",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「선가드」 폴더)",
+      "import": {
+        "sha256": "c1e2ea60299653ffd28b9fc465499566167b2bd3c53da66d00d41f13a6703c15",
+        "dhash": "c0f06999d0c7b230",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-granbird-and-jet",
+      "src": "assets/images/fighbird/granbird-and-jet.webp",
+      "width": 743,
+      "height": 555,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "슈퍼 선가드(왼쪽)와 전신무장 슈퍼 선가드(오른쪽) 컬러 설정화"
+      },
+      "alt": {
+        "ko": "슈퍼 선가드 — 슈퍼 선가드(왼쪽)와 전신무장 슈퍼 선가드(오른쪽) 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "granbird",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "granbird",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "jet-granbird",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "jet-granbird",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「슈퍼 선가드」 폴더)",
+      "import": {
+        "sha256": "7b4892edacdf586f1b3e00b672398fa1037a963df6a253646acfdb46e5e4e1d0",
+        "dhash": "cc8c8e0c8ccc4a4a",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-fire-shuttle",
+      "src": "assets/images/fighbird/fire-shuttle.webp",
+      "width": 714,
+      "height": 531,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 셔틀 컬러 설정화"
+      },
+      "alt": {
+        "ko": "파이어 셔틀 — 파이어 셔틀 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-shuttle",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "granbird",
+          "slot": "form:shuttle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「슈퍼 선가드」 폴더)",
+      "import": {
+        "sha256": "d691b65624501015c4c74b17cab4a941e7fa00eb1537e6e2cb3472e63cf3f344",
+        "dhash": "1a6064f9d8e2c820",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-brester-jet",
+      "src": "assets/images/fighbird/brester-jet.webp",
+      "width": 431,
+      "height": 334,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "브레스터 제트 컬러 설정화"
+      },
+      "alt": {
+        "ko": "브레스터 제트 — 브레스터 제트 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "brester-jet",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「슈퍼 선가드」 폴더)",
+      "import": {
+        "sha256": "84ec726da25d77875933909710faa196bba3062bc491441b5b0f2fc8a324cc74",
+        "dhash": "62b0f4c0c8e08890",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-great-fighbird",
+      "src": "assets/images/fighbird/great-fighbird.webp",
+      "width": 671,
+      "height": 920,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "그레이트 선가드 컬러 설정화"
+      },
+      "alt": {
+        "ko": "그레이트 선가드 — 그레이트 선가드 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "great-fighbird",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "great-fighbird",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「그레이트 선가드」 폴더)",
+      "import": {
+        "sha256": "764a69bf8aa6ef7fbad243bb3bd4eb9b0ec038c5c285dd4c18e99569b7dba540",
+        "dhash": "d9c6f4c47078ccc8",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-ace-baron",
+      "src": "assets/images/fighbird/ace-baron.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "에이스 바론 설정 시트(로봇·비클 형태)"
+      },
+      "alt": {
+        "ko": "에이스 바론 — 에이스 바론 설정 시트(로봇·비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "ace-baron",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "ace-baron",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "ace-baron",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「바론팀」 폴더)",
+      "import": {
+        "sha256": "4a6acada0b9ac29d57ef5f2e53e13d41b5899c8ea61003a5c13a7fca7e12a0fa",
+        "dhash": "29e1d991c1d4b270",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-drill-baron",
+      "src": "assets/images/fighbird/drill-baron.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 바론 설정 시트(로봇·드릴 전차 형태)"
+      },
+      "alt": {
+        "ko": "드릴 바론 — 드릴 바론 설정 시트(로봇·드릴 전차 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drill-baron",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-baron",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "drill-baron",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「바론팀」 폴더)",
+      "import": {
+        "sha256": "4ffd1a4c76fecc0d490675f89858f08a4e304ef7a5e0961af48932e87374b495",
+        "dhash": "49e1d1d5d1d4f879",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-road-baron",
+      "src": "assets/images/fighbird/road-baron.webp",
+      "width": 240,
+      "height": 359,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "로드 바론 설정 시트(로봇·비클 형태)"
+      },
+      "alt": {
+        "ko": "로드 바론 — 로드 바론 설정 시트(로봇·비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "road-baron",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "road-baron",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "road-baron",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「바론팀」 폴더)",
+      "import": {
+        "sha256": "ccfb36c64f99606f7c9e87385f79aaac568d4cbedef9ee4d5d41699b339a4278",
+        "dhash": "a5f191c335bae261",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-aqua-baron",
+      "src": "assets/images/fighbird/aqua-baron.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "아쿠아 바론 설정 시트(로봇·수중 비클 형태)"
+      },
+      "alt": {
+        "ko": "아쿠아 바론 — 아쿠아 바론 설정 시트(로봇·수중 비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "aqua-baron",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "aqua-baron",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "aqua-baron",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「바론팀」 폴더)",
+      "import": {
+        "sha256": "01363407687a27028880a252e1e92d20d217298be649cac6133d65984af0cf18",
+        "dhash": "41a19393d5b43861",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-sky-baron",
+      "src": "assets/images/fighbird/sky-baron.webp",
+      "width": 241,
+      "height": 359,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스카이 바론 설정 시트(로봇·항공기 형태)"
+      },
+      "alt": {
+        "ko": "스카이 바론 — 스카이 바론 설정 시트(로봇·항공기 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "sky-baron",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "sky-baron",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "sky-baron",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「바론팀」 폴더)",
+      "import": {
+        "sha256": "fac13fe2d515b0740721c0afdda72a8227ed803bcb437975d1c2766d77e0895e",
+        "dhash": "61e1d3d5d3d9e187",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-thunder-baron-combined",
+      "src": "assets/images/fighbird/thunder-baron-combined.webp",
+      "width": 640,
+      "height": 480,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "썬더 바론 — 합체 완료 장면(작중 장면)"
+      },
+      "alt": {
+        "ko": "썬더 바론 — 썬더 바론 — 합체 완료 장면(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "thunder-baron",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-baron",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「바론팀」 폴더)",
+      "import": {
+        "sha256": "522b54ce46a7c5e0407e4560bb80fcb321563a8d32918179cbabff22a8f23191",
+        "dhash": "2f2b1717173b6d71",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-drias-robot",
+      "src": "assets/images/fighbird/drias-robot.webp",
+      "width": 1000,
+      "height": 1185,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드라이어스 컬러 설정화"
+      },
+      "alt": {
+        "ko": "드라이어스 — 드라이어스 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drias",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drias",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "drias-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "bdbf3113d4bf51de6b3048fa488902f6e4318e05ea668d000fee1b1432241d1a",
+        "dhash": "ded6ba997160e0c8",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-drias-jet",
+      "src": "assets/images/fighbird/drias-jet.webp",
+      "width": 970,
+      "height": 463,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드라이어스 제트 컬러 설정화"
+      },
+      "alt": {
+        "ko": "드라이어스 — 드라이어스 제트 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drias",
+          "slot": "form:jet"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "ac6e1b808b41e7c2fec3952147a90ed8925ed58814db20d5b8dd463ff37290f1",
+        "dhash": "34b17968f4bc1c03",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-death-eagle",
+      "src": "assets/images/fighbird/death-eagle.webp",
+      "width": 1000,
+      "height": 370,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "데스 이글 컬러 설정화"
+      },
+      "alt": {
+        "ko": "데스 이글 — 데스 이글 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "death-eagle",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "death-eagle",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "drias-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "77e55348c00bbbe858f7d669c297b0eb7ce8f87556bb454c8d299d61f2524066",
+        "dhash": "68c9c8a27370b060",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-death-tiger",
+      "src": "assets/images/fighbird/death-tiger.webp",
+      "width": 1007,
+      "height": 705,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "데스 타이거 컬러 설정화"
+      },
+      "alt": {
+        "ko": "데스 타이거 — 데스 타이거 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "death-tiger",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "death-tiger",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "drias-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "b819622d1b6c02143266b8775e7a6d94c7639869166377f148639850116d8fd7",
+        "dhash": "80e2f2a8e8d2da92",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-death-dragon",
+      "src": "assets/images/fighbird/death-dragon.webp",
+      "width": 921,
+      "height": 728,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "데스 드래곤 컬러 설정화"
+      },
+      "alt": {
+        "ko": "데스 드래곤 — 데스 드래곤 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "death-dragon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "death-dragon",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "drias-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「적군 로봇」 폴더)",
+      "import": {
+        "sha256": "1ae8952b4c1f06164cad5edefffd67d61c7d483ae12688ed3ec2b3d1aff3cb3e",
+        "dhash": "d89071f1b1686cd3",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-series-key-visual",
+      "src": "assets/images/fighbird/series-key-visual.webp",
+      "width": 851,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "『태양의 용자 파이버드』 일본 TV 방영 포스터"
+      },
+      "alt": {
+        "ko": "태양의 용자 파이버드 — 『태양의 용자 파이버드』 일본 TV 방영 포스터"
+      },
+      "targets": [
+        {
+          "type": "series",
+          "id": "fighbird",
+          "slot": "keyVisual"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「대표」 폴더)",
+      "import": {
+        "sha256": "3305ceb7211820c8dbe4a3edb777dd45fd72fd50c897a57dbf33e2820d3452ea",
+        "dhash": "b7ce6eada66564c6",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-yutaro-katori",
+      "src": "assets/images/fighbird/char-yutaro-katori.webp",
+      "width": 448,
+      "height": 308,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "한불새(카토리 유우타로)"
+      },
+      "alt": {
+        "ko": "한불새 — 한불새(카토리 유우타로)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "yutaro-katori",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/주인공측」 폴더)",
+      "import": {
+        "sha256": "0519d58856c947690da4114c7bba68ead7dd196f9bd6393c2a9e17a70cd54cc1",
+        "dhash": "0c4c4c9c1c79e0e4",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-kenta-amano",
+      "src": "assets/images/fighbird/char-kenta-amano.webp",
+      "width": 284,
+      "height": 265,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "나용기(아마노 켄타)"
+      },
+      "alt": {
+        "ko": "나용기 — 나용기(아마노 켄타)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kenta-amano",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/주인공측」 폴더)",
+      "import": {
+        "sha256": "1f9d82e67c08d322ed139491ac589b6cd540efef5338a70952863e634014697f",
+        "dhash": "86332b6948716908",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-haruka-amano",
+      "src": "assets/images/fighbird/char-haruka-amano.webp",
+      "width": 446,
+      "height": 311,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "나희망(아마노 하루카)"
+      },
+      "alt": {
+        "ko": "나희망 — 나희망(아마노 하루카)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "haruka-amano",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/주인공측」 폴더)",
+      "import": {
+        "sha256": "0b170502db8425cec2f85559c7cd86a1ec39252b0968a1c4fc21b05675cfc3d6",
+        "dhash": "44652625232261c9",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-hiroshi-amano",
+      "src": "assets/images/fighbird/char-hiroshi-amano.webp",
+      "width": 352,
+      "height": 601,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "나천재 박사(아마노 히로시) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "나천재 — 나천재 박사(아마노 히로시) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "hiroshi-amano",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/주인공측」 폴더)",
+      "import": {
+        "sha256": "eedc8ad930b671cfe59915274e81f78b858723ca1b3d3e61edb2441d6d4bf6bd",
+        "dhash": "61e2f6a4e1e161e9",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-yoshiko-kunieda",
+      "src": "assets/images/fighbird/char-yoshiko-kunieda.webp",
+      "width": 640,
+      "height": 480,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "유미사(쿠니에다 요시코)"
+      },
+      "alt": {
+        "ko": "유미사 — 유미사(쿠니에다 요시코)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "yoshiko-kunieda",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/주인공측」 폴더)",
+      "import": {
+        "sha256": "a17a4ce2a9f2498f83419622f7e8f96e39924f29d7fb2d4c88373099a6418b6d",
+        "dhash": "65dc6c8e2c678f03",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-satsuda",
+      "src": "assets/images/fighbird/char-satsuda.webp",
+      "width": 389,
+      "height": 275,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "허탕만 형사(사츠다)"
+      },
+      "alt": {
+        "ko": "허탕만 — 허탕만 형사(사츠다)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "satsuda",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/주인공측」 폴더)",
+      "import": {
+        "sha256": "3ee50d87a47777f94fac3c5f9361c66dea3e927ee3e5b3b4df68f1b9fafe7915",
+        "dhash": "8cd4c4478327a6c6",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-drias",
+      "src": "assets/images/fighbird/char-drias.webp",
+      "width": 640,
+      "height": 480,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "드라이어스 — 우주 공간에 나타난 에너지 생명체의 모습"
+      },
+      "alt": {
+        "ko": "드라이어스 (인간형) — 드라이어스 — 우주 공간에 나타난 에너지 생명체의 모습"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "drias-char",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/악당」 폴더)",
+      "import": {
+        "sha256": "575e86bc877e4b1070d7c67b20436419846f4836e0c3f87fccfc6892bd52a2c3",
+        "dhash": "eb33330f0e0f68c8",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-shura-zoru",
+      "src": "assets/images/fighbird/char-shura-zoru.webp",
+      "width": 486,
+      "height": 272,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "수라와 조르"
+      },
+      "alt": {
+        "ko": "수라 & 조르 — 수라와 조르"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "shura-zoru",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/악당」 폴더)",
+      "import": {
+        "sha256": "11d893ece64fd366ed369cb087f9b92646b9193aea7c606abb384272c35a3dcd",
+        "dhash": "8f4f5e96a6a6b721",
+        "at": "2026-12-04"
+      }
+    },
+    {
+      "id": "fighbird-char-dr-jango",
+      "src": "assets/images/fighbird/char-dr-jango.webp",
+      "width": 475,
+      "height": 327,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "장고 박사"
+      },
+      "alt": {
+        "ko": "장고 박사 — 장고 박사"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "dr-jango",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-04",
+      "rightsNote": {
+        "ko": "저작권: 선라이즈(원작 『태양의 용자 파이버드』) 추정. 원본 주소 미상. 권리자 이용 허락 미확인."
+      },
+      "sourceName": "사용자 수집(2026-12-04, 「등장인물/악당」 폴더)",
+      "import": {
+        "sha256": "85f2d7958be946d168515e91f2da2d0fa520978ad7dfdd600dc5fc9a6e596a43",
+        "dhash": "9d358d5b99366463",
+        "at": "2026-12-04"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {
