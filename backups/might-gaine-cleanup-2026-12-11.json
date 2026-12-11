@@ -1,0 +1,1546 @@
+{
+  "_comment": "마이트가인 정리(2026-12-11) 전 원래 항목. 사용자 요청으로 도감에서 뺌(적군 로봇은 비룡·굉룡·블랙 가인·블랙 마이트가인만 유지, 토미 테일러 삭제).",
+  "series": "might-gaine",
+  "units": [
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-ether-5656",
+      "name": {
+        "ko": "에테르 5656",
+        "en": "Ether 5656"
+      },
+      "summary": {
+        "ko": "1화 등장. 오른팔 플러그로 전기를 흡수, 입 화염방사기, 몸통 미사일 포드."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Ether 5656"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-paozuu",
+      "name": {
+        "ko": "파오즈",
+        "en": "Paozuu"
+      },
+      "summary": {
+        "ko": "2화 등장. 금속과 동화해 커지고 재생, 발 바퀴, 앞머리 입속 기관총 2정."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Paozuu"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-kengo",
+      "name": {
+        "ko": "켄고",
+        "en": "Kengo"
+      },
+      "summary": {
+        "ko": "3화 등장. 카타나와 비행."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Kengo"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-hamoloon",
+      "name": {
+        "ko": "하모룬",
+        "en": "Hamoloon"
+      },
+      "summary": {
+        "ko": "4화 등장. 코 드릴, 무한궤도, 가시 손가락, 몸통의 철제 쥐."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Hamoloon"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-churenpai",
+      "name": {
+        "ko": "츄렌파이",
+        "en": "Churenpai"
+      },
+      "summary": {
+        "ko": "5화 등장. 발 무한궤도, 오른쪽 어깨 미사일포, 기관총, 오른팔 나이프."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Churenpai"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-probebot",
+      "name": {
+        "ko": "프로브봇",
+        "en": "Probebot"
+      },
+      "summary": {
+        "ko": "6화 등장. 왼팔 화염방사기, 양 어깨 미사일 포드."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Probebot"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-trainingbot",
+      "name": {
+        "ko": "트레이닝봇",
+        "en": "Trainingbot"
+      },
+      "summary": {
+        "ko": "6화 등장. 권총."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Trainingbot"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-panzer-cr-17",
+      "name": {
+        "ko": "판처 CR-17",
+        "en": "Panzer CR-17"
+      },
+      "summary": {
+        "ko": "6화 등장. 내탄 장갑과 권총."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Panzer CR-17"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-yakko",
+      "name": {
+        "ko": "얏코",
+        "en": "Yakko"
+      },
+      "summary": {
+        "ko": "7화 등장. 부유, 하부 눈 모양 열 캐논, 전기장, 포획 케이블, 로봇 형태."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Yakko"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-fromage",
+      "name": {
+        "ko": "프로마주",
+        "en": "Fromage"
+      },
+      "summary": {
+        "ko": "8화 등장. 가시 발톱, 몸통 철구 공격, 개미핥기 입 열선."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Fromage"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-train-bomb",
+      "name": {
+        "ko": "트레인 밤",
+        "en": "Train Bomb"
+      },
+      "summary": {
+        "ko": "9화 등장. 열차 탈취, 시속 45km 이하로 떨어지면 폭발, 유도 로켓 포탑, 비행선으로 위장한 상반신."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Train Bomb"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-ninja",
+      "name": {
+        "ko": "닌자",
+        "en": "Ninja"
+      },
+      "summary": {
+        "ko": "10화 등장. 미사일 포드 달린 사슬 손, 낫·창, 입 화염방사기, 민첩성."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Ninja"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-mega-sonic-8823",
+      "name": {
+        "ko": "메가소닉 8823",
+        "en": "Mega Sonic 8823"
+      },
+      "summary": {
+        "ko": "11화 등장. 볼프강 박사의 완성형 기체. 비행, 어깨 4연장 미사일, 허리 유도 로켓, 오른팔 방사선포. 비룡의 원형 「소닉」의 완성형으로, 마이트가인의 동륜검에 격파되었습니다."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Mega Sonic 8823"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-mylenes",
+      "name": {
+        "ko": "밀레네스",
+        "en": "Mylenes"
+      },
+      "summary": {
+        "ko": "12화 등장. 비행, 머리 기관총, 보석을 빨아들이는 흡입기, 음파, 합체해 밀레니안이 됨(12·36화)."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Mylenes"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-milenian",
+      "name": {
+        "ko": "밀레니안",
+        "en": "Milenian"
+      },
+      "summary": {
+        "ko": "12화 등장. 밀레네스가 합체한 형태. 음파와 비행."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Milenian"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-assassinbot",
+      "name": {
+        "ko": "어새신봇",
+        "en": "Assassinbot"
+      },
+      "summary": {
+        "ko": "13화 등장. 양 가슴 기관총."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Assassinbot"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-death-fire",
+      "name": {
+        "ko": "데스 파이어",
+        "en": "Death Fire"
+      },
+      "summary": {
+        "ko": "13화 등장. 대형 윈체스터 라이플."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Death Fire"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-chivalry-robot",
+      "name": {
+        "ko": "협객 로봇",
+        "en": "Chivalry Robot"
+      },
+      "summary": {
+        "ko": "14화 등장. 발 무한궤도와 카타나."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Chivalry Robot"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-gang-robot",
+      "name": {
+        "ko": "갱 로봇",
+        "en": "Gang Robot"
+      },
+      "summary": {
+        "ko": "14화 등장. 발 무한궤도와 톰슨 기관단총."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Gang Robot"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-karate",
+      "name": {
+        "ko": "가라테",
+        "en": "Karate"
+      },
+      "summary": {
+        "ko": "15화 등장. 가라테 기술과 내탄성."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Karate"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-gunger",
+      "name": {
+        "ko": "건거",
+        "en": "Gunger"
+      },
+      "summary": {
+        "ko": "16화 등장. 어깨 5연장 미사일, 오른팔 기관총, 몸통 화염방사기, 거미형 탐사 로봇."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Gunger"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-mars-1133",
+      "name": {
+        "ko": "마르스 1133",
+        "en": "Mars 1133"
+      },
+      "summary": {
+        "ko": "17화 등장. 볼프강 박사의 로봇. 양 가슴 4연장 개틀링과 집게손. 세로 일문자베기를 칼날잡기로 막았다가 동륜검 최대 출력에 베였습니다."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Mars 1133"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-stark-4126",
+      "name": {
+        "ko": "슈타르크 4126",
+        "en": "Stark 4126"
+      },
+      "summary": {
+        "ko": "17화 등장. 몸통 3연장 미사일, 클램프 손, 이마 에너지포, 부유, 발 스파이크."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Stark 4126"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-kruta",
+      "name": {
+        "ko": "크루타",
+        "en": "Kruta"
+      },
+      "summary": {
+        "ko": "18화 등장. 전기톱·삽·크레인·드릴 팔 등 다수의 작업용 팔과 폭탄·기관총·로켓 런처."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Kruta"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-octopussy",
+      "name": {
+        "ko": "옥토퍼시",
+        "en": "Octopussy"
+      },
+      "summary": {
+        "ko": "18화 등장. 비행, 재생하는 촉수 6개, 머리 에너지포 6문."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Octopussy"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-ashura",
+      "name": {
+        "ko": "아수라",
+        "en": "Ashura"
+      },
+      "summary": {
+        "ko": "19화 등장. 헬리콥터 형태, 발사식 팔 6개, 회전 머리의 화염방사기·레이저."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Ashura"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-cool-mint-3636",
+      "name": {
+        "ko": "쿨민트 3636",
+        "en": "Cool Mint 3636"
+      },
+      "summary": {
+        "ko": "21화 등장. 트럭 형태, 손목 기관총, 전자 신호 교란 젤리탄, 야간 투시, 등의 토마호크."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Cool Mint 3636"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-red-shaomai",
+      "name": {
+        "ko": "레드 샤오마이",
+        "en": "Red Shaomai"
+      },
+      "summary": {
+        "ko": "22화 등장. 자동 소총과 중국검. 호이 코우 로우 진영."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Red Shaomai"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-blue-shaomai",
+      "name": {
+        "ko": "블루 샤오마이",
+        "en": "Blue Shaomai"
+      },
+      "summary": {
+        "ko": "22화 등장. 자동 소총과 중국검. 호이 코우 로우 진영."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Blue Shaomai"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-krappe-4545",
+      "name": {
+        "ko": "크라페 4545",
+        "en": "Krappe 4545"
+      },
+      "summary": {
+        "ko": "23화 등장. 게 집게 한 쌍과 머리 캐논 2문."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Krappe 4545"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-lenglen-issue",
+      "name": {
+        "ko": "렝렝 이슈",
+        "en": "Lenglen Issue"
+      },
+      "summary": {
+        "ko": "25화 등장. 굴착, 몸통 기관총 7정, 벽돌 같은 용으로 합체."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Lenglen Issue"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-lingling-issue",
+      "name": {
+        "ko": "링링 이슈",
+        "en": "Lingling Issue"
+      },
+      "summary": {
+        "ko": "25화 등장. 전기 캐논, 어깨 에너지포를 단 로봇으로 합체."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Lingling Issue"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-dark-wind-robo",
+      "name": {
+        "ko": "암풍 로보",
+        "en": "Dark Wind Robo"
+      },
+      "summary": {
+        "ko": "26화 등장. 닌자도, 고도 도약, 수리검, 방해 내성."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Dark Wind Robo"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-magic-wind-robo",
+      "name": {
+        "ko": "마풍 로보",
+        "en": "Magic Wind Robo"
+      },
+      "summary": {
+        "ko": "26화 등장. 손가락 절단 와이어, 고도 도약."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Magic Wind Robo"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-mystic-wind-robo",
+      "name": {
+        "ko": "요풍 로보",
+        "en": "Mystic Wind Robo"
+      },
+      "summary": {
+        "ko": "26화 등장. 곤봉, 근접 내성 장갑, 원반형 회전톱 형태."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Mystic Wind Robo"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-nio",
+      "name": {
+        "ko": "인왕",
+        "en": "Nio"
+      },
+      "summary": {
+        "ko": "28화 등장. 창, 투구의 전기 천, 몸통 6연장 미사일. 그레이트 동륜검에 반으로 갈라졌습니다."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Nio"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-sunobi",
+      "name": {
+        "ko": "스노비",
+        "en": "Sunobi"
+      },
+      "summary": {
+        "ko": "29화 등장. 수영, 바닷물을 얼음으로 바꿈, 비행, 열파, 부리 얼음 폭탄."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Sunobi"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-guyaton",
+      "name": {
+        "ko": "가야통",
+        "en": "Guyaton"
+      },
+      "summary": {
+        "ko": "30화 등장. 비행선 위장, 허리 에너지포와 집게, 머리 대형 집게."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Guyaton"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-telecaster",
+      "name": {
+        "ko": "텔레캐스터",
+        "en": "Telecaster"
+      },
+      "summary": {
+        "ko": "31화 등장. 토마호크, 몸통 에너지총, 손목 전선."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Telecaster"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-stratocaster",
+      "name": {
+        "ko": "스트라토캐스터",
+        "en": "Stratocaster"
+      },
+      "summary": {
+        "ko": "31화 등장. 몸통 에너지총, 손목 전선, 팔뚝 곡도, 어깨 미사일."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Stratocaster"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-doraitsuen-1313",
+      "name": {
+        "ko": "드라이첸 1313",
+        "en": "Doraitsuen 1313"
+      },
+      "summary": {
+        "ko": "32화 등장. 어깨 미사일 런처, 비행, 오른팔 전기 촉수 5개."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Doraitsuen 1313"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-arson",
+      "name": {
+        "ko": "아르송",
+        "en": "Arson"
+      },
+      "summary": {
+        "ko": "33화 등장. 부유, 하부 자석, 코 미사일, 입 드릴."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Arson"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-rickenbacker",
+      "name": {
+        "ko": "리켄배커",
+        "en": "Rickenbacker"
+      },
+      "summary": {
+        "ko": "34화 등장. 머리 헬리콥터 날개, 오른쪽 어깨 방패, 왼손 기관총, 어깨 로켓 런처."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Rickenbacker"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-pumpkin",
+      "name": {
+        "ko": "펌프킨",
+        "en": "Pumpkin"
+      },
+      "summary": {
+        "ko": "36화 등장. 카트리느 비통의 호박 로봇. 비행, 파괴적 덩굴을 내는 거대 호박 씨앗, 긴 낫, 눈 빔."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Pumpkin"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-kochou",
+      "name": {
+        "ko": "호접",
+        "en": "Kochou"
+      },
+      "summary": {
+        "ko": "37화 등장. 비행, 날개의 폭풍, 폭발하는 금가루."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Kochou"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-hannya",
+      "name": {
+        "ko": "반야",
+        "en": "Hannya"
+      },
+      "summary": {
+        "ko": "37화 등장. 투명화, 부유, 해골 몸통의 에너지구, 카타나, 손목 포획 케이블."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Hannya"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-shogun-robo",
+      "name": {
+        "ko": "쇼군",
+        "en": "Shogun"
+      },
+      "summary": {
+        "ko": "38화 등장. 쇼군 미후네의 로봇. 굴착과 등의 카타나 두 자루."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Shogun"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-margarita",
+      "name": {
+        "ko": "마르가리타",
+        "en": "Margarita"
+      },
+      "summary": {
+        "ko": "39화 등장. 속도와 멧돼지 엄니."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Margarita"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-pression",
+      "name": {
+        "ko": "프레시옹",
+        "en": "Pression"
+      },
+      "summary": {
+        "ko": "40화 등장. 고속 수영, 꼬리·입 고압 호스."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Pression"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-atlas-mk2",
+      "name": {
+        "ko": "아틀라스 마크 II",
+        "en": "Atlas Mark II"
+      },
+      "summary": {
+        "ko": "41화 등장. 제트기 변형, 빔 글레이브·토마호크·소드. 굉룡(아틀라스)의 양산형 계열. 디자인은 트랜스포머 존의 다이아틀라스에서 왔습니다."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Atlas Mark II"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-raigo",
+      "name": {
+        "ko": "라이고",
+        "en": "Raigo"
+      },
+      "summary": {
+        "ko": "42화 등장. 비행. 라이진·진라이의 방해 전파를 증폭합니다."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Raigo"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-raijin",
+      "name": {
+        "ko": "라이진",
+        "en": "Raijin"
+      },
+      "summary": {
+        "ko": "42화 등장. 비행, 쿵후, 방해 신호, 손목 전기 촉수, 쌍절곤과 사이."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Raijin"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "grunt",
+      "id": "mg-jinrai",
+      "name": {
+        "ko": "진라이",
+        "en": "Jinrai"
+      },
+      "summary": {
+        "ko": "42화 등장. 비행, 쿵후, 방해 신호, 손목 전기 촉수, 삼지창."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Jinrai"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "villain-mech",
+      "id": "mg-blanca",
+      "name": {
+        "ko": "공중요새 블랑카",
+        "en": "Blanca"
+      },
+      "summary": {
+        "ko": "45화 등장. 블랙 느와르 세력의 공중 요새. 비행과 방어막(45·46화)."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Blanca"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "role": "final_boss",
+      "id": "mg-imperial",
+      "name": {
+        "ko": "임페리얼",
+        "en": "Imperial"
+      },
+      "summary": {
+        "ko": "47화 등장. 에그제브의 전용기. 퍼펙트 캐논보다 강한 흉부 빔, 비행, 전기장, 대검, 입 에너지탄."
+      },
+      "note": {
+        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
+      },
+      "nameBasis": "estimate",
+      "sources": [
+        {
+          "id": "wp-en-might-gaine",
+          "locator": "Imperial"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "verification": "checking",
+      "id": "tetsuya-yoshinaga",
+      "name": {
+        "ko": "요시나가 테츠야",
+        "ja": "吉永 テツヤ",
+        "en": "Tetsuya Yoshinaga"
+      },
+      "side": "ally",
+      "role": "other",
+      "voiceKo": {
+        "video": "배정미",
+        "kbs": "배정미"
+      },
+      "dubNames": {
+        "video": {
+          "ko": "토미 테일러"
+        },
+        "kbs": {
+          "ko": "토미 테일러"
+        }
+      },
+      "desc": {
+        "ko": "사리의 남동생."
+      },
+      "sources": [
+        {
+          "id": "namu-3uyeg7",
+          "locator": "가족"
+        },
+        {
+          "id": "namu-1u8uice",
+          "locator": "등장인물"
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "character": "exeve",
+      "before": [
+        "mg-imperial"
+      ]
+    },
+    {
+      "character": "dr-wolfgang",
+      "before": [
+        "hiryu",
+        "goryu",
+        "mg-mega-sonic-8823",
+        "mg-mars-1133"
+      ]
+    }
+  ]
+}

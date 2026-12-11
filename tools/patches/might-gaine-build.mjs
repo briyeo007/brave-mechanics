@@ -2,6 +2,7 @@
 // 실행: node tools/patches/might-gaine-build.mjs
 import fs from 'node:fs';
 import { ko, sp, W, dub, namuRefs, writeJSON, activateSeries, validateSeries } from './build-lib.mjs';
+import { applyCleanup } from './might-gaine-cleanup-2026-12-11.mjs';
 
 const N = namuRefs({
   main: '용자특급 마이트가인', mg: '마이트가인', gaine: '가인(용자특급 마이트가인)', mk: '마이트카이저', gmg: '그레이트 마이트가인',
@@ -414,6 +415,8 @@ const d = {
 const others = new Set();
 for (const f of fs.readdirSync('data/series')) if (f !== 'might-gaine.json') for (const u of JSON.parse(fs.readFileSync('data/series/' + f, 'utf8')).units) others.add(u.id);
 validateSeries(d, others);
+// 2026-12-11 사용자 요청으로 뺀 적군 로봇·토미 테일러는 다시 만들지 않습니다(might-gaine-cleanup-2026-12-11.mjs).
+applyCleanup(d);
 writeJSON('data/series/might-gaine.json', d);
 activateSeries('might-gaine', { sources: [{ id: 'wp-ja-might-gaine', locator: '정보상자' }, N('main', '정보상자')] });
 console.log('might-gaine units', units.length, 'chars', C.length);

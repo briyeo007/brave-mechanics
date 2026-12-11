@@ -1,7 +1,1848 @@
 {
   "series": "might-gaine",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "might-gaine-great-might-gaine-perfect",
+      "src": "assets/images/might-gaine/great-might-gaine-perfect.webp",
+      "width": 640,
+      "height": 480,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "그레이트 마이트가인 퍼펙트 모드 — 마이트거너(퍼펙트 캐논)를 든 작중 장면"
+      },
+      "alt": {
+        "ko": "그레이트 마이트가인 퍼펙트 모드 — 그레이트 마이트가인 퍼펙트 모드 — 마이트거너(퍼펙트 캐논)를 든 작중 장면"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "great-might-gaine-perfect",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "great-might-gaine",
+          "slot": "form:perfect"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a59e79751505e2c8e6e7f13162cc1e3de66e2cbe3372403f31b8be069071f78f",
+        "dhash": "c1cdf3d230c2c664",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-great-might-gaine",
+      "src": "assets/images/might-gaine/great-might-gaine.webp",
+      "width": 880,
+      "height": 1200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "그레이트 마이트가인 컬러 설정화"
+      },
+      "alt": {
+        "ko": "그레이트 마이트가인 — 그레이트 마이트가인 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "great-might-gaine",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "great-might-gaine",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "great-might-gaine-structure",
+          "step": 10,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "5ddaadf4b568de1fe0222f4aff2574f02440d070d986a97b06d7c28cd9fe492f",
+        "dhash": "87dcd4a4e0e8c8d8",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-guard-diver",
+      "src": "assets/images/might-gaine/guard-diver.webp",
+      "width": 400,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가드 다이버 설정화(레스큐 특급·합체 형태)"
+      },
+      "alt": {
+        "ko": "가드 다이버 — 가드 다이버 설정화(레스큐 특급·합체 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-diver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-diver",
+          "slot": "form:combined"
+        },
+        {
+          "type": "unit",
+          "id": "guard-diver",
+          "slot": "form:rescue-express"
+        },
+        {
+          "type": "guide",
+          "id": "guard-diver-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "99b3e9c2ba0daa7d9d1ea7fb583bfbef96191faca79e43210ee4882a0ab470cd",
+        "dhash": "0210130901dbb3e3",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-drill-diver",
+      "src": "assets/images/might-gaine/drill-diver.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 다이버 설정화(드릴 탱크·로봇 형태)"
+      },
+      "alt": {
+        "ko": "드릴 다이버 — 드릴 다이버 설정화(드릴 탱크·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drill-diver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-diver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "drill-diver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "guard-diver-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "7f3ba5a06cacb37d60c89e00b6ff5a682b332c99e72be9c1badf59fbb5183fe0",
+        "dhash": "c2c5c6c18b1bf3c3",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-jet-diver",
+      "src": "assets/images/might-gaine/jet-diver.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "제트 다이버 설정화(제트기·로봇 형태)"
+      },
+      "alt": {
+        "ko": "제트 다이버 — 제트 다이버 설정화(제트기·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jet-diver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "jet-diver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "jet-diver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "guard-diver-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "764301a5be8a3aab399ef7c09fe41178c2121b89415a12f2e67b990458ab50f1",
+        "dhash": "c3c2d199dbe3c3c2",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-fire-diver",
+      "src": "assets/images/might-gaine/fire-diver.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 다이버 설정화(고가 사다리 소방차·로봇 형태)"
+      },
+      "alt": {
+        "ko": "파이어 다이버 — 파이어 다이버 설정화(고가 사다리 소방차·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-diver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-diver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "fire-diver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "guard-diver-structure",
+          "step": 5,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "24d28b2cdd3690c5dc7eb93e9a9c030f3eb56fa7f27a7d24442fd275f116fc7b",
+        "dhash": "c2c2c1d1f98bbbf2",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-police-diver",
+      "src": "assets/images/might-gaine/police-diver.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "폴리스 다이버 설정화(순찰차·로봇 형태)"
+      },
+      "alt": {
+        "ko": "폴리스 다이버 — 폴리스 다이버 설정화(순찰차·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "police-diver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "police-diver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "police-diver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "guard-diver-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c084fa06540f7647b63e21fd3e7719683f3b8eccde0b9d0837429637d4da1692",
+        "dhash": "c1c1c6f1abdbd3c2",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-series-key-visual",
+      "src": "assets/images/might-gaine/series-key-visual.webp",
+      "width": 847,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "『용자특급 마이트가인』 일본 TV 방영 포스터"
+      },
+      "alt": {
+        "ko": "용자특급 마이트가인 — 『용자특급 마이트가인』 일본 TV 방영 포스터"
+      },
+      "targets": [
+        {
+          "type": "series",
+          "id": "might-gaine",
+          "slot": "keyVisual"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d3b41b4c945295b9ab2e575f929a2b1e0061fed3188e552b246024bd419f2b73",
+        "dhash": "e869aab274a6cdc6",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-shogun-mifune",
+      "src": "assets/images/might-gaine/char-shogun-mifune.webp",
+      "width": 480,
+      "height": 600,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "넬슨 장군(쇼군 미후네) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "넬슨 장군 — 넬슨 장군(쇼군 미후네) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "shogun-mifune",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "84d46a11e33b4eda000ba021192652f13f642a26e7aa85fc9d88256c53fd4b90",
+        "dhash": "504c68484d6d6705",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-hoi-kou-rou",
+      "src": "assets/images/might-gaine/char-hoi-kou-rou.webp",
+      "width": 320,
+      "height": 240,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "마오타이(호이 코우 로우)"
+      },
+      "alt": {
+        "ko": "마오타이 — 마오타이(호이 코우 로우)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "hoi-kou-rou",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "420a5028d61b06a8920a50a7ade41e296b39479c7af4f0c649707e3fcf3ddd59",
+        "dhash": "89894dcf1717252d",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-dr-wolfgang",
+      "src": "assets/images/might-gaine/char-dr-wolfgang.webp",
+      "width": 480,
+      "height": 600,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "볼프강 박사 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "볼프강 박사 — 볼프강 박사 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "dr-wolfgang",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8a36a6562e6149f981e3127d5306be2562cdde36419c65f158e4e5c628e1cf28",
+        "dhash": "bac96ae1e54c2a05",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-black-noir",
+      "src": "assets/images/might-gaine/char-black-noir.webp",
+      "width": 361,
+      "height": 291,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "블랙 노와르 — 화면에 비친 붉은 실루엣(작중 장면)"
+      },
+      "alt": {
+        "ko": "블랙 노와르 — 블랙 노와르 — 화면에 비친 붉은 실루엣(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "black-noir",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e958da9fe6c688e4b3a04bc29a4ec4ae1a89cfc90a963c169059c678f0e3b7ef",
+        "dhash": "42d393b3a3632311",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-ace-joe",
+      "src": "assets/images/might-gaine/char-ace-joe.webp",
+      "width": 480,
+      "height": 600,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "에이스 죠(라이바루 죠) 캐릭터 설정화(앞·뒤)"
+      },
+      "alt": {
+        "ko": "에이스 죠 — 에이스 죠(라이바루 죠) 캐릭터 설정화(앞·뒤)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ace-joe",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "21f4a5b8c4a7742cf46caf8fdc7acec54dde642f14514c93c6d3721d1cfba1e6",
+        "dhash": "314e595555314f55",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-yurius",
+      "src": "assets/images/might-gaine/char-yurius.webp",
+      "width": 740,
+      "height": 405,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "유리우스"
+      },
+      "alt": {
+        "ko": "유리우스 — 유리우스"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "yurius",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f9ab6274f407b79bb57df78c686f5970e31d9672e244016528d08bb8fa5e7315",
+        "dhash": "e9a2c3db999d8188",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-exeve",
+      "src": "assets/images/might-gaine/char-exeve.webp",
+      "width": 406,
+      "height": 300,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "이그제브(에그제브)"
+      },
+      "alt": {
+        "ko": "이그제브 — 이그제브(에그제브)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "exeve",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "844cd8697518b41d9dca804c24e5cc15f706aede7c3d1606cfbcec119a70ccf4",
+        "dhash": "d09cdcdecccce8d9",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-catherine-vitton",
+      "src": "assets/images/might-gaine/char-catherine-vitton.webp",
+      "width": 640,
+      "height": 408,
+      "subject": "official_art",
+      "caption": {
+        "ko": "카트리느 비통 일러스트"
+      },
+      "alt": {
+        "ko": "카트리느 비통 — 카트리느 비통 일러스트"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "catherine-vitton",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c0c08d938a580211ddb64fb853d787d12166c530891c93384e1b9f4427b9a6ad",
+        "dhash": "c0c8c888c4e4305a",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-purple",
+      "src": "assets/images/might-gaine/char-purple.webp",
+      "width": 480,
+      "height": 600,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "퍼플 캐릭터 설정화(전신·표정)"
+      },
+      "alt": {
+        "ko": "퍼플 — 퍼플 캐릭터 설정화(전신·표정)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "purple",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "53c011d05af66dcc994a0dfdec4c0f847e2f0707006cbe6acef2c0f104c6b703",
+        "dhash": "70f9b2a2c3f6f253",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-maito-senpuji",
+      "src": "assets/images/might-gaine/char-maito-senpuji.webp",
+      "width": 1000,
+      "height": 694,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "리키 마이트(센푸지 마이토)"
+      },
+      "alt": {
+        "ko": "리키 마이트 — 리키 마이트(센푸지 마이토)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "maito-senpuji",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9e57e738988de463c8f8fca47a7911d93abd795dfcc0f627a319e654f11c3ba2",
+        "dhash": "f9f9e7afe4dbf397",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-sari-yoshinaga",
+      "src": "assets/images/might-gaine/char-sari-yoshinaga.webp",
+      "width": 414,
+      "height": 233,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "샐리 테일러(요시나가 사리)"
+      },
+      "alt": {
+        "ko": "샐리 테일러 — 샐리 테일러(요시나가 사리)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "sari-yoshinaga",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "5d64f3cb4cb4e1265c80f4407cfcf45a2b6b965ab46cc5b185898ba0df995199",
+        "dhash": "e8c9cdcccce4a5a9",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-keiichiro-aoki",
+      "src": "assets/images/might-gaine/char-keiichiro-aoki.webp",
+      "width": 379,
+      "height": 270,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "알버트(아오키 케이이치로)"
+      },
+      "alt": {
+        "ko": "알버트 — 알버트(아오키 케이이치로)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "keiichiro-aoki",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "39f074a5b5b0cb8668f7c1a7fcd79855b86ae52d9cfbd67da5eb0629fc3dade4",
+        "dhash": "23e7a76766776766",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-mitsuhiko-hamada",
+      "src": "assets/images/might-gaine/char-mitsuhiko-hamada.webp",
+      "width": 308,
+      "height": 229,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "제이 스미스(하마다 미츠히코)"
+      },
+      "alt": {
+        "ko": "제이 스미스 — 제이 스미스(하마다 미츠히코)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "mitsuhiko-hamada",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "4b893ff876d81d5318ae3d68a168342864cdc309de0f9f59867708bba3b63430",
+        "dhash": "7868241d18196919",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-char-izumi-matsubara",
+      "src": "assets/images/might-gaine/char-izumi-matsubara.webp",
+      "width": 600,
+      "height": 403,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "켈리(마츠바라 이즈미)"
+      },
+      "alt": {
+        "ko": "켈리 — 켈리(마츠바라 이즈미)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "izumi-matsubara",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f645638db8045f82518f761003f47eb7a6e3b3c423a5a46e8f359056b4c84764",
+        "dhash": "fdbdbf9f1919bf7d",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-gaine-robot",
+      "src": "assets/images/might-gaine/gaine-robot.webp",
+      "width": 638,
+      "height": 1200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가인 로봇 형태 컬러 설정화"
+      },
+      "alt": {
+        "ko": "가인 — 가인 로봇 형태 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gaine",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gaine",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "might-gaine-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ceb3de2c5c92d6efb0ee1703f67e0a5fbd57545c9fccb5e6914b5b499db335f2",
+        "dhash": "d2ecf0b64c5e968e",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-locomolizer",
+      "src": "assets/images/might-gaine/locomolizer.webp",
+      "width": 1000,
+      "height": 786,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "로코모라이저 컬러 설정화(증기 기관차 형태)"
+      },
+      "alt": {
+        "ko": "로코모라이저 — 로코모라이저 컬러 설정화(증기 기관차 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "locomolizer",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "locomolizer",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "might-gaine-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "69b78cd3b937f1d2f86a420c26d9e4c201c2d5c4c256c0752e7752ce2bd8de5b",
+        "dhash": "165e3eecf8e08490",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-might-wing",
+      "src": "assets/images/might-gaine/might-wing.webp",
+      "width": 600,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "마이트 윙 설정화(제트기·열차 형태)"
+      },
+      "alt": {
+        "ko": "마이트 윙 — 마이트 윙 설정화(제트기·열차 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "might-wing",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "might-wing",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "might-wing",
+          "slot": "form:jet"
+        },
+        {
+          "type": "guide",
+          "id": "might-gaine-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "3e47f9e1d0f2a5b2f733197e5c84c1f82a5d17319d08e07c885e3bb01c46e66b",
+        "dhash": "4c9c67c962625d38",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-might-gaine",
+      "src": "assets/images/might-gaine/might-gaine.webp",
+      "width": 524,
+      "height": 804,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "마이트가인 컬러 설정화"
+      },
+      "alt": {
+        "ko": "마이트가인 — 마이트가인 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "might-gaine",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "might-gaine",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "might-gaine-structure",
+          "step": 5,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "great-might-gaine-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "394e10a4b95628a24d579c72b35bbb62990232cd5aa0af098bba3adcadc9db4c",
+        "dhash": "b6d8e88ce864cc8c",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-might-gunner",
+      "src": "assets/images/might-gaine/might-gunner.webp",
+      "width": 400,
+      "height": 409,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "마이트거너 설정화(로봇·퍼펙트 캐논·기관차 형태)"
+      },
+      "alt": {
+        "ko": "마이트거너 — 마이트거너 설정화(로봇·퍼펙트 캐논·기관차 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "might-gunner",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "might-gunner",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "might-gunner",
+          "slot": "form:cannon"
+        },
+        {
+          "type": "unit",
+          "id": "might-gunner",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a0bc4d0daa98d7eaf5ed17dc65f8e03cb8e3da700d886d4866247720e5ec3e8b",
+        "dhash": "ecce87e9c3aeb860",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-might-station-fortress",
+      "src": "assets/images/might-gaine/might-station-fortress.webp",
+      "width": 360,
+      "height": 240,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "마이트스테이션 대열차 포트리스 — 용자특급대와 함께 출동한 장면(작중 장면)"
+      },
+      "alt": {
+        "ko": "마이트스테이션 — 마이트스테이션 대열차 포트리스 — 용자특급대와 함께 출동한 장면(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "might-station",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "might-station",
+          "slot": "form:fortress"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e0e6cb2680da2bfc673282d707f5f6a4891ace5fbe59203ef4c1f3bc3fa167ea",
+        "dhash": "f5f3f0bc7072506f",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-might-kaiser",
+      "src": "assets/images/might-gaine/might-kaiser.webp",
+      "width": 563,
+      "height": 805,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "마이트카이저 컬러 설정화"
+      },
+      "alt": {
+        "ko": "마이트카이저 — 마이트카이저 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "might-kaiser",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "might-kaiser",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "might-kaiser-structure",
+          "step": 9,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "fdb57638308d8c12df13a13946c3297ff2252c6258e07bca219ea62e8f2e334b",
+        "dhash": "94d0f0b46868e4cc",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-kaiser-1",
+      "src": "assets/images/might-gaine/kaiser-1.webp",
+      "width": 300,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카이저 1호 설정화(비클 형태)"
+      },
+      "alt": {
+        "ko": "카이저 1호 — 카이저 1호 설정화(비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kaiser-1",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-1",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "might-kaiser-structure",
+          "step": 7,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "great-might-gaine-structure",
+          "step": 8,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "5b3be3dbd1f64e2dda2d94d1320ee0d70d51b2d7e71e7fb2c9f75c1571da4c71",
+        "dhash": "1816327321684080",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-kaiser-2",
+      "src": "assets/images/might-gaine/kaiser-2.webp",
+      "width": 300,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카이저 2호 설정화(비클 형태)"
+      },
+      "alt": {
+        "ko": "카이저 2호 — 카이저 2호 설정화(비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kaiser-2",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-2",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "might-kaiser-structure",
+          "step": 5,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "great-might-gaine-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "517d57f0af72f49f30cddfc874de13b7d471aadfe1f4113e8720d0373aa0d02c",
+        "dhash": "06244c9d161c1b76",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-kaiser-3",
+      "src": "assets/images/might-gaine/kaiser-3.webp",
+      "width": 300,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카이저 3호 설정화(비클 형태)"
+      },
+      "alt": {
+        "ko": "카이저 3호 — 카이저 3호 설정화(비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kaiser-3",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-3",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "might-kaiser-structure",
+          "step": 6,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "great-might-gaine-structure",
+          "step": 5,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "1678036052c59309a434637fb8b4fed5de1e893d3fa3e0a2704b55f9155c0829",
+        "dhash": "010396c6070e0704",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-kaiser-4",
+      "src": "assets/images/might-gaine/kaiser-4.webp",
+      "width": 300,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카이저 4호 설정화(비클 형태)"
+      },
+      "alt": {
+        "ko": "카이저 4호 — 카이저 4호 설정화(비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kaiser-4",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-4",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "might-kaiser-structure",
+          "step": 3,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "great-might-gaine-structure",
+          "step": 6,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "3bf7052f3cbb4ab5eb0f0b228ad43918bd77dee3c99bdd4bfb626e2f6c4b1db0",
+        "dhash": "1221470b16cf0db0",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-kaiser-5",
+      "src": "assets/images/might-gaine/kaiser-5.webp",
+      "width": 300,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카이저 5호 설정화(비클 형태)"
+      },
+      "alt": {
+        "ko": "카이저 5호 — 카이저 5호 설정화(비클 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kaiser-5",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-5",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "might-kaiser-structure",
+          "step": 4,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "great-might-gaine-structure",
+          "step": 7,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "620a3ca1d802b1d1c03619d1ecc9c902bdd422d24ba5571c3ad84e5d80cce069",
+        "dhash": "172343071f0e3030",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-drill-express",
+      "src": "assets/images/might-gaine/drill-express.webp",
+      "width": 1000,
+      "height": 500,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 특급 설정화 — 카이저 드릴(앞) + 카이저 캐리어(번호 1~5 표시)"
+      },
+      "alt": {
+        "ko": "마이트카이저 — 드릴 특급 설정화 — 카이저 드릴(앞) + 카이저 캐리어(번호 1~5 표시)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "might-kaiser",
+          "slot": "form:drill-express"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-drill",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-carrier",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "63d33376d5ec3d47fd2e21461a2acfb31c09b99abff91e4434c11250bf508414",
+        "dhash": "06061e3461e2ce9e",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-dino-bomber",
+      "src": "assets/images/might-gaine/dino-bomber.webp",
+      "width": 600,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "다이노 봄버 설정화(열차·티라노사우루스·로봇 형태)"
+      },
+      "alt": {
+        "ko": "다이노 봄버 — 다이노 봄버 설정화(열차·티라노사우루스·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dino-bomber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dino-bomber",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "dino-bomber",
+          "slot": "form:animal"
+        },
+        {
+          "type": "unit",
+          "id": "dino-bomber",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "tri-bomber-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "fb5243f78847a3f17f0cbe3a5af226057bf6195fe9dfe502cef5e6eed5312bd4",
+        "dhash": "458c394d90b6b79a",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-lio-bomber",
+      "src": "assets/images/might-gaine/lio-bomber.webp",
+      "width": 600,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "라이온 봄버 설정화(열차·사자·로봇 형태)"
+      },
+      "alt": {
+        "ko": "라이온 봄버 — 라이온 봄버 설정화(열차·사자·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "lio-bomber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "lio-bomber",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "lio-bomber",
+          "slot": "form:animal"
+        },
+        {
+          "type": "unit",
+          "id": "lio-bomber",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "tri-bomber-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d43273d91d757c5e270549f9f91fa07cb2f01002cda9b3343d4495d219849133",
+        "dhash": "6d9a73555343b752",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-battle-bomber",
+      "src": "assets/images/might-gaine/battle-bomber.webp",
+      "width": 400,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "배틀 봄버 설정화(합체 형태, 위는 애니멀 특급)"
+      },
+      "alt": {
+        "ko": "배틀 봄버 — 배틀 봄버 설정화(합체 형태, 위는 애니멀 특급)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "battle-bomber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "battle-bomber",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "battle-bomber-structure",
+          "step": 4,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "3e2efa89b8ee5918f757560307e8f816ffbcc602250e06d3b3d96e3ea2f0c83f",
+        "dhash": "66eeb56363636363",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-bird-bomber",
+      "src": "assets/images/might-gaine/bird-bomber.webp",
+      "width": 600,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "버드 봄버 설정화(열차·새·로봇 형태)"
+      },
+      "alt": {
+        "ko": "버드 봄버 — 버드 봄버 설정화(열차·새·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "bird-bomber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "bird-bomber",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "bird-bomber",
+          "slot": "form:animal"
+        },
+        {
+          "type": "unit",
+          "id": "bird-bomber",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "tri-bomber-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "85565857ba365a0f92c304ae2cb9b5839038d61698cd2de54b6eb87746b7d118",
+        "dhash": "e46409ad3397b752",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-tri-bomber",
+      "src": "assets/images/might-gaine/tri-bomber.webp",
+      "width": 400,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "트라이 봄버 설정화(애니멀 특급·합체 형태)"
+      },
+      "alt": {
+        "ko": "트라이 봄버 — 트라이 봄버 설정화(애니멀 특급·합체 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "tri-bomber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "tri-bomber",
+          "slot": "form:combined"
+        },
+        {
+          "type": "unit",
+          "id": "tri-bomber",
+          "slot": "form:animal-express"
+        },
+        {
+          "type": "guide",
+          "id": "tri-bomber-structure",
+          "step": 5,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "battle-bomber-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ea82162180b260dd1e35dbfb8980e967dca9458ef8f35038c2ccea43dd395739",
+        "dhash": "6696926263636363",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-horn-bomber",
+      "src": "assets/images/might-gaine/horn-bomber.webp",
+      "width": 600,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "혼 봄버 설정화(신칸센 100계·트리케라톱스 형태)"
+      },
+      "alt": {
+        "ko": "혼 봄버 — 혼 봄버 설정화(신칸센 100계·트리케라톱스 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "horn-bomber",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "horn-bomber",
+          "slot": "form:animal"
+        },
+        {
+          "type": "unit",
+          "id": "horn-bomber",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "battle-bomber-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d12e70366e711e2f61dea88345a82ea42a833a0494a32e5ea4a8ccab5ef350ea",
+        "dhash": "654e67156c37b792",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-goryu",
+      "src": "assets/images/might-gaine/goryu.webp",
+      "width": 600,
+      "height": 700,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "굉룡 설정화(제트기·로봇 형태)"
+      },
+      "alt": {
+        "ko": "굉룡 — 굉룡 설정화(제트기·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "goryu",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "goryu",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "goryu",
+          "slot": "form:jet"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "63f10a31ba86594af1976a9a91250e8542467dd9b308e662f2c5c48739cad705",
+        "dhash": "5632d889e72b2b35",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-black-gaine",
+      "src": "assets/images/might-gaine/black-gaine.webp",
+      "width": 1000,
+      "height": 694,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "블랙 가인(작중 장면)"
+      },
+      "alt": {
+        "ko": "블랙 가인 — 블랙 가인(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "black-gaine",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "black-gaine",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e8db429fb01fdc87f0bf96ef9ea619493a61e8bd5518e837cb74ef2b89826c26",
+        "dhash": "90f0e8cccc5cad15",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-black-might-gaine",
+      "src": "assets/images/might-gaine/black-might-gaine.webp",
+      "width": 640,
+      "height": 380,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "블랙 마이트가인(작중 장면)"
+      },
+      "alt": {
+        "ko": "블랙 마이트가인 — 블랙 마이트가인(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "black-might-gaine",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b8f25e2164629b42fd4ddf483b01fa9015c51b533b80086ad17c242382cde759",
+        "dhash": "3b331b6725150307",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-hiryu",
+      "src": "assets/images/might-gaine/hiryu.webp",
+      "width": 600,
+      "height": 700,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "비룡 설정화(초전도 전투기·로봇 형태)"
+      },
+      "alt": {
+        "ko": "비룡 — 비룡 설정화(초전도 전투기·로봇 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "hiryu",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "hiryu",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "hiryu",
+          "slot": "form:jet"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "bded264835be80b61e021278281a7db4511bb77be34b8008dd2e180bf36d4e1e",
+        "dhash": "da6ae692a2e93936",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "might-gaine-joint-dragon-fire",
+      "src": "assets/images/might-gaine/joint-dragon-fire.webp",
+      "width": 482,
+      "height": 331,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "조인트 드래곤 파이어 — 용자특급대가 열차 형태로 이어져 우주로 돌진하는 장면(작중 장면)"
+      },
+      "alt": {
+        "ko": "조인트 드래곤 파이어 — 조인트 드래곤 파이어 — 용자특급대가 열차 형태로 이어져 우주로 돌진하는 장면(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "joint-dragon-fire",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a010366966c9855b3035e17b7f526ab9a5d9c449e2a5701e72f0f727a5c0d8e1",
+        "dhash": "fdf7c7cd3e66eee7",
+        "at": "2026-12-11"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {

@@ -114,7 +114,8 @@
       ],
       "dataFile": "data/series/might-gaine.json",
       "themesFile": "data/themes/might-gaine.json",
-      "imagesFile": "data/images/might-gaine.json"
+      "imagesFile": "data/images/might-gaine.json",
+      "imageStatus": "complete"
     },
     {
       "id": "j-decker",
