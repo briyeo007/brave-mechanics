@@ -142,7 +142,8 @@
           "locator": "정보상자"
         }
       ],
-      "imagesFile": "data/images/j-decker.json"
+      "imagesFile": "data/images/j-decker.json",
+      "imageStatus": "complete"
     },
     {
       "id": "goldran",

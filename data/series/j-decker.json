@@ -262,6 +262,77 @@
     },
     {
       "verification": "checking",
+      "id": "ayako-kimizuka",
+      "name": {
+        "ko": "키미츠카 아야코",
+        "ja": "君塚 綾子"
+      },
+      "side": "ally",
+      "role": "other",
+      "voiceKo": {
+        "mbc": "이진화"
+      },
+      "dubNames": {
+        "mbc": {
+          "ko": "박나영"
+        }
+      },
+      "desc": {
+        "ko": "프리랜서 기자. 한국판 이름은 박나영(여기자)."
+      },
+      "sources": [
+        {
+          "id": "wp-ko-j-decker",
+          "locator": "한국판 성우진 (MBC) · 박나영(여기자)"
+        },
+        {
+          "id": "wp-ja-j-decker",
+          "locator": "登場人物 · 君塚綾子"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "seia-onoue",
+      "name": {
+        "ko": "오노우에 세이아",
+        "ja": "尾上 せいあ",
+        "en": "Seia Onoue"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "石川悦子",
+      "voiceKo": {
+        "mbc": "박영희"
+      },
+      "dubNames": {
+        "mbc": {
+          "ko": "차세라"
+        }
+      },
+      "related": [
+        "mccrane"
+      ],
+      "desc": {
+        "ko": "방위군 장교(일등육좌)로 부대를 지휘하는 유능하고 결단력 있는 인물. 남동생 마코토를 구해 준 빌드팀의 맥클레인과 서로 마음을 두는 사이로 그려집니다. 한국판 이름은 차세라(중대장)."
+      },
+      "sources": [
+        {
+          "id": "wp-ko-j-decker",
+          "locator": "한국판 성우진 (MBC) · 차세라(중대장)"
+        },
+        {
+          "id": "wp-ja-j-decker",
+          "locator": "登場人物 · 尾上せいあ"
+        },
+        {
+          "id": "wp-en-j-decker",
+          "locator": "Seia Onoue"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
       "id": "victim-orand",
       "name": {
         "ko": "빅팀 오랜드",
@@ -382,9 +453,7 @@
           "ko": "에바 포르초이크"
         }
       },
-      "related": [
-        "jd-big-mother"
-      ],
+      "related": [],
       "desc": {
         "ko": "최종 보스. 초AI의 원형인 AI 컴퓨터 「포르초이크론」의 개발자로, 불법 인체실험으로 냉동형에 처해졌다가 아들 노이바에게 풀려납니다. 포르초이크론에 숨긴 비밀 회로로 로봇들을 조종하려 합니다."
       },
@@ -2177,62 +2246,6 @@
       "verification": "checking",
       "group": null,
       "role": "grunt",
-      "id": "jd-death-magnet",
-      "name": {
-        "ko": "데스 마그넷",
-        "en": "Death Magnet"
-      },
-      "summary": {
-        "ko": "1화 등장. 가우스 박사가 만든 로봇. 몸통 코일의 자력 빔, 비행, 스텔스."
-      },
-      "note": {
-        "ko": "MBC판 표기 「데스마그네」(나무위키 기타 로봇 문단)"
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Death Magnet"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-barbarossa",
-      "name": {
-        "ko": "바르바로사",
-        "en": "Barbarossa"
-      },
-      "summary": {
-        "ko": "2화 등장. 비행, 쌍기관총, 비행 전투 유닛 소환. 실은 살아 있는 폭격기."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Barbarossa"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
       "id": "jd-gaizonite",
       "name": {
         "ko": "가이조나이트",
@@ -2249,510 +2262,6 @@
         {
           "id": "wp-en-j-decker",
           "locator": "Gaizonite"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-dastogon",
-      "name": {
-        "ko": "다스토곤",
-        "en": "Dastogon"
-      },
-      "summary": {
-        "ko": "3화 등장. 오른팔 드릴."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Dastogon"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-screwdriver",
-      "name": {
-        "ko": "스크루드라이버",
-        "en": "Screwdriver"
-      },
-      "summary": {
-        "ko": "4화 등장. 무슈 몽드의 사람 크기 암살 로봇. 굴착과 날카로운 손톱."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Screwdriver"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-black-russian",
-      "name": {
-        "ko": "블랙 러시안",
-        "en": "Black Russian"
-      },
-      "summary": {
-        "ko": "4화 등장. 무슈 몽드가 조종. 몸을 조각내 분리하고 가슴의 전기 집게를 씁니다."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Black Russian"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-gawan",
-      "name": {
-        "ko": "가완",
-        "en": "Gawan"
-      },
-      "summary": {
-        "ko": "5화 등장. 긴 혀, 채찍 꼬리, 적응형 장갑."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Gawan"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-pierorobo",
-      "name": {
-        "ko": "피에로 로보",
-        "en": "Pierorobo"
-      },
-      "summary": {
-        "ko": "6화 등장. 광대 바이오 과학자 도닉이 조종. 신축 팔다리, 손가락 드릴, 허리 회전 기관총."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Pierorobo"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-bronze-kong",
-      "name": {
-        "ko": "브론즈 콩",
-        "en": "Bronze Kong"
-      },
-      "summary": {
-        "ko": "9화 등장. 미술품 도둑 와카바야시가 만든 바이오 청동 몸. 분열·충격 흡수·재생."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Bronze Kong"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-abyss-guards",
-      "name": {
-        "ko": "어비스 가드",
-        "en": "Abyss Guards"
-      },
-      "summary": {
-        "ko": "11화 등장. 신죠 켄의 잠수함 어비스 경비 로봇. 사슬낫과 방패, 레이저총."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Abyss Guards"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-brelicatodomes",
-      "name": {
-        "ko": "브렐리카토돔",
-        "en": "Cabalientro Brelicatodomes"
-      },
-      "summary": {
-        "ko": "12화 등장. 애벌레→번데기→나방형으로 빠르게 성장하는 괴물."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Cabalientro Brelicatodomes"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-death-metal",
-      "name": {
-        "ko": "데스메탈",
-        "en": "Death Metal"
-      },
-      "summary": {
-        "ko": "13화 등장. 크림슨 X 시스템 완성판. 요시키 일당이 조종. 레이저 흡수 어깨판과 결합식 창 두 자루."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Death Metal"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-robotic-insects",
-      "name": {
-        "ko": "곤충 로봇",
-        "en": "Robotic Cockroach · Beetle · Mantis"
-      },
-      "summary": {
-        "ko": "14·15화 등장. 기가슈타인 3세 박사의 바퀴벌레·장수풍뎅이·사마귀형 로봇."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Robotic Cockroach · Beetle · Mantis"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-gigazector",
-      "name": {
-        "ko": "기가젝터",
-        "en": "Gigazector"
-      },
-      "summary": {
-        "ko": "15화 등장. 팔 4개, 눈 전격, 지하 왕국 곤충 인간을 조종하는 음파."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Gigazector"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-demars",
-      "name": {
-        "ko": "대철병 데마스",
-        "en": "Big Steel Soldier Demars"
-      },
-      "summary": {
-        "ko": "16화 등장. 굴착, 몸통 불꽃포 8문, 비행, 홀로그램."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Big Steel Soldier Demars"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-inti",
-      "name": {
-        "ko": "인티",
-        "en": "Inti"
-      },
-      "summary": {
-        "ko": "17화 등장. 사람의 탐욕을 끌어내 빙의시키는 고대의 석상 존재."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Inti"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-doublebots",
-      "name": {
-        "ko": "더블봇",
-        "en": "Doublebots"
-      },
-      "summary": {
-        "ko": "19화 등장. 폐차를 개조한 로봇. 창 다리와 집게."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Doublebots"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-bycross",
-      "name": {
-        "ko": "바이크로스",
-        "en": "Bycross"
-      },
-      "summary": {
-        "ko": "21화 등장. 전직 고속도로 순찰대원 키리사키가 조종. 오토바이로 분리."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Bycross"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-bullfighter-robo",
-      "name": {
-        "ko": "투우사 로보",
-        "en": "Bullfighter Robo"
-      },
-      "summary": {
-        "ko": "22화 등장. 켄타우로스형. 복면 레슬러 범죄왕 밀 아미고가 조종."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Bullfighter Robo"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-gyrobot",
-      "name": {
-        "ko": "자이로봇",
-        "en": "Gyrobot"
-      },
-      "summary": {
-        "ko": "23화 등장. 마도 박사가 조종. 비행과 레이저포."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Gyrobot"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-tank-combined-robo",
-      "name": {
-        "ko": "전차 합체 로보",
-        "en": "Tank Combined Robo"
-      },
-      "summary": {
-        "ko": "26화 등장. 가이조나이트가 특수경찰 차량을 합쳐 만든 로봇. 몸 양쪽에 전차포 7문씩."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Tank Combined Robo"
         }
       ],
       "types": [
@@ -2793,314 +2302,6 @@
       "verification": "checking",
       "group": null,
       "role": "grunt",
-      "id": "jd-mechasaura",
-      "name": {
-        "ko": "메카사우라",
-        "en": "Mechasaura"
-      },
-      "summary": {
-        "ko": "28화 등장. 낫 팔과 에너지포 11문."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Mechasaura"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-psycho-gunner",
-      "name": {
-        "ko": "사이코 거너",
-        "en": "Psycho Gunner"
-      },
-      "summary": {
-        "ko": "31화 등장. 세 조각으로 분리, 초능력 에너지를 연료로 흡수."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Psycho Gunner"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-wetherd",
-      "name": {
-        "ko": "웨더드",
-        "en": "Wetherd"
-      },
-      "summary": {
-        "ko": "32화 등장. 자기 폭풍과 날씨 조작."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Wetherd"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-janus",
-      "name": {
-        "ko": "야누스",
-        "en": "Janus"
-      },
-      "summary": {
-        "ko": "34화 등장. 버블건 자매가 조종. 방해 신호, 환영, 투명화."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Janus"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-armgun",
-      "name": {
-        "ko": "암건",
-        "en": "Armgun"
-      },
-      "summary": {
-        "ko": "35화 등장. 포프킨스 박사가 만든 정밀 사격 로봇. 바퀴 다리 4개."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Armgun"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-biomecha",
-      "name": {
-        "ko": "바이오메카",
-        "en": "Biomecha · Super Biomecha"
-      },
-      "summary": {
-        "ko": "36화 등장. 바이오 과학자 쿠제의 생체 기계."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Biomecha · Super Biomecha"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-god-whale",
-      "name": {
-        "ko": "갓 웨일",
-        "en": "God Whale"
-      },
-      "summary": {
-        "ko": "37화 등장. 전직 해양 학자가 만든 거대 사이보그 고래. 일각고래 뿔, 석유를 마셔 입에서 화염."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "God Whale"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-nue",
-      "name": {
-        "ko": "누에",
-        "en": "Nue"
-      },
-      "summary": {
-        "ko": "38화 등장. 환술사 매지 데몬이 만든 인공 유령. 파이어 소드 롤링 선더에 쓰러졌습니다."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Nue"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-trailer-robo",
-      "name": {
-        "ko": "트레일러 로보",
-        "en": "Trailer Robo"
-      },
-      "summary": {
-        "ko": "39화 등장. 트럭 트레일러로 위장하는 로봇."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Trailer Robo"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-minotaur-robo",
-      "name": {
-        "ko": "미노타우로스 로보",
-        "en": "Minotaur Robo"
-      },
-      "summary": {
-        "ko": "42화 등장. 굴착과 눈 열선."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Minotaur Robo"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
-      "id": "jd-baracron",
-      "name": {
-        "ko": "바라크론",
-        "en": "Baracron"
-      },
-      "summary": {
-        "ko": "42·43화 등장. 바라크 성인이 소환하는 괴수."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Baracron"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "grunt",
       "id": "jd-mecha-victim",
       "name": {
         "ko": "메카 빅팀",
@@ -3117,34 +2318,6 @@
         {
           "id": "wp-en-j-decker",
           "locator": "Mecha Victim"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": null,
-      "role": "final_boss",
-      "id": "jd-big-mother",
-      "name": {
-        "ko": "빅 마더",
-        "en": "Big Mother"
-      },
-      "summary": {
-        "ko": "45~47화 등장. 포르초이크 모자의 거대 메카. 입에서 하멜른 파를 내보내 포르초이크론 칩을 가진 기계를 조종합니다."
-      },
-      "note": {
-        "ko": "국내 표기를 확인하지 못해 영문명을 음역했습니다(자체 표기)."
-      },
-      "nameBasis": "estimate",
-      "sources": [
-        {
-          "id": "wp-en-j-decker",
-          "locator": "Big Mother"
         }
       ],
       "types": [

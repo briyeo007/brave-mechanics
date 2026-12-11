@@ -2,6 +2,7 @@
 // 근거: 나무위키(우선) · 위키백과 일본어판(합체 부위) · 영어판(적 메카 목록) · 한국어판(MBC 성우진)
 import fs from 'node:fs';
 import { ko, sp, W, dub, namuRefs, writeJSON, activateSeries, validateSeries } from './build-lib.mjs';
+import { applyCleanup } from './j-decker-2026-12-11.mjs';
 
 const N = namuRefs({
   main: '용자경찰 제이데커', chars: '용자경찰 제이데커/등장인물', deckard: '데커드', jd: '제이데커', fjd: '파이어 제이데커',
@@ -215,6 +216,8 @@ const d = {
 const others = new Set();
 for (const f of fs.readdirSync('data/series')) if (f !== 'j-decker.json') for (const u of JSON.parse(fs.readFileSync('data/series/' + f, 'utf8')).units) others.add(u.id);
 validateSeries(d, others);
+// 2026-12-11 사용자 요청으로 뺀 적군 로봇은 다시 만들지 않고, 새 인물(박나영·차세라)을 넣습니다(j-decker-2026-12-11.mjs).
+applyCleanup(d);
 writeJSON('data/series/j-decker.json', d);
 activateSeries('j-decker', { sources: [JA('정보상자'), N('main', '정보상자')] });
 console.log('j-decker units', units.length, 'chars', C.length);

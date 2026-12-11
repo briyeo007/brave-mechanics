@@ -1,7 +1,1304 @@
 {
   "series": "j-decker",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "j-decker-gunmax-armor",
+      "src": "assets/images/j-decker/gunmax-armor.webp",
+      "width": 630,
+      "height": 1200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "건맥스 무장(건맥스 아머) 설정화"
+      },
+      "alt": {
+        "ko": "건맥스 무장 — 건맥스 무장(건맥스 아머) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gunmax-armor",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gunmax",
+          "slot": "form:armor"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "7577e731ca44aff9cefc2485d34692de50aad8aa20c8fafcdd67ba6ac49d4da3",
+        "dhash": "26acc4e0f0e8c898",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-gunmax",
+      "src": "assets/images/j-decker/gunmax.webp",
+      "width": 558,
+      "height": 1200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "건맥스 로봇 형태 설정화"
+      },
+      "alt": {
+        "ko": "건맥스 — 건맥스 로봇 형태 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gunmax",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gunmax",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a2371dc521806327ea441541ec791e1968f690c8877dd8281bbdfb322155ef2f",
+        "dhash": "d3f2f2e06868cccc",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-gun-bike",
+      "src": "assets/images/j-decker/gun-bike.webp",
+      "width": 515,
+      "height": 383,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "건바이크 설정화(오토바이 형태)"
+      },
+      "alt": {
+        "ko": "건바이크 — 건바이크 설정화(오토바이 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gun-bike",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gun-bike",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "fcfe1b449631601ce932594a46628a2c50c471a115f57e20f93c1c4d3f8a0a3e",
+        "dhash": "44c4c49ca8b8188c",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-max-cannon",
+      "src": "assets/images/j-decker/max-cannon.webp",
+      "width": 480,
+      "height": 360,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "맥스 캐논(맥스 캐논포) — 날아가는 대포 형태(작중 장면)"
+      },
+      "alt": {
+        "ko": "건맥스 — 맥스 캐논(맥스 캐논포) — 날아가는 대포 형태(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gunmax",
+          "slot": "form:cannon"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a27c488497a92817cba4125d35d647d2ef8dd7dbd96f66f86abae3fba788f3e0",
+        "dhash": "0024183163ce9d73",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-series-key-visual",
+      "src": "assets/images/j-decker/series-key-visual.webp",
+      "width": 849,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "『용자경찰 제이데커』 일본 TV 방영 포스터"
+      },
+      "alt": {
+        "ko": "용자경찰 제이데커 — 『용자경찰 제이데커』 일본 TV 방영 포스터"
+      },
+      "targets": [
+        {
+          "type": "series",
+          "id": "j-decker",
+          "slot": "keyVisual"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "0475af514c977721ad1ed773f0dfbf21e6531addc7a4b76a6c6d4bbcf8e96930",
+        "dhash": "c85594b2d0c46d84",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-duke-fire",
+      "src": "assets/images/j-decker/duke-fire.webp",
+      "width": 300,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "듀크 파이어 컬러 설정화"
+      },
+      "alt": {
+        "ko": "듀크 파이어 — 듀크 파이어 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "duke-fire",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "duke-fire",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "duke-fire-structure",
+          "step": 4,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "10418f4bb3dce19ecc9dfe1894397de3a21efdb0238abcb80d9bc40263a5e200",
+        "dhash": "160e2e1616161606",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-duke",
+      "src": "assets/images/j-decker/duke.webp",
+      "width": 629,
+      "height": 339,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "듀크 로봇 형태 — 오프닝 소개 장면(기사 형사 듀크)"
+      },
+      "alt": {
+        "ko": "듀크 — 듀크 로봇 형태 — 오프닝 소개 장면(기사 형사 듀크)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "duke",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "duke",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "duke-fire-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "350c90b54dc948c4025ea2dc9bae26fdb316a10863fa0e983fc767b28519472c",
+        "dhash": "73f256371b0f0b8e",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-fire-loader",
+      "src": "assets/images/j-decker/fire-loader.webp",
+      "width": 350,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 로더 설정화(사다리 소방차 형태)"
+      },
+      "alt": {
+        "ko": "파이어 로더 — 파이어 로더 설정화(사다리 소방차 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-loader",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-loader",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "duke-fire-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "93e51df985df88e76e6e8f0804b057bf2c7482bdc28773481735704c6022d57c",
+        "dhash": "41033f65c7df7ae0",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-neuva-fahrzeug",
+      "src": "assets/images/j-decker/char-neuva-fahrzeug.webp",
+      "width": 429,
+      "height": 316,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "노이바 포르초이크"
+      },
+      "alt": {
+        "ko": "노이바 포르초이크 — 노이바 포르초이크"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "neuva-fahrzeug",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d83055a403d3e6576345c59973adea799ceb333394f8b404e1e1346814329a3d",
+        "dhash": "4787a3290dcd2313",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-victim-orand",
+      "src": "assets/images/j-decker/char-victim-orand.webp",
+      "width": 463,
+      "height": 316,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "빅팀 티저(빅팀 오랜드)"
+      },
+      "alt": {
+        "ko": "빅팀 티저 — 빅팀 티저(빅팀 오랜드)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "victim-orand",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "6dc3e4fee3e125816ab307ab1770339fe2eadc167039c0f6dfa164f99eb9d6ab",
+        "dhash": "8e9c186c6c646667",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-ken-shinjo",
+      "src": "assets/images/j-decker/char-ken-shinjo.webp",
+      "width": 444,
+      "height": 311,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "신두수(신죠 켄)"
+      },
+      "alt": {
+        "ko": "신두수 — 신두수(신죠 켄)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ken-shinjo",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "6441bc348b6a6cdff096babf24be1f0cfaab8d4a4c958c5c0cb368a21e29c53f",
+        "dhash": "91cbcccedd3ab67d",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-eva-fahrzeug",
+      "src": "assets/images/j-decker/char-eva-fahrzeug.webp",
+      "width": 429,
+      "height": 323,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "에바 포르초이크"
+      },
+      "alt": {
+        "ko": "에바 포르초이크 — 에바 포르초이크"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "eva-fahrzeug",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9a5cd6985d96c4c0bb830edeaa17764ca88b405823e79f8d4136ca324c33b398",
+        "dhash": "afdfb7f7efef5fd5",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-jujo-saejima",
+      "src": "assets/images/j-decker/char-jujo-saejima.webp",
+      "width": 130,
+      "height": 280,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "경찰청장(사에지마 쥬조) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "경찰청장 — 경찰청장(사에지마 쥬조) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "jujo-saejima",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "659ec13a692dd697ec258e43b2182c3b32e391bca026e1550dbe52496c1828a7",
+        "dhash": "0c6ba50496052616",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-regina-argine",
+      "src": "assets/images/j-decker/char-regina-argine.webp",
+      "width": 130,
+      "height": 280,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "레지나 아르진 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "레지나 아르진 — 레지나 아르진 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "regina-argine",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "da80cc1869125d7ba572e643a96a421e34673d23f7ae559410995795cf3dc236",
+        "dhash": "5a74e7f9244ab4b4",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-kazuto-azuma",
+      "src": "assets/images/j-decker/char-kazuto-azuma.webp",
+      "width": 758,
+      "height": 502,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "마상일(아즈마 카즈토)"
+      },
+      "alt": {
+        "ko": "마상일 — 마상일(아즈마 카즈토)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kazuto-azuma",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8b98581e631fc75601f5d7fcf0642e623c03ea94040485df3b843098ba0a2f87",
+        "dhash": "2f0f0f8d0d0d8fcf",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-ayako-kimizuka",
+      "src": "assets/images/j-decker/char-ayako-kimizuka.webp",
+      "width": 620,
+      "height": 640,
+      "subject": "official_art",
+      "caption": {
+        "ko": "박나영(키미츠카 아야코) 일러스트"
+      },
+      "alt": {
+        "ko": "박나영 — 박나영(키미츠카 아야코) 일러스트"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ayako-kimizuka",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "bd7b915ece6e77b89ee6efc21ca1642476c0dc86cac53aec1d9c20a2353a3727",
+        "dhash": "64c68444c4d43668",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-seia-onoue",
+      "src": "assets/images/j-decker/char-seia-onoue.webp",
+      "width": 500,
+      "height": 389,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "차세라(오노우에 세이아) — 군복 차림으로 차를 모는 장면"
+      },
+      "alt": {
+        "ko": "차세라 — 차세라(오노우에 세이아) — 군복 차림으로 차를 모는 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "seia-onoue",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a2d471807953fcda40c8b6fb6fd2770d6b914551ad85d7b21c7de78c589e8f46",
+        "dhash": "db383a2b1b347252",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-yuuta-tomonaga",
+      "src": "assets/images/j-decker/char-yuuta-tomonaga.webp",
+      "width": 591,
+      "height": 959,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "최종일(토모나가 유우타) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "최종일 — 최종일(토모나가 유우타) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "yuuta-tomonaga",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e00a4a103c52c946ff07518901c08ab8c86179c2b9a2e293c48cfef9785b268c",
+        "dhash": "1b23051503030205",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-char-todo-chief",
+      "src": "assets/images/j-decker/char-todo-chief.webp",
+      "width": 130,
+      "height": 280,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "토도 슌스케(토도 주임) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "토도 슌스케 (토도 주임) — 토도 슌스케(토도 주임) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "todo-chief",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f7b0ccd40beba60925736de61b5fc5564ffd237d06950ef8372c0f8b1e2154ce",
+        "dhash": "0695477519281919",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-shadow-maru",
+      "src": "assets/images/j-decker/shadow-maru.webp",
+      "width": 475,
+      "height": 253,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "섀도우 Z(섀도우마루) — 오프닝 소개 장면(닌자 형사)"
+      },
+      "alt": {
+        "ko": "섀도우 Z — 섀도우 Z(섀도우마루) — 오프닝 소개 장면(닌자 형사)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "shadow-maru",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-maru",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "34f652ec26db05208893a655b5c3cce7b713b745f02ecd31f22bbce1e86fc8f8",
+        "dhash": "2323666ccc9c9c8c",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-jd-gaizonite",
+      "src": "assets/images/j-decker/jd-gaizonite.webp",
+      "width": 474,
+      "height": 285,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "가이조나이트 — 붉은 눈이 달린 바위 모양 규소 생명체(작중 장면)"
+      },
+      "alt": {
+        "ko": "가이조나이트 — 가이조나이트 — 붉은 눈이 달린 바위 모양 규소 생명체(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jd-gaizonite",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d1e7fa94002c706b0ab39728eaa3d6db785fe273241c6d9fa5674cc7309557d8",
+        "dhash": "7271f1f1ccf8b6b2",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-jd-mad-mother",
+      "src": "assets/images/j-decker/jd-mad-mother.webp",
+      "width": 516,
+      "height": 387,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "매드 마더(작중 장면)"
+      },
+      "alt": {
+        "ko": "매드 마더 — 매드 마더(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jd-mad-mother",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "972f1d478594323fc34b79c9a8a531de030e4fe6962f5bd1ce1ebcd58c99355e",
+        "dhash": "7d77c3d1d15466c3",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-jd-mecha-victim",
+      "src": "assets/images/j-decker/jd-mecha-victim.webp",
+      "width": 638,
+      "height": 479,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "메카 빅팀(작중 장면)"
+      },
+      "alt": {
+        "ko": "메카 빅팀 — 메카 빅팀(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jd-mecha-victim",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8c9b2515a84d6c269f3b65f49b67c2bcefd966ced07364edb87199f521921b3a",
+        "dhash": "5f1b061e0c5a4666",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-jd-satan-j-decker",
+      "src": "assets/images/j-decker/jd-satan-j-decker.webp",
+      "width": 702,
+      "height": 468,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "사탄 제이데커 — 검붉게 개조된 제이데커(작중 장면)"
+      },
+      "alt": {
+        "ko": "사탄 제이데커 — 사탄 제이데커 — 검붉게 개조된 제이데커(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jd-satan-j-decker",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "74e0cba2a976af1215dc622df7b3c7a6d46054c97af8fc766d109f26ed628ea4",
+        "dhash": "2b2b918795d9c8c8",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-chieftain",
+      "src": "assets/images/j-decker/chieftain.webp",
+      "width": 702,
+      "height": 468,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "하이파이 치프턴(치프턴) — 붉은 눈의 치프턴(작중 장면)"
+      },
+      "alt": {
+        "ko": "하이파이 치프턴 — 하이파이 치프턴(치프턴) — 붉은 눈의 치프턴(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "chieftain",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "34b502008ea91b66c3b989e3270f3aa0ec7428ee694a2f343e6f40619947defd",
+        "dhash": "7ebfbbba72c9b11a",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-deckard",
+      "src": "assets/images/j-decker/deckard.webp",
+      "width": 471,
+      "height": 249,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "데커드 로봇 형태 — 오프닝 소개 장면(용자 형사 데커드)"
+      },
+      "alt": {
+        "ko": "데커드 — 데커드 로봇 형태 — 오프닝 소개 장면(용자 형사 데커드)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "deckard",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "deckard",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "j-decker-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9c48f54f05af3a58b851ffcd48a3cc5d5505f4849c425417902350a155d03549",
+        "dhash": "b5b1f5cbd8f8f9fe",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-j-decker",
+      "src": "assets/images/j-decker/j-decker.webp",
+      "width": 600,
+      "height": 600,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "제이데커 컬러 설정화"
+      },
+      "alt": {
+        "ko": "제이데커 — 제이데커 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "j-decker",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "j-decker",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "j-decker-structure",
+          "step": 4,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "fire-j-decker-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "7227ab2065a5022ef2ae4773384182e980c79da868e5f2acb66b55ebd03d7eb4",
+        "dhash": "2327042e1c141636",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-j-loader",
+      "src": "assets/images/j-decker/j-loader.webp",
+      "width": 700,
+      "height": 365,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "제이로더 설정화(트레일러 형태)"
+      },
+      "alt": {
+        "ko": "제이로더 — 제이로더 설정화(트레일러 형태)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "j-loader",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "j-loader",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "j-decker-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f765ff948237e8ac92cb4a7e400f33011cf201f15613cce496bc37c66764c734",
+        "dhash": "0e3e969eb8a08080",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-kagero",
+      "src": "assets/images/j-decker/kagero.webp",
+      "width": 470,
+      "height": 335,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "미러(카게로우) 인간형 — 소녀 앞에 선 장면(작중 장면)"
+      },
+      "alt": {
+        "ko": "미러 — 미러(카게로우) 인간형 — 소녀 앞에 선 장면(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kagero",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kagero",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "0b4770fb873b3af109219cdb93492f13be4e81b04c526f173c274e3fd4bf0b82",
+        "dhash": "87a6a42425636b6f",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-dumpson",
+      "src": "assets/images/j-decker/dumpson.webp",
+      "width": 470,
+      "height": 254,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "덤프(덤프슨) 로봇 형태 — 오프닝 소개 장면(레슬러 형사)"
+      },
+      "alt": {
+        "ko": "덤프 — 덤프(덤프슨) 로봇 형태 — 오프닝 소개 장면(레슬러 형사)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dumpson",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dumpson",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "build-tiger-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "0635ae384f558011ccf67e499453568a64cad6e142e379560c60168499aa5b64",
+        "dhash": "041c4c46ba6cbcbe",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-drill-boy",
+      "src": "assets/images/j-decker/drill-boy.webp",
+      "width": 474,
+      "height": 254,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "드릴보이 로봇 형태 — 오프닝 소개 장면(축구 형사)"
+      },
+      "alt": {
+        "ko": "드릴보이 — 드릴보이 로봇 형태 — 오프닝 소개 장면(축구 형사)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drill-boy",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-boy",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "super-build-tiger-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b651e56d03ac51cbd1a69c25b64642ba55b6cfaf1a0e0ef4d66ac83e5b9efca9",
+        "dhash": "cbf2fa76dcf9f3d7",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-mccrane",
+      "src": "assets/images/j-decker/mccrane.webp",
+      "width": 476,
+      "height": 252,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "맥클레인 로봇 형태 — 오프닝 소개 장면(컴뱃 형사)"
+      },
+      "alt": {
+        "ko": "맥클레인 — 맥클레인 로봇 형태 — 오프닝 소개 장면(컴뱃 형사)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "mccrane",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "mccrane",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "build-tiger-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f32601513eab6366a83abbdfbe9a08b84afb184251ff2d50bcfc81e3c0a90c71",
+        "dhash": "da7a3f9a2ae20606",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-build-tiger",
+      "src": "assets/images/j-decker/build-tiger.webp",
+      "width": 300,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "빌드 타이거 컬러 설정화"
+      },
+      "alt": {
+        "ko": "빌드 타이거 — 빌드 타이거 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "build-tiger",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "build-tiger",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "build-tiger-structure",
+          "step": 5,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "super-build-tiger-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f031908a1bdf512e6c76e39d52841ee25ae7c09545da29188814140bcb0ce2ba",
+        "dhash": "30160e0e0e0c060e",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-super-build-tiger",
+      "src": "assets/images/j-decker/super-build-tiger.webp",
+      "width": 300,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "슈퍼 빌드 타이거 컬러 설정화"
+      },
+      "alt": {
+        "ko": "슈퍼 빌드 타이거 — 슈퍼 빌드 타이거 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "super-build-tiger",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "super-build-tiger",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "super-build-tiger-structure",
+          "step": 4,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "19ee977e51c8bd90abf7d1941e8991bc5baa1dd15d8533a58a244295c9c0c8e2",
+        "dhash": "231626260c0e1616",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-power-joe",
+      "src": "assets/images/j-decker/power-joe.webp",
+      "width": 472,
+      "height": 252,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "파워죠 로봇 형태 — 오프닝 소개 장면(쿵푸 형사)"
+      },
+      "alt": {
+        "ko": "파워죠 — 파워죠 로봇 형태 — 오프닝 소개 장면(쿵푸 형사)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "power-joe",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "power-joe",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "build-tiger-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "6c876927ce802a23a24cadb6e0e09cb1fcccabd726a919dd42f46466cd355b57",
+        "dhash": "35bcbceccc941d15",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "id": "j-decker-fire-j-decker",
+      "src": "assets/images/j-decker/fire-j-decker.webp",
+      "width": 412,
+      "height": 600,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 제이데커 컬러 설정화"
+      },
+      "alt": {
+        "ko": "파이어 제이데커 — 파이어 제이데커 컬러 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-j-decker",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-j-decker",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "fire-j-decker-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-11",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "bf81c033ada36be2b42ff26c0b3103319a4ee6b4ba366218abf1639b0f8183c9",
+        "dhash": "14fae2a4d868cccc",
+        "at": "2026-12-11"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {
