@@ -324,42 +324,6 @@
     },
     {
       "verification": "checking",
-      "id": "shoichiro-ozawa",
-      "name": {
-        "ko": "오자와 쇼이치로",
-        "ja": "小沢 昭一郎",
-        "en": "Shoichiro Ozawa"
-      },
-      "side": "ally",
-      "role": "other",
-      "voiceKo": {
-        "video": "김소형",
-        "kbs": "김소형"
-      },
-      "dubNames": {
-        "video": {
-          "ko": "프랭크 스탤론"
-        },
-        "kbs": {
-          "ko": "프랭크 스탤론"
-        }
-      },
-      "desc": {
-        "ko": "형사. 국내판 이름은 프랭크 스탤론 형사입니다."
-      },
-      "sources": [
-        {
-          "id": "namu-1u8uice",
-          "locator": "해외 공개 › 대한민국 (성우진)"
-        },
-        {
-          "id": "wp-ja-might-gaine",
-          "locator": "登場人物 · 登場メカ"
-        }
-      ]
-    },
-    {
-      "verification": "checking",
       "id": "black-noir",
       "name": {
         "ko": "블랙 느와르",

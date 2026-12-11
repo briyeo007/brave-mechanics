@@ -1,7 +1,7 @@
 // 용자특급 마이트가인 정리 (2026-12-11, 사용자 요청)
 // - 적군 로봇은 비룡(hiryu)·굉룡(goryu)·블랙 가인(black-gaine)·블랙 마이트가인(black-might-gaine)만 남기고
 //   나머지(mg-* 일반 적 로봇·보스 로봇)는 자료(이미지)가 없어 도감에서 뺍니다.
-// - 등장인물 토미 테일러(요시나가 테츠야, tetsuya-yoshinaga)는 이미지 자료를 찾지 못해 뺍니다.
+// - 등장인물 토미 테일러(요시나가 테츠야, tetsuya-yoshinaga)·프랭크 스탤론(오자와 쇼이치로, shoichiro-ozawa, 2026-12-11 추가 요청)은 이미지 자료를 찾지 못해 뺍니다.
 // - 남은 등장인물의 「관련 기체」에서 뺀 로봇 ID를 지워 링크가 남지 않게 합니다(원래 값은 백업에 보존).
 // - 뺀 항목 전체는 backups/might-gaine-cleanup-2026-12-11.json 에 보존합니다(되살릴 때 사용).
 // - 아군 로봇과 다른 작품은 바꾸지 않습니다.
@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const FILE = 'data/series/might-gaine.json';
 const BACKUP = 'backups/might-gaine-cleanup-2026-12-11.json';
 export const KEEP_ENEMY = ['hiryu', 'goryu', 'black-gaine', 'black-might-gaine'];
-export const REMOVED_CHARACTERS = ['tetsuya-yoshinaga'];
+export const REMOVED_CHARACTERS = ['tetsuya-yoshinaga', 'shoichiro-ozawa'];
 
 // 문서를 받아 정리하고 뺀 항목을 돌려줍니다(문서는 그 자리에서 바뀜)
 export function applyCleanup(d) {
