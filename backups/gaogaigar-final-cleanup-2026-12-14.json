@@ -1,0 +1,116 @@
+{
+  "note": "2026-12-14 가오가이가 FINAL 정리 때 뺀 원래 항목. 되살릴 때 이 값을 data/series/gaogaigar-final.json 에 되돌리세요.",
+  "units": [
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "솔 11 유성주"
+      },
+      "id": "pas-q-machine",
+      "name": {
+        "ko": "파스Q머신",
+        "en": "Pas-Q Machine"
+      },
+      "role": "other",
+      "summary": {
+        "ko": "피사 솔 코어 유닛의 부품으로 창조·재생 능력의 기반이 되는 물질. 2006년 6월부터 세계 각지에 「Q파츠」로 나타났습니다. 우주를 팽창시키는 암흑 물질이 삼중련 태양계로 빠져나가는 「우주 축소 현상」의 원인입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1lnq28s",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-7svyln",
+          "locator": "설정"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "repli-gaofighgar",
+      "name": {
+        "ko": "레프리 가오파이가",
+        "en": "Repli GaoFighGar"
+      },
+      "role": "villain-mech",
+      "group": {
+        "ko": "솔 11유성주"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "파스Q머신이 복제한 가오파이가. 케미컬 볼트로 세뇌된 가이가 타고 적으로 등장했습니다. 합체 구성은 아직 확인되지 않았습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-18sf8uz",
+          "locator": "작중 묘사"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "repligin-star-gaogaigar",
+      "name": {
+        "ko": "레프리진 스타 가오가이가",
+        "en": "Repligin Star GaoGaiGar"
+      },
+      "role": "villain-mech",
+      "group": {
+        "ko": "솔 11유성주"
+      },
+      "isCombination": true,
+      "summary": {
+        "ko": "레프리진 마모루가 중국 GGG 본부에서 빼앗은 초대 가오 머신과 레프리진 갈레온으로 파이널 퓨전한 형태. 가오파이가와 싸우다 파괴되었습니다. 합체 구성은 아직 확인되지 않았습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-1ph6hmr",
+          "locator": "초대 가오 머신"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "id": "phantom-gao",
+      "name": {
+        "ko": "팬텀 가오",
+        "en": "Phantom Gao"
+      },
+      "role": "support",
+      "group": {
+        "ko": "GGG"
+      },
+      "summary": {
+        "ko": "갈레온의 대체기로 개발된 가오 머신. 단독 비행이 가능하고 팬텀 카모플라주로 모습을 숨깁니다. 가이와 퓨전하면 가오파가 됩니다."
+      },
+      "sources": [
+        {
+          "id": "namu-18sf8uz",
+          "locator": "구성 · 팬텀 가오"
+        }
+      ],
+      "types": [
+        "component_mecha"
+      ]
+    }
+  ],
+  "characters": []
+}

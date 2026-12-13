@@ -132,6 +132,90 @@
       ]
     },
     {
+      "verification": "checking",
+      "id": "stallion-white",
+      "name": {
+        "ko": "스탤리언 화이트",
+        "ja": "スタリオン・ホワイト",
+        "en": "Stallion White"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "岩田光央",
+      "desc": {
+        "ko": "GGG 연구개발부 소속 28세 과학자로, 원래 NASA 소속이었습니다. 시시오 라이가 박사와 마이크 사운더스 시리즈 개발을 도왔고, 스완 화이트의 오빠입니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "スタリオン・ホワイト"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "noriyuki-yaginuma",
+      "name": {
+        "ko": "야기누마 노리유키",
+        "ja": "八木沼 範行",
+        "en": "Noriyuki Yaginuma"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "真殿光昭",
+      "desc": {
+        "ko": "GGG 2대 장관. 방위청 출신으로, 열두 살 넘게 어린 타이가 장관과 달리 온건하지만 착실한 지휘로 위기에 대처합니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "八木沼範行"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "ryosuke-takanohashi",
+      "name": {
+        "ko": "타카노하시 료스케",
+        "ja": "高之橋 両輔",
+        "en": "Ryosuke Takanohashi"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "小林清志",
+      "desc": {
+        "ko": "고텐야마 연구소 소장으로, 뒤에 GGG 3대 슈퍼바이저가 됩니다. 「98%, ○○○」가 입버릇입니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "高之橋両輔"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "papillon-noir",
+      "name": {
+        "ko": "파피용 누아르",
+        "ja": "パピヨン・ノワール",
+        "en": "Papillon Noir"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "川澄綾子",
+      "desc": {
+        "ko": "샤쇠르에서 GGG 프랑스를 거쳐 GGG 연구개발부 오퍼레이터(스완의 후임)가 된 여성. 예지 능력 「센싱 마인드」를 지녔습니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "パピヨン・ノワール"
+        }
+      ]
+    },
+    {
       "id": "abel",
       "name": {
         "ko": "팔루스 아벨",
@@ -154,6 +238,72 @@
         {
           "id": "namu-np1tzy",
           "locator": "개요"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "palparepa",
+      "name": {
+        "ko": "팔파레파",
+        "ja": "パルパレーパ",
+        "en": "Palparepa"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "voice": "梁田清之、楠大典",
+      "related": [
+        "palparepa-plus"
+      ],
+      "desc": {
+        "ko": "나비 같은 날개와, 주사기와 메스를 합친 검을 든 의사 모습의 솔 11 유성주. 파레스 입자·케미컬 볼트 등 화학 공격을 씁니다. 메카노이드 「팔파레파 플러스」가 되고, 강화 형태는 「팔파레파 프라쥬나」입니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "パルパレーパ"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "pei-la-cain",
+      "name": {
+        "ko": "페이 라 카인",
+        "ja": "ペイ・ラ・カイン",
+        "en": "Pei La Cain"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "voice": "千葉耕市（FINAL.04）→大木民夫（FINAL.06、08）",
+      "desc": {
+        "ko": "마모루의 친아버지이자 녹색 별의 지도자였던 카인을 바탕으로 만들어진 솔 11 유성주(항성계 재생 복원 프로그램). 갈레온과 퓨전할 수 있습니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "ペイ・ラ・カイン"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "pirnus",
+      "name": {
+        "ko": "필너스",
+        "ja": "ピルナス",
+        "en": "Pirnus"
+      },
+      "side": "enemy",
+      "role": "villain",
+      "voice": "半場友恵",
+      "desc": {
+        "ko": "팔루스 아벨의 호위를 맡은 솔 11 유성주. 사슬과 화염방사 팔을 쓰며 적을 괴롭히기를 즐기는 가학적인 성격입니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "ピルナス"
         }
       ]
     }
@@ -384,107 +534,192 @@
       "group": {
         "ko": "솔 11 유성주"
       },
-      "id": "pas-q-machine",
-      "name": {
-        "ko": "파스Q머신",
-        "en": "Pas-Q Machine"
-      },
-      "role": "other",
-      "summary": {
-        "ko": "피사 솔 코어 유닛의 부품으로 창조·재생 능력의 기반이 되는 물질. 2006년 6월부터 세계 각지에 「Q파츠」로 나타났습니다. 우주를 팽창시키는 암흑 물질이 삼중련 태양계로 빠져나가는 「우주 축소 현상」의 원인입니다."
-      },
-      "sources": [
-        {
-          "id": "namu-1lnq28s",
-          "locator": "개요"
-        },
-        {
-          "id": "namu-7svyln",
-          "locator": "설정"
-        }
-      ],
+      "role": "villain-mech",
       "types": [
         "individual"
+      ],
+      "id": "palparepa-plus",
+      "name": {
+        "ko": "팔파레파 플러스",
+        "ja": "パルパレーパ・プラス",
+        "en": "Palparepa Plus"
+      },
+      "nameUser": {
+        "ko": "팔파레파 플러스 프라즈나"
+      },
+      "summary": {
+        "ko": "솔 11 유성주 팔파레파가 분자 배열형 거대 구체와 「케미컬 퓨전」해 된 메카노이드. 강화 형태는 「팔파레파 프라쥬나(パルパレーパ・プラジュナー)」입니다."
+      },
+      "note": {
+        "ko": "표시 이름은 사용자 폴더 이름. 설정화 머리글은 「パルパレーパ・プラス」이며, 그림 속 두 형태 중 어느 쪽이 플러스·프라쥬나인지는 확인하지 않았습니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "パルパレーパ"
+        }
       ]
     },
     {
       "side": "enemy",
       "basis": "secondary",
       "verification": "checking",
-      "id": "repli-gaofighgar",
-      "name": {
-        "ko": "레프리 가오파이가",
-        "en": "Repli GaoFighGar"
+      "group": {
+        "ko": "솔 11 유성주"
       },
       "role": "villain-mech",
-      "group": {
-        "ko": "솔 11유성주"
+      "types": [
+        "individual"
+      ],
+      "id": "petulion",
+      "name": {
+        "ko": "페츄르온",
+        "ja": "ペチュルオン",
+        "en": "Petulion"
       },
-      "isCombination": true,
       "summary": {
-        "ko": "파스Q머신이 복제한 가오파이가. 케미컬 볼트로 세뇌된 가이가 타고 적으로 등장했습니다. 합체 구성은 아직 확인되지 않았습니다."
+        "ko": "솔 11 유성주의 일원. 세부 설정은 확인 중입니다."
       },
       "sources": [
         {
-          "id": "namu-18sf8uz",
-          "locator": "작중 묘사"
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "ペチュルオン (일본어 표기는 사용자 폴더의 공식 설정화 머리글로도 확인)"
         }
-      ],
-      "types": [
-        "basic_combo"
       ]
     },
     {
       "side": "enemy",
       "basis": "secondary",
       "verification": "checking",
-      "id": "repligin-star-gaogaigar",
-      "name": {
-        "ko": "레프리진 스타 가오가이가",
-        "en": "Repligin Star GaoGaiGar"
+      "group": {
+        "ko": "솔 11 유성주"
       },
       "role": "villain-mech",
-      "group": {
-        "ko": "솔 11유성주"
+      "types": [
+        "individual"
+      ],
+      "id": "pelcrio",
+      "name": {
+        "ko": "펠크리오",
+        "ja": "ペルクリオ",
+        "en": "Pelcrio"
       },
-      "isCombination": true,
       "summary": {
-        "ko": "레프리진 마모루가 중국 GGG 본부에서 빼앗은 초대 가오 머신과 레프리진 갈레온으로 파이널 퓨전한 형태. 가오파이가와 싸우다 파괴되었습니다. 합체 구성은 아직 확인되지 않았습니다."
+        "ko": "솔 11 유성주의 일원. 본래 모습(소체)은 망토로 덮여 있어 알 수 없습니다."
       },
       "sources": [
         {
-          "id": "namu-1ph6hmr",
-          "locator": "초대 가오 머신"
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "ペルクリオ・ポルタン (일본어 표기는 사용자 폴더의 공식 설정화 머리글로도 확인)"
         }
-      ],
-      "types": [
-        "basic_combo"
       ]
     },
     {
-      "side": "ally",
+      "side": "enemy",
       "basis": "secondary",
       "verification": "checking",
-      "id": "phantom-gao",
-      "name": {
-        "ko": "팬텀 가오",
-        "en": "Phantom Gao"
-      },
-      "role": "support",
       "group": {
-        "ko": "GGG"
+        "ko": "솔 11 유성주"
+      },
+      "role": "villain-mech",
+      "types": [
+        "individual"
+      ],
+      "id": "poltan",
+      "name": {
+        "ko": "포르탄",
+        "ja": "ポルタン",
+        "en": "Poltan"
       },
       "summary": {
-        "ko": "갈레온의 대체기로 개발된 가오 머신. 단독 비행이 가능하고 팬텀 카모플라주로 모습을 숨깁니다. 가이와 퓨전하면 가오파가 됩니다."
+        "ko": "솔 11 유성주의 일원. 본래 모습(소체)은 망토로 덮여 있어 알 수 없습니다."
       },
       "sources": [
         {
-          "id": "namu-18sf8uz",
-          "locator": "구성 · 팬텀 가오"
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "ペルクリオ・ポルタン (일본어 표기는 사용자 폴더의 공식 설정화 머리글로도 확인)"
         }
-      ],
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "솔 11 유성주"
+      },
+      "role": "villain-mech",
       "types": [
-        "component_mecha"
+        "individual"
+      ],
+      "id": "planus",
+      "name": {
+        "ko": "프라누스",
+        "ja": "プラヌス",
+        "en": "Planus"
+      },
+      "summary": {
+        "ko": "솔 11 유성주의 일원. 세부 설정은 확인 중입니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "プラヌス (일본어 표기는 사용자 폴더의 공식 설정화 머리글로도 확인)"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "솔 11 유성주"
+      },
+      "role": "villain-mech",
+      "types": [
+        "individual"
+      ],
+      "id": "pi-vata",
+      "name": {
+        "ko": "피-바터",
+        "ja": "ピーヴァータ",
+        "en": "Pi Vata"
+      },
+      "summary": {
+        "ko": "솔 11 유성주의 일원. 세부 설정은 확인 중입니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "ピーヴァータ (일본어 표기는 사용자 폴더의 공식 설정화 머리글로도 확인)"
+        }
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "솔 11 유성주"
+      },
+      "role": "villain-mech",
+      "types": [
+        "individual"
+      ],
+      "id": "pia-decem-peak",
+      "name": {
+        "ko": "피아데켐 피크",
+        "ja": "ピア・デケム・ピーク",
+        "en": "Pia Decem Peak"
+      },
+      "summary": {
+        "ko": "피아데켐이 전투 때 탑승함(피아데켐 피트)과 기가 퓨전한 자이언트 메카노이드. 로스 글라시아레스에서 킹 제이더와 싸웁니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "ピア・デケム"
+        }
       ]
     },
     {
@@ -504,12 +739,7 @@
       "summary": {
         "ko": "에볼류더 가이와 팬텀 가오가 퓨전한 메카노이드. 가오파이가의 코어입니다."
       },
-      "members": [
-        {
-          "unit": "phantom-gao",
-          "role": "member"
-        }
-      ],
+      "members": [],
       "sources": [
         {
           "id": "namu-18sf8uz",
@@ -518,6 +748,12 @@
       ],
       "types": [
         "basic_combo"
+      ],
+      "partMembers": [
+        {
+          "unit": "phantom-gao",
+          "role": "member"
+        }
       ]
     },
     {
@@ -703,6 +939,93 @@
       ],
       "types": [
         "component_robot"
+      ]
+    },
+    {
+      "side": "ally",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "GGG"
+      },
+      "id": "genesic-gaigar",
+      "name": {
+        "ko": "제네식 가이가",
+        "ja": "ジェネシックガイガー",
+        "en": "Genesic Guy-Gar"
+      },
+      "nameUser": {
+        "ko": "제네식 가이거"
+      },
+      "role": "main",
+      "summary": {
+        "ko": "가이와 제네식 갈레온이 퓨전한 인간형 메카노이드. 제네식 머신 5대와 파이널 퓨전해 제네식 가오가이가가 됩니다."
+      },
+      "note": {
+        "ko": "표시 이름은 사용자 폴더 이름. 제원은 제네식 가오가이가 항목의 「제네식 가이가」 형태 값과 같습니다."
+      },
+      "forms": [
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "메카노이드"
+          },
+          "specs": [
+            {
+              "key": "height",
+              "label": {
+                "ko": "전고"
+              },
+              "value": 23.5,
+              "uom": "m",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "weight",
+              "label": {
+                "ko": "중량"
+              },
+              "value": 195.3,
+              "uom": "t",
+              "basis": "secondary",
+              "verification": "checking"
+            },
+            {
+              "key": "power",
+              "label": {
+                "ko": "출력"
+              },
+              "value": "2,500,000+",
+              "uom": "kW",
+              "basis": "secondary",
+              "verification": "checking"
+            }
+          ]
+        }
+      ],
+      "members": [
+        {
+          "unit": "genesic-galeon",
+          "slot": {
+            "ko": "몸통 (가이와 퓨전)"
+          },
+          "role": "member"
+        }
+      ],
+      "types": [
+        "basic_combo"
+      ],
+      "sources": [
+        {
+          "id": "namu-9dmnwg",
+          "locator": "개요 · 정보상자"
+        },
+        {
+          "id": "namu-np1tzy",
+          "locator": "개요"
+        }
       ]
     },
     {
@@ -1052,8 +1375,8 @@
       ],
       "members": [
         {
-          "unit": "genesic-galeon",
-          "role": "member"
+          "unit": "genesic-gaigar",
+          "role": "base"
         },
         {
           "unit": "gadget-gao",
@@ -1078,6 +1401,32 @@
       ],
       "types": [
         "final_combo"
+      ],
+      "partMembers": [
+        {
+          "unit": "genesic-galeon",
+          "role": "member"
+        },
+        {
+          "unit": "gadget-gao",
+          "role": "member"
+        },
+        {
+          "unit": "broken-gao",
+          "role": "member"
+        },
+        {
+          "unit": "protect-gao",
+          "role": "member"
+        },
+        {
+          "unit": "spiral-gao",
+          "role": "member"
+        },
+        {
+          "unit": "straight-gao",
+          "role": "member"
+        }
       ]
     }
   ],

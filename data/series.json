@@ -254,7 +254,8 @@
       "format": {
         "ko": "OVA"
       },
-      "imagesFile": "data/images/gaogaigar-final.json"
+      "imagesFile": "data/images/gaogaigar-final.json",
+      "imageStatus": "complete"
     }
   ]
 }

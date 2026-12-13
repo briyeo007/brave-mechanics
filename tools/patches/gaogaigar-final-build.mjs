@@ -2,6 +2,7 @@
 // 근거: 나무위키(우선) · 위키백과 일본어판 「勇者王ガオガイガーFINAL」(발매·주제가)
 import fs from 'node:fs';
 import { ko, sp, W, dub, namuRefs, writeJSON, validateSeries } from './build-lib.mjs';
+import { applyCleanup } from './gaogaigar-final-2026-12-14.mjs';
 
 const N = namuRefs({
   main: '용자왕 가오가이가 FINAL', gggtv: '용자왕 가오가이가 FINAL GRAND GLORIOUS GATHERING', gf: '가오파이가', genesic: '제네식 가오가이가',
@@ -86,6 +87,7 @@ const d = {
 };
 const others = new Set();
 for (const f of fs.readdirSync('data/series')) if (f !== 'gaogaigar-final.json') for (const u of JSON.parse(fs.readFileSync('data/series/' + f, 'utf8')).units) others.add(u.id);
+applyCleanup(d); // 2026-12-14 정리(이미지 없는 4기 제외, 제네식 가이거, 솔 11 유성주 기체 7기·인물 7명) — 다시 생성해도 같은 결과
 validateSeries(d, others);
 writeJSON('data/series/gaogaigar-final.json', d);
 
