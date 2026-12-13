@@ -1,4 +1,5 @@
-import { getSeriesList, getSeries, getSourcesMap, loadJSON, qs } from '../core/data.js';
+import { getSeriesList, getSeries, getSourcesMap, loadJSON, qs, getFranchises } from '../core/data.js';
+import { logoImg } from '../core/logo.js';
 import { setPageSeries } from '../core/status.js';
 import { t, label, LABELS } from '../core/i18n.js';
 import {
@@ -34,10 +35,11 @@ try {
 }
 
 async function renderList() {
-  const list = await getSeriesList();
+  const [list, franchises] = await Promise.all([getSeriesList(), getFranchises()]);
   setMeta('수록 작품', '용자 시리즈 작품 목록');
   root.innerHTML = `
   <section class="container section page-head">
+    ${logoImg(franchises.find((f) => f.id === 'brave'), { cls: 'page-logo', credit: true, eager: true })}
     <p class="kicker mono">SERIES INDEX</p>
     <h1>수록 작품</h1>
     <p class="muted">용자 시리즈 TV 8개 작품과 OVA 「용자왕 가오가이가 FINAL」. 모든 작품의 도감과 오프닝·엔딩 주제가를 볼 수 있습니다.</p>
@@ -50,7 +52,7 @@ async function renderList() {
         <li>
           <a href="series.html?id=${encodeURIComponent(s.id)}" class="series-row ${s.dataFile ? '' : 'is-planned'}">
             <span class="mono series-no">${String(s.order).padStart(2, '0')}</span>
-            <span class="series-row-title"><strong>${tx(s.title)}</strong><small>${esc(s.title.ja)} · ${esc(s.title.en)}</small></span>
+            <span class="series-row-title">${logoImg(s, { cls: 'series-row-logo', decorative: true })}<strong>${tx(s.title)}</strong><small>${esc(s.title.ja)} · ${esc(s.title.en)}</small></span>
             <span class="mono">${esc(s.period || s.year)}</span>
             <span>${s.dataFile ? '<span class="tag tag-live">도감 공개</span>' : '<span class="tag tag-muted">준비 중</span>'}</span>
           </a>
@@ -83,6 +85,7 @@ async function renderDetail(seriesId) {
   </nav>
   <section class="container section page-head series-hero">
     <div>
+      ${logoImg(meta, { cls: 'series-hero-logo', credit: true, eager: true })}
       <p class="kicker mono">SERIES ${String(meta.order).padStart(2, '0')} · ${esc(meta.period || meta.year)}</p>
       <h1>${tx(meta.title)}</h1>
       <p class="names"><span lang="ja">${esc(meta.title.ja)}</span> · <span lang="en">${esc(meta.title.en)}</span></p>

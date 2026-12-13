@@ -7,6 +7,7 @@ import { getDoc, saveDoc, publish, seriesPath, themesPath, imagesPath } from '..
 import { collectionPage, actionBar, statusBadge, openPreview } from '../page.js';
 import { loadImages } from '../media.js';
 import { editCtx, dubOptions } from './common.js';
+import { logoField } from '../logo-field.js';
 
 const STATUS = { active: '공개 (도감 있음)', planned: '준비 중' };
 const THEME_KIND = { op: '오프닝', ed: '엔딩', theme: '주제곡 (오프닝·엔딩 구분 없음)' };
@@ -58,6 +59,7 @@ const themeList = (label) => ({
 });
 
 export default async function (view, params, { go }) {
+  if (params.franchise) return franchiseEditor(view, params, go);
   if (params.id || params.new) return seriesEditor(view, params, go);
   const thumbs = new Map();
   const idx = await getDoc('data/series.json');
@@ -83,6 +85,51 @@ export default async function (view, params, { go }) {
     fields: () => [],
     newItem: () => ({})
   });
+  // 사이트 공통 로고(시리즈 로고) 편집으로 가는 칸
+  const idx2 = await getDoc('data/series.json');
+  const brave = (idx2.franchises || []).find((f) => f.id === 'brave');
+  if (brave) view.prepend(h('div', { class: 'notice' },
+    h('strong', {}, '사이트 공통 로고 '), brave.logo ? '등록됨 (홈 첫 화면·작품 목록 위에 보임). ' : '없음. ',
+    h('a', { href: '#/series?franchise=brave' }, '공통 로고 바꾸기 →')));
+}
+
+// 사이트 공통 로고: data/series.json franchises[] 의 logo
+async function franchiseEditor(view, params, go) {
+  const idx = await getDoc('data/series.json');
+  const fr = (idx.franchises || []).find((f) => f.id === params.franchise);
+  if (!fr) {
+    add(view, h('div', { class: 'empty-box' }, '시리즈를 찾지 못했습니다.', h('p', {}, h('a', { href: '#/series' }, '← 작품 목록'))));
+    return;
+  }
+  const form = buildForm([
+    { section: `${tKo(fr.name)} — 사이트 공통 로고` },
+    logoField({ label: '사이트 공통 로고', owner: () => fr.id, hint: '홈 첫 화면과 「수록 작품」 목록 위에 보입니다. 비우면 글자 제목만 보입니다.' })
+  ], fr, {});
+  const status = h('span');
+  const refresh = async () => put(status, await statusBadge(['data/series.json']));
+  let dirty = false;
+  view.addEventListener('change', () => { dirty = true; view.dataset.dirty = '1'; });
+  async function save() {
+    const cur = await getDoc('data/series.json');
+    const i = (cur.franchises || []).findIndex((f) => f.id === fr.id);
+    if (i < 0) throw userError('시리즈를 찾지 못했습니다. 새로 고쳐 주세요.');
+    cur.franchises[i] = { ...cur.franchises[i], ...form.get() };
+    if (!form.get().logo) delete cur.franchises[i].logo;
+    await saveDoc('data/series.json', cur, { note: `사이트 공통 로고: ${tKo(fr.name)}` });
+    dirty = false;
+    view.dataset.dirty = '0';
+    refresh();
+  }
+  add(view,
+    h('div', { class: 'edit-top' }, h('a', { class: 'back-link', href: '#/series', onclick: (e) => { if (dirty && !confirm('저장하지 않은 내용이 있습니다. 목록으로 갈까요?')) e.preventDefault(); else view.dataset.dirty = '0'; } }, '← 작품 목록'), status),
+    h('h2', { class: 'edit-title' }, '사이트 공통 로고'),
+    h('div', { class: 'panel form-panel' }, form.el),
+    actionBar({
+      onSave: async () => { await save(); toast('저장했습니다. 아직 홈페이지에는 보이지 않습니다.'); },
+      onPublish: async () => { await save(); await publish(['data/series.json']); refresh(); toast('홈페이지에 게시했습니다.'); },
+      onPreview: () => openPreview('../index.html', save)
+    }));
+  refresh();
 }
 
 async function seriesEditor(view, params, go) {
@@ -104,6 +151,7 @@ async function seriesEditor(view, params, go) {
     { k: 'year', label: '방영 연도', type: 'number', placeholder: '예: 1992' },
     { k: 'period', label: '방영 기간', type: 'text', placeholder: '예: 1992-02-08 ~ 1993-01-23' },
     { k: 'franchise', label: '시리즈', type: 'select', options: franchises },
+    logoField({ label: '작품 로고', owner: () => item.id || 'new-series', hint: '홈페이지 작품 카드·작품 상세 위쪽에 원본 비율로 보입니다. 작품 제목·소개 글은 그대로 함께 보입니다. 로고가 없으면 원래 디자인(글자 제목)입니다.' }),
     { k: 'status', label: '공개 상태', type: 'select', options: STATUS },
     { k: 'imageStatus', label: '이미지 등록 상태', type: 'select', options: IMAGE_STATUS, empty: '확인중 — 이미지 등록·검증 진행 중 (기본)', hint: '이 작품의 로봇·인물 이미지 등록과 검증을 모두 마쳤을 때만 「수록 완료」로 바꾸세요. 홈페이지에서 이 작품 정보의 상태 표시가 「확인중」에서 「수록 완료」로 바뀝니다.' },
     { k: 'verification', label: '확인 상태', type: 'select', options: VERIF },

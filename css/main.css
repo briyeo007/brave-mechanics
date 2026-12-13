@@ -256,6 +256,16 @@ a.card:hover::before, a.card:hover::after, .card:has(> a:hover)::before, .card:h
 .emblem-text { font: 700 26px var(--mono); letter-spacing: .08em; }
 .emblem-code { font: 500 8px var(--mono); fill: var(--dim); letter-spacing: .12em; }
 
+/* 작품·시리즈 로고 (js/core/logo.js) — 원본 비율 유지(width/height 속성 + height:auto), 로고 없으면 원래 디자인 */
+.logo-img { display: block; height: auto; max-width: 100%; object-fit: contain; }
+.logo-fig { margin: 0 0 .9rem; display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; }
+.logo-credit { font-size: .72rem; color: var(--muted); }
+.hero-logo { width: clamp(150px, 26vw, 260px); margin-bottom: 1.1rem; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, .45)); }
+.page-logo { width: clamp(120px, 18vw, 180px); margin-bottom: .8rem; }
+.series-hero-logo { width: clamp(160px, 32vw, 320px); }
+.series-card-logo { width: 72%; max-height: 72px; margin: .6rem 0 .2rem; object-position: left center; }
+.series-row-logo { width: 96px; max-height: 40px; margin-bottom: .2rem; object-position: left center; }
+
 /* Series cards */
 .series-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .series-card { display: flex; flex-direction: column; gap: .2rem; padding: 1.2rem 1.2rem 1.1rem; color: var(--text); min-height: 190px; }

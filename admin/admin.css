@@ -382,3 +382,11 @@ body.nav-open .adm-nav { transform: none; box-shadow: var(--shadow); }
 .bulk-row[hidden], .bulk-fam[hidden] { display: none; }
 .bulk-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .5rem; align-items: end; margin: .6rem 0; }
 .bulk-opts .check { grid-column: 1 / -1; }
+
+/* 로고 입력칸 (admin/js/logo-field.js) — 투명 로고가 보이도록 체크무늬 위에 원본 비율로 */
+.logo-field { display: grid; gap: .8rem; padding: .9rem; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(13, 22, 39, .82); }
+@media (min-width: 640px) { .logo-field { grid-template-columns: 240px minmax(0, 1fr); align-items: center; } }
+.logo-field-pic { min-height: 110px; display: grid; place-items: center; padding: .6rem; border-radius: 10px; border: 1px solid var(--line-2);
+  background: repeating-conic-gradient(#1b2740 0 25%, #121b2e 0 50%) 0 0 / 16px 16px; }
+.logo-field-pic img { max-width: 100%; max-height: 160px; width: auto; height: auto; object-fit: contain; }
+.adm-dialog .logo-field-pic { margin-bottom: .6rem; }

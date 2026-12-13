@@ -97,6 +97,11 @@
 - 이미지 파일은 `assets/images/<작품ID>/*.webp`(최대 1200px) 또는 관리자 페이지로 올린 Supabase Storage `bm-images/<작품ID>/*.webp`(업로드 때 WebP·긴 변 1200px로 자동 변환)에 둡니다. 메타데이터(저작권자·라이선스·원본 주소·화수·대상 기체)는 `data/images/<작품ID>.json`(이전 후에는 같은 경로의 Supabase 문서)에 기록합니다.
 - 기체·장면을 특정할 근거가 없으면 기체에 붙이지 않습니다. 기존 등록 이미지는 기준이 바뀔 때마다 전수 검사합니다.
 
+### 작품·시리즈 로고 (2026-12-14)
+- 작품 로고는 `data/series.json` 작품 항목의 `logo`, 사이트 공통 로고는 `franchises[]`(용자 시리즈 `brave`)의 `logo`(`{ src, width, height, alt, subject: official_art, license, rights, author }`). 표시는 `js/core/logo.js` `logoImg` 한 곳: 작품 로고 → 홈 작품 카드·작품 목록·작품 상세 위쪽, 공통 로고 → 홈 첫 화면·「수록 작품」 머리. 원본 비율(width/height + `height:auto`)로 보이고, 작품 제목·소개 글은 그대로 함께 보입니다. **로고가 없거나 쓸 수 없는 작품은 원래 디자인(글자 제목)**.
+- 이미지와 같은 권리 기준: 허용 라이선스 또는 `rights: user_designated`(+ `license: not_cleared`, 화면에 「권리 미확인 · 사용자 지정 게시」)만 보입니다. 관리자 「작품 → 기본 정보 → 작품 로고」, 작품 목록 위 「공통 로고 바꾸기」(`admin/js/logo-field.js`, 공식 로고·권한 확인 체크 필수, WebP 변환 후 Storage `brand/`).
+- 현재: 사이트 공통 로고 「勇者 SERIES」(`assets/images/brand/brave-series-logo.webp`, 사용자 지정 게시, 스크립트 `tools/patches/logos-2026-12-14.mjs`). 다그온용으로 받았으나 다그온 제목 로고가 아니라 사용자 결정으로 공통 로고로 씀 — 작품별 로고는 아직 없음.
+
 ### 이미지 수집 폴더 `image-import/` 처리 (2026-12-03)
 사용자가 「image-import 분류해 줘」처럼 요청하면 아래 순서로 Claude Code가 직접 처리합니다. 도구: `tools/image-import/import.mjs`(의존성 sharp: `npm install --prefix tools/image-import`, 사이트 빌드와 무관).
 1. **검사** `node tools/image-import/import.mjs scan`: `image-import/` 바로 아래(또는 `_inbox/`)의 새 이미지를 찾아 원본을 `_originals/<날짜>/`에 바이트 그대로 복사(해시 확인)하고, 바이트가 같은 파일은 `_duplicates/`로, 크기·화질만 다른 유사 이미지(dHash 거리 6 이하, 게시된 `assets/images` 포함)는 표시만 합니다. 결과는 `_work/pending.json`.
