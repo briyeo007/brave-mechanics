@@ -133,6 +133,15 @@ async function renderDetail(seriesId) {
   const guides = await Promise.all((detail.guides || []).map((g) => loadJSON(`data/guides/${g}.json`)));
   const title = t(meta.title);
 
+  // 등록된 항목이 없는 분류(예: 적군 로봇이 없는 작품)는 탭·패널을 아예 만들지 않습니다.
+  // 데이터(관리자 페이지 포함)에 항목이 생기면 자동으로 다시 보입니다. 작품 소개·주제가·영상·이미지는 늘 보입니다.
+  const show = {
+    characters: chars.length > 0,
+    allies: allies.length > 0,
+    enemies: enemies.length + neutral.length > 0,
+    bosses: bosses.length > 0,
+    guides: guides.length > 0
+  };
   const tabs = [
     ['overview', '작품 소개'],
     ['characters', `등장인물 <span class="count">${chars.length}</span>`],
@@ -142,7 +151,8 @@ async function renderDetail(seriesId) {
     ['guides', `가이드 <span class="count">${guides.length}</span>`],
     ['themes', `주제가 <span class="count">OP·ED</span>`],
     ['media', `영상·이미지 <span class="count">${seriesVideos.length}</span>`]
-  ];
+  ].filter(([k]) => show[k] !== false);
+  const panel = (k, html) => (show[k] === false ? '' : html);
 
   root.innerHTML = `${head}
   <div class="container">
@@ -188,27 +198,25 @@ async function renderDetail(seriesId) {
       </div>
     </section>
 
-    <section role="tabpanel" id="panel-characters" aria-labelledby="tab-characters" class="tab-panel" hidden>
-      <h2 class="h-sub">주인공 · 아군 측</h2>
-      ${allyChars.length ? `<div class="char-grid">${allyChars.map((c) => charCard(c)).join('')}</div>` : `<p>${unregistered()}</p>`}
-      <h2 class="h-sub">악당</h2>
-      ${enemyChars.length ? `<div class="char-grid">${enemyChars.map((c) => charCard(c)).join('')}</div>` : `<p>${unregistered()}</p>`}
-    </section>
+    ${panel('characters', `<section role="tabpanel" id="panel-characters" aria-labelledby="tab-characters" class="tab-panel" hidden>
+      ${allyChars.length ? `<h2 class="h-sub">주인공 · 아군 측</h2><div class="char-grid">${allyChars.map((c) => charCard(c)).join('')}</div>` : ''}
+      ${enemyChars.length ? `<h2 class="h-sub">악당</h2><div class="char-grid">${enemyChars.map((c) => charCard(c)).join('')}</div>` : ''}
+    </section>`)}
 
-    <section role="tabpanel" id="panel-allies" aria-labelledby="tab-allies" class="tab-panel" hidden>
+    ${panel('allies', `<section role="tabpanel" id="panel-allies" aria-labelledby="tab-allies" class="tab-panel" hidden>
       ${unitSection(allies, title, seriesId)}
-    </section>
+    </section>`)}
 
-    <section role="tabpanel" id="panel-enemies" aria-labelledby="tab-enemies" class="tab-panel" hidden>
-      ${unitSection(enemies, title, seriesId)}
+    ${panel('enemies', `<section role="tabpanel" id="panel-enemies" aria-labelledby="tab-enemies" class="tab-panel" hidden>
+      ${enemies.length ? unitSection(enemies, title, seriesId) : ''}
       ${neutral.length ? `<h2 class="h-sub">진영 변화 · 기타</h2>${unitSection(neutral, title, seriesId)}` : ''}
-    </section>
+    </section>`)}
 
-    <section role="tabpanel" id="panel-bosses" aria-labelledby="tab-bosses" class="tab-panel" hidden>
-      ${bosses.length ? `<div class="char-grid">${bosses.map((b) => (b.forms ? unitCard(b, title) : charCard(b, true))).join('')}</div>` : `<p>${unregistered()}</p>`}
-    </section>
+    ${panel('bosses', `<section role="tabpanel" id="panel-bosses" aria-labelledby="tab-bosses" class="tab-panel" hidden>
+      <div class="char-grid">${bosses.map((b) => (b.forms ? unitCard(b, title) : charCard(b, true))).join('')}</div>
+    </section>`)}
 
-    <section role="tabpanel" id="panel-guides" aria-labelledby="tab-guides" class="tab-panel" hidden>
+    ${panel('guides', `<section role="tabpanel" id="panel-guides" aria-labelledby="tab-guides" class="tab-panel" hidden>
       ${
         guides.length
           ? `<div class="guide-grid">${guides
@@ -225,7 +233,7 @@ async function renderDetail(seriesId) {
           : `<p>${unregistered()}</p>`
       }
       <p class="muted small">각 기체의 비클↔로봇 변형 과정은 출처가 확인되는 대로 추가합니다.</p>
-    </section>
+    </section>`)}
 
     <section role="tabpanel" id="panel-themes" aria-labelledby="tab-themes" class="tab-panel" hidden>
       ${renderThemes(themes, sources)}

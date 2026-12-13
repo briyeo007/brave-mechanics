@@ -68,7 +68,23 @@ try {
   let type = curType;
   const norm = (s) => String(s || '').toLowerCase().replace(/[\s・·\-]/g, '');
 
+  // 고른 작품에 해당하는 로봇이 하나도 없는 유형 칩(예: 적군 로봇이 없는 작품의 「적군」)은 숨깁니다.
+  // 데이터가 생기면 자동으로 다시 보입니다. 숨긴 칩을 고른 상태였다면 「전체」로 돌립니다.
+  function updateChips() {
+    const sid = form.elements.series.value;
+    const inSeries = units.filter((u) => !sid || u.series === sid);
+    root.querySelectorAll('[data-type]').forEach((b) => {
+      const k = b.dataset.type;
+      b.hidden = k !== 'all' && !inSeries.some((u) => TYPE_FILTERS[k].test(u, L));
+    });
+    if (root.querySelector(`[data-type="${type}"]`)?.hidden) {
+      type = 'all';
+      root.querySelectorAll('[data-type]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.type === 'all')));
+    }
+  }
+
   function fillSelects() {
+    updateChips();
     const sid = form.elements.series.value;
     const inSeries = units.filter((u) => !sid || u.series === sid);
     const teams = [...new Set(inSeries.map(teamOf).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ko'));
