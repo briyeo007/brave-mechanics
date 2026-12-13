@@ -16,6 +16,7 @@
 - 콘텐츠 관리는 `/admin/` 관리자 CMS로 합니다(2026-12-01 추가). Supabase Database(문서 저장)·Auth(관리자 로그인)·Storage(이미지)를 쓰며, supabase-js는 CDN ES 모듈로만 불러옵니다. 회원가입은 없고 관리자 계정은 Supabase 대시보드에서만 만듭니다(`bm_admins`에 등록된 계정만 수정 가능, RLS로 강제).
 - `js/config.js`에는 Project URL과 anon(public) 키만 넣습니다. **service_role(secret) 키는 프런트엔드·저장소 어디에도 두지 않습니다.**
 - GitHub Pages(저장소 하위 경로 `/brave-mechanics/`)와 Vercel 정적 배포, Live Server 모두에서 동작해야 합니다. 경로는 모두 상대 경로로 씁니다(`fetch`로 JSON을 읽으므로 file:// 불가).
+- **사이트 로고·파비콘** (2026-12-14, 사용자 지정): 공통 헤더 왼쪽 로고는 사용자가 준 이미지(원본 570×330)를 헤더용 2배 해상도로 줄인 `assets/brand/logo-header.webp`(166×96)이고, 옆의 「BRAVE MECHANICS / 용자 메카닉스 백과」 글자는 그대로 둡니다(`js/core/ui.js` `LOGO`, CSS `.logo-mark`는 높이만 정해 원본 비율 유지). 파비콘 `assets/brand/favicon-32.png`·`favicon-192.png`·`apple-touch-icon.png`(정사각형 여백, 자르거나 늘이지 않음). 권리 미확인 · 사용자 지정 게시 — 바닥글에 표시. 예전 `assets/favicon.svg`는 쓰지 않습니다.
 - 기존 구조와 디자인(다크 블루프린트 톤, `css/main.css` 토큰)을 유지하고, 모든 작품에 같은 디자인과 기능을 적용합니다. 관리자 화면(`admin/admin.css`)도 같은 토큰을 씁니다.
 
 ## 개발 순서

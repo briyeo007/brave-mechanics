@@ -22,13 +22,10 @@ const NAV = [
   { id: 'sources', href: 'sources.html', label: '출처·자료 기준' }
 ];
 
-const LOGO = `
-<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
-  <rect x="1.5" y="1.5" width="37" height="37" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
-  <path d="M20 6 L33 13 V27 L20 34 L7 27 V13 Z" fill="none" stroke="currentColor" stroke-width="2"/>
-  <path d="M20 12 L27 16 V24 L20 28 L13 24 V16 Z" fill="currentColor" opacity=".25"/>
-  <path d="M20 6 V34 M7 13 L33 27 M33 13 L7 27" stroke="currentColor" stroke-width=".8" opacity=".5"/>
-</svg>`;
+// 헤더 로고 (2026-12-14): 사용자가 준 로고 이미지(원본 570×330, 투명 배경)를 헤더용 2배 해상도(166×96 WebP)로 줄인 것.
+// width/height 속성으로 원본 비율을 고정하고 CSS 는 높이만 정합니다(잘림·늘어남 없음). 바로 옆에 사이트 이름 글자가 있으므로 alt 는 비웁니다.
+// 권리: 권리자 이용 허락 미확인 · 사용자 지정 게시 — 바닥글에 표시.
+const LOGO = `<img class="logo-mark" src="assets/brand/logo-header.webp" width="166" height="96" alt="" decoding="async" fetchpriority="high">`;
 
 export function renderShell(active) {
   const header = document.getElementById('site-header');
@@ -69,6 +66,7 @@ export function renderShell(active) {
         <div>
           <strong class="mono">BRAVE MECHANICS</strong>
           <p>개인 취미로 운영하는 비공식 팬 백과입니다. 작품과 캐릭터의 권리는 각 권리자에게 있습니다.</p>
+          <p class="small">사이트 로고 이미지: © 선라이즈 · 권리 미확인 · 사용자 지정 게시</p>
         </div>
         <div class="footer-meta">
           <p>확인되지 않은 정보는 <span class="tag tag-muted">미등록</span> 또는 <span class="tag tag-muted">미확인</span>으로 표시합니다.</p>
