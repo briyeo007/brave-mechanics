@@ -2892,6 +2892,202 @@
       "restoreNote": {
         "ko": "엑스카이저는 한국어 더빙판이 없어 일본어 원작 영상을 씀(사용자 요청 2026-12-14). 2026-12-02 KBS·MBC판 교체 때 뺀 항목을 되돌림."
       }
+    },
+    {
+      "id": "G2FFaJKyz1k",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-fire"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "caption": {
+        "ko": "트라이 다그온 – 융합합체"
+      },
+      "title": "트라이 다그온 – 융합합체",
+      "youtubeTitle": "트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=G2FFaJKyz1k&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=8",
+      "designatedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-14",
+      "seconds": 343,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 표시 제목은 사용자가 정한 제목이고, YouTube 실제 제목은 「트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]」. 「트라이 다그온」은 대원 변신 구호. 스토리보드로 대원 로봇 7기의 융합합체(1:05~ 「융합 합체」 자막)·필살기 장면과 비클 출동 장면 확인."
+      }
+    },
+    {
+      "id": "G2FFaJKyz1k",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-turbo"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "caption": {
+        "ko": "트라이 다그온 – 융합합체"
+      },
+      "title": "트라이 다그온 – 융합합체",
+      "youtubeTitle": "트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=G2FFaJKyz1k&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=8",
+      "designatedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-14",
+      "seconds": 343,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 표시 제목은 사용자가 정한 제목이고, YouTube 실제 제목은 「트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]」. 「트라이 다그온」은 대원 변신 구호. 스토리보드로 대원 로봇 7기의 융합합체(1:05~ 「융합 합체」 자막)·필살기 장면과 비클 출동 장면 확인."
+      }
+    },
+    {
+      "id": "G2FFaJKyz1k",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-armor"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "caption": {
+        "ko": "트라이 다그온 – 융합합체"
+      },
+      "title": "트라이 다그온 – 융합합체",
+      "youtubeTitle": "트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=G2FFaJKyz1k&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=8",
+      "designatedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-14",
+      "seconds": 343,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 표시 제목은 사용자가 정한 제목이고, YouTube 실제 제목은 「트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]」. 「트라이 다그온」은 대원 변신 구호. 스토리보드로 대원 로봇 7기의 융합합체(1:05~ 「융합 합체」 자막)·필살기 장면과 비클 출동 장면 확인."
+      }
+    },
+    {
+      "id": "G2FFaJKyz1k",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-wing"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "caption": {
+        "ko": "트라이 다그온 – 융합합체"
+      },
+      "title": "트라이 다그온 – 융합합체",
+      "youtubeTitle": "트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=G2FFaJKyz1k&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=8",
+      "designatedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-14",
+      "seconds": 343,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 표시 제목은 사용자가 정한 제목이고, YouTube 실제 제목은 「트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]」. 「트라이 다그온」은 대원 변신 구호. 스토리보드로 대원 로봇 7기의 융합합체(1:05~ 「융합 합체」 자막)·필살기 장면과 비클 출동 장면 확인."
+      }
+    },
+    {
+      "id": "G2FFaJKyz1k",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-drill"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "caption": {
+        "ko": "트라이 다그온 – 융합합체"
+      },
+      "title": "트라이 다그온 – 융합합체",
+      "youtubeTitle": "트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=G2FFaJKyz1k&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=8",
+      "designatedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-14",
+      "seconds": 343,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 표시 제목은 사용자가 정한 제목이고, YouTube 실제 제목은 「트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]」. 「트라이 다그온」은 대원 변신 구호. 스토리보드로 대원 로봇 7기의 융합합체(1:05~ 「융합 합체」 자막)·필살기 장면과 비클 출동 장면 확인."
+      }
+    },
+    {
+      "id": "G2FFaJKyz1k",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-shadow"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "caption": {
+        "ko": "트라이 다그온 – 융합합체"
+      },
+      "title": "트라이 다그온 – 융합합체",
+      "youtubeTitle": "트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=G2FFaJKyz1k&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=8",
+      "designatedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-14",
+      "seconds": 343,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 표시 제목은 사용자가 정한 제목이고, YouTube 실제 제목은 「트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]」. 「트라이 다그온」은 대원 변신 구호. 스토리보드로 대원 로봇 7기의 융합합체(1:05~ 「융합 합체」 자막)·필살기 장면과 비클 출동 장면 확인."
+      }
+    },
+    {
+      "id": "G2FFaJKyz1k",
+      "series": "dagwon",
+      "target": {
+        "type": "unit",
+        "unit": "dag-thunder"
+      },
+      "kind": "anime",
+      "lang": "ko",
+      "dub": "sbs",
+      "caption": {
+        "ko": "트라이 다그온 – 융합합체"
+      },
+      "title": "트라이 다그온 – 융합합체",
+      "youtubeTitle": "트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]",
+      "channel": "GD-GX",
+      "rights": "user_designated",
+      "primary": true,
+      "designatedUrl": "https://www.youtube.com/watch?v=G2FFaJKyz1k&list=PLsfaeAwWWZ4CAcixz93BVwZYQ2vGxoRM8&index=8",
+      "designatedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "available": "ok",
+      "availableCheckedAt": "2026-12-14",
+      "seconds": 343,
+      "note": {
+        "ko": "사용자 지정 영상(자동 검색으로 바꾸지 않음). 지정 채널 SBS판. 표시 제목은 사용자가 정한 제목이고, YouTube 실제 제목은 「트라이 다그온 + 모든 비클 [SBS판] [4K UHD 60F]」. 「트라이 다그온」은 대원 변신 구호. 스토리보드로 대원 로봇 7기의 융합합체(1:05~ 「융합 합체」 자막)·필살기 장면과 비클 출동 장면 확인."
+      }
     }
   ],
   "removed": [
