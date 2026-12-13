@@ -2,6 +2,7 @@
 // 근거: 나무위키(우선) · 위키백과 일본어판/한국어판(교차 확인)
 import fs from 'node:fs';
 import { ko, sp, W, dub, namuRefs, writeJSON, activateSeries, validateSeries } from './build-lib.mjs';
+import { applyCleanup } from './gaogaigar-2026-12-14.mjs';
 
 const N = namuRefs({
   main: '용자왕 가오가이가', chars: '용자왕 가오가이가/등장인물', galeon: '갈레온', ggg: '가오가이가', gaomachine: '가오 머신', star: '스타 가오가이가',
@@ -179,6 +180,7 @@ const d = {
 };
 const others = new Set();
 for (const f of fs.readdirSync('data/series')) if (f !== 'gaogaigar.json') for (const u of JSON.parse(fs.readFileSync('data/series/' + f, 'utf8')).units) others.add(u.id);
+applyCleanup(d); // 2026-12-14 정리(악당 5명 등장인물로 이동, 이미지 없는 적군 로봇·태산 제외, 건머신 로봇 형태) — 다시 생성해도 같은 결과
 validateSeries(d, others);
 writeJSON('data/series/gaogaigar.json', d);
 activateSeries('gaogaigar', { sources: [{ id: 'wp-ja-gaogaigar', locator: '정보상자' }, N('main', '정보상자')] });

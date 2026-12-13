@@ -1,0 +1,864 @@
+{
+  "note": "2026-12-14 가오가이가 정리 때 뺀(또는 등장인물로 옮긴) 원래 항목. 되살릴 때 이 값을 data/series/gaogaigar.json 에 되돌리세요.",
+  "units": [
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계31원종"
+      },
+      "id": "machine-primevals",
+      "name": {
+        "ko": "기계31원종",
+        "ja": "機界31原種",
+        "en": "Machine Primevals"
+      },
+      "role": "final_boss",
+      "summary": {
+        "ko": "후반부(31화~)에 지구권에 직접 내습한 진정한 적 31기. 늑골원종·간장원종처럼 신체 부위 이름을 가지며, 국내판에서는 번호로 부릅니다(「젠타 전사 31」)."
+      },
+      "sources": [
+        {
+          "id": "namu-1xq3l1q",
+          "locator": "개요 · 목록"
+        },
+        {
+          "id": "namu-1mzx8kj",
+          "locator": "줄거리"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-02",
+      "name": {
+        "ko": "존더 EI-02",
+        "en": "Zonder EI-02"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "도청 출입 건설업자 코다카라야마 킨조(국내판 한심해)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-02"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-03",
+      "name": {
+        "ko": "존더 EI-03",
+        "en": "Zonder EI-03"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "악역 프로레슬러 봄버 사신(국내판 불타는 저승사자 하데스)이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-03"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-04-05",
+      "name": {
+        "ko": "존더 EI-04&05",
+        "en": "Zonder EI-04&05"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "지친 철도 동호인 청년이 소체. 목성탐사용 스페이스 셔틀(EI-05)로 진화."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-04&05"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-06",
+      "name": {
+        "ko": "존더 EI-06",
+        "en": "Zonder EI-06"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "트럭 운전수가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-06"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-07",
+      "name": {
+        "ko": "존더 EI-07",
+        "en": "Zonder EI-07"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "유조선 선장이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-07"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-08",
+      "name": {
+        "ko": "존더 EI-08",
+        "en": "Zonder EI-08"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "빚을 지고 도망치던 국회의원(국내판 조돈만)이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-08"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-09",
+      "name": {
+        "ko": "존더 EI-09",
+        "en": "Zonder EI-09"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "무기력한 샐러리맨(추정)이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-09"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-10",
+      "name": {
+        "ko": "존더 EI-10",
+        "en": "Zonder EI-10"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "피자 배달부가 소체. 사람 형태와 존더화를 오가는 드문 사례."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-10"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-11",
+      "name": {
+        "ko": "존더 EI-11",
+        "en": "Zonder EI-11"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "심해잠수정 전문가(국내판 오만해)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-11"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-12",
+      "name": {
+        "ko": "존더 EI-12",
+        "en": "Zonder EI-12"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "입자가속기 이졸데 설계자 노자키 토오루(국내판 알렉세이)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-12"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-13",
+      "name": {
+        "ko": "존더 EI-13",
+        "en": "Zonder EI-13"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "해양유원지 마스코트 인형탈 알바 청년이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-13"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-14",
+      "name": {
+        "ko": "존더 EI-14",
+        "en": "Zonder EI-14"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "전략게임 마니아 미군 병사(국내판 마이클)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-14"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-15",
+      "name": {
+        "ko": "존더 EI-15",
+        "en": "Zonder EI-15"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "가오 머신과 융합한 가오 존더."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-15"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-16",
+      "name": {
+        "ko": "존더 EI-16",
+        "en": "Zonder EI-16"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "재수생이 소체(열차포 존더)."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-16"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-17",
+      "name": {
+        "ko": "존더 EI-17",
+        "en": "Zonder EI-17"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "소체 인간이 등장하는 존더."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-17"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-18",
+      "name": {
+        "ko": "존더 EI-18",
+        "en": "Zonder EI-18"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "우주개발공단 직원이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-18"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-19",
+      "name": {
+        "ko": "존더 EI-19",
+        "en": "Zonder EI-19"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "초등학교 교감이 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-19"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-20",
+      "name": {
+        "ko": "존더 EI-20",
+        "en": "Zonder EI-20"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "중력 조작 연구자 히라타 아키코(국내판 명석한)가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-20"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-21",
+      "name": {
+        "ko": "존더 EI-21",
+        "en": "Zonder EI-21"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "폭격기 시뮬레이션 게임을 하던 남자가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-21"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-22",
+      "name": {
+        "ko": "존더 EI-22",
+        "en": "Zonder EI-22"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "기상캐스터가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-22"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-23",
+      "name": {
+        "ko": "존더 EI-23",
+        "en": "Zonder EI-23"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "아이스크림 장수가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-23"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-24",
+      "name": {
+        "ko": "존더 EI-24",
+        "en": "Zonder EI-24"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "출근 시간대 승객이 지시를 듣지 않아 존더화한 사례."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-24"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-25",
+      "name": {
+        "ko": "존더 EI-25",
+        "en": "Zonder EI-25"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "바닷가에서 놀던 소년 토오루가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-25"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-30-71",
+      "name": {
+        "ko": "존더 EI-30~71",
+        "en": "Zonder EI-30~71"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "만리장성 관광객 전원이 소체가 된 대량 존더."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-30~71"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "ggg-zonder-ei-74",
+      "name": {
+        "ko": "존더 EI-74",
+        "en": "Zonder EI-74"
+      },
+      "role": "grunt",
+      "summary": {
+        "ko": "방송국 PD가 소체."
+      },
+      "sources": [
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-74"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "존더리안"
+      },
+      "id": "pasder",
+      "name": {
+        "ko": "파스다",
+        "ja": "パスダー",
+        "en": "Pasder"
+      },
+      "role": "leader",
+      "dubNames": {
+        "kbs": {
+          "ko": "데블 마스터"
+        }
+      },
+      "summary": {
+        "ko": "EI-01. 존더리안의 수장으로 알려졌지만 실제로는 기계31원종의 첨병이었습니다. 국내판은 EI 명칭을 빼고 「데블 마스터」로 바꿨습니다."
+      },
+      "sources": [
+        {
+          "id": "namu-8wp7ln",
+          "locator": "개요"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-01"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-pizza",
+      "name": {
+        "ko": "핏짜"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-26 (정체는 솔다토 J). 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-26 (정체는 솔다토 J)"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-penchinon",
+      "name": {
+        "ko": "펜치논"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-27. 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-27"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-polonaise",
+      "name": {
+        "ko": "폴로네즈"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-28. 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-28"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    },
+    {
+      "side": "enemy",
+      "basis": "secondary",
+      "verification": "checking",
+      "group": {
+        "ko": "기계사천왕"
+      },
+      "id": "ggg-primada",
+      "name": {
+        "ko": "프리마다"
+      },
+      "role": "villain-mech",
+      "summary": {
+        "ko": "EI-29. 파스다 휘하 기계사천왕의 한 명."
+      },
+      "sources": [
+        {
+          "id": "namu-uoji1o",
+          "locator": "구성"
+        },
+        {
+          "id": "namu-126zkfc",
+          "locator": "EI-29"
+        }
+      ],
+      "types": [
+        "individual"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "verification": "checking",
+      "id": "kazuo-ushiyama",
+      "name": {
+        "ko": "우시야마 카즈오",
+        "en": "Kazuo Ushiyama"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "태산"
+        }
+      },
+      "desc": {
+        "ko": "용자 로봇과 툴 관리를 맡는 GGG 대원. 밀리터리 마니아입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-qn5dxp",
+          "locator": "개요"
+        }
+      ]
+    }
+  ]
+}

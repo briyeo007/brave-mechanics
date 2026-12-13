@@ -227,7 +227,8 @@
           "locator": "정보상자"
         }
       ],
-      "imagesFile": "data/images/gaogaigar.json"
+      "imagesFile": "data/images/gaogaigar.json",
+      "imageStatus": "complete"
     },
     {
       "id": "gaogaigar-final",

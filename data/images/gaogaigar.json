@@ -1,7 +1,1550 @@
 {
   "series": "gaogaigar",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "gaogaigar-series-key-visual",
+      "src": "assets/images/gaogaigar/series-key-visual.webp",
+      "width": 850,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "『용자왕 가오가이가』 일본 TV 방영 포스터"
+      },
+      "alt": {
+        "ko": "용자왕 가오가이가 — 『용자왕 가오가이가』 일본 TV 방영 포스터"
+      },
+      "targets": [
+        {
+          "type": "series",
+          "id": "gaogaigar",
+          "slot": "keyVisual"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "82d1659d1485c04242b6fb50d48cb05afed41d0f5948b5f30e17c2e405e607b5",
+        "dhash": "0e0c250ed9716343",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-galeon",
+      "src": "assets/images/gaogaigar/galeon.webp",
+      "width": 1000,
+      "height": 442,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가이거(갈레온) 설정화"
+      },
+      "alt": {
+        "ko": "가이거 — 가이거(갈레온) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "galeon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "galeon",
+          "slot": "form:lion"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e39d63647118cb63c5c2b8ca18b9d21a0218f47d43f1ab83daba2cf4c1e31ce0",
+        "dhash": "6666c606969adab2",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-gaigar",
+      "src": "assets/images/gaogaigar/gaigar.webp",
+      "width": 503,
+      "height": 801,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가이가 설정화"
+      },
+      "alt": {
+        "ko": "가이가 — 가이가 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gaigar",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gaigar",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "gaogaigar-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e3d879f8d22b812d391a77346e70fcdca0ddea4e7607d09b46fe9bbdaa016c1f",
+        "dhash": "7470f8fca828e48e",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-drill-gao",
+      "src": "assets/images/gaogaigar/drill-gao.webp",
+      "width": 820,
+      "height": 385,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 가오 설정화"
+      },
+      "alt": {
+        "ko": "드릴 가오 — 드릴 가오 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drill-gao",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-gao",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "gaogaigar-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b1e0ac15339aa888741e1ea9d8f717be7aa5f37ca1bff2fb9099aa40e543dd3e",
+        "dhash": "2573e1f6e4ec9c0c",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-liner-gao",
+      "src": "assets/images/gaogaigar/liner-gao.webp",
+      "width": 824,
+      "height": 382,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "라이너 가오 설정화"
+      },
+      "alt": {
+        "ko": "라이너 가오 — 라이너 가오 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "liner-gao",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "liner-gao",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "gaogaigar-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b19d276b00600d81d0328d3be4b819f95a4eb173c901bd03c8f9b643b4647b25",
+        "dhash": "40465c71e0802040",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-stealth-gao",
+      "src": "assets/images/gaogaigar/stealth-gao.webp",
+      "width": 825,
+      "height": 453,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스텔스 가오 설정화"
+      },
+      "alt": {
+        "ko": "스텔스 가오 — 스텔스 가오 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "stealth-gao",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "stealth-gao",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "gaogaigar-structure",
+          "step": 5,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "55d1a600ffcfdf5983e1c556cd138ba197f0e91ae5ccd149f9188b6451306fda",
+        "dhash": "259581c1c1d8b819",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-gaogaigar",
+      "src": "assets/images/gaogaigar/gaogaigar.webp",
+      "width": 553,
+      "height": 687,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "가오가이거 설정화"
+      },
+      "alt": {
+        "ko": "가오가이거 — 가오가이거 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gaogaigar",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gaogaigar",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "gaogaigar-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "2b542eb1ed93bccad767954a0df1e1964805ded016c4dba7bc6c63059c6a079f",
+        "dhash": "2ebcd0c1c8c8c898",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-stealth-gao-2",
+      "src": "assets/images/gaogaigar/stealth-gao-2.webp",
+      "width": 826,
+      "height": 557,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스텔스 가오 II 설정화"
+      },
+      "alt": {
+        "ko": "스텔스 가오 II — 스텔스 가오 II 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "stealth-gao-2",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "stealth-gao-2",
+          "slot": "form:jet"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "bd5eee74548b350131ad3f7474d1fda93b84bc10a614893257ce9261780a5bf8",
+        "dhash": "6d65793adec18321",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-star-gaogaigar",
+      "src": "assets/images/gaogaigar/star-gaogaigar.webp",
+      "width": 704,
+      "height": 759,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스타 가오가이거 설정화"
+      },
+      "alt": {
+        "ko": "스타 가오가이거 — 스타 가오가이거 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "star-gaogaigar",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "star-gaogaigar",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "372c2efa6ee5dff94cb21d00d80a80751a81fe3ff06e8813be43e53f36374325",
+        "dhash": "b6b6bac2e466dada",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-blue-gun-hyoryu",
+      "src": "assets/images/gaogaigar/blue-gun-hyoryu.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "블루건(빙룡) 설정화"
+      },
+      "alt": {
+        "ko": "블루건 — 블루건(빙룡) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "hyoryu",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "hyoryu",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "hyoryu",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "choryujin-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "bd1131528f544a5ac09cbc042829e1982aab66dd9292ea3cf95f93458f62eb40",
+        "dhash": "7ae66ce8ecaccdbc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-red-gun-enryu",
+      "src": "assets/images/gaogaigar/red-gun-enryu.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "레드건(염룡) 설정화"
+      },
+      "alt": {
+        "ko": "레드건 — 레드건(염룡) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "enryu",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "enryu",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "enryu",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "choryujin-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b5d75e6918308669a59a91d08a462178afc4e696b32342adc8abe1c51a43118b",
+        "dhash": "7ae26cc8ccecacac",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-wind-gun-furyu",
+      "src": "assets/images/gaogaigar/wind-gun-furyu.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "윈드건(풍룡) 설정화"
+      },
+      "alt": {
+        "ko": "윈드건 — 윈드건(풍룡) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "furyu",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "furyu",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "furyu",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "gekiryujin-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c9cb158a5fdaafe1d37fab71992684ed26f49b16e16a82e81b1aaf8565dd257f",
+        "dhash": "7ae6dcc8ccecacac",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-flash-gun-rairyu",
+      "src": "assets/images/gaogaigar/flash-gun-rairyu.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "플래쉬건(뇌룡) 설정화"
+      },
+      "alt": {
+        "ko": "플래쉬건 — 플래쉬건(뇌룡) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "rairyu",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "rairyu",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "rairyu",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "gekiryujin-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "18f1f7ee8da2104b27e5bca350c35bf64ba1878bcabc0ac26d45d9a527df03c0",
+        "dhash": "f8e878c9ccccacac",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-thunder-viking-choryujin",
+      "src": "assets/images/gaogaigar/thunder-viking-choryujin.webp",
+      "width": 506,
+      "height": 504,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "썬더 바이킹(초룡신) 설정화"
+      },
+      "alt": {
+        "ko": "썬더 바이킹 — 썬더 바이킹(초룡신) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "choryujin",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "choryujin",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "choryujin-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d8bbb3e6e5a466c30f19081a21106d8470edfbce1de29d2e6a707ca7f48d3a89",
+        "dhash": "d8d8e1e4c2d3919a",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-thunder-kaiser-gekiryujin",
+      "src": "assets/images/gaogaigar/thunder-kaiser-gekiryujin.webp",
+      "width": 508,
+      "height": 508,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "썬더 카이저(격룡신) 설정화"
+      },
+      "alt": {
+        "ko": "썬더 카이저 — 썬더 카이저(격룡신) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gekiryujin",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gekiryujin",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "gekiryujin-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9dc86dff70cf1cb1286bbefb821614967266a094341d5acada0dcefb7a094e49",
+        "dhash": "e4e4e48aa262eccc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-thunder-marcus-genryujin",
+      "src": "assets/images/gaogaigar/thunder-marcus-genryujin.webp",
+      "width": 720,
+      "height": 843,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "썬더 마커스(환룡신) 설정화"
+      },
+      "alt": {
+        "ko": "썬더 마커스 — 썬더 마커스(환룡신) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "genryujin",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "genryujin",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "7078c402888b2b8164afb35cd41cd5cbd826321f569d218f678377178059ad26",
+        "dhash": "d8c0cae6e6cac88c",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-thunder-giant-kouryujin",
+      "src": "assets/images/gaogaigar/thunder-giant-kouryujin.webp",
+      "width": 984,
+      "height": 797,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "썬더 자이언트(강룡신) 설정화"
+      },
+      "alt": {
+        "ko": "썬더 자이언트 — 썬더 자이언트(강룡신) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kouryujin",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kouryujin",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "bc7bd11162cc599582219795f71b300c93fb19442bd83070bcf504bacc60bc6d",
+        "dhash": "69e9e190a663e9d9",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-volfogg",
+      "src": "assets/images/gaogaigar/volfogg.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "볼포크(볼포그) 설정화"
+      },
+      "alt": {
+        "ko": "볼포그 — 볼포크(볼포그) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "volfogg",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "volfogg",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "volfogg",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "big-volfogg-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "48c1e983efbec430d03a13097320ccfb75d976ccdb37844fd21b1727855d947b",
+        "dhash": "e1cccc8cacececd8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-gun-hover-gun-dober",
+      "src": "assets/images/gaogaigar/gun-hover-gun-dober.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "건호버(건도벨) 설정화"
+      },
+      "alt": {
+        "ko": "건호버 — 건호버(건도벨) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gun-dober",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gun-dober",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "gun-dober",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "big-volfogg-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "18c745dabfb96bfa15d04e4b2cf1ed7d91e761bdbf87c5837d51b32486113dab",
+        "dhash": "ccccece8ace4c8c8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-heli-gun-gle",
+      "src": "assets/images/gaogaigar/heli-gun-gle.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "헬리거(건글) 설정화"
+      },
+      "alt": {
+        "ko": "헬리거 — 헬리거(건글) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gun-gle",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gun-gle",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "gun-gle",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "big-volfogg-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a967fde65836efe21199c6b449d0136aa7280df2ad91ea6ca3b8e55b8b89f5f5",
+        "dhash": "d7ccd8d9cad6c490",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-big-volfogg",
+      "src": "assets/images/gaogaigar/big-volfogg.webp",
+      "width": 828,
+      "height": 929,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "빅 볼포크(빅 볼포그) 설정화"
+      },
+      "alt": {
+        "ko": "빅 볼포그 — 빅 볼포크(빅 볼포그) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "big-volfogg",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "big-volfogg",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "big-volfogg-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d0c9d4529fc022a6e30d2592cab77ff99a7c398d903d83c771deb86ea684f9be",
+        "dhash": "d4f0f0e06a68c8cc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-goldymarg",
+      "src": "assets/images/gaogaigar/goldymarg.webp",
+      "width": 500,
+      "height": 375,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "골디맥(골디마그) 로봇 형태"
+      },
+      "alt": {
+        "ko": "골디맥 — 골디맥(골디마그) 로봇 형태"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "goldymarg",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "goldymarg",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e48b3d53525de46169302c15927f36f7230361071afaa6a3fa89e8e2ae0974f2",
+        "dhash": "013b27250e0d7131",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-mic-sounders",
+      "src": "assets/images/gaogaigar/mic-sounders.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "마이크 사운더스 13세 설정화"
+      },
+      "alt": {
+        "ko": "마이크 사운더스 13세 — 마이크 사운더스 13세 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "mic-sounders",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "cbfa5f02e8425e09a85646669c51d1e7bc715b5bd6130eb695b2d86a48d17869",
+        "dhash": "e0f0d3c4d4d42c4c",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-j-ark",
+      "src": "assets/images/gaogaigar/j-ark.webp",
+      "width": 800,
+      "height": 1000,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "제이 아크 설정화"
+      },
+      "alt": {
+        "ko": "제이 아크 — 제이 아크 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "j-ark",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "j-ark",
+          "slot": "form:ship"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "68ef7245dcd83a78a308060848e57a4c4e515a8d4c5d035b0969290b63e21724",
+        "dhash": "265cf8c1f474f172",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-jeider",
+      "src": "assets/images/gaogaigar/jeider.webp",
+      "width": 311,
+      "height": 431,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "제이더 설정화"
+      },
+      "alt": {
+        "ko": "제이더 — 제이더 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jeider",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8fc36cc22d006b637ecd94da263d21dd1581dcd711bb33906b23308b5c7facd4",
+        "dhash": "b7f0f8b4e9e8eccc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-king-j-der",
+      "src": "assets/images/gaogaigar/king-j-der.webp",
+      "width": 1000,
+      "height": 761,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "킹 제이더 설정화"
+      },
+      "alt": {
+        "ko": "킹 제이더 — 킹 제이더 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "king-j-der",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "king-j-der",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "78e5095b5b24c1740d490c78f4ea8a8e1a07873d085c2e3012f90fda4573e95d",
+        "dhash": "1e9a8a8accce8b9b",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-guy",
+      "src": "assets/images/gaogaigar/char-guy.webp",
+      "width": 601,
+      "height": 1167,
+      "subject": "official_art",
+      "caption": {
+        "ko": "가이(시시오 가이)"
+      },
+      "alt": {
+        "ko": "가이 — 가이(시시오 가이)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "guy-shishioh",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "084cda956a0f437b5e02a6c417d8e05f2334f12079af94fd1c58d57cc5b23d5a",
+        "dhash": "468f1d1a9918080c",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-jang-hanbyeol",
+      "src": "assets/images/gaogaigar/char-jang-hanbyeol.webp",
+      "width": 608,
+      "height": 824,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "장한별(아마미 마모루)"
+      },
+      "alt": {
+        "ko": "장한별 — 장한별(아마미 마모루)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "mamoru-amami",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "71b92e2c9aca4daa8f7922dbaedada91d15c53860e1bf6b571daac3cc6680a79",
+        "dhash": "e4f145045c251626",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-rika",
+      "src": "assets/images/gaogaigar/char-rika.webp",
+      "width": 576,
+      "height": 984,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "리카(우츠기 미코토)"
+      },
+      "alt": {
+        "ko": "리카 — 리카(우츠기 미코토)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "mikoto-utsugi",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "2f5b9636572a3ed82467281f2cab6edc560b2adcfa6952a9953d4ce150b121da",
+        "dhash": "4d754d0de85c8ac8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-tiger",
+      "src": "assets/images/gaogaigar/char-tiger.webp",
+      "width": 464,
+      "height": 536,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "타이거 본부장(타이가 코타로)"
+      },
+      "alt": {
+        "ko": "타이거 본부장 — 타이거 본부장(타이가 코타로)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kotaro-taiga",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ab56c8be1392eeb8a8f20033656f9189b5f31c630d86bafc24c9f0b072ea9a1d",
+        "dhash": "0c0c0c1f1f0f0d8d",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-saerom",
+      "src": "assets/images/gaogaigar/char-saerom.webp",
+      "width": 432,
+      "height": 736,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "새롬(하츠노 하나)"
+      },
+      "alt": {
+        "ko": "새롬 — 새롬(하츠노 하나)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "hana-hatsuno",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8f4298886e644da765fdc9bcc16a2e4ccdb5047d06e1acc2dbf274a6c58f7e6d",
+        "dhash": "f04a8f32f7767be1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-haneul",
+      "src": "assets/images/gaogaigar/char-haneul.webp",
+      "width": 416,
+      "height": 768,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "하늘(카이도 이쿠미)"
+      },
+      "alt": {
+        "ko": "하늘 — 하늘(카이도 이쿠미)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ikumi-kaido",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "320528233d165b4c26fd60b3e87cbf038459078e97250383c5f5fad74ff39091",
+        "dhash": "f93565acd971f171",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-apache",
+      "src": "assets/images/gaogaigar/char-apache.webp",
+      "width": 620,
+      "height": 667,
+      "subject": "official_art",
+      "caption": {
+        "ko": "아파치(휴마 게키)"
+      },
+      "alt": {
+        "ko": "아파치 — 아파치(휴마 게키)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "geki-hyuma",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f1f8c1457eb603e68ec47db3589a0cb365b27371920c83025f945cdbab79b6e5",
+        "dhash": "70f8e0acacccee48",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-dr-leo",
+      "src": "assets/images/gaogaigar/char-dr-leo.webp",
+      "width": 540,
+      "height": 720,
+      "subject": "official_art",
+      "caption": {
+        "ko": "레오 박사(시시오 레오)"
+      },
+      "alt": {
+        "ko": "레오 박사 — 레오 박사(시시오 레오)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "leo-shishioh",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "2a641e17e8700806cf308cfe1d565d8b9bcc3edd2ceec5f81a33dbaef1598309",
+        "dhash": "0f5727113e2c1f1e",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-dr-raiga",
+      "src": "assets/images/gaogaigar/char-dr-raiga.webp",
+      "width": 500,
+      "height": 375,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "라이거 박사(시시오 라이가)"
+      },
+      "alt": {
+        "ko": "라이거 박사 — 라이거 박사(시시오 라이가)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "raiga-shishioh",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c8cf2b058ff113105e95290389a9ea03dc856ed9e304587ad54c339c09c33913",
+        "dhash": "e3c5666f62e2cedc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-swan-white",
+      "src": "assets/images/gaogaigar/char-swan-white.webp",
+      "width": 776,
+      "height": 991,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스완 화이트"
+      },
+      "alt": {
+        "ko": "스완 화이트 — 스완 화이트"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "swan-white",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "538149d3c5ad6836c22fc20ff9953fac0302dd3f81cce8691719d0374893ceed",
+        "dhash": "1969e8e8a9ba49c8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-solitad-j",
+      "src": "assets/images/gaogaigar/char-solitad-j.webp",
+      "width": 500,
+      "height": 502,
+      "subject": "official_art",
+      "caption": {
+        "ko": "솔리타드 J(솔다토 J-002)"
+      },
+      "alt": {
+        "ko": "솔리타드 J — 솔리타드 J(솔다토 J-002)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "soldat-j",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "018fea75e73abf73f47ee7b0db46d4e774d55ed487c380755a0f4db2143aea26",
+        "dhash": "04250e6d391a0e6d",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-devil-master",
+      "src": "assets/images/gaogaigar/char-devil-master.webp",
+      "width": 432,
+      "height": 324,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "데블 마스터(파스다) 작중 장면"
+      },
+      "alt": {
+        "ko": "데블 마스터 — 데블 마스터(파스다) 작중 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "pasder",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "93f909f331cbf1d5dbeb8a534fb6b5d5e4da4442e77154826ab2282f1a5618b1",
+        "dhash": "0f33694d4d332b96",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-pizza",
+      "src": "assets/images/gaogaigar/char-pizza.webp",
+      "width": 500,
+      "height": 375,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "핏짜 작중 장면"
+      },
+      "alt": {
+        "ko": "핏짜 — 핏짜 작중 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ggg-pizza",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "0db917ae98d404ee98f5bad16d2b4789ca220e48e9bf6af99fb95f73a96d3c0f",
+        "dhash": "02278e8994978b41",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-penchinon",
+      "src": "assets/images/gaogaigar/char-penchinon.webp",
+      "width": 500,
+      "height": 375,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "펜치논 작중 장면"
+      },
+      "alt": {
+        "ko": "펜치논 — 펜치논 작중 장면"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ggg-penchinon",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f287b4012bd0d0b58bdc7e0758e54f5c6af1e075b3945f62a58ad31b8a2effc9",
+        "dhash": "8b0f869696256323",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-polonaise",
+      "src": "assets/images/gaogaigar/char-polonaise.webp",
+      "width": 455,
+      "height": 559,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "폴로네즈 설정화"
+      },
+      "alt": {
+        "ko": "폴로네즈 — 폴로네즈 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ggg-polonaise",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "cfef1564d48e4e1025f3b9f73415b6c519e95107128d18b82abd445fda74ea37",
+        "dhash": "e5e4e2da72e2ec3c",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-primada",
+      "src": "assets/images/gaogaigar/char-primada.webp",
+      "width": 427,
+      "height": 626,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "프리마다 설정화"
+      },
+      "alt": {
+        "ko": "프리마다 — 프리마다 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ggg-primada",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a239fa7dafcc72b99057348571baa661136fe235adfd1de91b2add2531c0fade",
+        "dhash": "ccd8dcc8c8ec6dec",
+        "at": "2026-12-13"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {
