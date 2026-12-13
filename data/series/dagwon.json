@@ -344,8 +344,13 @@
         {
           "id": "namu-1whknxn",
           "locator": "기타 설정"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物"
         }
-      ]
+      ],
+      "voice": "深水由美"
     },
     {
       "verification": "checking",
@@ -372,6 +377,48 @@
         {
           "id": "namu-7x5idx",
           "locator": "개요"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物"
+        }
+      ],
+      "voice": "長沢美樹"
+    },
+    {
+      "verification": "checking",
+      "id": "manabu-tobe",
+      "name": {
+        "ko": "토베 마나부",
+        "ja": "戸部 学",
+        "en": "Manabu Tobe"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "長沢直美",
+      "dubNames": {
+        "sbs": {
+          "ko": "민혁"
+        }
+      },
+      "desc": {
+        "ko": "토베 마리아(민마리아)의 남동생으로 초등학교 5학년. 애칭은 「가쿠」이며 다그온과 친하게 지냅니다. 국내판 이름은 민혁."
+      },
+      "note": {
+        "ko": "국내판 이름은 사용자 이미지 폴더 이름(「민혁」)과 SBS판 26화 제목 「표적이 된 혁이」, 누나의 국내판 성 「민」으로 확인했습니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物 · 戸部学"
+        },
+        {
+          "id": "wp-ko-dagwon",
+          "locator": "SBS판 26화 제목 「표적이 된 혁이」"
+        },
+        {
+          "id": "namu-7x5idx",
+          "locator": "개요 (동생 토베 마나부)"
         }
       ]
     },
@@ -380,6 +427,7 @@
       "id": "hido",
       "name": {
         "ko": "히도",
+        "ja": "ヒドー",
         "en": "Hido"
       },
       "side": "enemy",
@@ -396,14 +444,20 @@
         {
           "id": "namu-3r670z",
           "locator": "구성원 › 히도"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物 · ワルガイア3兄弟 · ヒドー(三男)"
         }
-      ]
+      ],
+      "voice": "矢部雅史"
     },
     {
       "verification": "checking",
       "id": "gedo",
       "name": {
         "ko": "게도",
+        "ja": "ゲドー",
         "en": "Gedo"
       },
       "side": "enemy",
@@ -420,14 +474,20 @@
         {
           "id": "namu-3r670z",
           "locator": "구성원 › 게도"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物 · ワルガイア3兄弟 · ゲドー(次男)"
         }
-      ]
+      ],
+      "voice": "長嶝高士"
     },
     {
       "verification": "checking",
       "id": "mado",
       "name": {
         "ko": "마도",
+        "ja": "マドー",
         "en": "Mado"
       },
       "side": "enemy",
@@ -443,8 +503,13 @@
         {
           "id": "namu-1v54pkf",
           "locator": "개요"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物 · ワルガイア3兄弟 · マドー(長男)"
         }
-      ]
+      ],
+      "voice": "石井康嗣"
     },
     {
       "verification": "checking",
@@ -466,8 +531,13 @@
         {
           "id": "namu-1v54pkf",
           "locator": "개요"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物"
         }
-      ]
+      ],
+      "voice": "大友龍三郎"
     },
     {
       "verification": "checking",
@@ -486,8 +556,13 @@
         {
           "id": "namu-wb0tpc",
           "locator": "간부급"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "登場人物"
         }
-      ]
+      ],
+      "voice": "柏倉つとむ"
     }
   ],
   "units": [
@@ -2201,6 +2276,7 @@
       "id": "guard-tiger",
       "name": {
         "ko": "가드 타이거",
+        "ja": "ガードタイガー",
         "en": "Guard Tiger"
       },
       "dubNames": {
@@ -2219,10 +2295,34 @@
         {
           "id": "namu-1li7hz3",
           "locator": "구성 · 섀도우 가드"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "シャドーガード"
         }
       ],
       "types": [
         "component_mecha"
+      ],
+      "forms": [
+        {
+          "id": "beast",
+          "kind": "beast",
+          "name": {
+            "ko": "짐승 형태 (호랑이)"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태 (인간형)"
+          },
+          "basis": "anime",
+          "note": {
+            "ko": "공식 설정화에 짐승 형태와 함께 그려진 인간형 로봇 형태입니다."
+          }
+        }
       ]
     },
     {
@@ -2232,6 +2332,7 @@
       "id": "guard-wolf",
       "name": {
         "ko": "가드 울프",
+        "ja": "ガードウルフ",
         "en": "Guard Wolf"
       },
       "dubNames": {
@@ -2250,10 +2351,34 @@
         {
           "id": "namu-1li7hz3",
           "locator": "구성 · 섀도우 가드"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "シャドーガード"
         }
       ],
       "types": [
         "component_mecha"
+      ],
+      "forms": [
+        {
+          "id": "beast",
+          "kind": "beast",
+          "name": {
+            "ko": "짐승 형태 (늑대)"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태 (인간형)"
+          },
+          "basis": "anime",
+          "note": {
+            "ko": "공식 설정화에 짐승 형태와 함께 그려진 인간형 로봇 형태입니다."
+          }
+        }
       ]
     },
     {
@@ -2263,6 +2388,7 @@
       "id": "guard-hawk",
       "name": {
         "ko": "가드 호크",
+        "ja": "ガードホーク",
         "en": "Guard Hawk"
       },
       "dubNames": {
@@ -2281,10 +2407,34 @@
         {
           "id": "namu-1li7hz3",
           "locator": "구성 · 섀도우 가드"
+        },
+        {
+          "id": "wp-ja-dagwon",
+          "locator": "シャドーガード"
         }
       ],
       "types": [
         "component_mecha"
+      ],
+      "forms": [
+        {
+          "id": "beast",
+          "kind": "beast",
+          "name": {
+            "ko": "짐승 형태 (매)"
+          }
+        },
+        {
+          "id": "robot",
+          "kind": "robot",
+          "name": {
+            "ko": "로봇 형태 (인간형)"
+          },
+          "basis": "anime",
+          "note": {
+            "ko": "공식 설정화에 짐승 형태와 함께 그려진 인간형 로봇 형태입니다."
+          }
+        }
       ]
     },
     {
@@ -3054,850 +3204,6 @@
         {
           "id": "wp-ja-dagwon",
           "locator": "ダグベース"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "ally",
-      "basis": "secondary",
-      "verification": "checking",
-      "id": "final-dagwon",
-      "name": {
-        "ko": "파이널 다그온",
-        "en": "Final Dagwon"
-      },
-      "role": "combination",
-      "group": {
-        "ko": "다그온"
-      },
-      "isCombination": true,
-      "summary": {
-        "ko": "OVA 「용자지령 다그온 수정 눈동자의 소년」에 등장하는, 다그온 전원이 합체한 형태. 합체 구성 방식은 아직 확인되지 않았습니다."
-      },
-      "note": {
-        "ko": "TV 시리즈가 아닌 OVA 등장 형태입니다. 나무위키에서도 최종형으로 볼지 애매하다고 적고 있습니다."
-      },
-      "sources": [
-        {
-          "id": "namu-d2rt2z",
-          "locator": "개요"
-        }
-      ],
-      "types": [
-        "special_combo"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-1",
-      "name": {
-        "ko": "샌들 성인"
-      },
-      "summary": {
-        "ko": "1화 등장. 우주 모래먼지."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-2",
-      "name": {
-        "ko": "자고스 성인"
-      },
-      "summary": {
-        "ko": "2·8·16·31화 등장. 우주개미."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-3",
-      "name": {
-        "ko": "갤런 성인"
-      },
-      "summary": {
-        "ko": "3화 등장. 액체 생명체."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-4",
-      "name": {
-        "ko": "데스펄스 성인"
-      },
-      "summary": {
-        "ko": "4화 등장. 우주 선인(仙人)."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-5",
-      "name": {
-        "ko": "일렉트론 성인"
-      },
-      "summary": {
-        "ko": "5화 등장. 우주 전인(電人)."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-6",
-      "name": {
-        "ko": "카오스 성인"
-      },
-      "summary": {
-        "ko": "6화 등장. 우주 유령."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-7",
-      "name": {
-        "ko": "공격원반 고소사"
-      },
-      "summary": {
-        "ko": "7화 등장. 공격 원반."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-8",
-      "name": {
-        "ko": "간수 가드로이드"
-      },
-      "summary": {
-        "ko": "7·44화 등장. 사르갓소 간수."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-9",
-      "name": {
-        "ko": "모그넬"
-      },
-      "summary": {
-        "ko": "8화 등장. 폭수(爆睡) 우주수."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-10",
-      "name": {
-        "ko": "가라버드 성인 & 잠자"
-      },
-      "summary": {
-        "ko": "9화 등장. 우주 조인 & 우주곤충."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-11",
-      "name": {
-        "ko": "킬러드 성인"
-      },
-      "summary": {
-        "ko": "10화 등장. 흡수 우주인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-12",
-      "name": {
-        "ko": "아르마 성인"
-      },
-      "summary": {
-        "ko": "12화 등장. 우주 철수(鐵獸)."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-13",
-      "name": {
-        "ko": "와일디 & 와일돈"
-      },
-      "summary": {
-        "ko": "13화 등장. 은하 수인 & 은하괴수."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-14",
-      "name": {
-        "ko": "그리핀 & 로드 성인"
-      },
-      "summary": {
-        "ko": "14화 등장. 성수와 성수 조련사."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-15",
-      "name": {
-        "ko": "서큐버스"
-      },
-      "summary": {
-        "ko": "15화 등장. 우주 마녀."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-16",
-      "name": {
-        "ko": "피닉스 성인"
-      },
-      "summary": {
-        "ko": "17화 등장. 우주 염인(炎人)."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-17",
-      "name": {
-        "ko": "반다 성인"
-      },
-      "summary": {
-        "ko": "18화 등장. 우주 유령선."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-18",
-      "name": {
-        "ko": "시드 성인 & 드란고란"
-      },
-      "summary": {
-        "ko": "19화 등장. 우주 식물과 식물수."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-19",
-      "name": {
-        "ko": "누벨 성인"
-      },
-      "summary": {
-        "ko": "20화 등장. 우주 상인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-20",
-      "name": {
-        "ko": "휴드론 성인"
-      },
-      "summary": {
-        "ko": "21화 등장. 사신 우주인. 쓰러진 우주인들을 강화해 부활시킴."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-21",
-      "name": {
-        "ko": "데모스"
-      },
-      "summary": {
-        "ko": "22화 등장. 우주의 악마."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-22",
-      "name": {
-        "ko": "메카쥬 성인"
-      },
-      "summary": {
-        "ko": "23·24화 등장. 기계식물. 건드로이드 T96(건키드)을 만듦."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-23",
-      "name": {
-        "ko": "캬멜론"
-      },
-      "summary": {
-        "ko": "25화 등장. 우주 아메바."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-24",
-      "name": {
-        "ko": "데막카 성인"
-      },
-      "summary": {
-        "ko": "26화 등장. 우주의 파괴자."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-25",
-      "name": {
-        "ko": "마우저 성인"
-      },
-      "summary": {
-        "ko": "27화 등장. 우주쥐 (국내 표기 마우스 성인으로도)."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-26",
-      "name": {
-        "ko": "파이더 성인"
-      },
-      "summary": {
-        "ko": "28화 등장. 우주 거미."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-27",
-      "name": {
-        "ko": "라돈파 성인"
-      },
-      "summary": {
-        "ko": "29화 등장. 공포 우주인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-28",
-      "name": {
-        "ko": "퀸 자고스"
-      },
-      "summary": {
-        "ko": "31화 등장. 자고스 성인의 여왕."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-29",
-      "name": {
-        "ko": "데스캅"
-      },
-      "summary": {
-        "ko": "32화 등장. 흉악 우주 경관."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-30",
-      "name": {
-        "ko": "훗토바 성인"
-      },
-      "summary": {
-        "ko": "33화 등장. 태풍 우주인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-31",
-      "name": {
-        "ko": "패트 성인"
-      },
-      "summary": {
-        "ko": "34화 등장. 요새 우주인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-32",
-      "name": {
-        "ko": "사바라스 성인"
-      },
-      "summary": {
-        "ko": "35화 등장. 우주 어인(魚人)."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-33",
-      "name": {
-        "ko": "펄스 성인"
-      },
-      "summary": {
-        "ko": "36화 등장. 전파 우주인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-34",
-      "name": {
-        "ko": "트럭커 성인"
-      },
-      "summary": {
-        "ko": "37화 등장. 폭주 우주인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-35",
-      "name": {
-        "ko": "슈라"
-      },
-      "summary": {
-        "ko": "38화 등장. 우주의 아수라."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-36",
-      "name": {
-        "ko": "제르마"
-      },
-      "summary": {
-        "ko": "41화 등장. 패배한 우주인들을 합성한 합성 우주인. 슈퍼 파이어 다그온에게 패배."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "role": "grunt",
-      "id": "dw-alien-37",
-      "name": {
-        "ko": "봄버 성인"
-      },
-      "summary": {
-        "ko": "43화 등장. 폭탄 우주인."
-      },
-      "sources": [
-        {
-          "id": "namu-wb0tpc",
-          "locator": "말단 범죄자"
         }
       ],
       "types": [

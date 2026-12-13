@@ -2,6 +2,7 @@
 // 근거: 나무위키(우선, 국내 명칭) · 위키백과 일본어판(합체 부위·제원)
 import fs from 'node:fs';
 import { ko, sp, W, dub, namuRefs, writeJSON, activateSeries, validateSeries } from './build-lib.mjs';
+import { applyCleanup } from './dagwon-2026-12-14.mjs';
 
 const N = namuRefs({
   main: '용자지령 다그온', en: '다이도우지 엔', fd: '파이어 다그온', sfd: '슈퍼 파이어 다그온', pd: '파워 다그온',
@@ -180,6 +181,7 @@ const d = {
 };
 const others = new Set();
 for (const f of fs.readdirSync('data/series')) if (f !== 'dagwon.json') for (const u of JSON.parse(fs.readFileSync('data/series/' + f, 'utf8')).units) others.add(u.id);
+applyCleanup(d); // 2026-12-14 정리(이미지 없는 적군·파이널 다그온 제외, 가드 형태, 민혁) — 다시 생성해도 같은 결과
 validateSeries(d, others);
 writeJSON('data/series/dagwon.json', d);
 activateSeries('dagwon', { sources: [JA('정보상자'), N('main', '정보상자')] });

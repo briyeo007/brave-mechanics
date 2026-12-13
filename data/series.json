@@ -199,7 +199,8 @@
           "locator": "정보상자"
         }
       ],
-      "imagesFile": "data/images/dagwon.json"
+      "imagesFile": "data/images/dagwon.json",
+      "imageStatus": "complete"
     },
     {
       "id": "gaogaigar",

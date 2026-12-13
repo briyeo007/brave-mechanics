@@ -1,7 +1,1543 @@
 {
   "series": "dagwon",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "dagwon-series-key-visual",
+      "src": "assets/images/dagwon/series-key-visual.webp",
+      "width": 849,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "『용자지령 다그온』 일본 TV 방영 포스터"
+      },
+      "alt": {
+        "ko": "용자지령 다그온 — 『용자지령 다그온』 일본 TV 방영 포스터"
+      },
+      "targets": [
+        {
+          "type": "series",
+          "id": "dagwon",
+          "slot": "keyVisual"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "0a13b50d2284ae73b951f9f2f23e54c86f1722d90e05573ba3341755678eb744",
+        "dhash": "0f8f332b23959569",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-dag-fire",
+      "src": "assets/images/dagwon/dag-fire.webp",
+      "width": 382,
+      "height": 690,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "다그 파이어 설정화"
+      },
+      "alt": {
+        "ko": "다그 파이어 — 다그 파이어 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-fire",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dag-fire",
+          "slot": "form:robot"
+        },
+        {
+          "type": "guide",
+          "id": "fire-dagwon-structure",
+          "step": 5,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a8db581f76ac1304b185fe8dd9965ce7c5e21ecc1ffb34203f78ca678da9f427",
+        "dhash": "b3ecf9b2ec4cc48e",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-fire-police-car",
+      "src": "assets/images/dagwon/fire-police-car.webp",
+      "width": 613,
+      "height": 402,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 경찰차(파이어 스트라토스) 설정화"
+      },
+      "alt": {
+        "ko": "파이어 경찰차 — 파이어 경찰차(파이어 스트라토스) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-stratos",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-stratos",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c6dbea376c035ffe13a97b3400b8c975ef6292935513a6b9aa388aaa6cb4d9c3",
+        "dhash": "1c38e471309c90c0",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-fire-rescue-ladder-jumbo",
+      "src": "assets/images/dagwon/fire-rescue-ladder-jumbo.webp",
+      "width": 601,
+      "height": 539,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 구급차·파이어 소방차·파이어 점보 설정화"
+      },
+      "alt": {
+        "ko": "파이어 점보 — 파이어 구급차·파이어 소방차·파이어 점보 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-jumbo",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-jumbo",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "fire-rescue",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-rescue",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "unit",
+          "id": "fire-ladder",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-ladder",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "fire-dagwon-structure",
+          "step": 2,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "fire-dagwon-structure",
+          "step": 3,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "fire-dagwon-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "0d7af7359abb0c642721012a9a3f4f91775bd026de2b36a04009c94c53f9e496",
+        "dhash": "cc2dca42006870f4",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-power-shovel",
+      "src": "assets/images/dagwon/power-shovel.webp",
+      "width": 522,
+      "height": 384,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파워 포크레인(파이어 쇼벨) 설정화"
+      },
+      "alt": {
+        "ko": "파워 포크레인 — 파워 포크레인(파이어 쇼벨) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-shovel",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-shovel",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "dcd34b02631b501df8953fdcbb299cf8136c8c15535560659946a71ad87a7128",
+        "dhash": "1e1f3cb4986ee6e6",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-fire-dagwon",
+      "src": "assets/images/dagwon/fire-dagwon.webp",
+      "width": 811,
+      "height": 811,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 다그온 설정화"
+      },
+      "alt": {
+        "ko": "파이어 다그온 — 파이어 다그온 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-dagwon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-dagwon",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "fire-dagwon-structure",
+          "step": 6,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "super-fire-dagwon-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "cab7f64e8a4311e449766593cfc26be13c90e1d204f70c8509d498d01ca3bc45",
+        "dhash": "d5d470d0e0707048",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-power-dagwon",
+      "src": "assets/images/dagwon/power-dagwon.webp",
+      "width": 640,
+      "height": 792,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파워 다그온 설정화"
+      },
+      "alt": {
+        "ko": "파워 다그온 — 파워 다그온 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "power-dagwon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "power-dagwon",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "super-fire-dagwon-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9c27c22221eeac88bdf21d723f85560c709e432722e55c718ca4481e662e044b",
+        "dhash": "7978dadaeaeae6e6",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-super-fire-dagwon",
+      "src": "assets/images/dagwon/super-fire-dagwon.webp",
+      "width": 300,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "슈퍼 파이어 다그온 설정화"
+      },
+      "alt": {
+        "ko": "슈퍼 파이어 다그온 — 슈퍼 파이어 다그온 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "super-fire-dagwon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "super-fire-dagwon",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "super-fire-dagwon-structure",
+          "step": 4,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "78afd1d994934c5f8ad310e249184226588166474ad565e449a3a56070dd66c1",
+        "dhash": "682b1e5fac745652",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-turbo-liner-dag-turbo",
+      "src": "assets/images/dagwon/turbo-liner-dag-turbo.webp",
+      "width": 400,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "터보 라이너·다그 터보 설정화"
+      },
+      "alt": {
+        "ko": "다그 터보 — 터보 라이너·다그 터보 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-turbo",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dag-turbo",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "turbo-liner",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "turbo-liner",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "liner-dagwon-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "82c1bd9241a205d6a5852c408c6302d13a05129e5cb762b11a9389883ffd71eb",
+        "dhash": "616161616b1b72e0",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-armor-liner-dag-power",
+      "src": "assets/images/dagwon/armor-liner-dag-power.webp",
+      "width": 400,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "아머 라이너·다그 파워(다그 아머) 설정화"
+      },
+      "alt": {
+        "ko": "다그 파워 — 아머 라이너·다그 파워(다그 아머) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-armor",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dag-armor",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "armor-liner",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "armor-liner",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "liner-dagwon-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a1666a748e8386984e80d7b50bf888af64a08292894e5723044110d045693a81",
+        "dhash": "6161616169f9fbe0",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-wing-liner-dag-wing",
+      "src": "assets/images/dagwon/wing-liner-dag-wing.webp",
+      "width": 450,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "윙 라이너·다그 윙 설정화"
+      },
+      "alt": {
+        "ko": "다그 윙 — 윙 라이너·다그 윙 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-wing",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dag-wing",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "wing-liner",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "wing-liner",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "liner-dagwon-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ac208795c86579ca8c6bacf845179cf17296f469832f43acccee95fb2726c25d",
+        "dhash": "141313130b3b71e8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-liner-dagwon",
+      "src": "assets/images/dagwon/liner-dagwon.webp",
+      "width": 300,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "라이너 다그온 설정화"
+      },
+      "alt": {
+        "ko": "라이너 다그온 — 라이너 다그온 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "liner-dagwon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "liner-dagwon",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "liner-dagwon-structure",
+          "step": 5,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "super-liner-dagwon-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "3ff62de2e57fc7f47fd33758929eae387ded1d2e94f724384b288e89a92f8fd8",
+        "dhash": "321a0e2e1e0c1c16",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-drill-liner-dag-drill",
+      "src": "assets/images/dagwon/drill-liner-dag-drill.webp",
+      "width": 450,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 라이너·다그 드릴 설정화"
+      },
+      "alt": {
+        "ko": "다그 드릴 — 드릴 라이너·다그 드릴 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-drill",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dag-drill",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "drill-liner",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-liner",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "super-liner-dagwon-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f28a52a2bc84c755fcf763e2ac4528271079e7097fb64f829426ec7a16078316",
+        "dhash": "23151373f373f568",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-super-liner-dagwon",
+      "src": "assets/images/dagwon/super-liner-dagwon.webp",
+      "width": 300,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "슈퍼 라이너 다그온 설정화"
+      },
+      "alt": {
+        "ko": "슈퍼 라이너 다그온 — 슈퍼 라이너 다그온 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "super-liner-dagwon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "super-liner-dagwon",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "super-liner-dagwon-structure",
+          "step": 4,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "65c3742e31192884ec4a3ecc36acb80ce03bd53594d4a72223db749fd588ab3a",
+        "dhash": "30160e1e2b4d1e16",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-dag-shadow",
+      "src": "assets/images/dagwon/dag-shadow.webp",
+      "width": 400,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "다그 섀도우 로봇·용 형태·섀도우 제트 설정화"
+      },
+      "alt": {
+        "ko": "다그 섀도우 — 다그 섀도우 로봇·용 형태·섀도우 제트 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-shadow",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dag-shadow",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "dag-shadow",
+          "slot": "form:dragon"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-jet",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-jet",
+          "slot": "form:jet"
+        },
+        {
+          "type": "guide",
+          "id": "shadow-dagwon-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "212c11cea58ee96a2d1c8a9d402f55e2cc3d27f260f69d3706a3b397d3721b18",
+        "dhash": "6363e27393f3cfcc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-guard-tiger",
+      "src": "assets/images/dagwon/guard-tiger.webp",
+      "width": 350,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "수호 타이거(가드 타이거) 설정화"
+      },
+      "alt": {
+        "ko": "수호 타이거 — 수호 타이거(가드 타이거) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-tiger",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-tiger",
+          "slot": "form:beast"
+        },
+        {
+          "type": "unit",
+          "id": "guard-tiger",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-guard",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-guard",
+          "slot": "form:tiger"
+        },
+        {
+          "type": "guide",
+          "id": "shadow-dagwon-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "cc3201d27e6f4c274d6c87b3f1cc610713e2e6178585d8b1714e40d3586783d8",
+        "dhash": "41415981195879e0",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-guard-wolf",
+      "src": "assets/images/dagwon/guard-wolf.webp",
+      "width": 350,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "수호 울프(가드 울프) 설정화"
+      },
+      "alt": {
+        "ko": "수호 울프 — 수호 울프(가드 울프) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-wolf",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-wolf",
+          "slot": "form:beast"
+        },
+        {
+          "type": "unit",
+          "id": "guard-wolf",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-guard",
+          "slot": "form:wolf"
+        },
+        {
+          "type": "guide",
+          "id": "shadow-dagwon-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c4a006a7a810b0a05b98c74ec723a4b9ffc3b4f7513d9f954d8087282f45b17e",
+        "dhash": "41416a810998b1e0",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-guard-hawk",
+      "src": "assets/images/dagwon/guard-hawk.webp",
+      "width": 350,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "수호 호크(가드 호크) 설정화"
+      },
+      "alt": {
+        "ko": "수호 호크 — 수호 호크(가드 호크) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "guard-hawk",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "guard-hawk",
+          "slot": "form:beast"
+        },
+        {
+          "type": "unit",
+          "id": "guard-hawk",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-guard",
+          "slot": "form:hawk"
+        },
+        {
+          "type": "guide",
+          "id": "shadow-dagwon-structure",
+          "step": 5,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "2a3a56ae9880fa5e7e05938c83739bb714dd7131c418c3cc18eb88549d5b1cbf",
+        "dhash": "4545476603eabb94",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-shadow-dagwon",
+      "src": "assets/images/dagwon/shadow-dagwon.webp",
+      "width": 300,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "섀도우 다그온 설정화"
+      },
+      "alt": {
+        "ko": "섀도우 다그온 — 섀도우 다그온 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "shadow-dagwon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "shadow-dagwon",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "shadow-dagwon-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "1cf5024f690fb153bc6ce1733dc305d98ef9dca9216e8ddf545d40dc1683fb52",
+        "dhash": "4b43261f181e1c16",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-dag-thunder",
+      "src": "assets/images/dagwon/dag-thunder.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "다그 썬더·썬더 바이크 설정화"
+      },
+      "alt": {
+        "ko": "다그 썬더 — 다그 썬더·썬더 바이크 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-thunder",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dag-thunder",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-bike",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-bike",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "thunder-dagwon-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "503f056ee3bca6da2f85bb8e295689c8cc647094a9a1146f8d6fda063e9449d9",
+        "dhash": "c2c5c3c3db331bb5",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-thunder-dagwon-shuttle",
+      "src": "assets/images/dagwon/thunder-dagwon-shuttle.webp",
+      "width": 400,
+      "height": 350,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "썬더 다그온·썬더 우주선(썬더 셔틀) 설정화"
+      },
+      "alt": {
+        "ko": "썬더 다그온 — 썬더 다그온·썬더 우주선(썬더 셔틀) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "thunder-dagwon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-dagwon",
+          "slot": "form:combined"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-shuttle",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-shuttle",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "thunder-dagwon-structure",
+          "step": 2,
+          "slot": "before"
+        },
+        {
+          "type": "guide",
+          "id": "thunder-dagwon-structure",
+          "step": 4,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "3d9e9624cfe083e9afd2e321fea6373a9070b95e3076bff667c7650d4623e059",
+        "dhash": "6363656363635dec",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-lian",
+      "src": "assets/images/dagwon/lian.webp",
+      "width": 300,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "라이언 — 검 형태(라이오 소드) 설정화"
+      },
+      "alt": {
+        "ko": "라이언 — 라이언 — 검 형태(라이오 소드) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "lian",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "lian",
+          "slot": "form:sword"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b33ca6300e889e26606972e1d11a942f41c4f8f41b5115f3dfbdafea94213cd6",
+        "dhash": "0103064a1333368d",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-gunkid",
+      "src": "assets/images/dagwon/gunkid.webp",
+      "width": 450,
+      "height": 550,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "건키드 로봇 형태와 변형 형태 설정화"
+      },
+      "alt": {
+        "ko": "건키드 — 건키드 로봇 형태와 변형 형태 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gunkid",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "gunkid",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "5bcaedddf6bd6d60c9496dfd7d9a59625bf51787916d4bd12849977b4a9bf5e0",
+        "dhash": "01c119f3f2ad2319",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-dag-base",
+      "src": "assets/images/dagwon/dag-base.webp",
+      "width": 1000,
+      "height": 563,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "다그 베이스(작중 장면)"
+      },
+      "alt": {
+        "ko": "다그 베이스 — 다그 베이스(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dag-base",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e04c4e0b72eb1758061ca42aa67761c85da63f1a355b3cc9156e74336ef42173",
+        "dhash": "13030b930b8b0533",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-gang-yeol",
+      "src": "assets/images/dagwon/char-gang-yeol.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "강열(다이도우지 엔) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "강열 — 강열(다이도우지 엔) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "en-daidoji",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e445d93a6fa3da8a708e28df61e79faa4a64a917970940eeb297292c4c550cfa",
+        "dhash": "24060e0e16141636",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-han-bada",
+      "src": "assets/images/dagwon/char-han-bada.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "한바다(히로세 카이) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "한바다 — 한바다(히로세 카이) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kai-hirose",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c8f59a6fe3c154caf9a8156c9d199efb5780e7412048f334198f723aef13ab92",
+        "dhash": "08241e1a3c123434",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-jeon-namu",
+      "src": "assets/images/dagwon/char-jeon-namu.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "전나무(사와무라 신) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "전나무 — 전나무(사와무라 신) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "shin-sawamura",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "57eb2b0e05662b8fe039752a249d0d24ad37de87ed91dfaa95507834a89c55be",
+        "dhash": "080c0e0a3c1a3414",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-kim-narae",
+      "src": "assets/images/dagwon/char-kim-narae.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "김나래(카자마츠리 요쿠) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "김나래 — 김나래(카자마츠리 요쿠) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "yoku-kazamatsuri",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "57d1875e0688f7947d6a04d65bdf0c4bec2650a3e82f70c331d109d15777dd5e",
+        "dhash": "0a2c0e2a1c323436",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-na-daepo",
+      "src": "assets/images/dagwon/char-na-daepo.webp",
+      "width": 128,
+      "height": 220,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "나대포(쿠로이와 게키) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "나대포 — 나대포(쿠로이와 게키) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "geki-kuroiwa",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d80e9ba4dae6a553f7b32fe0eec897232c044807589b30f39200de4359d75eb0",
+        "dhash": "306848c8f0686868",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-jang-ryong",
+      "src": "assets/images/dagwon/char-jang-ryong.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "장룡(하시바 류) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "장룡 — 장룡(하시바 류) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ryu-hashiba",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b435952a5991af0b367d740e1d66c14856d2ed988f316005ee616557fc40e2b9",
+        "dhash": "0c2e160e16341436",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-rai",
+      "src": "assets/images/dagwon/char-rai.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "라이(우츠미 라이) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "라이 — 라이(우츠미 라이) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "rai-utsumi",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f3925a28a93355baba7dc30c359f95003764cfc0daa784e2df7552121eb1f99c",
+        "dhash": "280c0a1e1c342e36",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-galaxy-luna",
+      "src": "assets/images/dagwon/char-galaxy-luna.webp",
+      "width": 234,
+      "height": 235,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "갤럭시 루나(작중 장면)"
+      },
+      "alt": {
+        "ko": "갤럭시 루나 — 갤럭시 루나(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "galaxy-luna",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "65129ad8103c9808486619923f7444799189a067ab62089c9e67b426079c1566",
+        "dhash": "71d9c8d4ccd8cc4e",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-min-maria",
+      "src": "assets/images/dagwon/char-min-maria.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "민마리아(토베 마리아) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "민마리아 — 민마리아(토베 마리아) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "maria-tobe",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ef749dcaa8136bcd91e617341fae1d7967612aea936cd72bd681f676b6333b5b",
+        "dhash": "2e0c1e2e1c143611",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-min-hyeok",
+      "src": "assets/images/dagwon/char-min-hyeok.webp",
+      "width": 160,
+      "height": 275,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "민혁(토베 마나부) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "민혁 — 민혁(토베 마나부) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "manabu-tobe",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ff84450f60661deea22f3bb5f925491261b5889ef09c26d73fec144e9b189e63",
+        "dhash": "342e0b1b0c1c3672",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-walgaia-brothers",
+      "src": "assets/images/dagwon/char-walgaia-brothers.webp",
+      "width": 702,
+      "height": 468,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "와루가이아 3형제(작중 장면)"
+      },
+      "alt": {
+        "ko": "마도 — 와루가이아 3형제(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "mado",
+          "slot": "main"
+        },
+        {
+          "type": "character",
+          "id": "gedo",
+          "slot": "main"
+        },
+        {
+          "type": "character",
+          "id": "hido",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "4a3d00f4efeecaeead4cb8b6b7cdaf0e51e7287cd9b6362bd82b606ae2382a67",
+        "dhash": "36e9cb7265eb3b0a",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-genocide",
+      "src": "assets/images/dagwon/char-genocide.webp",
+      "width": 320,
+      "height": 240,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "초생명체 제노사이드(작중 장면)"
+      },
+      "alt": {
+        "ko": "초생명체 제노사이드 — 초생명체 제노사이드(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "genocide",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "340d4d456e0d240a1e45396aca0516f310c024ad4ecca9538dfbe468f2fc6897",
+        "dhash": "e9cccdcdaba38323",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "dagwon-char-ark-seijin",
+      "src": "assets/images/dagwon/char-ark-seijin.webp",
+      "width": 800,
+      "height": 592,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "아크 성인(작중 장면)"
+      },
+      "alt": {
+        "ko": "아크 성인 — 아크 성인(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "ark-seijin",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9c93246868d65213929b3f467e39c345f41d7f7c1eadff553692678a39e74929",
+        "dhash": "692b962b5d9496f5",
+        "at": "2026-12-13"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {
