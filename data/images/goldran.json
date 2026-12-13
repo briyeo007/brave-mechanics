@@ -1,7 +1,1139 @@
 {
   "series": "goldran",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "goldran-series-key-visual",
+      "src": "assets/images/goldran/series-key-visual.webp",
+      "width": 842,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "『황금용자 골드란』 일본 TV 방영 포스터"
+      },
+      "alt": {
+        "ko": "황금용자 골드란 — 『황금용자 골드란』 일본 TV 방영 포스터"
+      },
+      "targets": [
+        {
+          "type": "series",
+          "id": "goldran",
+          "slot": "keyVisual"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d51604f5be5a081cf80ead635f2187dfff6f266b81fed045f3e2cf6c7f3ea473",
+        "dhash": "fef86cac2ce29a5d",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-goldran",
+      "src": "assets/images/goldran/goldran.webp",
+      "width": 605,
+      "height": 790,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "골드런(골드란) 설정화"
+      },
+      "alt": {
+        "ko": "골드런 — 골드런(골드란) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "goldran",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "goldran",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "goldran-structure",
+          "step": 5,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "sky-goldran-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "48c471d8f610dad79bf05e722fa7c6cc090c036cb9c674db918e029e122d6c82",
+        "dhash": "36f4f0ecea68e8f8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-kingstone",
+      "src": "assets/images/goldran/kingstone.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "킹스톤(드란) 로봇·스포츠카 설정화"
+      },
+      "alt": {
+        "ko": "킹스톤 — 킹스톤(드란) 로봇·스포츠카 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dran",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dran",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "dran",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "goldran-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a1c22c0f6b87cae4897e5592105d204cfc42e23431222c6cf5f4f1d790cc0b63",
+        "dhash": "5a7a6c6434f4c4c5",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-ultra-gold",
+      "src": "assets/images/goldran/ultra-gold.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "울트라 골드(골곤) 황금룡 설정화"
+      },
+      "alt": {
+        "ko": "울트라 골드 — 울트라 골드(골곤) 황금룡 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "golgon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "golgon",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "goldran-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8d5693f9b695416e0cd16c790de450a40727c85d7227625a7db34a7b63163c8c",
+        "dhash": "196361d9e8ceec11",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-sky-goldran",
+      "src": "assets/images/goldran/sky-goldran.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스카이 골드런 설정화"
+      },
+      "alt": {
+        "ko": "스카이 골드란 — 스카이 골드런 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "sky-goldran",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "sky-goldran",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "sky-goldran-structure",
+          "step": 4,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "great-goldran-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "1b50de40f41d01ef541d8e01d6b27281024d448a88ba5594eda3a9071125b46d",
+        "dhash": "0dd9f94c5435646c",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-skyhawk",
+      "src": "assets/images/goldran/skyhawk.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스카이호크(소라카게) 로봇·매 형태 설정화"
+      },
+      "alt": {
+        "ko": "스카이호크 — 스카이호크(소라카게) 로봇·매 형태 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "sorakage",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "sorakage",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "sorakage",
+          "slot": "form:bird"
+        },
+        {
+          "type": "guide",
+          "id": "sky-goldran-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "45a52dd556650b6957efb76441ead83e12beb0effc5b1a64add53d37272fa766",
+        "dhash": "183e707c1492d266",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-leon",
+      "src": "assets/images/goldran/leon.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "레온 로봇·제트 설정화"
+      },
+      "alt": {
+        "ko": "황금사자 레온 — 레온 로봇·제트 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "leon",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "leon",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "leon",
+          "slot": "form:jet"
+        },
+        {
+          "type": "guide",
+          "id": "great-goldran-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "03b71fcf27d38034a12a49e95a07e0e447e0e9d093ea48909e4601f2b6a620f1",
+        "dhash": "5b7a766e2535d4e4",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-kaiser",
+      "src": "assets/images/goldran/kaiser.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카이저 황금수(사자) 설정화"
+      },
+      "alt": {
+        "ko": "카이저 — 카이저 황금수(사자) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "kaiser-gr",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "kaiser-gr",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "great-goldran-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d6b21870252eddb03f8fb721048c3e52a05dce8bb1efc8bea5a04dad08907fa2",
+        "dhash": "490be1e85ad9b543",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-leon-kaiser",
+      "src": "assets/images/goldran/leon-kaiser.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "레온 카이저 설정화"
+      },
+      "alt": {
+        "ko": "레온 카이저 — 레온 카이저 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "leon-kaiser",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "leon-kaiser",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "28fea72dce9794f8786fdd665784c9fb0d1fb5a7ae5bdece947b86da30bea226",
+        "dhash": "53b6f4d4e965e1c9",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-great-goldran",
+      "src": "assets/images/goldran/great-goldran.webp",
+      "width": 498,
+      "height": 394,
+      "subject": "official_art",
+      "caption": {
+        "ko": "그레이트 골드런 공식 아트"
+      },
+      "alt": {
+        "ko": "그레이트 골드런 — 그레이트 골드런 공식 아트"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "great-goldran",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "great-goldran",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "great-goldran-structure",
+          "step": 7,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "7d9690626a45cea9d8f502514fb865d232845bca7cca2b282c0918b8d2f1aeb7",
+        "dhash": "dffc703191b93868",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-advenger",
+      "src": "assets/images/goldran/advenger.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "어드벤저 로봇·증기 기관차 설정화"
+      },
+      "alt": {
+        "ko": "어드벤저 — 어드벤저 로봇·증기 기관차 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "advenger",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "advenger",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "advenger",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "65903136155b9fafae57946f5eb8e709357a7d2ea4ea9b44c129bd5006a3e61c",
+        "dhash": "39746572387ae68d",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-captain-shark",
+      "src": "assets/images/goldran/captain-shark.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "캡틴 샤크 로봇·상어형 전함 설정화"
+      },
+      "alt": {
+        "ko": "캡틴 샤크 — 캡틴 샤크 로봇·상어형 전함 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "captain-shark",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "captain-shark",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "captain-shark",
+          "slot": "form:ship"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "16ec1acefe2d4093f751bf73787454bb0460bec9f4f3ac92ac6c9353069f3d84",
+        "dhash": "69e1d1f1d1a7e8e1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-jet-silver",
+      "src": "assets/images/goldran/jet-silver.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "제트 실버 로봇·전투기 설정화"
+      },
+      "alt": {
+        "ko": "제트 실버 — 제트 실버 로봇·전투기 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "jet-silver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "jet-silver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "jet-silver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "silverion-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "96cebaddf555ff0c8f17c8fbcc3be0bbff2e2669113d3180fa7bdb525b401269",
+        "dhash": "5b7a70623534fc94",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-star-silver",
+      "src": "assets/images/goldran/star-silver.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스타 실버 로봇·경찰차 설정화"
+      },
+      "alt": {
+        "ko": "스타 실버 — 스타 실버 로봇·경찰차 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "star-silver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "star-silver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "star-silver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "silverion-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d17467e2c5aaa4e58696c68c898966223aa18399b7166f6c8c9336087b3ade49",
+        "dhash": "497c35691a7ce686",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-drill-silver",
+      "src": "assets/images/goldran/drill-silver.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 실버 로봇·드릴 전차 설정화"
+      },
+      "alt": {
+        "ko": "드릴 실버 — 드릴 실버 로봇·드릴 전차 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drill-silver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-silver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "drill-silver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "silverion-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "832b7aa6c6dcde504cd2b90405921da6d6c94603a7d3e22aec130416fd4a12fb",
+        "dhash": "1a7c78547470f8c1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-fire-silver",
+      "src": "assets/images/goldran/fire-silver.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "파이어 실버 로봇·구급차 설정화"
+      },
+      "alt": {
+        "ko": "파이어 실버 — 파이어 실버 로봇·구급차 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "fire-silver",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "fire-silver",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "fire-silver",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "god-silverion-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "4536444960f553d93eb01ade8b0441e1163d4d1ffbe2a8da7c57aecd5f2c807e",
+        "dhash": "6b71767435fc8cc1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-silverion",
+      "src": "assets/images/goldran/silverion.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "실버리온 설정화"
+      },
+      "alt": {
+        "ko": "실버리온 — 실버리온 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "silverion",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "silverion",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "silverion-structure",
+          "step": 6,
+          "slot": "after"
+        },
+        {
+          "type": "guide",
+          "id": "god-silverion-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "fa09f6e316cac47f8adf3efa97cae71034d43c84f0f55e88345041ec654075b3",
+        "dhash": "b6f4e084c9c9e989",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-super-silverion",
+      "src": "assets/images/goldran/super-silverion.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "슈퍼 실버리온(갓 실버리온) 설정화"
+      },
+      "alt": {
+        "ko": "슈퍼 실버리온 — 슈퍼 실버리온(갓 실버리온) 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "god-silverion",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "god-silverion",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "god-silverion-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "10e4a667a0d410eaf3e158632e0817bffaa8ec4492ad83ba0a0e9e9b852eccf5",
+        "dhash": "15f4e0b4e969c9c9",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-dark-goldran",
+      "src": "assets/images/goldran/dark-goldran.webp",
+      "width": 500,
+      "height": 374,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "다크 골드런(작중 장면)"
+      },
+      "alt": {
+        "ko": "다크 골드란 — 다크 골드런(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dark-goldran",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "eba34005511a7b2fca4eba6f30321c66465519b2e95af4e2c89aba0515a0d89d",
+        "dhash": "b02b6f79cac7039b",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-black-kingstone",
+      "src": "assets/images/goldran/black-kingstone.webp",
+      "width": 500,
+      "height": 374,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "블랙 킹스톤(월트란, 작중 장면)"
+      },
+      "alt": {
+        "ko": "블랙 킹스톤 — 블랙 킹스톤(월트란, 작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "gr-waldran",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "da56151082005acbaba4d098cedba5206141d52ee66eab3e8c962f47be1359d1",
+        "dhash": "9a8d33694d72b89b",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-usarin-mk2",
+      "src": "assets/images/goldran/usarin-mk2.webp",
+      "width": 240,
+      "height": 360,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "우사린 Mk2 설정화"
+      },
+      "alt": {
+        "ko": "우사린 Mk2 — 우사린 Mk2 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "usarin-mk2",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e7fc041f0c8de573b4b7117b23f96ab65e7f04db20720de411e91976b0f1aca0",
+        "dhash": "c5ed79b3f155d0f1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-paengi",
+      "src": "assets/images/goldran/char-paengi.webp",
+      "width": 150,
+      "height": 310,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "팽이(하라시마 타쿠야) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "팽이 — 팽이(하라시마 타쿠야) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "takuya-harashima",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "34253d748edb1013d9edd86456954a064e4af183d061e17965e416ad9cb1be3d",
+        "dhash": "620e0f1b13066e61",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-solgae",
+      "src": "assets/images/goldran/char-solgae.webp",
+      "width": 150,
+      "height": 310,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "솔개(토키무라 카즈키) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "솔개 — 솔개(토키무라 카즈키) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kazuki-tokimura",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "6e627ec477b5576a374a5f6c75d24ab336648c2f04ca54cdb66a490f6d2dd097",
+        "dhash": "0a0c3e2b190c1832",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-bau",
+      "src": "assets/images/goldran/char-bau.webp",
+      "width": 150,
+      "height": 310,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "바우(스가누마 다이) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "바우 — 바우(스가누마 다이) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "dai-suganuma",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e5e8ebb85f2f10ea20bc64e6f274535c8edd5e074947d17cd53b47095f5675cf",
+        "dhash": "4606194d49141617",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-maria",
+      "src": "assets/images/goldran/char-maria.webp",
+      "width": 965,
+      "height": 717,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "마리아(작중 장면)"
+      },
+      "alt": {
+        "ko": "마리아 — 마리아(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "maria-gr",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e50e1c727247e9f86142928c6fb9eae55a455abd44d9686724f36dbf8f10fbcf",
+        "dhash": "a49492b8ae9d9158",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-wolf",
+      "src": "assets/images/goldran/char-wolf.webp",
+      "width": 225,
+      "height": 350,
+      "subject": "official_art",
+      "caption": {
+        "ko": "울프(월터 왈자크) 일러스트"
+      },
+      "alt": {
+        "ko": "울프 — 울프(월터 왈자크) 일러스트"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "walter-walzac",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "422a8f68b95e5554aee3cba81c982fa17e0c1f6f504d46e359bd66d6bdf6fda1",
+        "dhash": "1e6d862f27964e67",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-sirius",
+      "src": "assets/images/goldran/char-sirius.webp",
+      "width": 150,
+      "height": 310,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "시리어스 우르잭(시리어스 왈자크) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "시리어스 우르잭 — 시리어스 우르잭(시리어스 왈자크) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "sirius-walzac",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "84e68c5e2fe0875ee0cc920941f78181c9a797d8eba4c85eac132483553618a1",
+        "dhash": "0e0e320f16042c0e",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-carnel",
+      "src": "assets/images/goldran/char-carnel.webp",
+      "width": 150,
+      "height": 310,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카넬 상그로스 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "카넬 상그로스 — 카넬 상그로스 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "carnel-sangross",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "39fa0f781ea5328486e79d46dd197d9ad3eb435c94dd8422d75d28b4ac02ff8d",
+        "dhash": "0c0e2d0d0e2e040a",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "goldran-char-sharanra",
+      "src": "assets/images/goldran/char-sharanra.webp",
+      "width": 150,
+      "height": 310,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "샬랄라 발바리(샤란라 시스루) 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "샬랄라 발바리 — 샬랄라 발바리(샤란라 시스루) 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "sharanra-seethrough",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e91f570c95982691608dd929ada6c0e866d1edb153f33dd6167c86f572870f7e",
+        "dhash": "0b2f4e0f0f0c0c16",
+        "at": "2026-12-13"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {

@@ -2,6 +2,7 @@
 // 근거: 나무위키(우선, 국내 명칭·구성) · 위키백과 일본어판(정보상자 제원·일본어 명칭)
 import fs from 'node:fs';
 import { ko, sp, W, dub, namuRefs, writeJSON, activateSeries, validateSeries } from './build-lib.mjs';
+import { applyCleanup } from './goldran-2026-12-14.mjs';
 
 const N = namuRefs({
   main: '황금용자 골드란', dran: '드란', goldran: '골드란', sky: '스카이 골드란', great: '그레이트 골드란', golgon: '골곤',
@@ -203,6 +204,7 @@ const d = {
 };
 const others = new Set();
 for (const f of fs.readdirSync('data/series')) if (f !== 'goldran.json') for (const u of JSON.parse(fs.readFileSync('data/series/' + f, 'utf8')).units) others.add(u.id);
+applyCleanup(d); // 2026-12-14 정리(이미지 없는 적군 로봇·인물 제외, 드란 KBS명 킹스톤) — 다시 생성해도 같은 결과
 validateSeries(d, others);
 writeJSON('data/series/goldran.json', d);
 activateSeries('goldran', { sources: [JA('정보상자'), N('main', '정보상자')] });

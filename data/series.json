@@ -171,7 +171,8 @@
           "locator": "정보상자"
         }
       ],
-      "imagesFile": "data/images/goldran.json"
+      "imagesFile": "data/images/goldran.json",
+      "imageStatus": "complete"
     },
     {
       "id": "dagwon",
