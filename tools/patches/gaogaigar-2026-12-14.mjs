@@ -16,7 +16,8 @@ import { fileURLToPath } from 'node:url';
 const FILE = 'data/series/gaogaigar.json';
 const BACKUP = 'backups/gaogaigar-cleanup-2026-12-14.json';
 export const TO_CHARACTERS = ['pasder', 'ggg-pizza', 'ggg-penchinon', 'ggg-polonaise', 'ggg-primada'];
-export const REMOVED_CHARACTERS = ['kazuo-ushiyama'];
+// 태산(우시야마 카즈오)은 같은 날 사용자가 이미지를 더해 되살렸습니다(gaogaigar-chars-2026-12-14.mjs) — 더는 빼지 않습니다.
+export const REMOVED_CHARACTERS = [];
 export const TO_ALLY = ['j-ark', 'jeider', 'king-j-der'];
 
 const robotForm = (note) => ({ id: 'robot', kind: 'robot', name: { ko: '로봇 형태' }, basis: 'anime', note: { ko: note } });

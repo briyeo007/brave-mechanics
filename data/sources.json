@@ -3337,6 +3337,19 @@
       "note": {
         "ko": "권리자 공식 작품 소개. 등장인물·메카 이름과 캐스트(일본어판 성우)를 교차 확인했습니다."
       }
+    },
+    {
+      "id": "wp-ja-gaogaigar-chars",
+      "kind": "web",
+      "tier": "secondary",
+      "lang": "ja",
+      "title": "勇者王ガオガイガーシリーズの登場人物",
+      "publisher": "Wikipedia 日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8B%87%E8%80%85%E7%8E%8B%E3%82%AC%E3%82%AA%E3%82%AC%E3%82%A4%E3%82%AC%E3%83%BC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "accessed": "2026-12-14",
+      "note": {
+        "ko": "일본어 2차 자료. 등장인물 이름·성우·소속을 확인했습니다."
+      }
     }
   ]
 }

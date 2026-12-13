@@ -1543,6 +1543,68 @@
         "dhash": "ccd8dcc8c8ec6dec",
         "at": "2026-12-13"
       }
+    },
+    {
+      "id": "gaogaigar-char-na-yuseong",
+      "src": "assets/images/gaogaigar/char-na-yuseong.webp",
+      "width": 415,
+      "height": 670,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "나유성(엔토우지 코스케) 설정화"
+      },
+      "alt": {
+        "ko": "나유성 — 나유성(엔토우지 코스케) 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kosuke-entoji",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "1f3d83fce19481cd0b1a66eaf4e4fdac32ab8257c771c38714ab644dd778503f",
+        "dhash": "1011323333332223",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gaogaigar-char-taesan",
+      "src": "assets/images/gaogaigar/char-taesan.webp",
+      "width": 415,
+      "height": 696,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "태산(우시야마 카즈오) 설정화"
+      },
+      "alt": {
+        "ko": "태산 — 태산(우시야마 카즈오) 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kazuo-ushiyama",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b704e1dddc4d19b570da766f0f410709e5f2283e02334536e5a7246a19d7f1f2",
+        "dhash": "18561c1b8f2b4312",
+        "at": "2026-12-13"
+      }
     }
   ],
   "refs": [

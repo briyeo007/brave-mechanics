@@ -360,6 +360,76 @@
     },
     {
       "verification": "checking",
+      "id": "kazuo-ushiyama",
+      "name": {
+        "ko": "우시야마 카즈오",
+        "ja": "牛山 一男",
+        "en": "Kazuo Ushiyama"
+      },
+      "side": "ally",
+      "role": "other",
+      "dubNames": {
+        "kbs": {
+          "ko": "태산"
+        }
+      },
+      "voice": "石川ひろあき",
+      "desc": {
+        "ko": "용자 로봇과 툴 관리를 맡는 GGG 대원. GGG 정비부 오퍼레이터인 22세 남성으로, 마음씨가 착하고 메카닉에 밝습니다. 밀리터리 마니아입니다."
+      },
+      "sources": [
+        {
+          "id": "namu-qn5dxp",
+          "locator": "개요"
+        },
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "牛山一男"
+        },
+        {
+          "id": "wp-ko-gaogaigar",
+          "locator": "KBS 우리말녹음 인물명 (우시야마 카즈오 → 태산)"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "kosuke-entoji",
+      "name": {
+        "ko": "엔토우지 코스케",
+        "ja": "猿頭寺 耕助",
+        "en": "Kosuke Entoji"
+      },
+      "side": "ally",
+      "role": "other",
+      "nameUser": {
+        "ko": "나유성"
+      },
+      "dubNames": {
+        "kbs": {
+          "ko": "유성"
+        }
+      },
+      "voice": "柏倉つとむ",
+      "desc": {
+        "ko": "GGG 첩보부 주임 오퍼레이터로, GGG 전체 오퍼레이터 치프를 겸하는 27세 남성. IQ 300을 기록한 천재입니다."
+      },
+      "note": {
+        "ko": "표시 이름 「나유성」은 사용자 지정 명칭(이미지 폴더 이름). 위키백과 한국어판 KBS 우리말녹음 목록에는 「유성」으로 적혀 있습니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-gaogaigar-chars",
+          "locator": "猿頭寺耕助"
+        },
+        {
+          "id": "wp-ko-gaogaigar",
+          "locator": "KBS 우리말녹음 인물명 (엔토우지 코스케 → 유성)"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
       "id": "swan-white",
       "name": {
         "ko": "스완 화이트",
