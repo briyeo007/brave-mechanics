@@ -6,22 +6,6 @@
         "ko": "용자 시리즈",
         "ja": "勇者シリーズ",
         "en": "Brave Series"
-      },
-      "logo": {
-        "src": "assets/images/brand/brave-series-logo.webp",
-        "width": 570,
-        "height": 330,
-        "alt": {
-          "ko": "용자 시리즈(勇者 SERIES) 로고"
-        },
-        "subject": "official_art",
-        "license": "not_cleared",
-        "rights": "user_designated",
-        "author": "선라이즈",
-        "rightsNote": {
-          "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
-        },
-        "addedAt": "2026-12-14"
       }
     }
   ],

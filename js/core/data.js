@@ -24,12 +24,6 @@ export function loadJSON(path) {
 
 export const getIndex = () => loadJSON('data/series.json');
 
-/** 시리즈(프랜차이즈) 목록 — 사이트 공통 로고(franchises[].logo) 등 */
-export async function getFranchises() {
-  const idx = await getIndex();
-  return idx.franchises || [];
-}
-
 export async function getSeriesList() {
   const idx = await getIndex();
   setSeriesStatus(idx.series);

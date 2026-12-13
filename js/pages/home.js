@@ -1,5 +1,4 @@
-import { getSeriesList, getAllUnits, loadJSON, getFranchises } from '../core/data.js';
-import { logoImg, hasLogo } from '../core/logo.js';
+import { getSeriesList, getAllUnits, loadJSON } from '../core/data.js';
 import { t, LABELS } from '../core/i18n.js';
 import { renderShell, setMeta, esc, tx, unitCard, badgeBasis, badgeVerif, verifLegend, loading, fetchErrorHint } from '../core/ui.js';
 
@@ -13,13 +12,11 @@ const FEATURED_GUIDES = ['da-garn-transform', 'great-da-garn-gx-structure', 'gre
 const FEATURED_UNITS = ['great-exkaiser', 'great-fighbird', 'great-da-garn-gx', 'great-might-gaine', 'fire-j-decker', 'great-goldran', 'super-fire-dagwon', 'gaogaigar', 'genesic-gaogaigar'];
 
 try {
-  const [series, units, guides, franchises] = await Promise.all([
+  const [series, units, guides] = await Promise.all([
     getSeriesList(),
     getAllUnits(),
-    Promise.all(FEATURED_GUIDES.map((id) => loadJSON(`data/guides/${id}.json`).catch(() => null))).then((l) => l.filter(Boolean)),
-    getFranchises()
+    Promise.all(FEATURED_GUIDES.map((id) => loadJSON(`data/guides/${id}.json`).catch(() => null))).then((l) => l.filter(Boolean))
   ]);
-  const brave = franchises.find((f) => f.id === 'brave');
   const active = series.filter((s) => s.dataFile);
   const details = await Promise.all(active.map((s) => loadJSON(s.dataFile)));
   const guideTotal = new Set(details.flatMap((d) => d.guides || [])).size;
@@ -31,7 +28,6 @@ try {
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="container hero-inner">
       <div class="hero-copy">
-        ${logoImg(brave, { cls: 'hero-logo', credit: true, eager: true })}
         <p class="kicker mono">MECHANICAL ENCYCLOPEDIA · BRAVE SERIES</p>
         <h1>로봇의 <em>구조</em>를 읽는<br>용자 메카닉스 백과</h1>
         <p class="lead">용자 시리즈 로봇의 설정·제원·무장, 그리고 변형과 합체의 기계적 구조를 단계별로 해설합니다.
@@ -60,10 +56,9 @@ try {
       ${series
         .map(
           (s) => `
-        <a class="card series-card ${s.dataFile ? '' : 'is-planned'}${hasLogo(s) ? ' has-logo' : ''}" href="series.html?id=${encodeURIComponent(s.id)}">
+        <a class="card series-card ${s.dataFile ? '' : 'is-planned'}" href="series.html?id=${encodeURIComponent(s.id)}">
           <span class="series-no mono">${String(s.order).padStart(2, '0')}</span>
           <span class="series-year mono">${esc(s.year)}</span>
-          ${logoImg(s, { cls: 'series-card-logo', decorative: true })}
           <strong class="series-title">${tx(s.title)}</strong>
           <span class="series-ja">${esc(s.title.ja)}</span>
           <span class="series-state">${s.dataFile ? '<span class="tag tag-live">도감 공개</span>' + badgeVerif('checking', s.id) : '<span class="tag tag-muted">준비 중</span>'}</span>
