@@ -78,6 +78,7 @@
       "id": "kouta-hoshikawa",
       "name": {
         "ko": "호시카와 코우타",
+        "ja": "星川 コウタ",
         "en": "Kouta Hoshikawa"
       },
       "side": "ally",
@@ -93,31 +94,172 @@
         {
           "id": "namu-dq2jlf",
           "locator": "등장인물"
+        },
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · 星川コウタ"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
+        }
+      ],
+      "voice": "渡辺久美子"
+    },
+    {
+      "verification": "checking",
+      "id": "fuko-hoshikawa",
+      "name": {
+        "ko": "호시카와 후코",
+        "ja": "星川 フーコ",
+        "en": "Fuko Hoshikawa"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "神代知衣",
+      "desc": {
+        "ko": "코우타의 누나. 아사히다이 중학교 1학년(13세)으로 유행과 유명인을 좋아하고 군것질·씀씀이가 헤픕니다. 22화에서는 대시 맥스를 「멋진 남자」로 착각합니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · 星川フーコ"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト · 星川フーコ"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "jinichi-hoshikawa",
+      "name": {
+        "ko": "호시카와 진이치",
+        "ja": "星川 ジンイチ",
+        "en": "Jinichi Hoshikawa"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "西村知道",
+      "desc": {
+        "ko": "코우타의 아버지(41세). 토토 신문사(東都新聞社) 편집장으로, 헬리콥터 조종 면허가 있고 담배를 많이 피웁니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · 星川ジンイチ"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト · 星川ジンイチ"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "yoko-hoshikawa",
+      "name": {
+        "ko": "호시카와 요코",
+        "ja": "星川 ヨーコ",
+        "en": "Yoko Hoshikawa"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "さとうあい",
+      "desc": {
+        "ko": "코우타의 어머니(35세). 전업주부로 느긋하고 엉뚱한 성격이며 운전이 거칩니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · 星川ヨーコ"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト · 星川ヨーコ"
         }
       ]
     },
     {
       "id": "kotomi",
       "name": {
-        "ko": "코토미"
+        "ko": "츠키야마 코토미",
+        "ja": "月山 コトミ"
       },
       "side": "ally",
       "role": "other",
       "desc": {
-        "ko": "코우타의 동급생이자 용자 시리즈 초대 히로인. 피아노 연주가 특기입니다."
+        "ko": "코우타의 같은 반 친구이자 용자 시리즈 초대 히로인. 코우타와 타쿠미가 함께 동경하는 아이로, 피아노 연주가 특기입니다."
       },
       "verification": "checking",
       "sources": [
         {
           "id": "namu-dq2jlf",
           "locator": "등장인물"
+        },
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · 月山コトミ"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
+        }
+      ],
+      "voice": "横山智佐"
+    },
+    {
+      "verification": "checking",
+      "id": "takumi-kaneari",
+      "name": {
+        "ko": "카네아리 타쿠미",
+        "ja": "金有 タクミ",
+        "en": "Takumi Kaneari"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "森田千明",
+      "desc": {
+        "ko": "코우타의 같은 반 친구이자 코토미를 두고 다투는 연적. 아버지가 회사를 경영하는 큰 부잣집 아들로, 운동은 서툽니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · 金有タクミ"
+        }
+      ]
+    },
+    {
+      "verification": "checking",
+      "id": "osamu-tokuda",
+      "name": {
+        "ko": "토쿠다 오사무",
+        "ja": "徳田 オサム",
+        "en": "Osamu Tokuda"
+      },
+      "side": "ally",
+      "role": "other",
+      "voice": "山寺宏一",
+      "desc": {
+        "ko": "토토 신문사 기자이자 진이치의 부하(처음 28세, 31화 이후 29세). 덜렁대는 성격이라 특종 사진을 자주 놓칩니다."
+      },
+      "sources": [
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · 徳田オサム"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "世界 · 徳田"
         }
       ]
     },
     {
       "id": "mario-ex",
       "name": {
-        "ko": "마리오"
+        "ko": "마리오",
+        "ja": "マリオ"
       },
       "side": "ally",
       "role": "other",
@@ -129,8 +271,17 @@
         {
           "id": "namu-dq2jlf",
           "locator": "등장인물"
+        },
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "登場人物 · マリオ"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "人間 · マリオ"
         }
-      ]
+      ],
+      "voice": "安西正弘(1~22화) · 巻島直樹(24~48화)"
     }
   ],
   "units": [
@@ -275,50 +426,6 @@
       "group": {
         "ko": "우주경찰 카이저스"
       },
-      "id": "king-loader",
-      "name": {
-        "ko": "킹 로더",
-        "ja": "キングローダー",
-        "en": "King Loader"
-      },
-      "role": "support",
-      "summary": {
-        "ko": "엑스카이저의 서포트 메카. 거대한 갑옷 형태로 변해 엑스카이저를 안에 들입니다. 한 번 가이스터에게 파괴된 뒤 수리되어 복귀했습니다."
-      },
-      "forms": [
-        {
-          "id": "vehicle",
-          "kind": "vehicle",
-          "name": {
-            "ko": "비클"
-          }
-        }
-      ],
-      "sources": [
-        {
-          "id": "namu-vm3mqk",
-          "locator": "개요"
-        },
-        {
-          "id": "namu-zc2vvv",
-          "locator": "특징"
-        },
-        {
-          "id": "wp-ja-exkaiser",
-          "locator": "キングローダー"
-        }
-      ],
-      "types": [
-        "component_mecha"
-      ]
-    },
-    {
-      "side": "ally",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "우주경찰 카이저스"
-      },
       "id": "king-exkaiser",
       "name": {
         "ko": "킹 엑스카이저",
@@ -335,13 +442,6 @@
         "ko": "엑스카이저가 킹 로더와 거대합체한 용자 시리즈 최초의 주역 합체 메카. 킹 로더가 갑옷이 되어 엑스카이저가 그 안에 들어가는 방식입니다. 날개가 있지만 비행은 못 하고 잠깐 호버링만 합니다."
       },
       "members": [
-        {
-          "unit": "king-loader",
-          "slot": {
-            "ko": "갑옷 (몸체 전체)"
-          },
-          "color": "#4fd1ff"
-        },
         {
           "unit": "exkaiser",
           "slot": {
@@ -440,7 +540,8 @@
       ],
       "types": [
         "basic_combo"
-      ]
+      ],
+      "memberCount": 2
     },
     {
       "side": "ally",
@@ -768,11 +869,16 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "ブルーレイカー"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "component_robot"
-      ]
+      ],
+      "voice": "菊池正美"
     },
     {
       "side": "ally",
@@ -875,11 +981,16 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "グリーンレイカー"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "component_robot"
-      ]
+      ],
+      "voice": "草尾毅"
     },
     {
       "side": "ally",
@@ -1033,11 +1144,16 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "スカイマックス"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "component_robot"
-      ]
+      ],
+      "voice": "中村大樹"
     },
     {
       "side": "ally",
@@ -1086,11 +1202,16 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "ダッシュマックス"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "component_robot"
-      ]
+      ],
+      "voice": "星野充昭"
     },
     {
       "side": "ally",
@@ -1139,11 +1260,16 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "ドリルマックス"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "component_robot"
-      ]
+      ],
+      "voice": "塩屋浩三"
     },
     {
       "side": "ally",
@@ -1313,11 +1439,16 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "ダイノガイスト"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "individual"
-      ]
+      ],
+      "voice": "飯塚昭三"
     },
     {
       "side": "enemy",
@@ -1359,12 +1490,17 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "プテラガイスト"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "individual",
         "component_robot"
-      ]
+      ],
+      "voice": "小杉十郎太"
     },
     {
       "side": "enemy",
@@ -1406,12 +1542,17 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "サンダーガイスト"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "individual",
         "component_robot"
-      ]
+      ],
+      "voice": "巻島直樹"
     },
     {
       "side": "enemy",
@@ -1453,12 +1594,17 @@
         {
           "id": "wp-ja-exkaiser",
           "locator": "ホーンガイスト"
+        },
+        {
+          "id": "sunrise-exkaiser",
+          "locator": "キャスト"
         }
       ],
       "types": [
         "individual",
         "component_robot"
-      ]
+      ],
+      "voice": "郷里大輔"
     },
     {
       "side": "enemy",
@@ -1585,12 +1731,14 @@
       },
       "id": "pteder",
       "name": {
-        "ko": "프테더"
+        "ko": "프테더",
+        "ja": "プテダー",
+        "en": "Pteder"
       },
       "role": "villain-mech",
       "isCombination": true,
       "summary": {
-        "ko": "매드 가이스터의 교훈을 살려 프테라 가이스트(날개·상반신)와 썬더 가이스트(하반신)가 합체한 켄타우로스형. 랜스를 씁니다."
+        "ko": "매드 가이스터의 교훈을 살려 프테라 가이스트(날개·상반신)와 썬더 가이스트(하반신)가 합체한 켄타우로스형. 무기는 오른팔의 창(스피어). 후반에 몇 차례 등장하며, 최종화에서 울트라 레이커에게 패합니다."
       },
       "members": [
         {
@@ -1612,6 +1760,10 @@
         {
           "id": "namu-ve730m",
           "locator": "합체 형태"
+        },
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "プテダー"
         }
       ],
       "types": [
@@ -1627,15 +1779,14 @@
       },
       "id": "horn-armor",
       "name": {
-        "ko": "혼 가이스트 + 아머 가이스트 합체형"
+        "ko": "호머",
+        "ja": "ホーマー",
+        "en": "Homer"
       },
       "role": "villain-mech",
       "isCombination": true,
       "summary": {
-        "ko": "혼 가이스트의 상반신과 아머 가이스트의 하반신을 합친 듯한 합체 형태."
-      },
-      "note": {
-        "ko": "형태 이름은 아직 확인되지 않았습니다."
+        "ko": "혼 가이스트와 아머 가이스트가 합체한 형태. 매드 가이스터의 실패를 교훈 삼아 프테더와 함께 만들어졌습니다. 무기는 양팔의 미사일 런처 2문. 후반부터 등장하며, 최종화에서 갓 맥스에게 패합니다."
       },
       "members": [
         {
@@ -1657,6 +1808,10 @@
         {
           "id": "namu-ve730m",
           "locator": "합체 형태"
+        },
+        {
+          "id": "wp-ja-exkaiser",
+          "locator": "ホーマー"
         }
       ],
       "types": [
@@ -1672,46 +1827,27 @@
       },
       "id": "koumori",
       "name": {
-        "ko": "코우모리"
+        "ko": "코우모리",
+        "ja": "コウモリ"
       },
       "role": "other",
       "summary": {
-        "ko": "다이노 가이스트의 측근이자 지령 전달책인 박쥐형 로봇. 가이스터 로봇 중 유일하게 변형 기능이 없습니다."
+        "ko": "다이노 가이스트의 측근이자 가이스터 4장에게 지령을 전하는 박쥐형 로봇. 가이스터 로봇 중 유일하게 변형 기능이 없습니다. 말대꾸하는 자에게 초음파를 쏘고(중반 이후로는 쓰지 않음), 평소에는 다이노 가이스트의 몸 안에 들어가 있습니다."
       },
       "sources": [
         {
           "id": "namu-ve730m",
           "locator": "그 외"
-        }
-      ],
-      "types": [
-        "individual"
-      ]
-    },
-    {
-      "side": "enemy",
-      "basis": "secondary",
-      "verification": "checking",
-      "group": {
-        "ko": "우주해적 가이스터"
-      },
-      "id": "geister-robo",
-      "name": {
-        "ko": "가이스터 로보"
-      },
-      "role": "grunt",
-      "summary": {
-        "ko": "가이스터가 물체에 에너지 박스를 붙여 AI와 구동 장치를 의사적으로 만들어 낸 마물 로봇의 총칭. 에너지 박스를 부수면 멈추지만 완전히 원래대로 돌아오지는 않습니다. 매회 다른 로봇이 등장합니다."
-      },
-      "sources": [
+        },
         {
-          "id": "namu-ve730m",
-          "locator": "가이스터 로보"
+          "id": "wp-ja-exkaiser",
+          "locator": "コウモリ"
         }
       ],
       "types": [
         "individual"
-      ]
+      ],
+      "voice": "二又一成"
     }
   ],
   "guides": [

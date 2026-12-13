@@ -3324,6 +3324,19 @@
       "note": {
         "ko": "한국어 2차 자료(기본 출처). 본문을 복제하지 않고 사실만 자체 문장으로 정리했습니다. 나무위키 텍스트는 CC BY-NC-SA 2.0 KR 라이선스입니다."
       }
+    },
+    {
+      "id": "sunrise-exkaiser",
+      "kind": "web",
+      "tier": "official",
+      "lang": "ja",
+      "title": "勇者エクスカイザー",
+      "publisher": "선라이즈 월드(선라이즈 공식 사이트) 작품 소개",
+      "url": "https://www.sunrise-world.net/titles/pickup_010.php",
+      "accessed": "2026-12-14",
+      "note": {
+        "ko": "권리자 공식 작품 소개. 등장인물·메카 이름과 캐스트(일본어판 성우)를 교차 확인했습니다."
+      }
     }
   ]
 }

@@ -35,7 +35,8 @@
           "locator": "정보상자"
         }
       ],
-      "imagesFile": "data/images/exkaiser.json"
+      "imagesFile": "data/images/exkaiser.json",
+      "imageStatus": "complete"
     },
     {
       "id": "fighbird",

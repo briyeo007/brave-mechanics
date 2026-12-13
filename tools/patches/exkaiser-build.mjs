@@ -2,6 +2,7 @@
 // 근거: 나무위키(우선) · 위키백과 일본어판(정보상자 제원·일본어 표기)
 import fs from 'node:fs';
 import { ko, sp, W, namuRefs, writeJSON, activateSeries, validateSeries } from './build-lib.mjs';
+import { applyCleanup } from './exkaiser-2026-12-14.mjs';
 
 const N = namuRefs({
   main: '용자 엑스카이저', ex: '엑스카이저', king: '킹 엑스카이저', dragon: '드래곤 카이저', great: '그레이트 엑스카이저', kaisers: '카이저스',
@@ -126,6 +127,7 @@ const d = {
 };
 const others = new Set();
 for (const f of fs.readdirSync('data/series')) if (f !== 'exkaiser.json') for (const u of JSON.parse(fs.readFileSync('data/series/' + f, 'utf8')).units) others.add(u.id);
+applyCleanup(d); // 2026-12-14 정리(이미지 없는 로봇 제외·원작 명칭·새 인물) — 다시 생성해도 같은 결과
 validateSeries(d, others);
 writeJSON('data/series/exkaiser.json', d);
 activateSeries('exkaiser', { period: '1990-02-03 ~ 1991-01-26', sources: [JA('정보상자'), N('main', '정보상자')] });

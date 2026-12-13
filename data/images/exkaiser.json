@@ -1,7 +1,1150 @@
 {
   "series": "exkaiser",
   "_comment": "이미지 등록부. subject는 anime_scene|anime_settei|official_art 만 허용하며, license가 확인된 경우에만 src를 둡니다. 파일은 assets/images/<작품ID>/*.webp. targets.slot: main · form:<형태ID> · gallery · keyVisual",
-  "images": [],
+  "images": [
+    {
+      "id": "exkaiser-series-key-visual",
+      "src": "assets/images/exkaiser/series-key-visual.webp",
+      "width": 849,
+      "height": 1200,
+      "subject": "official_art",
+      "caption": {
+        "ko": "『용자 엑스카이저』 일본 TV 방영 포스터"
+      },
+      "alt": {
+        "ko": "용자 엑스카이저 — 『용자 엑스카이저』 일본 TV 방영 포스터"
+      },
+      "targets": [
+        {
+          "type": "series",
+          "id": "exkaiser",
+          "slot": "keyVisual"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "805edb76764e1d2fc559973e5d26320c4df383b6aef454cde0d62ccc32f46aad",
+        "dhash": "c67cf8d8f6b27226",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-exkaiser",
+      "src": "assets/images/exkaiser/exkaiser.webp",
+      "width": 843,
+      "height": 600,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "엑스카이저 로봇 형태·스포츠카 설정화"
+      },
+      "alt": {
+        "ko": "엑스카이저 — 엑스카이저 로봇 형태·스포츠카 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "exkaiser",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "exkaiser",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "exkaiser",
+          "slot": "form:vehicle"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8393d18a7a654cef730b8ff65d9b5e474df0b8adb01fcd029e0379b3679e45f7",
+        "dhash": "a0408c9c9c8cc4c0",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-king-exkaiser",
+      "src": "assets/images/exkaiser/king-exkaiser.webp",
+      "width": 637,
+      "height": 842,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "킹 엑스카이저 설정화"
+      },
+      "alt": {
+        "ko": "킹 엑스카이저 — 킹 엑스카이저 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "king-exkaiser",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "king-exkaiser",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9116df93c48bc0fc3f10f2b908d45e1f58316b2cde6abcfd43b2f4bddfe6a2f3",
+        "dhash": "a6a8d8e8d8d8d0d2",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-dragon-jet",
+      "src": "assets/images/exkaiser/dragon-jet.webp",
+      "width": 300,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드래곤 제트 제트기 형태 설정화"
+      },
+      "alt": {
+        "ko": "드래곤 제트 — 드래곤 제트 제트기 형태 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dragon-jet",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dragon-jet",
+          "slot": "form:jet"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "bb5ce4cde25945c04ba3fdc181b04fd2946bd794e0b67bb4a47a302c4edf7f69",
+        "dhash": "1e1e2fd713264cd8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-dragon-kaiser",
+      "src": "assets/images/exkaiser/dragon-kaiser.webp",
+      "width": 501,
+      "height": 701,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드래곤 카이저 설정화"
+      },
+      "alt": {
+        "ko": "드래곤 카이저 — 드래곤 카이저 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dragon-kaiser",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dragon-kaiser",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e63597f9e58d6c3fd38b55628e87d5b4497667821f3c6410f622ae61cb19d57d",
+        "dhash": "bcdcf8acd8e8e898",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-great-exkaiser",
+      "src": "assets/images/exkaiser/great-exkaiser.webp",
+      "width": 333,
+      "height": 461,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "그레이트 엑스카이저 설정화"
+      },
+      "alt": {
+        "ko": "그레이트 엑스카이저 — 그레이트 엑스카이저 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "great-exkaiser",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "great-exkaiser",
+          "slot": "form:combined"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "3b4a5690b6bdd6b7861799b6d3c7aae97edd08c32672257642a758c6329d0fd9",
+        "dhash": "bed8e8e4cc68f0d8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-blue-raker",
+      "src": "assets/images/exkaiser/blue-raker.webp",
+      "width": 400,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "블루 레이커 로봇·신칸센 설정화"
+      },
+      "alt": {
+        "ko": "블루 레이커 — 블루 레이커 로봇·신칸센 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "blue-raker",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "blue-raker",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "blue-raker",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "ultra-raker-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9a65c5a25d392f580e721a21a3bd6c4490404d88c3f0b7383b119cbf320bf6c9",
+        "dhash": "02030303034577e3",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-green-raker",
+      "src": "assets/images/exkaiser/green-raker.webp",
+      "width": 400,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "그린 레이커 로봇·신칸센 설정화"
+      },
+      "alt": {
+        "ko": "그린 레이커 — 그린 레이커 로봇·신칸센 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "green-raker",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "green-raker",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "green-raker",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "ultra-raker-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b57815ed9efabbcd0a6ab24770bf3101c038b2f382469ffac6691bf337676c5c",
+        "dhash": "12030303074577e3",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-ultra-raker",
+      "src": "assets/images/exkaiser/ultra-raker.webp",
+      "width": 503,
+      "height": 847,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "울트라 레이커 설정화"
+      },
+      "alt": {
+        "ko": "울트라 레이커 — 울트라 레이커 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "ultra-raker",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "ultra-raker",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "ultra-raker-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "f6410e9f0db0d55520ab4947bd556b5d5c9447a503800907c28e371108b0eaae",
+        "dhash": "68dae2e248e8eccc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-sky-max",
+      "src": "assets/images/exkaiser/sky-max.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "스카이 맥스 로봇·전투기 설정화"
+      },
+      "alt": {
+        "ko": "스카이 맥스 — 스카이 맥스 로봇·전투기 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "sky-max",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "sky-max",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "sky-max",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "god-max-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "4ab4828ea30385bebecb7811220123ae70a9df898196e6afa3e624896ae44116",
+        "dhash": "c2c3c5c1c5d5a9dd",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-dash-max",
+      "src": "assets/images/exkaiser/dash-max.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "대시 맥스 로봇·경주용 자동차 설정화"
+      },
+      "alt": {
+        "ko": "대시 맥스 — 대시 맥스 로봇·경주용 자동차 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dash-max",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dash-max",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "dash-max",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "god-max-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "e3f1b7c8ff59178a912342a9f4b4164dffce281728875193cb71ffb04f9a1661",
+        "dhash": "c2c3c1c3c7d775e1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-drill-max",
+      "src": "assets/images/exkaiser/drill-max.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "드릴 맥스 로봇·드릴 전차 설정화"
+      },
+      "alt": {
+        "ko": "드릴 맥스 — 드릴 맥스 로봇·드릴 전차 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "drill-max",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "drill-max",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "drill-max",
+          "slot": "form:vehicle"
+        },
+        {
+          "type": "guide",
+          "id": "god-max-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ab607d58ccf011ede0ffd0afcc71e3bf7491829211767c4ea03ae7fdb8e81722",
+        "dhash": "c3c1c3c1c9d9b0f1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-god-max",
+      "src": "assets/images/exkaiser/god-max.webp",
+      "width": 611,
+      "height": 889,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "갓 맥스 설정화"
+      },
+      "alt": {
+        "ko": "갓 맥스 — 갓 맥스 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "god-max",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "god-max",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "god-max-structure",
+          "step": 5,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "6795abe986386567a56dbd7e468777ca2e43624929e5574b5160be3a388b0b35",
+        "dhash": "33d0f4c46c68eccc",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-dino-geist",
+      "src": "assets/images/exkaiser/dino-geist.webp",
+      "width": 599,
+      "height": 878,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "다이노 가이스트 로봇 형태 설정화"
+      },
+      "alt": {
+        "ko": "다이노 가이스트 — 다이노 가이스트 로봇 형태 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "dino-geist",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "dino-geist",
+          "slot": "form:robot"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "9b9ad16623d355b77b20685f5778505f90affa5364d4e6b614a6da68096ad1d8",
+        "dhash": "a6e8e4c8e8e8ecc8",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-ptera-geist",
+      "src": "assets/images/exkaiser/ptera-geist.webp",
+      "width": 400,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "프테라 가이스트 로봇·프테라노돈 설정화"
+      },
+      "alt": {
+        "ko": "프테라 가이스트 — 프테라 가이스트 로봇·프테라노돈 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "ptera-geist",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "ptera-geist",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "ptera-geist",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "mad-geister-structure",
+          "step": 3,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "a15c3e6f024b64e7fcbf27a69f70ba6e7e2f0ffcdda3f2b6d800883839020dfa",
+        "dhash": "12050507666fdf71",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-thunder-geist",
+      "src": "assets/images/exkaiser/thunder-geist.webp",
+      "width": 400,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "썬더 가이스트 로봇·브론토사우루스 설정화"
+      },
+      "alt": {
+        "ko": "썬더 가이스트 — 썬더 가이스트 로봇·브론토사우루스 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "thunder-geist",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-geist",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "thunder-geist",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "mad-geister-structure",
+          "step": 2,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "1d674f2aa12d541a71d26300316f7c033329d6b0274ac6e25597a4df6cc69e24",
+        "dhash": "0b1310e3f391910d",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-armor-geist",
+      "src": "assets/images/exkaiser/armor-geist.webp",
+      "width": 400,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "아머 가이스트 로봇·스테고사우루스 설정화"
+      },
+      "alt": {
+        "ko": "아머 가이스트 — 아머 가이스트 로봇·스테고사우루스 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "armor-geist",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "armor-geist",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "armor-geist",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "mad-geister-structure",
+          "step": 4,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b6ffd0a538dd2077a2212c82bb1d2499ed881e0a77a31f72d82a3cd69af63608",
+        "dhash": "0005030767f7a7eb",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-horn-geist",
+      "src": "assets/images/exkaiser/horn-geist.webp",
+      "width": 350,
+      "height": 300,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "혼 가이스트 로봇·트리케라톱스 설정화"
+      },
+      "alt": {
+        "ko": "혼 가이스트 — 혼 가이스트 로봇·트리케라톱스 설정화"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "horn-geist",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "horn-geist",
+          "slot": "form:robot"
+        },
+        {
+          "type": "unit",
+          "id": "horn-geist",
+          "slot": "form:beast"
+        },
+        {
+          "type": "guide",
+          "id": "mad-geister-structure",
+          "step": 5,
+          "slot": "before"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "16c2e69cd869bc8c9ce8c512ec228f74936671faf53931e8ce65e8c4bc0f3f96",
+        "dhash": "c3c3c1e2f3b3f3d1",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-mad-geister",
+      "src": "assets/images/exkaiser/mad-geister.webp",
+      "width": 409,
+      "height": 308,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "매드 가이스터(작중 장면)"
+      },
+      "alt": {
+        "ko": "매드 가이스터 — 매드 가이스터(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "mad-geister",
+          "slot": "main"
+        },
+        {
+          "type": "unit",
+          "id": "mad-geister",
+          "slot": "form:combined"
+        },
+        {
+          "type": "guide",
+          "id": "mad-geister-structure",
+          "step": 6,
+          "slot": "after"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "c93119416fed9b8375eaf3c86b0c5acf5836604777709dcc84cc88d446f4e132",
+        "dhash": "72b3f347333b3371",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-pteder",
+      "src": "assets/images/exkaiser/pteder.webp",
+      "width": 388,
+      "height": 293,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "프테더(작중 장면)"
+      },
+      "alt": {
+        "ko": "프테더 — 프테더(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "pteder",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8459644fd03173eab47fe61c48795ed1e9caf1f4616f35cceeb1771d7b5fcabc",
+        "dhash": "3892f3d3e5b676d4",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-homer",
+      "src": "assets/images/exkaiser/homer.webp",
+      "width": 308,
+      "height": 235,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "호머(작중 장면)"
+      },
+      "alt": {
+        "ko": "호머 — 호머(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "horn-armor",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "381e29d343b035e34bdfb9b7e8b088cee1ae9f1d33be80431e57baaddb30bec2",
+        "dhash": "6c64309293e4ccc6",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-koumori",
+      "src": "assets/images/exkaiser/koumori.webp",
+      "width": 450,
+      "height": 337,
+      "subject": "anime_scene",
+      "caption": {
+        "ko": "코우모리(작중 장면)"
+      },
+      "alt": {
+        "ko": "코우모리 — 코우모리(작중 장면)"
+      },
+      "targets": [
+        {
+          "type": "unit",
+          "id": "koumori",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "b075a1f89fcedb7b2664c51ce83462145ae57f47783b21246517d0e44744d2be",
+        "dhash": "64603193c6fc7be7",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-kouta-hoshikawa",
+      "src": "assets/images/exkaiser/char-kouta-hoshikawa.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "호시카와 코우타 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "호시카와 코우타 — 호시카와 코우타 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kouta-hoshikawa",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "d5acef36f8dfe1a789c9dc0b8279990b282a69d8821041f9a417e77c05c73267",
+        "dhash": "505bb2d2c9aa69bd",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-fuko-hoshikawa",
+      "src": "assets/images/exkaiser/char-fuko-hoshikawa.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "호시카와 후코 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "호시카와 후코 — 호시카와 후코 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "fuko-hoshikawa",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "cfa868ad34915ea1ab6378a546f708a28b4c913ecc821d041570e9976c3ebc7e",
+        "dhash": "0311851731a92bc7",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-jinichi-hoshikawa",
+      "src": "assets/images/exkaiser/char-jinichi-hoshikawa.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "호시카와 진이치 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "호시카와 진이치 — 호시카와 진이치 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "jinichi-hoshikawa",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "96c5467fcfacf314bfe32ade46b707a3c056bc571916c050a12e52ce4bfc325d",
+        "dhash": "12a9a9c383cb4995",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-yoko-hoshikawa",
+      "src": "assets/images/exkaiser/char-yoko-hoshikawa.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "호시카와 요코 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "호시카와 요코 — 호시카와 요코 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "yoko-hoshikawa",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8202fc46f6c7a0046b8e523bb2cd90b15064a76b9430bd91d38b456243440ac1",
+        "dhash": "05502bb3b3b3d575",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-kotomi-tsukiyama",
+      "src": "assets/images/exkaiser/char-kotomi-tsukiyama.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "츠키야마 코토미 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "츠키야마 코토미 — 츠키야마 코토미 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "kotomi",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "ab949531df3d2ae7780c9fc90063aff18bc7121ab8b34ae002c0102cf0f925ab",
+        "dhash": "a4aeb8d3d3a32333",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-takumi-kaneari",
+      "src": "assets/images/exkaiser/char-takumi-kaneari.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "카네아리 타쿠미 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "카네아리 타쿠미 — 카네아리 타쿠미 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "takumi-kaneari",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "95153ae980e6520cc5556074034e3541a4ad2a951956f4b4f644d54b413f1cae",
+        "dhash": "0757e5b53237cacf",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-osamu-tokuda",
+      "src": "assets/images/exkaiser/char-osamu-tokuda.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "토쿠다 오사무 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "토쿠다 오사무 — 토쿠다 오사무 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "osamu-tokuda",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "8d542c2732a67b7eec9bc364f0c8dafd11688ec0be3846b2501bfecd9ef24f5a",
+        "dhash": "50bbb9f143416369",
+        "at": "2026-12-13"
+      }
+    },
+    {
+      "id": "exkaiser-char-mario",
+      "src": "assets/images/exkaiser/char-mario.webp",
+      "width": 200,
+      "height": 200,
+      "subject": "anime_settei",
+      "caption": {
+        "ko": "마리오 캐릭터 설정화"
+      },
+      "alt": {
+        "ko": "마리오 — 마리오 캐릭터 설정화"
+      },
+      "targets": [
+        {
+          "type": "character",
+          "id": "mario-ex",
+          "slot": "main"
+        }
+      ],
+      "license": "not_cleared",
+      "rights": "user_designated",
+      "rightsDesignatedAt": "2026-12-13",
+      "rightsNote": {
+        "ko": "권리자 이용 허락 미확인 — 사용자 지정 게시"
+      },
+      "import": {
+        "sha256": "68ef6d2f6ecf3d4094d8816af557be8aab14b6e1398aafd8974d2588486db9d6",
+        "dhash": "00180a2d2e0b1b19",
+        "at": "2026-12-13"
+      }
+    }
+  ],
   "refs": [
     {
       "title": {
