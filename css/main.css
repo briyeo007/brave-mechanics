@@ -1414,3 +1414,47 @@ a.banner-stat:hover { text-decoration: none; border-color: color-mix(in srgb, va
 .combo-map > .combo-frame { grid-row: span 2; }
 @media (max-width: 760px) { .combo-map { grid-template-columns: minmax(0, 1fr); } .combo-map > .combo-frame { grid-row: auto; } }
 .rel-col:not(.is-current) .rel-cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+
+/* ==========================================================================
+   등장인물 (2026-12-15 디자인 리뉴얼 3차): 목록 카드 · 상세
+   ========================================================================== */
+.char-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-bottom: 1.6rem; }
+@media (min-width: 700px) { .char-grid2 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
+@media (min-width: 1024px) { .char-grid2 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .char-grid2 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.char-card2 { padding: 0; overflow: hidden; display: flex; flex-direction: column; transition: transform .3s var(--ease), border-color .3s, box-shadow .3s; }
+.char-card2 > .card-link { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.char-card2:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 45%, transparent); box-shadow: var(--shadow); }
+.char-card2.is-enemy:hover { border-color: rgba(255, 107, 107, .45); }
+.char-card2.is-boss { border-color: rgba(255, 107, 107, .3); }
+.char-card2:target { box-shadow: 0 0 0 2px var(--accent); }
+.char-card2 .card-visual { position: relative; aspect-ratio: 4 / 5; display: grid; place-items: center; overflow: hidden; background: #04070e; border-bottom: 1px solid var(--hairline); }
+.char-card2 .card-visual::after { content: ''; position: absolute; inset: auto 0 0; height: 2px; background: var(--accent); opacity: .55; transition: opacity .3s var(--ease); }
+.char-card2.is-enemy .card-visual::after { background: var(--enemy); }
+.char-card2:hover .card-visual::after { opacity: 1; }
+.char-card2:hover .card-photo { transform: scale(1.04); }
+.char-initial { font: 800 clamp(2.4rem, 7vw, 3.6rem) var(--font); color: color-mix(in srgb, var(--accent) 55%, transparent); }
+.char-noimg { position: absolute; bottom: .55rem; font-size: .72rem; color: var(--dim); }
+.char-card2 .card-visual:has(.char-initial) { background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%), #070b15; }
+.char-card2 .card-body { padding: .8rem .9rem 1rem; display: flex; flex-direction: column; gap: .3rem; flex: 1; }
+.char-card2 .card-title { font-size: 1.05rem; margin: .15rem 0 0; }
+.char-card2 .card-sub { font-size: .78rem; color: var(--muted); margin: 0; }
+.card-series { font-size: .75rem; color: var(--accent); margin: 0; font-weight: 600; }
+.char-desc { font-size: .84rem; color: var(--text-2); margin: .25rem 0 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.char-rel { margin: auto 0 0; padding-top: .45rem; font-size: .78rem; color: var(--text-2); border-top: 1px solid var(--hairline); }
+.char-rel span { color: var(--muted); margin-right: .2rem; }
+@media (max-width: 520px) {
+  .char-card2 .card-body { padding: .65rem .7rem .8rem; }
+  .char-desc { -webkit-line-clamp: 2; font-size: .8rem; }
+  .char-card2 .card-title { font-size: .95rem; }
+}
+.series-block-title .count { font: 500 .8rem var(--mono); color: var(--dim); margin-left: .4rem; }
+.group-head h3 { margin: 0; font-size: 1.05rem; }
+
+/* 뷰어 틀 비율(로봇 1:1, 인물 4:5) */
+.unit-stage { aspect-ratio: var(--stage-ratio, 1 / 1); }
+.char-hero { grid-template-columns: minmax(0, 420px) minmax(0, 1fr); }
+.char-stage-empty { cursor: default; aspect-ratio: 4 / 5 !important; background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%), #070b15; }
+.char-stage-empty .char-initial { font-size: 6rem; }
+.char-about { font-size: 1.05rem; line-height: 1.85; max-width: 72ch; color: var(--text-2); }
+@media (max-width: 960px) { .char-hero { grid-template-columns: minmax(0, 1fr); } .char-hero .unit-viewer { max-width: 440px; width: 100%; margin-inline: auto; } }

@@ -25,7 +25,7 @@ async function buildIndex() {
   index = [
     ...series.map((s) => entry('series', s, { href: `series.html?id=${encodeURIComponent(s.id)}`, img: isUsable(s.keyVisual) ? s.keyVisual.src : '', tag: s.year ? String(s.year) : '작품' })),
     ...units.map((u) => entry('unit', u, { href: `unit.html?id=${encodeURIComponent(u.id)}`, img: isUsable(u.images?.main) ? u.images.main.src : '', tag: label('side', u.side) || '로봇', side: u.side })),
-    ...chars.map((c) => entry('character', c, { href: `series.html?id=${encodeURIComponent(c.series)}#char-${encodeURIComponent(c.id)}`, img: isUsable(c.image) ? c.image.src : '', tag: c.side === 'enemy' ? '악당' : '인물', side: c.side }))
+    ...chars.map((c) => entry('character', c, { href: `character.html?id=${encodeURIComponent(c.id)}`, img: isUsable(c.image) ? c.image.src : '', tag: c.side === 'enemy' ? '악당' : '인물', side: c.side }))
   ];
   return index;
 }

@@ -2,7 +2,7 @@ import { getSeriesList, getSeries, getSourcesMap, loadJSON, qs } from '../core/d
 import { setPageSeries } from '../core/status.js';
 import { t, label, LABELS } from '../core/i18n.js';
 import {
-  renderShell, setMeta, esc, tx, unitCard, evidence, sideTag, roleTag, badgeVerif,
+  renderShell, setMeta, esc, tx, unitCard, charCard as sharedCharCard, evidence, sideTag, roleTag, badgeVerif,
   sourceRefs, unregistered, loading, errorState, fetchErrorHint
 } from '../core/ui.js';
 import { imageSlot, setupLightbox, isUsable } from '../core/media.js';
@@ -19,6 +19,8 @@ loading(root);
 const id = qs('id');
 let unitNames = {};
 let releaseList = [];
+let unitMap = new Map();
+let curSeries = '';
 let sourcesMap = new Map();
 // 임시 이미지에 붙일 출처 링크: 항목의 첫 나무위키 출처(없으면 첫 출처)
 export function refFor(x, map = sourcesMap) {
@@ -180,6 +182,8 @@ async function renderDetail(seriesId) {
   releaseList = ov.koreanReleases || [];
   const units = (detail.units || []).map((u) => ({ ...u, series: seriesId }));
   unitNames = Object.fromEntries(units.map((u) => [u.id, t(u.name)]));
+  unitMap = new Map(units.map((u) => [u.id, u]));
+  curSeries = seriesId;
   const chars = detail.characters || [];
   const allies = units.filter((u) => u.side === 'ally');
   const enemies = units.filter((u) => u.side === 'enemy');
@@ -261,8 +265,8 @@ async function renderDetail(seriesId) {
     </section>
 
     ${panel('characters', `<section role="tabpanel" id="panel-characters" aria-labelledby="tab-characters" class="tab-panel" hidden>
-      ${allyChars.length ? `<div class="group-head"><h2>주인공 · 아군 측</h2><span class="count">${allyChars.length}명</span></div><div class="char-grid">${allyChars.map((c) => charCard(c)).join('')}</div>` : ''}
-      ${enemyChars.length ? `<div class="group-head is-enemy"><h2>악당</h2><span class="count">${enemyChars.length}명</span></div><div class="char-grid">${enemyChars.map((c) => charCard(c)).join('')}</div>` : ''}
+      ${allyChars.length ? `<div class="group-head"><h2>주인공 · 아군 측</h2><span class="count">${allyChars.length}명</span></div><div class="char-grid2">${allyChars.map((c) => charCard(c)).join('')}</div>` : ''}
+      ${enemyChars.length ? `<div class="group-head is-enemy"><h2>악당</h2><span class="count">${enemyChars.length}명</span></div><div class="char-grid2">${enemyChars.map((c) => charCard(c)).join('')}</div>` : ''}
     </section>`)}
 
     ${panel('allies', `<section role="tabpanel" id="panel-allies" aria-labelledby="tab-allies" class="tab-panel" hidden>
@@ -275,7 +279,7 @@ async function renderDetail(seriesId) {
     </section>`)}
 
     ${panel('bosses', `<section role="tabpanel" id="panel-bosses" aria-labelledby="tab-bosses" class="tab-panel" hidden>
-      <div class="char-grid">${bosses.map((b) => (b.forms ? unitCard(b, title) : charCard(b, true))).join('')}</div>
+      <div class="char-grid2">${bosses.map((b) => (b.forms ? unitCard(b, title) : charCard(b, true))).join('')}</div>
     </section>`)}
 
     ${panel('guides', `<section role="tabpanel" id="panel-guides" aria-labelledby="tab-guides" class="tab-panel" hidden>
@@ -342,34 +346,10 @@ function releaseTable(list) {
 }
 
 
-function dubLine(x) {
-  if (!x.dubNames || !releaseList.length) return '';
-  const cells = releaseList
-    .map((r) => `<span class="dub"><small>${tx(r.label)}</small> ${x.dubNames[r.version] ? tx(x.dubNames[r.version]) : '<span class="unreg">미확인</span>'}</span>`)
-    .join('');
-  return `<p class="dub-line small">${cells}</p>`;
-}
 
-// 관련 기체: 도감에 있는 로봇만 링크(도감에서 뺀 로봇 ID가 인물 데이터에 남아 있어도 깨진 링크를 만들지 않음)
-function relatedUnits(c) {
-  return (c.related || []).filter((r) => unitNames[r]);
-}
-
+// 등장인물 카드: 공용 카드(대표 이미지 중심, 누르면 등장인물 상세). #char-<id> 로 이 카드로 바로 올 수 있습니다.
 function charCard(c, boss = false) {
-  return `
-  <article class="card char-card ${boss ? 'is-boss' : ''}${c.side === 'enemy' ? ' is-enemy-char' : ''}" id="char-${esc(c.id)}">
-    ${imageSlot(c.image, { label: t(c.name), ratio: '1 / 1', size: 'portrait', gallery: 'chars', ref: refFor(c) })}
-    <div class="card-tags">${sideTag(c.side)}${roleTag(c.role)}</div>
-    <h3 class="card-title">${tx(c.name)}</h3>
-    <p class="card-sub"><span lang="ja">${esc(c.name.ja || '')}</span>${c.name.koOrig ? ` · 원작 음역 ${esc(c.name.koOrig)}` : ''}</p>
-    ${dubLine(c)}
-    <p>${tx(c.desc) || unregistered('설명 미등록')}</p>
-    ${c.voice ? `<p class="small muted">성우 · <span lang="ja">${esc(c.voice)}</span></p>` : ''}
-    ${c.voiceKo ? `<p class="small muted">국내 성우 · ${releaseList.filter((r) => c.voiceKo[r.version]).map((r) => `${tx(r.label)} ${esc(c.voiceKo[r.version])}`).join(' / ')}</p>` : ''}
-    ${relatedUnits(c).length ? `<p class="small">관련 기체 · ${relatedUnits(c).map((r) => `<a href="unit.html?id=${encodeURIComponent(r)}">${esc(unitNames[r])}</a>`).join(', ')}</p>` : ''}
-    ${c.note ? `<p class="note small">${tx(c.note)}</p>` : ''}
-    <div class="card-foot">${badgeVerif(c.verification)}</div>
-  </article>`;
+  return sharedCharCard({ ...c, series: curSeries }, { units: unitMap, boss, anchor: true });
 }
 
 function setupTabs() {

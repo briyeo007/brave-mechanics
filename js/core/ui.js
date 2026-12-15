@@ -20,6 +20,7 @@ const NAV = [
   { id: 'home', href: './', label: '홈' },
   { id: 'series', href: 'series.html', label: '작품' },
   { id: 'units', href: 'units.html', label: '로봇 도감' },
+  { id: 'characters', href: 'characters.html', label: '등장인물' },
   { id: 'sources', href: 'sources.html', label: '출처·자료 기준' }
 ];
 
@@ -298,4 +299,32 @@ export function fetchErrorHint(root, err) {
       <p class="muted">${esc(err && err.message)}</p>
       ${isFile ? '<p>HTML 파일을 직접 열면 브라우저가 JSON 로딩을 막습니다. VS Code Live Server나 로컬 서버(예: <code>npx serve</code>)로 실행해 주세요.</p>' : ''}
     </section>`;
+}
+
+// 등장인물 카드 (2026-12-15 디자인 리뉴얼 3차): 대표 이미지(원본 비율 contain + 흐린 배경) 중심.
+// 누르면 등장인물 상세(character.html). 작품 페이지 「등장인물」 탭과 등장인물 목록이 함께 씁니다.
+// opt: { seriesTitle: 작품 이름(목록에서 여러 작품을 섞어 보일 때), units: Map(로봇ID → 로봇) 관련 로봇 이름용, boss: 수장·최종 보스 강조, anchor: 작품 페이지의 #char-<id> 이동용 id }
+export function charCard(c, opt = {}) {
+  const img = isUsable(c.image) ? c.image : null;
+  const enemy = c.side === 'enemy';
+  const rel = (c.related || []).map((r) => opt.units?.get(r)).filter(Boolean);
+  const initial = (t(c.name) || c.id).trim().slice(0, 1);
+  return `
+  <article class="card char-card2${enemy ? ' is-enemy' : ''}${opt.boss ? ' is-boss' : ''}" style="${accentStyle(c.series)}"${opt.anchor ? ` id="char-${esc(c.id)}"` : ''}>
+    <a href="character.html?id=${encodeURIComponent(c.id)}" class="card-link">
+      <div class="card-visual">${
+        img
+          ? `<img class="card-photo-bg" src="${esc(img.src)}" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="card-photo" src="${esc(img.src)}" alt="${esc(t(c.name))}" loading="lazy" decoding="async"><span class="card-photo-credit">${esc(isUserDesignated(img) ? '권리 미확인' : LICENSE_LABEL[img.license] || img.license || '')}</span>`
+          : `<span class="char-initial" aria-hidden="true">${esc(initial)}</span><span class="char-noimg">이미지 미등록</span>`
+      }</div>
+      <div class="card-body">
+        <div class="card-tags">${sideTag(c.side)}${roleTag(c.role)}</div>
+        <h3 class="card-title">${tx(c.name)}</h3>
+        <p class="card-sub">${c.name?.ja ? `<span lang="ja">${esc(c.name.ja)}</span>` : ''}${c.name?.en ? `${c.name?.ja ? ' · ' : ''}${esc(c.name.en)}` : ''}</p>
+        ${opt.seriesTitle ? `<p class="card-series">${esc(opt.seriesTitle)}</p>` : ''}
+        ${t(c.desc) ? `<p class="char-desc">${tx(c.desc)}</p>` : ''}
+        ${rel.length ? `<p class="char-rel"><span>관련 로봇</span> ${rel.slice(0, 3).map((u) => esc(t(u.name))).join(' · ')}${rel.length > 3 ? ` 외 ${rel.length - 3}` : ''}</p>` : ''}
+      </div>
+    </a>
+  </article>`;
 }

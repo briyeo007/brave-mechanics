@@ -7,7 +7,8 @@ import { getSeriesList, getSeries, getAllUnits, getAllCharacters, getSourcesMap,
 import { t, label, LABELS } from '../core/i18n.js';
 import { renderShell, setMeta, esc, tx, emblem, evidence, sideTag, specTable, sourceRefs, unregistered, loading, errorState, fetchErrorHint, verifLabel } from '../core/ui.js';
 import { setPageSeries } from '../core/status.js';
-import { imageSlot, isUsable, setupLightbox, licenseText } from '../core/media.js';
+import { imageSlot, isUsable, setupLightbox } from '../core/media.js';
+import { viewerList, viewerHTML, setupViewer } from '../core/viewer.js';
 import { getVideoIndex, videoLinkCard, setupVideos } from '../core/video.js';
 import { videoTypeLabel, dubLabel, isDesignated } from '../core/videotypes.js';
 import { buildScene, applyState, drawOverlay } from '../core/scene.js';
@@ -82,17 +83,12 @@ try {
   const showProfile = unit.note || unit.combineNote;
 
   // ── 대표 이미지 뷰어: 대표 → 형태별 → 정면·측면·후면 → 추가 이미지 (같은 파일은 한 번만) ──
-  const viewImgs = [];
-  const seen = new Set();
-  const pushImg = (img, lbl) => {
-    if (!isUsable(img) || seen.has(img.src)) return;
-    seen.add(img.src);
-    viewImgs.push({ img, label: t(img.caption) || lbl });
-  };
-  pushImg(imgs.main, SLOT_LABEL.main);
-  forms.forEach((f) => pushImg(imgs[`form:${f.id}`], t(f.name)));
-  Object.entries(imgs).forEach(([k, v]) => pushImg(v, SLOT_LABEL[k] || t(forms.find((f) => `form:${f.id}` === k)?.name) || '이미지'));
-  (unit.gallery || []).forEach((g) => pushImg(g, '이미지'));
+  const viewImgs = viewerList([
+    [imgs.main, SLOT_LABEL.main],
+    ...forms.map((f) => [imgs[`form:${f.id}`], t(f.name)]),
+    ...Object.entries(imgs).map(([k, v]) => [v, SLOT_LABEL[k] || t(forms.find((f) => `form:${f.id}` === k)?.name) || '이미지']),
+    ...(unit.gallery || []).map((g) => [g, '이미지'])
+  ]);
 
   // 주요 제원: 값이 있는 첫 형태의 제원 최대 4개
   const specForm = forms.find((f) => (f.specs || []).some((s) => s.value != null));
@@ -150,26 +146,13 @@ try {
     </div>`;
   }
 
-  const viewer = viewImgs.length
-    ? `<div class="unit-viewer">
-        <button type="button" class="unit-stage" aria-label="${esc(viewImgs[0].label)} 이미지 확대 보기">
-          <img class="unit-stage-bg" src="${esc(viewImgs[0].img.src)}" alt="" aria-hidden="true">
-          <img class="unit-stage-img" src="${esc(viewImgs[0].img.src)}" alt="${esc(t(viewImgs[0].img.alt) || t(unit.name))}" fetchpriority="high" decoding="async">
-          <span class="unit-stage-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>확대</span>
-          ${viewImgs.length > 1 ? `<span class="unit-stage-count mono" aria-hidden="true">1 / ${viewImgs.length}</span>` : ''}
-        </button>
-        <p class="unit-stage-cap"><span>${esc(viewImgs[0].label)}</span><small>${esc(licenseText(viewImgs[0].img))}</small></p>
-        ${viewImgs.length > 1 ? `<div class="unit-thumbs" role="group" aria-label="이미지 고르기">${viewImgs
-          .map((v, i) => `<button type="button" class="unit-thumb" data-i="${i}" aria-pressed="${i === 0}" aria-label="${esc(v.label)}"><img src="${esc(v.img.src)}" alt="" loading="lazy" decoding="async"></button>`)
-          .join('')}</div>` : ''}
-        <div hidden>${viewImgs
-          .map((v) => `<button type="button" data-zoom="${esc(v.img.src)}" data-gallery="unit-view" data-caption="${esc(v.label)}" data-credit="${esc(licenseText(v.img))}" data-source="${esc(v.img.sourceUrl || '')}" tabindex="-1"><img alt="${esc(t(v.img.alt) || v.label)}"></button>`)
-          .join('')}</div>
-      </div>`
-    : `<div class="unit-viewer is-empty">
-        <div class="unit-stage">${emblem(unit, 'lg')}</div>
-        <p class="unit-stage-cap"><span>대표 이미지 미등록 · 원작 애니메이션 이미지 중 사용 권한이 확인된 것만 게시합니다.${ref ? ` <a href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">${esc(ref.label)} ↗</a>` : ''}</span></p>
-      </div>`;
+  const viewer = viewerHTML(viewImgs, {
+    ratio: '1 / 1',
+    group: 'unit-view',
+    alt: t(unit.name),
+    empty: `<div class="unit-stage">${emblem(unit, 'lg')}</div>
+      <p class="unit-stage-cap"><span>대표 이미지 미등록 · 원작 애니메이션 이미지 중 사용 권한이 확인된 것만 게시합니다.${ref ? ` <a href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">${esc(ref.label)} ↗</a>` : ''}</span></p>`
+  });
 
   const nameRows = [
     `<tr><th scope="row">한국어 <small>원작 음역</small></th><td>${esc(unit.name.koOrig || unit.name.ko || '') || unregistered()}</td></tr>`,
@@ -214,7 +197,7 @@ try {
           ${unit.combineName ? fact('합체명', `${tx(unit.combineName)} <span lang="ja" class="muted">${esc(unit.combineName.ja || '')}</span>`) : ''}
           ${unit.voice ? fact('성우 (원작)', `<span lang="ja">${esc(unit.voice)}</span>`) : ''}
           ${unit.voiceKo ? fact('성우 (국내)', esc(typeof unit.voiceKo === 'string' ? unit.voiceKo : Object.values(unit.voiceKo).join(', '))) : ''}
-          ${pilots.length ? fact('조종·운용', pilots.map((p) => `<a href="series.html?id=${encodeURIComponent(p.series)}#char-${encodeURIComponent(p.id)}">${tx(p.name)}</a>`).join(', ')) : ''}
+          ${pilots.length ? fact('조종·운용', pilots.map((p) => `<a href="character.html?id=${encodeURIComponent(p.id)}">${tx(p.name)}</a>`).join(', ')) : ''}
         </dl>
         <details class="name-panel">
           <summary>명칭 (한국어·더빙판·일본어·영어)</summary>
@@ -293,7 +276,7 @@ try {
     </article>`;
 
   const charCard = (c) => `
-    <a class="mini-card char-mini${c.side === 'enemy' ? ' is-enemy' : ''}" href="series.html?id=${encodeURIComponent(c.series)}#char-${encodeURIComponent(c.id)}">
+    <a class="mini-card char-mini${c.side === 'enemy' ? ' is-enemy' : ''}" href="character.html?id=${encodeURIComponent(c.id)}">
       <span class="mini-visual is-portrait" aria-hidden="true">${isUsable(c.image) ? `<img src="${esc(c.image.src)}" alt="" loading="lazy" decoding="async">` : `<span class="mini-initial">${esc(t(c.name).slice(0, 1))}</span>`}</span>
       <span class="mini-body">
         <strong>${tx(c.name)}</strong>
@@ -345,7 +328,7 @@ try {
     ${finishers.length ? `<div class="group-head"><h3>필살기</h3><span class="count">${finishers.length}</span></div><div class="weapon-grid">${finishers.map(weaponCard).join('')}</div>` : ''}
     ${normal.length ? `<div class="group-head"><h3>무장 · 기술</h3><span class="count">${normal.length}</span></div><div class="weapon-grid">${normal.map(weaponCard).join('')}</div>` : ''}`) : ''}
 
-  ${relatedChars.length ? sec('characters', 'CHARACTERS', '관련 등장인물', `<div class="mini-grid">${relatedChars.map(charCard).join('')}</div>`, '누르면 작품 페이지의 등장인물 카드로 이동합니다.') : ''}
+  ${relatedChars.length ? sec('characters', 'CHARACTERS', '관련 등장인물', `<div class="mini-grid">${relatedChars.map(charCard).join('')}</div>`, '누르면 그 인물의 상세 페이지로 이동합니다.') : ''}
 
   ${showVideos ? sec('videos', 'ANIME SCENES', '변형·합체 및 필살기 영상', unitVideos.length
       ? `<div class="video-grid unit-videos">${unitVideos.map((v) => `<div class="video-item">
@@ -378,54 +361,10 @@ try {
     }
   });
 
-  setupViewer(root.querySelector('.unit-viewer:not(.is-empty)'), viewImgs);
+  setupViewer(root.querySelector('.unit-viewer'), viewImgs);
   // 내용을 나중에 그리므로 주소의 #구역(예: 로봇 도감의 「합체 계보 보기」 → #lineage)으로 직접 이동합니다.
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 } catch (e) {
   if (e.notFound) errorState(root, '로봇을 찾을 수 없습니다.', { href: 'units.html', label: '로봇 도감으로' });
   else fetchErrorHint(root, e);
-}
-
-// 대표 이미지 뷰어: 썸네일을 누르면 큰 이미지가 바뀌고, 큰 이미지를 누르면 확대 보기(라이트박스, 전체 이미지 이전/다음)
-function setupViewer(el, list) {
-  if (!el) return;
-  const stage = el.querySelector('.unit-stage');
-  const main = el.querySelector('.unit-stage-img');
-  const bg = el.querySelector('.unit-stage-bg');
-  const cap = el.querySelector('.unit-stage-cap');
-  const count = el.querySelector('.unit-stage-count');
-  const thumbs = [...el.querySelectorAll('.unit-thumb')];
-  const zooms = [...el.querySelectorAll('[data-zoom]')];
-  let cur = 0;
-  const show = (i) => {
-    cur = (i + list.length) % list.length;
-    const { img, label: lbl } = list[cur];
-    main.src = img.src;
-    main.alt = t(img.alt) || lbl;
-    bg.src = img.src;
-    cap.innerHTML = `<span>${esc(lbl)}</span><small>${esc(licenseText(img))}</small>`;
-    stage.setAttribute('aria-label', `${lbl} 이미지 확대 보기`);
-    if (count) count.textContent = `${cur + 1} / ${list.length}`;
-    thumbs.forEach((b, k) => b.setAttribute('aria-pressed', String(k === cur)));
-    const tb = thumbs[cur];
-    if (tb) tb.parentElement.scrollLeft = tb.offsetLeft - (tb.parentElement.clientWidth - tb.offsetWidth) / 2;
-  };
-  stage.addEventListener('click', () => zooms[cur]?.click());
-  thumbs.forEach((b, k) => b.addEventListener('click', () => show(k)));
-  el.addEventListener('keydown', (e) => {
-    if (!e.target.closest('.unit-thumbs, .unit-stage')) return;
-    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-    e.preventDefault();
-    show(cur + (e.key === 'ArrowRight' ? 1 : -1));
-    (thumbs[cur] || stage).focus();
-  });
-  // 좌우로 밀어 넘기기
-  let x0 = null;
-  stage.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
-  stage.addEventListener('touchend', (e) => {
-    if (x0 == null || list.length < 2) return;
-    const dx = e.changedTouches[0].clientX - x0;
-    x0 = null;
-    if (Math.abs(dx) > 50) { e.preventDefault(); show(cur + (dx < 0 ? 1 : -1)); }
-  });
 }
