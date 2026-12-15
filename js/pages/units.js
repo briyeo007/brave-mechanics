@@ -3,6 +3,7 @@ import { getSeriesList, getAllUnits, getFamiliesMap } from '../core/data.js';
 import { t } from '../core/i18n.js';
 import { renderShell, setMeta, esc, unitCard, loading, fetchErrorHint } from '../core/ui.js';
 import { buildLineage, TYPE_FILTERS } from '../core/lineage.js';
+import { accentStyle } from '../core/seriestheme.js';
 
 renderShell('units');
 setMeta('로봇 도감', '용자 시리즈 로봇을 합체 계열별로 보고, 유형·진영·작품·팀으로 찾기');
@@ -21,15 +22,16 @@ try {
   const curType = TYPE_FILTERS[params.get('type')] ? params.get('type') : 'all';
 
   root.innerHTML = `
-  <section class="container section page-head">
-    <p class="kicker mono">UNIT DATABASE</p>
+  <section class="container page-hero units-hero">
+    <p class="kicker">UNIT DATABASE</p>
     <h1>로봇 도감</h1>
-    <p class="muted">같은 합체 계열의 로봇을 한데 묶어, 구성 로봇 → 기본 합체 → 무장·추가·강화 합체 → 최종 합체 순으로 보여 줍니다. 카드를 누르면 상세 페이지로 이동합니다.</p>
+    <p class="lead">같은 합체 계열의 로봇을 한데 묶어, 구성 로봇 → 기본 합체 → 무장·추가·강화 합체 → 최종 합체 순으로 보여 줍니다. 카드를 누르면 상세 페이지로 이동합니다.</p>
   </section>
   <section class="container section-tight">
     <form class="filter-bar" role="search" aria-label="로봇 검색">
       <label class="field field-search">
         <span class="field-label">검색</span>
+        <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input type="search" name="q" placeholder="예: 선가드, 그레이트, ダ・ガーン" value="${esc(params.get('q') || '')}" autocomplete="off">
       </label>
       <label class="field">
@@ -51,18 +53,21 @@ try {
         <input type="checkbox" name="flat" value="1" ${params.get('flat') ? 'checked' : ''}>
         <span>계열로 묶지 않고 보기</span>
       </label>
-      <button type="reset" class="btn btn-ghost">초기화</button>
+      <button type="reset" class="btn btn-ghost btn-reset">필터 초기화</button>
     </form>
     <div class="type-chips" role="group" aria-label="유형 필터">
       ${Object.entries(TYPE_FILTERS).map(([k, f]) => `<button type="button" class="chip-btn" data-type="${k}" aria-pressed="${k === curType}">${esc(f.label)}</button>`).join('')}
     </div>
-    <p class="result-count mono" aria-live="polite"></p>
+    <div class="result-bar">
+      <p class="result-count" aria-live="polite"></p>
+    </div>
     <div id="results"></div>
   </section>`;
 
   const form = root.querySelector('form');
   const results = root.querySelector('#results');
   const count = root.querySelector('.result-count');
+  const resetBtn = form.querySelector('.btn-reset');
   const teamSel = form.elements.team;
   const famSel = form.elements.family;
   let type = curType;
@@ -122,8 +127,10 @@ try {
       return true;
     };
     const list = units.filter(ok);
-    count.textContent = `${list.length} UNITS`;
-    if (!list.length) results.innerHTML = '<div class="empty-state"><p>조건에 맞는 로봇이 없습니다.</p></div>';
+    const active = [fd.get('q'), f.series, f.team, f.family, f.flat].filter(Boolean).length + (type === 'all' ? 0 : 1);
+    count.innerHTML = `검색 결과 <strong>${list.length}</strong>기${active ? ` <span class="muted small">· 전체 ${units.length}기 중 · 필터 ${active}개 적용</span>` : ''}`;
+    resetBtn.disabled = !active;
+    if (!list.length) results.innerHTML = '<div class="empty-state"><p>조건에 맞는 로봇이 없습니다.</p><p><button type="button" class="btn" data-clear>필터 초기화</button></p></div>';
     else if (f.flat) results.innerHTML = `<div class="unit-grid">${list.map((u) => card(u, !f.series)).join('')}</div>`;
     else {
       // 작품 → 계열 순서로 묶기. 계열 안 순서는 lineage.js 가 정한 순서(합체 단계 → 유형 → 등록 순서)
@@ -134,7 +141,7 @@ try {
         if (!fams.length) continue;
         // 아군 합체 계열 → 적 합체 계열 → 묶이지 않은 로봇(팀별)
         fams.sort((a, b) => (b.linked - a.linked) || ((a.side === 'enemy') - (b.side === 'enemy')) || units.indexOf(a.units[0]) - units.indexOf(b.units[0]));
-        out.push(`<section class="series-block"><h2 class="series-block-title">${esc(titleOf[s.id])}</h2>
+        out.push(`<section class="series-block" style="${accentStyle(s.id)}"><h2 class="series-block-title"><a href="series.html?id=${encodeURIComponent(s.id)}">${esc(titleOf[s.id])}</a></h2>
           ${fams.map((fm) => {
             const us = fm.units.filter((u) => shown.has(u.id));
             const teams = [...new Set(us.map(teamOf).filter(Boolean))];
@@ -172,6 +179,7 @@ try {
     root.querySelectorAll('[data-type]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     apply();
   }));
+  results.addEventListener('click', (e) => { if (e.target.closest('[data-clear]')) form.reset(); });
   fillSelects();
   apply();
 } catch (e) {
