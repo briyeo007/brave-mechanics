@@ -14,6 +14,7 @@ import { videoTypeLabel, dubLabel, isDesignated } from '../core/videotypes.js';
 import { buildScene, applyState, drawOverlay } from '../core/scene.js';
 import { buildLineage, MEMBER_ROLES } from '../core/lineage.js';
 import { seriesAccent, accentStyle } from '../core/seriestheme.js';
+import { ARROW, thumbOf, lineageMapHTML } from '../core/combodiagram.js';
 
 renderShell('units');
 setupLightbox();
@@ -22,7 +23,6 @@ const root = document.getElementById('app');
 loading(root);
 
 const SLOT_LABEL = { main: '대표 이미지', front: '정면', side: '측면', back: '후면' };
-const ARROW = '<svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-5-6 6 6-6 6"/></svg>';
 
 try {
   const id = qs('id');
@@ -108,15 +108,6 @@ try {
     ['sources', '출처', true]
   ].filter((x) => x[2]);
 
-  // 이미지 썸네일(원본 비율 유지) 또는 엠블럼
-  const thumbOf = (u) => (isUsable(u.images?.main) ? `<img src="${esc(u.images.main.src)}" alt="" loading="lazy" decoding="async">` : emblem(u, 'sm'));
-
-  const node = (u, { cls = '', note = '' } = {}) => {
-    if (!u) return '';
-    return `<a class="lin-node ${cls}${u.id === unit.id ? ' is-current' : ''}" href="unit.html?id=${encodeURIComponent(u.id)}" title="${esc(t(u.name))}">
-      <span class="lin-thumb" aria-hidden="true">${thumbOf(u)}</span><span>${tx(u.name)}</span>${note ? `<small>${esc(note)}</small>` : ''}</a>`;
-  };
-
   // 작은 로봇 카드 (합체 구성 메카·합체 관계)
   const miniCard = (u, { note = '', color = '', current = false } = {}) => {
     if (!u) return '';
@@ -129,22 +120,6 @@ try {
       </span>
     </a>`;
   };
-
-  /** 합체 한 줄: 구성원 + 구성원 → 결과 */
-  function equation(c) {
-    const ms = (c.members || []).filter((m) => byId.has(m.unit));
-    const parts = ms.map((m) => {
-      const r = L.memberRole(c, m);
-      const note = r === 'member' ? (m.slot ? t(m.slot) : '') : MEMBER_ROLES[r] + (r === 'replace' && m.replaces && byId.has(m.replaces) ? ` (${t(byId.get(m.replaces).name)} 대신)` : '');
-      return node(byId.get(m.unit), { note });
-    });
-    const meta = [L.typeLabels(c).join(' · '), c.combineName ? `${t(c.combineName)}` : '', `합체 단계 ${L.stageOf(c)}`, `구성원 ${L.memberCountOf(c)}`, c.directCombine ? '중간 형태를 거치지 않는 직접 합체도 있음' : ''].filter(Boolean).join(' · ');
-    return `<div class="lineage-row${c.id === unit.id ? ' is-current' : ''}">
-      <div class="lin-parts">${parts.length ? parts.join('<span class="lin-op" aria-label="더하기">+</span>') : `<span class="muted small">구성 메카 ${unregistered('미등록')}</span>`}</div>
-      <span class="lin-op arrow" aria-label="합체하면">${ARROW}</span>${node(c, { cls: 'is-result' })}
-      <p class="lin-meta">${esc(meta)}</p>
-    </div>`;
-  }
 
   const viewer = viewerHTML(viewImgs, {
     ratio: '1 / 1',
@@ -320,7 +295,7 @@ try {
       ${next.length ? `${ARROW}<div class="rel-col"><h3>다음 합체 형태</h3><div class="rel-cards">${next.map((u) => miniCard(u, { note: L.typeLabels(u).join(' · ') })).join('')}</div></div>` : ''}
     </div>`, '이전 합체 형태에 구성원이 더해져 이 로봇이 되고, 이 로봇은 다음 합체 형태에 들어갑니다.') : ''}
 
-  ${showLineage ? sec('lineage', 'LINEAGE', '전체 합체 계보', `<div class="lineage-rows">${familyCombos.map(equation).join('')}</div>`, `${esc(family?.name || '')} · 이미지나 이름을 누르면 그 로봇 페이지로 이동합니다.`) : ''}
+  ${showLineage ? sec('lineage', 'LINEAGE', '전체 합체 계보', lineageMapHTML(L, unit), `${esc(family?.name || '')} · 이미지나 이름을 누르면 그 로봇 페이지로 이동합니다.`) : ''}
 
   ${guides.length ? sec('steps', 'STEP BY STEP', '단계별 변형·합체 과정', guides.map(stepGuide).join(''), '원작 애니메이션의 변형·합체 장면과 설정을 바탕으로 자체 제작한 도면입니다. 단계를 누르면 가이드 뷰어에서 크게 볼 수 있습니다.') : ''}
 

@@ -1458,3 +1458,76 @@ a.banner-stat:hover { text-decoration: none; border-color: color-mix(in srgb, va
 .char-stage-empty .char-initial { font-size: 6rem; }
 .char-about { font-size: 1.05rem; line-height: 1.85; max-width: 72ch; color: var(--text-2); }
 @media (max-width: 960px) { .char-hero { grid-template-columns: minmax(0, 1fr); } .char-hero .unit-viewer { max-width: 440px; width: 100%; margin-inline: auto; } }
+
+/* ==========================================================================
+   변형·합체 가이드 · 합체 다이어그램 (2026-12-15 디자인 리뉴얼 4차)
+   ========================================================================== */
+/* 합체 유형 색 */
+.tone-basic { --tone: var(--cyan); }
+.tone-armed { --tone: var(--amber); }
+.tone-power { --tone: var(--violet); }
+.tone-special { --tone: var(--green); }
+.tone-final { --tone: var(--magenta); }
+.lineage-row[class*='tone-'] { border-left: 3px solid var(--tone); }
+.lineage-row[class*='tone-'] .lin-node.is-result { border-color: color-mix(in srgb, var(--tone) 60%, transparent); background: color-mix(in srgb, var(--tone) 8%, transparent); }
+.lineage-row.is-current { box-shadow: 0 0 0 1px color-mix(in srgb, var(--tone, var(--amber)) 55%, transparent) inset; }
+.lin-meta .lin-type { color: var(--tone, var(--text)); font-weight: 700; margin-right: .35rem; }
+.lin-meta .lin-type:not(:empty)::after { content: ' ·'; color: var(--muted); font-weight: 400; }
+.lin-next { display: inline-block; margin-left: .3rem; color: var(--text-2); }
+.lin-next b { color: var(--amber); font-weight: 600; }
+.tone-legend { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .82rem; color: var(--text-2); }
+.tone-legend li { display: flex; align-items: center; gap: .4rem; }
+.tone-legend i { width: 12px; height: 12px; border-radius: 3px; background: var(--tone); }
+.lineage-map { display: grid; gap: 1.2rem; }
+.lmap-stage-title { display: flex; align-items: baseline; gap: .6rem; font-size: 1rem; margin: 0 0 .6rem; }
+.lmap-stage-title .mono { font-size: .7rem; letter-spacing: .14em; color: var(--accent); }
+.lmap-stage + .lmap-stage { position: relative; }
+.lmap-stage + .lmap-stage::before { content: ''; position: absolute; left: 1.2rem; top: -1.2rem; height: 1.2rem; border-left: 2px dashed var(--line-2); }
+
+/* 가이드 머리말 */
+.guide-hero { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); align-items: center; gap: clamp(1.2rem, 4vw, 3rem); padding-block: 1rem 2.5rem; }
+.guide-hero-img { position: relative; display: grid; place-items: center; aspect-ratio: 1 / 1; overflow: hidden; border-radius: var(--radius-lg); border: 1px solid rgba(255, 255, 255, .08); background: #04070e; box-shadow: var(--shadow-lg); }
+.guide-hero-img[class*='tone-'] { border-color: color-mix(in srgb, var(--tone) 45%, transparent); }
+.guide-hero-img .gh-img { position: relative; width: 100%; height: 100%; object-fit: contain; }
+.guide-hero-img .emblem { width: 80%; }
+.guide-hero-copy { display: grid; gap: .7rem; }
+.guide-hero-copy h1 { margin: 0; font-size: clamp(1.7rem, 3.6vw, 2.6rem); }
+.guide-hero-copy .guide-head-meta { justify-content: flex-start; }
+.guide-hero-copy .unit-hero-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+@media (max-width: 760px) {
+  .guide-hero { grid-template-columns: minmax(0, 1fr); }
+  .guide-hero-img { max-width: 320px; width: 100%; }
+}
+
+/* 합체 다이어그램: 크게 */
+.gd-diagram .lineage-row { padding: clamp(.8rem, 2vw, 1.4rem); gap: .7rem; background: linear-gradient(180deg, rgba(14, 21, 36, .8), rgba(8, 12, 22, .8)); }
+.gd-diagram .lin-node { width: clamp(108px, 14vw, 150px); }
+.gd-diagram .lin-node .lin-thumb { width: 100%; height: auto; aspect-ratio: 1 / 1; }
+.gd-diagram .lin-node .lin-thumb img { object-fit: contain; }
+.gd-diagram .lin-node.is-result { width: clamp(140px, 20vw, 220px); }
+.gd-diagram .lin-op { font-size: 1.6rem; color: var(--muted); }
+.gd-diagram .lin-op.arrow .flow-arrow { width: 36px; height: 36px; }
+.gd-forms { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.gd-forms .flow-arrow { width: 30px; height: 30px; color: var(--accent); flex: none; }
+.gd-form { margin: 0; display: grid; gap: .4rem; justify-items: center; width: clamp(130px, 18vw, 200px); }
+.gd-form-img { width: 100%; aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line-2); background: #04070e; }
+.gd-form-img img { width: 100%; height: 100%; object-fit: contain; }
+.gd-form figcaption { font-weight: 700; font-size: .92rem; }
+@media (max-width: 560px) {
+  .gd-diagram .lin-parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; width: 100%; }
+  .gd-diagram .lin-parts .lin-op { display: none; }
+  .gd-diagram .lin-node { width: 100%; }
+  .gd-diagram .lin-op.arrow { width: 100%; display: flex; justify-content: center; }
+  .gd-diagram .lin-op.arrow .flow-arrow { transform: rotate(90deg); }
+  .gd-diagram .lin-node.is-result { width: min(220px, 70%); margin-inline: auto; }
+  .gd-forms { flex-direction: column; }
+  .gd-forms .flow-arrow { transform: rotate(90deg); }
+  .gd-form { width: min(240px, 80%); }
+}
+
+/* 단계 카드(가이드): 버튼 */
+.guide-strip .step-card button { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: .3rem; height: 100%; width: 100%; padding: .6rem .6rem .8rem; border-radius: var(--radius); background: #070b15; border: 1px solid var(--hairline); color: var(--text); transition: border-color .2s, transform .2s; }
+.guide-strip .step-card button:hover { border-color: var(--accent); transform: translateY(-2px); }
+.guide-strip .step-card button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.guide-strip .step-card button[aria-current='true'] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.guide-banner + .toc-wrap { margin-top: 0; }

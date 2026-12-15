@@ -466,3 +466,6 @@ export function seriesChips(list, current, onPick, { all = false } = {}) {
   requestAnimationFrame(() => wrapEl.querySelector('.is-on')?.scrollIntoView({ block: 'nearest', inline: 'center' }));
   return wrapEl;
 }
+
+/** 화면 표시용 이미지 주소: 저장소 이미지(assets/…)는 사이트 기준 상대 주소라 관리자(/admin/)에서는 한 단계 위로 맞춥니다. 저장 값은 바꾸지 않습니다. */
+export const siteSrc = (src) => (!src || /^(?:[a-z][a-z0-9+.-]*:|\/|\.\.\/)/i.test(src) ? src : `../${src}`);

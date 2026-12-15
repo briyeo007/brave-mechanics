@@ -1,6 +1,6 @@
 // 이미지 올리기·바꾸기·삭제 (Supabase Storage bm-images + data/images/<작품>.json 등록부)
 // 원작 애니메이션 이미지(작중 장면·공식 설정화·공식 애니메이션 아트) 중 사용 권한이 확인된 것만 등록합니다.
-import { h, put, toast, ask, busy, userError, tKo, today } from './kit.js';
+import { h, put, toast, ask, busy, userError, tKo, today, siteSrc } from './kit.js';
 import { getDoc, saveDoc, imagesPath, uploadImage, storagePathOf, removeImage } from './store.js';
 
 export const SUBJECT = { anime_scene: '애니메이션 작중 장면', anime_settei: '공식 애니메이션 설정화', official_art: '공식 애니메이션 아트' };
@@ -61,7 +61,7 @@ export function thumbMap(doc) {
 export function imageDialog(img = {}, { title = '사진 올리기', targetEditor = null, requireFile = !img.src } = {}) {
   return new Promise((resolve) => {
     let upload = null;
-    const preview = h('div', { class: 'img-preview' }, img.src ? h('img', { src: img.src, alt: '' }) : h('span', { class: 'muted' }, '사진을 고르면 여기에 보입니다'));
+    const preview = h('div', { class: 'img-preview' }, img.src ? h('img', { src: siteSrc(img.src), alt: '' }) : h('span', { class: 'muted' }, '사진을 고르면 여기에 보입니다'));
     const file = h('input', { type: 'file', accept: 'image/*', class: 'file-input', id: 'img-file' });
     const fileLabel = h('label', { for: 'img-file', class: 'btn btn-primary btn-block' }, img.src ? '📷 다른 사진으로 바꾸기' : '📷 사진 고르기');
     const info = h('p', { class: 'fld-hint' }, '사진은 자동으로 WebP 형식, 긴 변 1200px 이하로 줄여서 올립니다.');
@@ -170,7 +170,7 @@ export function imagePanel({ seriesId, type, id, name }) {
     const editBtn = img ? h('button', { type: 'button', class: 'btn' }, '정보 고치기') : null;
     const delBtn = img ? h('button', { type: 'button', class: 'btn btn-danger-ghost' }, '사진 삭제') : null;
     put(box,
-      h('div', { class: 'img-panel-pic' }, img?.src ? h('img', { src: img.src, alt: `${name} 사진` }) : h('div', { class: 'img-empty' }, h('span', { class: 'img-empty-icon', 'aria-hidden': 'true' }, '🖼'), '대표 사진 없음')),
+      h('div', { class: 'img-panel-pic' }, img?.src ? h('img', { src: siteSrc(img.src), alt: `${name} 사진` }) : h('div', { class: 'img-empty' }, h('span', { class: 'img-empty-icon', 'aria-hidden': 'true' }, '🖼'), '대표 사진 없음')),
       h('div', { class: 'img-panel-side' },
         h('h3', {}, '대표 사진'),
         img ? h('p', { class: 'small muted' }, `${SUBJECT[img.subject] || '종류 미확인'} · ${LICENSE[img.license] || '권한 미확인'}${img.episode ? ` · ${img.episode}` : ''}`)
