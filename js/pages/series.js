@@ -5,7 +5,8 @@ import {
   renderShell, setMeta, esc, tx, unitCard, evidence, sideTag, roleTag, badgeVerif,
   sourceRefs, unregistered, loading, errorState, fetchErrorHint
 } from '../core/ui.js';
-import { imageSlot, setupLightbox } from '../core/media.js';
+import { imageSlot, setupLightbox, isUsable } from '../core/media.js';
+import { accentStyle, seriesAccent } from '../core/seriestheme.js';
 import { renderThemes, setupThemes } from '../core/themes.js';
 import { getVideoIndex, attachThemeVideos, setupVideos } from '../core/video.js';
 import { renderMediaTab, setupMediaTab } from '../core/mediatab.js';
@@ -33,32 +34,68 @@ try {
   fetchErrorHint(root, e);
 }
 
+// 대표 방영판의 국내 제목 (없으면 첫 국내판)
+function domestic(detail) {
+  const list = detail?.overview?.koreanReleases || [];
+  const r = list.find((x) => x.version === detail?.overview?.primaryDub) || list[0];
+  return r ? { title: t(r.title), label: t(r.label), channel: r.channel || '' } : null;
+}
+
 async function renderList() {
   const list = await getSeriesList();
   setMeta('수록 작품', '용자 시리즈 작품 목록');
+  // 작품별 대표 이미지·로봇·인물 수 (공용 로더 캐시)
+  const full = new Map((await Promise.all(list.map((s) => getSeries(s.id).catch(() => null)))).filter(Boolean).map((r) => [r.meta.id, r]));
   root.innerHTML = `
-  <section class="container section page-head">
-    <p class="kicker mono">SERIES INDEX</p>
+  <section class="container page-hero">
+    <p class="kicker">SERIES INDEX</p>
     <h1>수록 작품</h1>
-    <p class="muted">용자 시리즈 TV 8개 작품과 OVA 「용자왕 가오가이가 FINAL」. 모든 작품의 도감과 오프닝·엔딩 주제가를 볼 수 있습니다.</p>
+    <p class="lead">용자 시리즈 TV 8개 작품과 OVA 「용자왕 가오가이가 FINAL」. 모든 작품의 도감과 오프닝·엔딩 주제가를 볼 수 있습니다.</p>
   </section>
   <section class="container section-tight">
-    <ol class="series-table">
+    <ol class="series-poster-grid" role="list">
       ${list
-        .map(
-          (s) => `
-        <li>
-          <a href="series.html?id=${encodeURIComponent(s.id)}" class="series-row ${s.dataFile ? '' : 'is-planned'}">
-            <span class="mono series-no">${String(s.order).padStart(2, '0')}</span>
-            <span class="series-row-title"><strong>${tx(s.title)}</strong><small>${esc(s.title.ja)} · ${esc(s.title.en)}</small></span>
-            <span class="mono">${esc(s.period || s.year)}</span>
-            <span>${s.dataFile ? '<span class="tag tag-live">도감 공개</span>' : '<span class="tag tag-muted">준비 중</span>'}</span>
+        .map((s) => {
+          const r = full.get(s.id);
+          const d = r?.detail;
+          const img = isUsable(r?.meta.keyVisual) ? r.meta.keyVisual : null;
+          const us = d?.units || [];
+          const enemies = us.filter((u) => u.side === 'enemy').length;
+          const chars = d?.characters || [];
+          const villains = chars.filter((c) => c.side === 'enemy').length;
+          const dom = domestic(d);
+          const href = `series.html?id=${encodeURIComponent(s.id)}`;
+          return `
+        <li class="card series-poster-card ${s.dataFile ? '' : 'is-planned'}" style="${accentStyle(s.id)}">
+          <a class="series-poster-link" href="${href}">
+            <div class="series-poster-visual">
+              ${img ? `<img src="${esc(img.src)}" alt="${esc(t(s.title))} 대표 이미지" width="${esc(img.width || 849)}" height="${esc(img.height || 1200)}" loading="lazy" decoding="async">` : '<span class="series-poster-empty">대표 이미지 미등록</span>'}
+              <span class="series-poster-no">${String(s.order).padStart(2, '0')}</span>
+              <div class="series-poster-info">
+                <h2>${tx(s.title)}</h2>
+                <span class="ja" lang="ja">${esc(s.title.ja)} · <span lang="en">${esc(s.title.en)}</span></span>
+                <span class="period">${esc(s.period || s.year)}</span>
+              </div>
+            </div>
           </a>
-        </li>`
-        )
+          <div class="series-poster-foot">
+            ${dom ? `<p class="series-poster-dub">${esc(dom.label)} <b>《${esc(dom.title)}》</b>${dom.channel ? ` · ${esc(dom.channel)}` : ''}</p>` : ''}
+            <div class="series-poster-stats">
+              ${s.dataFile ? badgeVerif('checking', s.id) : '<span class="tag tag-muted">준비 중</span>'}
+              ${us.length - enemies ? `<span class="stat-chip">아군 <b>${us.length - enemies}</b></span>` : ''}
+              ${enemies ? `<span class="stat-chip is-enemy">적군 <b>${enemies}</b></span>` : ''}
+              ${chars.length ? `<span class="stat-chip">인물 <b>${chars.length}</b>${villains ? ` · 악당 ${villains}` : ''}</span>` : ''}
+            </div>
+            <div class="series-poster-actions">
+              <a class="btn btn-sm" href="${href}">작품 둘러보기</a>
+              ${us.length ? `<a class="btn btn-sm btn-ghost" href="units.html?series=${encodeURIComponent(s.id)}">로봇 도감</a>` : ''}
+            </div>
+          </div>
+        </li>`;
+        })
         .join('')}
     </ol>
-    <p class="muted small">방영 연도 중 출처가 연결되지 않은 값은 미확인입니다.</p>
+    <p class="muted small series-list-note">방영 연도 중 출처가 연결되지 않은 값은 미확인입니다.</p>
   </section>`;
 }
 
@@ -77,28 +114,51 @@ async function renderDetail(seriesId) {
   const seriesVideos = [...(vidx.bySeries.get(seriesId) || []), ...(vidx.bySeries.get('*') || [])];
   setMeta(t(meta.title), `${t(meta.title)} — 등장 로봇, 제원, 변형·합체 구조, 오프닝·엔딩 주제가`);
 
+  // 작품별 테마 색(화면 꾸밈 전용, js/core/seriestheme.js)
+  document.documentElement.style.setProperty('--accent', seriesAccent(seriesId));
+  const kvImg = isUsable(meta.keyVisual) ? meta.keyVisual : null;
+  const dUnits = detail?.units || [];
+  const dChars = detail?.characters || [];
+  const nAlly = dUnits.filter((u) => u.side === 'ally').length;
+  const nEnemy = dUnits.filter((u) => u.side === 'enemy' || u.side === 'neutral').length;
+  const nGuide = (detail?.guides || []).length;
+  // 숫자가 0인 항목은 보여 주지 않습니다(빈 분류 숨김 규칙과 같음). 누르면 해당 탭으로 이동.
+  const stat = (tab, text, n, cls = '') =>
+    n ? `<a class="banner-stat ${cls}" href="#${tab}" data-tab-link="${tab}"><small>${text}</small><b>${n}</b></a>` : '';
   const head = `
-  <nav class="container breadcrumb" aria-label="현재 위치">
-    <a href="./">홈</a><span>/</span><a href="series.html">작품</a><span>/</span><span aria-current="page">${tx(meta.title)}</span>
-  </nav>
-  <section class="container section page-head series-hero">
-    <div>
-      <p class="kicker mono">SERIES ${String(meta.order).padStart(2, '0')} · ${esc(meta.period || meta.year)}</p>
-      <h1>${tx(meta.title)}</h1>
-      <p class="names"><span lang="ja">${esc(meta.title.ja)}</span> · <span lang="en">${esc(meta.title.en)}</span></p>
-      ${releaseTags(detail?.overview?.koreanReleases)}
-      ${evidence({ basis: detail?.overview?.basis, verification: meta.verification })}
+  <section class="series-banner">
+    <div class="series-banner-bg" aria-hidden="true">${kvImg ? `<img src="${esc(kvImg.src)}" alt="" fetchpriority="high" decoding="async">` : ''}</div>
+    <nav class="container breadcrumb" aria-label="현재 위치">
+      <a href="./">홈</a><span>/</span><a href="series.html">작품</a><span>/</span><span aria-current="page">${tx(meta.title)}</span>
+    </nav>
+    <div class="container series-banner-inner">
+      <div>
+        <p class="kicker">SERIES ${String(meta.order).padStart(2, '0')} · ${esc(meta.period || meta.year)}</p>
+        <h1>${tx(meta.title)}</h1>
+        <p class="names"><span lang="ja">${esc(meta.title.ja)}</span> · <span lang="en">${esc(meta.title.en)}</span></p>
+        ${releaseTags(detail?.overview?.koreanReleases)}
+        ${evidence({ basis: detail?.overview?.basis, verification: meta.verification })}
+        <div class="series-banner-stats">
+          ${stat('allies', '아군 로봇', nAlly)}${stat('enemies', '적군 로봇', nEnemy, 'is-enemy')}${stat('characters', '등장인물', dChars.length)}${stat('guides', '가이드', nGuide)}
+        </div>
+        <div class="series-banner-actions">
+          ${dUnits.length ? `<a class="btn btn-primary" href="units.html?series=${encodeURIComponent(seriesId)}">로봇 도감에서 보기 <span class="arrow" aria-hidden="true">→</span></a>` : ''}
+          <a class="btn btn-glass" href="#themes" data-tab-link="themes">오프닝·엔딩</a>
+        </div>
+      </div>
+      <div class="series-banner-visual">${imageSlot(meta.keyVisual, { label: '작품 대표 이미지', ratio: kvImg?.width && kvImg?.height ? `${kvImg.width} / ${kvImg.height}` : '849 / 1200' })}</div>
     </div>
-    ${imageSlot(meta.keyVisual, { label: '작품 대표 이미지', ratio: '16 / 9' })}
   </section>`;
 
   if (!detail) {
     root.innerHTML = `${head}
-    <div class="container">
+    <div class="series-tabs-wrap"><div class="container">
       <div class="tabs" role="tablist" aria-label="작품 정보">
         <button role="tab" id="tab-themes" aria-controls="panel-themes" aria-selected="true" tabindex="0">주제가 <span class="count">OP·ED</span></button>
         <button role="tab" id="tab-pending" aria-controls="panel-pending" aria-selected="false" tabindex="-1">로봇 도감</button>
       </div>
+    </div></div>
+    <div class="container">
       <section role="tabpanel" id="panel-themes" aria-labelledby="tab-themes" class="tab-panel">
         ${renderThemes(themes, sources)}
       </section>
@@ -155,7 +215,7 @@ async function renderDetail(seriesId) {
   const panel = (k, html) => (show[k] === false ? '' : html);
 
   root.innerHTML = `${head}
-  <div class="container">
+  <div class="series-tabs-wrap"><div class="container">
     <div class="tabs" role="tablist" aria-label="작품 정보">
       ${tabs
         .map(
@@ -164,6 +224,8 @@ async function renderDetail(seriesId) {
         )
         .join('')}
     </div>
+  </div></div>
+  <div class="container">
 
     <section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" class="tab-panel">
       <div class="two-col">
@@ -199,17 +261,17 @@ async function renderDetail(seriesId) {
     </section>
 
     ${panel('characters', `<section role="tabpanel" id="panel-characters" aria-labelledby="tab-characters" class="tab-panel" hidden>
-      ${allyChars.length ? `<h2 class="h-sub">주인공 · 아군 측</h2><div class="char-grid">${allyChars.map((c) => charCard(c)).join('')}</div>` : ''}
-      ${enemyChars.length ? `<h2 class="h-sub">악당</h2><div class="char-grid">${enemyChars.map((c) => charCard(c)).join('')}</div>` : ''}
+      ${allyChars.length ? `<div class="group-head"><h2>주인공 · 아군 측</h2><span class="count">${allyChars.length}명</span></div><div class="char-grid">${allyChars.map((c) => charCard(c)).join('')}</div>` : ''}
+      ${enemyChars.length ? `<div class="group-head is-enemy"><h2>악당</h2><span class="count">${enemyChars.length}명</span></div><div class="char-grid">${enemyChars.map((c) => charCard(c)).join('')}</div>` : ''}
     </section>`)}
 
     ${panel('allies', `<section role="tabpanel" id="panel-allies" aria-labelledby="tab-allies" class="tab-panel" hidden>
-      ${unitSection(allies, title, seriesId)}
+      ${unitSection(allies, title, seriesId, { head: '아군 로봇', type: 'ally' })}
     </section>`)}
 
     ${panel('enemies', `<section role="tabpanel" id="panel-enemies" aria-labelledby="tab-enemies" class="tab-panel" hidden>
-      ${enemies.length ? unitSection(enemies, title, seriesId) : ''}
-      ${neutral.length ? `<h2 class="h-sub">진영 변화 · 기타</h2>${unitSection(neutral, title, seriesId)}` : ''}
+      ${enemies.length ? unitSection(enemies, title, seriesId, { head: '적군 로봇', type: 'enemy', enemy: true }) : ''}
+      ${neutral.length ? unitSection(neutral, title, seriesId, { head: '진영 변화 · 기타' }) : ''}
     </section>`)}
 
     ${panel('bosses', `<section role="tabpanel" id="panel-bosses" aria-labelledby="tab-bosses" class="tab-panel" hidden>
@@ -250,10 +312,12 @@ async function renderDetail(seriesId) {
   setupVideos();
 }
 
-function unitSection(list, title, seriesId) {
+function unitSection(list, title, seriesId, { head = '', type = '', enemy = false } = {}) {
   if (!list.length) return `<p>${unregistered()}</p>`;
-  return `<div class="unit-grid">${list.map((u) => unitCard(u, title)).join('')}</div>
-    <p class="section-more"><a href="units.html?series=${encodeURIComponent(seriesId)}">검색·필터로 보기 →</a></p>`;
+  const q = new URLSearchParams({ series: seriesId, ...(type ? { type } : {}) });
+  return `${head ? `<div class="group-head${enemy ? ' is-enemy' : ''}"><h2>${esc(head)}</h2><span class="count">${list.length}기</span></div>` : ''}
+    <div class="unit-grid">${list.map((u) => unitCard(u, title)).join('')}</div>
+    <p class="section-more"><a class="link-more" href="units.html?${q}">로봇 도감에서 검색·필터로 보기 →</a></p>`;
 }
 
 function releaseTags(list) {
@@ -293,7 +357,7 @@ function relatedUnits(c) {
 
 function charCard(c, boss = false) {
   return `
-  <article class="card char-card ${boss ? 'is-boss' : ''}" id="char-${esc(c.id)}">
+  <article class="card char-card ${boss ? 'is-boss' : ''}${c.side === 'enemy' ? ' is-enemy-char' : ''}" id="char-${esc(c.id)}">
     ${imageSlot(c.image, { label: t(c.name), ratio: '1 / 1', size: 'portrait', gallery: 'chars', ref: refFor(c) })}
     <div class="card-tags">${sideTag(c.side)}${roleTag(c.role)}</div>
     <h3 class="card-title">${tx(c.name)}</h3>
@@ -327,7 +391,29 @@ function setupTabs() {
       if (e.key === 'ArrowLeft') select(tabs[(i - 1 + tabs.length) % tabs.length]);
     });
   });
-  const hash = location.hash.slice(1);
-  const initial = tabs.find((x) => x.id === `tab-${hash}`);
-  if (initial) select(initial, false);
+  // 주소의 #탭이름 · #char-인물ID(통합 검색 결과) · 배너의 숫자 칸(data-tab-link)으로 탭을 엽니다.
+  const tabBar = root.querySelector('.series-tabs-wrap + .container');
+  const openFromHash = (scroll) => {
+    const hash = decodeURIComponent(location.hash.slice(1));
+    if (!hash) return;
+    const name = hash.startsWith('char-') ? 'characters' : hash;
+    const tab = tabs.find((x) => x.id === `tab-${name}`);
+    if (!tab) return;
+    select(tab, false);
+    if (hash.startsWith('char-')) {
+      history.replaceState(null, '', `${location.pathname}${location.search}#${hash}`);
+      document.getElementById(hash)?.scrollIntoView({ block: 'center' });
+    } else if (scroll && tabBar) tabBar.scrollIntoView({ block: 'start' });
+  };
+  root.querySelectorAll('[data-tab-link]').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      const tab = tabs.find((x) => x.id === `tab-${a.dataset.tabLink}`);
+      if (!tab) return;
+      e.preventDefault();
+      select(tab, false);
+      tabBar?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    })
+  );
+  addEventListener('hashchange', () => openFromHash(true));
+  openFromHash(false);
 }
