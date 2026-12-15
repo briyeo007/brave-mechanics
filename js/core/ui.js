@@ -97,7 +97,7 @@ export function renderShell(active) {
     footer.innerHTML = `
       <div class="container footer-inner">
         <div class="footer-brand">
-          <a class="brand" href="./" aria-label="BRAVE MECHANICS 홈">${LOGO}<span class="brand-text"><strong>BRAVE MECHANICS</strong><small>용자 메카닉스 백과</small></span></a>
+          <a class="brand" href="./" aria-label="BRAVE MECHANICS 홈">${LOGO.replace('fetchpriority="high"', 'loading="lazy"')}<span class="brand-text"><strong>BRAVE MECHANICS</strong><small>용자 메카닉스 백과</small></span></a>
           <p>개인 취미로 운영하는 비공식 팬 백과입니다. 작품과 캐릭터의 권리는 각 권리자에게 있습니다.</p>
           <p class="small">사이트 로고 이미지: © 선라이즈 · 권리 미확인 · 사용자 지정 게시</p>
         </div>

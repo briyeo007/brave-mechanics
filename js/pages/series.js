@@ -279,7 +279,7 @@ async function renderDetail(seriesId) {
     </section>`)}
 
     ${panel('bosses', `<section role="tabpanel" id="panel-bosses" aria-labelledby="tab-bosses" class="tab-panel" hidden>
-      <div class="char-grid2">${bosses.map((b) => (b.forms ? unitCard(b, title) : charCard(b, true))).join('')}</div>
+      <div class="char-grid2">${bosses.map((b) => (units.includes(b) ? unitCard(b, title) : charCard(b, true))).join('')}</div>
     </section>`)}
 
     ${panel('guides', `<section role="tabpanel" id="panel-guides" aria-labelledby="tab-guides" class="tab-panel" hidden>

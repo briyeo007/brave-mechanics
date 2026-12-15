@@ -78,7 +78,11 @@ export function imageDialog(img = {}, { title = '사진 올리기', targetEditor
     });
     const sel = (opts, v) => h('select', { class: 'input' }, Object.entries(opts).map(([k, l]) => h('option', { value: k, selected: k === v }, l)));
     const subject = sel(SUBJECT, img.subject || 'anime_scene');
-    const license = sel(LICENSE, img.license || 'permission_granted');
+    // 목록에 없는 기존 값(예: 사용자 지정 게시 이미지의 not_cleared)은 그대로 보이고 그대로 저장되게 합니다 — 권한 값을 임의로 바꾸지 않음.
+    const designated = img.rights === 'user_designated';
+    const license = sel(img.license && !LICENSE[img.license]
+      ? { [img.license]: img.license === 'not_cleared' ? '권리 미확인 (사용자 지정 게시)' : `기존 값 유지 (${img.license})`, ...LICENSE }
+      : LICENSE, img.license || 'permission_granted');
     const txt = (v, ph) => h('input', { type: 'text', class: 'input', value: v || '', placeholder: ph || '' });
     const caption = txt(tKo(img.caption), '예: 1화 첫 등장 장면');
     const episode = txt(img.episode, '예: 1화');
@@ -99,7 +103,9 @@ export function imageDialog(img = {}, { title = '사진 올리기', targetEditor
               h('strong', {}, '실제 애니메이션 이미지만 올려 주세요'),
               h('p', {}, '원작 애니메이션의 작중 장면·공식 설정화·공식 애니메이션 아트만 올립니다. 그 밖의 이미지는 올리지 않습니다.'),
               h('label', { class: 'check' }, chkAnime, h('span', {}, '실제 애니메이션의 장면·공식 설정화·공식 아트입니다.')),
-              h('label', { class: 'check' }, chkRights, h('span', {}, '저작권자의 허락 또는 사용 가능한 라이선스를 확인했습니다.'))),
+              h('label', { class: 'check' }, chkRights, h('span', {}, designated
+                ? '사용자가 게시하라고 지정한 이미지입니다(권리 미확인 표시가 그대로 유지됩니다).'
+                : '저작권자의 허락 또는 사용 가능한 라이선스를 확인했습니다.'))),
             row('이미지 종류', subject),
             row('사용 권한', license, '원작 이미지의 권리는 선라이즈 등 저작권자에게 있습니다.'),
             row('설명', caption),

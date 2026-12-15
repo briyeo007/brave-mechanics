@@ -61,7 +61,7 @@ try {
     const c = counts(s.id);
     return `
     <article class="hero-slide${i === 0 ? ' is-active' : ''}" style="${accentStyle(s.id)}" aria-roledescription="slide" aria-label="${i + 1} / ${series.length} · ${esc(t(s.title))}" ${i === 0 ? '' : 'aria-hidden="true" inert'}>
-      <div class="hero-bg" aria-hidden="true">${img ? `<img src="${esc(img.src)}" alt="" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}</div>
+      <div class="hero-bg" aria-hidden="true">${img ? `<img ${i === 0 ? 'src' : 'data-src'}="${esc(img.src)}" alt="" ${i === 0 ? 'fetchpriority="high"' : ''} decoding="async">` : ''}</div>
       <div class="container hero-slide-inner">
         <div class="hero-copy">
           <p class="kicker">BRAVE SERIES ${String(s.order).padStart(2, '0')} · ${esc(s.year)}</p>
@@ -80,7 +80,7 @@ try {
           </div>
         </div>
         ${img
-          ? `<figure class="hero-poster"><img src="${esc(img.src)}" alt="${esc(t(s.title))} 대표 이미지" width="${esc(img.width || 849)}" height="${esc(img.height || 1200)}" ${i === 0 ? '' : 'loading="lazy"'} decoding="async"><figcaption>${esc([img.author ? `© ${img.author}` : '', img.rights === 'user_designated' ? '권리 미확인 · 사용자 지정 게시' : ''].filter(Boolean).join(' · '))}</figcaption></figure>`
+          ? `<figure class="hero-poster"><img ${i === 0 ? 'src' : 'data-src'}="${esc(img.src)}" alt="${esc(t(s.title))} 대표 이미지" width="${esc(img.width || 849)}" height="${esc(img.height || 1200)}" decoding="async"><figcaption>${esc([img.author ? `© ${img.author}` : '', img.rights === 'user_designated' ? '권리 미확인 · 사용자 지정 게시' : ''].filter(Boolean).join(' · '))}</figcaption></figure>`
           : `<div class="hero-poster is-empty">대표 이미지 미등록</div>`}
       </div>
     </article>`;
@@ -251,9 +251,16 @@ function setupHero(el) {
   let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   let hold = false;
   let offscreen = false;
+  // 첫 장 말고는 그 장(과 바로 다음 장)을 보여 줄 때 이미지를 불러옵니다 — 처음에 9장을 한꺼번에 받지 않음.
+  const load = (k) => slides[(k + slides.length) % slides.length].querySelectorAll('img[data-src]').forEach((im) => { im.src = im.dataset.src; im.removeAttribute('data-src'); });
+  const firstImg = slides[0].querySelector('.hero-bg img');
+  if (firstImg && !firstImg.complete) firstImg.addEventListener('load', () => load(1), { once: true });
+  else load(1);
 
   const go = (i) => {
     cur = (i + slides.length) % slides.length;
+    load(cur);
+    load(cur + 1);
     slides.forEach((s, k) => {
       const on = k === cur;
       s.classList.toggle('is-active', on);
