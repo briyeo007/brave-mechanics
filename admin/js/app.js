@@ -2,17 +2,19 @@
 import { h, put, toast, busy, errText, ask } from './kit.js';
 import { configured, getClient, session, isAdmin, signIn, signOut, resetPassword, updatePassword } from './sb.js';
 import { statusMap, publish } from './store.js';
+import { icon } from './icons.js';
 
+// 메뉴 묶음(2026-12-15 디자인 리뉴얼 4차): 콘텐츠 · 미디어 · 자료 · 시스템. 아이콘은 선 그림(SVG)입니다.
 const ROUTES = {
-  dashboard: { label: '홈', icon: '⌂', load: () => import('./views/dashboard.js') },
-  series: { label: '작품 정보', icon: '📺', load: () => import('./views/series.js') },
-  units: { label: '로봇', icon: '🤖', load: () => import('./views/units.js') },
-  characters: { label: '등장인물·악당', icon: '🧑', load: () => import('./views/characters.js') },
-  guides: { label: '변형·합체 가이드', icon: '◇', load: () => import('./views/guides.js') },
-  images: { label: '이미지', icon: '📷', load: () => import('./views/images.js') },
-  videos: { label: '주제가·영상', icon: '▶', load: () => import('./views/videos.js') },
-  sources: { label: '출처', icon: '📚', load: () => import('./views/sources.js') },
-  advanced: { label: '고급 설정', icon: '⚙', load: () => import('./views/advanced.js'), advanced: true }
+  dashboard: { label: '대시보드', group: '', load: () => import('./views/dashboard.js') },
+  series: { label: '작품 정보', group: '콘텐츠', load: () => import('./views/series.js') },
+  units: { label: '로봇', group: '콘텐츠', load: () => import('./views/units.js') },
+  characters: { label: '등장인물·악당', group: '콘텐츠', load: () => import('./views/characters.js') },
+  guides: { label: '변형·합체 가이드', group: '콘텐츠', load: () => import('./views/guides.js') },
+  images: { label: '이미지', group: '미디어', load: () => import('./views/images.js') },
+  videos: { label: '주제가·영상', group: '미디어', load: () => import('./views/videos.js') },
+  sources: { label: '출처', group: '자료', load: () => import('./views/sources.js') },
+  advanced: { label: '고급 설정', group: '시스템', load: () => import('./views/advanced.js'), advanced: true }
 };
 const ALIAS = { history: ['advanced', { tab: 'history' }], migrate: ['advanced', { tab: 'migrate' }] };
 
@@ -91,11 +93,15 @@ let shell = null;
 
 function renderShell(user) {
   const nav = h('nav', { class: 'adm-nav', id: 'adm-nav', 'aria-label': '관리 메뉴' },
-    Object.entries(ROUTES).map(([k, r]) => h('a', { href: `#/${k}`, 'data-route': k, class: r.advanced ? 'nav-advanced' : '' }, h('span', { class: 'nav-icon', 'aria-hidden': 'true' }, r.icon), r.label)),
+    [...new Set(Object.values(ROUTES).map((r) => r.group))].map((g) => h('div', { class: 'nav-group' },
+      g ? h('p', { class: 'nav-group-title' }, g) : null,
+      Object.entries(ROUTES).filter(([, r]) => r.group === g).map(([k, r]) => h('a', { href: `#/${k}`, 'data-route': k }, icon(k), h('span', {}, r.label))))),
     h('div', { class: 'nav-foot' },
-      h('a', { href: '../', target: '_blank', rel: 'noopener' }, '홈페이지 열기 ↗'),
-      h('span', { class: 'muted small' }, user.email),
-      h('button', { type: 'button', class: 'btn btn-sm', onclick: async () => { await signOut(); loginScreen('로그아웃했습니다.'); } }, '로그아웃')));
+      h('a', { class: 'nav-site', href: '../', target: '_blank', rel: 'noopener' }, '홈페이지 열기 ↗'),
+      h('div', { class: 'nav-user' },
+        h('span', { class: 'nav-avatar', 'aria-hidden': 'true' }, (user.email || '?').slice(0, 1).toUpperCase()),
+        h('span', { class: 'nav-user-text' }, h('small', {}, '관리자'), h('span', { class: 'nav-email' }, user.email))),
+      h('button', { type: 'button', class: 'btn btn-sm btn-ghost', onclick: async () => { await signOut(); loginScreen('로그아웃했습니다.'); } }, '로그아웃')));
   const menuBtn = h('button', { type: 'button', class: 'menu-btn', 'aria-controls': 'adm-nav', 'aria-expanded': 'false', 'aria-label': '메뉴 열기' }, h('span'), h('span'), h('span'));
   const scrim = h('div', { class: 'nav-scrim', hidden: true });
   const setMenu = (open) => {
@@ -122,7 +128,9 @@ function renderShell(user) {
   put(app,
     h('header', { class: 'adm-header' },
       menuBtn,
-      h('a', { class: 'brand', href: '#/dashboard' }, h('strong', { class: 'mono' }, 'BRAVE MECHANICS'), h('small', {}, '관리자')),
+      h('a', { class: 'brand', href: '#/dashboard' },
+        h('img', { class: 'brand-logo', src: '../assets/brand/logo-header.webp', alt: '', width: '55', height: '32' }),
+        h('span', { class: 'brand-text' }, h('strong', {}, 'BRAVE MECHANICS'), h('small', {}, '관리자 CMS'))),
       h('div', { class: 'header-right' }, pendingBtn, h('a', { class: 'btn btn-sm btn-ghost hide-sm', href: '../?preview=1', target: '_blank', rel: 'noopener', title: '저장한 내용(게시 전)을 홈페이지 모습으로 봅니다' }, '미리보기 ↗'))),
     h('div', { class: 'adm-layout' }, nav, main),
     scrim);
@@ -137,9 +145,17 @@ async function refreshPending() {
     try {
       const m = await statusMap();
       const n = [...m.values()].filter((e) => e.dirty).length;
-      shell.pendingBtn.hidden = !n;
-      put(shell.pendingBtn, h('span', { class: 'dot', 'aria-hidden': 'true' }), h('span', { class: 'pb-long' }, '게시 안 한 변경 '), `${n}건`, h('strong', {}, ' · 모두 게시'));
-      shell.pendingBtn.setAttribute('aria-label', `게시 안 한 변경 ${n}건 모두 홈페이지에 게시`);
+      // 저장·게시 상태를 늘 보여 줍니다: 게시 대기가 있으면 「모두 게시」 버튼, 없으면 「모두 게시됨」 표시
+      shell.pendingBtn.hidden = false;
+      shell.pendingBtn.classList.toggle('is-clean', !n);
+      shell.pendingBtn.disabled = !n;
+      if (n) {
+        put(shell.pendingBtn, h('span', { class: 'dot', 'aria-hidden': 'true' }), h('span', { class: 'pb-long' }, '게시 안 한 변경 '), `${n}건`, h('strong', {}, ' · 모두 게시'));
+        shell.pendingBtn.setAttribute('aria-label', `게시 안 한 변경 ${n}건 모두 홈페이지에 게시`);
+      } else {
+        put(shell.pendingBtn, h('span', { class: 'dot', 'aria-hidden': 'true' }), h('span', {}, '모두 게시됨'));
+        shell.pendingBtn.setAttribute('aria-label', '게시 안 한 변경 없음: 모두 홈페이지에 게시되어 있습니다');
+      }
     } catch { /* 무시 */ }
   }, 300);
 }

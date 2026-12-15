@@ -2,7 +2,7 @@
 // - 목록: 검색·필터, 카드(사진·이름·분류), 「+ 새로 추가」, 「순서 바꾸기」(끌어서 놓기 또는 ▲▼)
 // - 편집: 입력 폼 + 하단 고정 버튼 [저장] [저장하고 홈페이지에 게시] [미리보기] [삭제]
 //   저장 = 관리자만 보이는 임시 저장, 게시 = 방문자에게 공개
-import { h, put, toast, ask, busy, clone, sortable, moveItem, buildForm, errText, ago, add } from './kit.js';
+import { h, put, toast, ask, busy, clone, sortable, moveItem, buildForm, errText, ago, add, siteSrc } from './kit.js';
 import { getDoc, saveDoc, publish, statusMap } from './store.js';
 
 /** 문서 게시 상태 배지 */
@@ -46,7 +46,7 @@ export async function openPreview(url, saveFirst) {
 export function card({ title, sub, tags = [], img, href, accent, handle = false, tools = null, placeholder = '' }) {
   return h('article', { class: `card-item${accent ? ` accent-${accent}` : ''}` },
     h('a', { class: 'card-link', href },
-      h('div', { class: 'card-pic' }, img ? h('img', { src: img, alt: '', loading: 'lazy' }) : h('span', { class: 'card-initial', 'aria-hidden': 'true' }, placeholder || (title || '?').slice(0, 1))),
+      h('div', { class: 'card-pic' }, img ? [h('img', { class: 'card-pic-bg', src: siteSrc(img), alt: '', loading: 'lazy', 'aria-hidden': 'true' }), h('img', { class: 'card-pic-img', src: siteSrc(img), alt: '', loading: 'lazy' })] : h('span', { class: 'card-initial', 'aria-hidden': 'true' }, placeholder || (title || '?').slice(0, 1))),
       h('div', { class: 'card-text' },
         h('strong', { class: 'card-name' }, title || '(이름 없음)'),
         sub ? h('span', { class: 'card-sub' }, sub) : null,

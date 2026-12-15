@@ -1,6 +1,6 @@
 // 이미지(갤러리) 관리: 작품별 사진 목록·올리기·교체·삭제·순서
 // 로봇·인물 대표 사진은 각 편집 화면에서도 올릴 수 있습니다.
-import { h, put, tKo, toast, ask, busy, buildForm, add } from '../kit.js';
+import { h, put, tKo, toast, ask, busy, buildForm, add, siteSrc } from '../kit.js';
 import { imagesPath, saveDoc, publish, storagePathOf, removeImage } from '../store.js';
 import { collectionPage, actionBar } from '../page.js';
 import { SUBJECT, LICENSE, SLOT, loadImages, imageDialog, applyMeta, storeFile } from '../media.js';
@@ -127,7 +127,7 @@ async function imageEdit(view, s, id, options, go) {
     h('div', { class: 'edit-top' }, h('a', { class: 'back-link', href: `#/images?series=${s.id}` }, '← 사진 목록')),
     h('h2', { class: 'edit-title' }, tKo(img.caption) || '사진'),
     h('div', { class: 'image-detail panel' },
-      h('div', { class: 'img-preview big' }, img.src ? h('img', { src: img.src, alt: '' }) : h('span', { class: 'muted' }, '파일 없음')),
+      h('div', { class: 'img-preview big' }, img.src ? h('img', { src: siteSrc(img.src), alt: '' }) : h('span', { class: 'muted' }, '파일 없음')),
       h('dl', { class: 'meta-list' },
         h('dt', {}, '종류'), h('dd', {}, SUBJECT[img.subject] || '확인 안 됨'),
         h('dt', {}, '사용 권한'), h('dd', {}, LICENSE[img.license] || '확인 안 됨'),

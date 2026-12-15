@@ -1,6 +1,6 @@
 // 이미지 올리기·바꾸기·삭제 (Supabase Storage bm-images + data/images/<작품>.json 등록부)
 // 원작 애니메이션 이미지(작중 장면·공식 설정화·공식 애니메이션 아트) 중 사용 권한이 확인된 것만 등록합니다.
-import { h, put, toast, ask, busy, userError, tKo, today } from './kit.js';
+import { h, put, toast, ask, busy, userError, tKo, today, siteSrc } from './kit.js';
 import { getDoc, saveDoc, imagesPath, uploadImage, storagePathOf, removeImage } from './store.js';
 
 export const SUBJECT = { anime_scene: '애니메이션 작중 장면', anime_settei: '공식 애니메이션 설정화', official_art: '공식 애니메이션 아트' };
@@ -61,7 +61,7 @@ export function thumbMap(doc) {
 export function imageDialog(img = {}, { title = '사진 올리기', targetEditor = null, requireFile = !img.src } = {}) {
   return new Promise((resolve) => {
     let upload = null;
-    const preview = h('div', { class: 'img-preview' }, img.src ? h('img', { src: img.src, alt: '' }) : h('span', { class: 'muted' }, '사진을 고르면 여기에 보입니다'));
+    const preview = h('div', { class: 'img-preview' }, img.src ? h('img', { src: siteSrc(img.src), alt: '' }) : h('span', { class: 'muted' }, '사진을 고르면 여기에 보입니다'));
     const file = h('input', { type: 'file', accept: 'image/*', class: 'file-input', id: 'img-file' });
     const fileLabel = h('label', { for: 'img-file', class: 'btn btn-primary btn-block' }, img.src ? '📷 다른 사진으로 바꾸기' : '📷 사진 고르기');
     const info = h('p', { class: 'fld-hint' }, '사진은 자동으로 WebP 형식, 긴 변 1200px 이하로 줄여서 올립니다.');
@@ -78,7 +78,11 @@ export function imageDialog(img = {}, { title = '사진 올리기', targetEditor
     });
     const sel = (opts, v) => h('select', { class: 'input' }, Object.entries(opts).map(([k, l]) => h('option', { value: k, selected: k === v }, l)));
     const subject = sel(SUBJECT, img.subject || 'anime_scene');
-    const license = sel(LICENSE, img.license || 'permission_granted');
+    // 목록에 없는 기존 값(예: 사용자 지정 게시 이미지의 not_cleared)은 그대로 보이고 그대로 저장되게 합니다 — 권한 값을 임의로 바꾸지 않음.
+    const designated = img.rights === 'user_designated';
+    const license = sel(img.license && !LICENSE[img.license]
+      ? { [img.license]: img.license === 'not_cleared' ? '권리 미확인 (사용자 지정 게시)' : `기존 값 유지 (${img.license})`, ...LICENSE }
+      : LICENSE, img.license || 'permission_granted');
     const txt = (v, ph) => h('input', { type: 'text', class: 'input', value: v || '', placeholder: ph || '' });
     const caption = txt(tKo(img.caption), '예: 1화 첫 등장 장면');
     const episode = txt(img.episode, '예: 1화');
@@ -99,7 +103,9 @@ export function imageDialog(img = {}, { title = '사진 올리기', targetEditor
               h('strong', {}, '실제 애니메이션 이미지만 올려 주세요'),
               h('p', {}, '원작 애니메이션의 작중 장면·공식 설정화·공식 애니메이션 아트만 올립니다. 그 밖의 이미지는 올리지 않습니다.'),
               h('label', { class: 'check' }, chkAnime, h('span', {}, '실제 애니메이션의 장면·공식 설정화·공식 아트입니다.')),
-              h('label', { class: 'check' }, chkRights, h('span', {}, '저작권자의 허락 또는 사용 가능한 라이선스를 확인했습니다.'))),
+              h('label', { class: 'check' }, chkRights, h('span', {}, designated
+                ? '사용자가 게시하라고 지정한 이미지입니다(권리 미확인 표시가 그대로 유지됩니다).'
+                : '저작권자의 허락 또는 사용 가능한 라이선스를 확인했습니다.'))),
             row('이미지 종류', subject),
             row('사용 권한', license, '원작 이미지의 권리는 선라이즈 등 저작권자에게 있습니다.'),
             row('설명', caption),
@@ -170,7 +176,7 @@ export function imagePanel({ seriesId, type, id, name }) {
     const editBtn = img ? h('button', { type: 'button', class: 'btn' }, '정보 고치기') : null;
     const delBtn = img ? h('button', { type: 'button', class: 'btn btn-danger-ghost' }, '사진 삭제') : null;
     put(box,
-      h('div', { class: 'img-panel-pic' }, img?.src ? h('img', { src: img.src, alt: `${name} 사진` }) : h('div', { class: 'img-empty' }, h('span', { class: 'img-empty-icon', 'aria-hidden': 'true' }, '🖼'), '대표 사진 없음')),
+      h('div', { class: 'img-panel-pic' }, img?.src ? h('img', { src: siteSrc(img.src), alt: `${name} 사진` }) : h('div', { class: 'img-empty' }, h('span', { class: 'img-empty-icon', 'aria-hidden': 'true' }, '🖼'), '대표 사진 없음')),
       h('div', { class: 'img-panel-side' },
         h('h3', {}, '대표 사진'),
         img ? h('p', { class: 'small muted' }, `${SUBJECT[img.subject] || '종류 미확인'} · ${LICENSE[img.license] || '권한 미확인'}${img.episode ? ` · ${img.episode}` : ''}`)
